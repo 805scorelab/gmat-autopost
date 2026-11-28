@@ -723,9 +723,10 @@
       "ground": "mint",
       "grid_position": 27,
       "ai_generated": true,
-      "published_id": null,
+      "published_id": "18110009075141879",
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "published_at_utc": "2026-11-28T17:31:32+00:00"
     },
     {
       "id": "2026-11-28-c2",
