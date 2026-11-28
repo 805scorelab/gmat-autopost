@@ -1,0 +1,7 @@
+PASS overall 91
+line 1 (125): 'A city starts a free shuttle in spring, and parked cars at the office park drop 25%. Did the shuttle do it?'
+  slop: 100
+  characters: 100
+  specificity: 56
+  burstiness: 100
+  structure: 100

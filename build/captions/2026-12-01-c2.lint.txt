@@ -1,0 +1,7 @@
+PASS overall 100
+line 1 (125): 'Nobody: / Me on Quant question 4: "Just one more minute." 7 minutes later...'
+  slop: 100
+  characters: 100
+  specificity: 98
+  burstiness: 100
+  structure: 100

@@ -1,0 +1,13 @@
+What is 1 + 2 + 3 + ... + 50? You have 20 seconds, and you do not need to add them one by one.
+
+Pair the ends: 1 + 50, 2 + 49, 3 + 48. Every pair adds up to 51, and 50 numbers make 25 pairs. 25 times 51 is 1,275, so the answer is C.
+
+The trap answer is E. 50 times 51 = 2,550 uses every number twice, so it must be halved.
+
+The shortcut for any GMAT Quant sum from 1 to n: n(n + 1) / 2. Save this for your next number properties set.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #MBA

@@ -1,0 +1,13 @@
+A city starts a free shuttle in spring, and parked cars at the office park drop 25%. Did the shuttle do it?
+
+Before you pick, ask what else could cut cars by 25%: maybe fewer people work there now. Choice B rules that out, since the number of workers has not fallen. The answer is B.
+
+The trap answer is D. Higher gas prices in the same spring give a 2nd reason to stop driving, so D weakens the argument instead of strengthening it.
+
+Strengthen questions are part of GMAT Critical Reasoning in the Verbal section. To strengthen a cause, rule out the rival cause. Save this for your next CR set.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATverbal #CriticalReasoning #MBA

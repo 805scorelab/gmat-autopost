@@ -1,0 +1,7 @@
+PASS overall 97
+line 1 (125): 'A bag holds 3 red and 2 blue marbles. Draw 2 without putting the first back. What is the chance both are red?'
+  slop: 100
+  characters: 100
+  specificity: 100
+  burstiness: 85
+  structure: 100

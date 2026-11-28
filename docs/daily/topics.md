@@ -48,3 +48,8 @@
 | 2026-11-30 | 2026-11-30-r1 | Quant | reel | multiples of 3 or 5 from 1 to 100, 33 + 20 - 6 = 47; trap 53 counting the 15s twice | B |
 | 2026-11-30 | 2026-11-30-c2 | Verbal | CR weaken | Fernhill Café loyalty app, spend per visit +15%; rival cause: drink prices up 15%; trap E downloads | C |
 | 2026-11-30 | 2026-11-30-r2 | Grad school | guess-first reel | Wharton MBA Class of 2028 average 5 years of work experience, range 1 to 15; no minimum GMAT or GRE (source Wharton class profile as of 9 Nov 2026, checked 27 Nov) | B |
+| 2026-12-01 | 2026-12-01-s1 | Quant | story | 1/8 as a percent = 12.5%, trap 8% | B |
+| 2026-12-01 | 2026-12-01-c1 | Quant | PS carousel | probability, 3 red 2 blue, 2 draws without replacement, 3/5 x 2/4 = 3/10; trap 9/25 with replacement | B |
+| 2026-12-01 | 2026-12-01-r1 | Quant | reel | sum 1 to 50 by pairing, 25 pairs of 51 = 1,275; trap 2,550 not halved | C |
+| 2026-12-01 | 2026-12-01-c2 | Meme | meme carousel | "just one more minute" on Quant question 4; 45 min / 21 questions about 2:08 each, our 2-minute guess rule, change up to 3 answers per section | - |
+| 2026-12-01 | 2026-12-01-r2 | Verbal | CR strengthen reel | free shuttle, a quarter fewer parked cars; B workers not fewer rules out rival cause; trap D gas prices weakens | B |
