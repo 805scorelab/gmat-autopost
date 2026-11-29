@@ -1,0 +1,7 @@
+PASS overall 89
+line 1 (125): 'Is the integer n odd? One statement settles it, the other only looks useful. Which one?'
+  slop: 100
+  characters: 100
+  specificity: 56
+  burstiness: 90
+  structure: 100

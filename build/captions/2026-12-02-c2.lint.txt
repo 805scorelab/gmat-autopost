@@ -1,0 +1,7 @@
+PASS overall 94
+line 1 (125): "Guess the most common undergrad major in Harvard Business School's newest MBA class before you swipe."
+  slop: 100
+  characters: 100
+  specificity: 98
+  burstiness: 71
+  structure: 100

@@ -1,0 +1,15 @@
+POV: you found x = 5, clicked 5, and then reread the question. It asked for x + 2.
+
+In GMAT Quant, a wrong choice can be the exact value you solved for. If 3 times x, plus 4, is 19, then x = 5, but the question wants x + 2 = 7.
+
+Same with percents: a $50 jacket at 20% off has a $10 discount, but the sale price is $40.
+
+The fix takes 3 seconds. Underline what the question asks for, solve, then check that your number answers it.
+
+Save this before your next Quant set.
+
+Original meme by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #MBA

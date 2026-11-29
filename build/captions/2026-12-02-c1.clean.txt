@@ -1,0 +1,13 @@
+Is the integer n odd? One statement settles it, the other only looks useful. Which one?
+
+This is an original GMAT Data Insights question from 805 Score Lab, in Data Sufficiency format. Pick A to E on slide 2 before you swipe.
+
+Statement (1): n² + n = n(n + 1), and one of two neighbours is always even. So it is even for every integer, and it cannot tell odd from even.
+
+Statement (2): n² + 3 is even only when n² is odd, so n must be odd. That is a definite yes, so the answer is B.
+
+The trap answer is A. A statement that is true for every number gives you no information. Save this for your next Data Sufficiency set.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+
+#GMAT #GMATprep #DataInsights #DataSufficiency #MBA

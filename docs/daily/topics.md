@@ -53,3 +53,8 @@
 | 2026-12-01 | 2026-12-01-r1 | Quant | reel | sum 1 to 50 by pairing, 25 pairs of 51 = 1,275; trap 2,550 not halved | C |
 | 2026-12-01 | 2026-12-01-c2 | Meme | meme carousel | "just one more minute" on Quant question 4; 45 min / 21 questions about 2:08 each, our 2-minute guess rule, change up to 3 answers per section | - |
 | 2026-12-01 | 2026-12-01-r2 | Verbal | CR strengthen reel | free shuttle, a quarter fewer parked cars; B workers not fewer rules out rival cause; trap D gas prices weakens | B |
+| 2026-12-02 | 2026-12-02-s1 | Quant | story | 0.4 x 25 = 10, trap 100 dropping the decimal | B |
+| 2026-12-02 | 2026-12-02-c1 | DI | DS carousel | is integer n odd, (1) n^2 + n even always true, (2) n^2 + 3 even means n odd; trap A | B |
+| 2026-12-02 | 2026-12-02-r1 | Quant | reel | 3 coin tosses, P(at least one head) = 1 - 1/8 = 7/8; trap 3/8 exactly one | E |
+| 2026-12-02 | 2026-12-02-c2 | Grad school | guess-first carousel | HBS MBA Class of 2028 undergrad majors: business 26%, engineering 23%, economics 18%, math/phys sci 18%, social sci 10%, arts/humanities 5%; 74% not business (source HBS class profile, checked 29 Nov) | - |
+| 2026-12-02 | 2026-12-02-r2 | Meme | meme reel | POV: you found x = 5 but the question asked for x + 2 = 7; percents: $10 discount vs $40 sale price; underline what they ask | - |

@@ -1,0 +1,13 @@
+Toss a fair coin 3 times. What is the chance of at least one head? You have 10 seconds.
+
+There are 8 equally likely results, and only 1 of them (tails, tails, tails) has no head. So P(no head) = 1/8, and P(at least one head) = 1 - 1/8 = 7/8. The answer is E.
+
+The trap answer is B. 3/8 is the chance of exactly one head, not at least one.
+
+The shortcut for GMAT Quant probability: when a question says "at least one", work out "none" and subtract it from 1. Save this for your next probability set.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #MBA
