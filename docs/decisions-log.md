@@ -77,3 +77,9 @@
   meme carousels per week; the rest GMAT. Facts are sourced on primary sources the same day; memes use only our own
   drawn formats (no copyrighted meme images, no real people). The bio's promise "every post is a question with a
   worked answer" no longer fits: the owner should update the Instagram bio by hand (the API can't).
+
+## 28 Nov 2026 (owner, 20:17 ET)
+- **Carousels v2:** "more graphics and more engaging". New build/graphics.py (our own SVG: icons, people grids, bars,
+  number lines, Venn, tables, donuts, balance, steps, vs panels, big numbers, stickers, swipe hint) and v2 slides in
+  parts.py (cover_v2, question_v2 with option tiles and "Comment your letter", trap_v2, visual_step, answer_v2,
+  recap_v2, cta_v2). Every slide after the cover carries a graphic. Reference: build/posts/sample-v2-carousel.py.

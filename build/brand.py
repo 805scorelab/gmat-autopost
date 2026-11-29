@@ -58,6 +58,10 @@ def base_css(ground, height=H):
     bg, ink, acc, acc_ink = GROUNDS[ground]
     return f"""{font_css()}
 *{{margin:0;padding:0;box-sizing:border-box}}
+:root{{--bg:{bg};--ink:{ink};--acc:{acc};--acc-ink:{acc_ink};
+  --soft:color-mix(in srgb,{ink} 7%,transparent);--line:color-mix(in srgb,{ink} 18%,transparent);
+  --c1:{"#2f6fdb" if ground in ("paper", "mint") else "#7aa7ff"};--c2:{"#b7791f" if ground in ("paper", "mint") else "#ffd166"};
+  --red:{"#d64545" if ground in ("paper", "mint") else "#ff6b6b"};--good:{"#01774D" if ground in ("paper", "mint") else "#BFFBD1"}}}
 html,body{{width:{W}px;height:{RENDER_H if height == H else height + 150}px;background:{bg};color:{ink};
   font-family:Inter;-webkit-font-smoothing:antialiased}}
 .frame{{position:relative;width:{W}px;height:{height}px;overflow:hidden}}

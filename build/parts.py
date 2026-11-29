@@ -49,3 +49,72 @@ def recap(headline, rule, example):
 def cta(headline, body):
     return (f'<div style="margin-top:260px"><h1 style="font-size:96px">{headline}</h1>'
             f'<p style="margin-top:50px">{body}</p></div>')
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# v2 slides (owner, 28 Nov: "carousels with more graphics and more engaging"). Every content slide carries a
+# graphic from graphics.py; text is shorter and bigger. Use these for all new decks.
+import graphics as g
+
+
+def cover_v2(hook, chip, visual=""):
+    """Cover: chip, hook (6 words or fewer, centred in the grid's 3:4 crop), a graphic teaser, a swipe hint."""
+    return (f'<div style="margin-top:70px"><span class=chip>{chip}</span>'
+            f'<h1 style="margin-top:34px;font-size:118px">{hook}</h1>'
+            f'<div style="margin-top:46px">{visual}</div>'
+            f'<div style="position:absolute;bottom:0;right:0">{g.swipe_hint()}</div></div>')
+
+
+def question_v2(stem_html, choices, visual="", ask="Comment your letter"):
+    """The question as a card, an optional graphic, the choices as option tiles, and the ask chip."""
+    tiles = "".join(
+        f'<div style="display:flex;align-items:center;gap:22px;background:var(--soft);border-radius:22px;'
+        f'padding:12px 20px"><div class=bubble style="width:72px;height:72px;font-size:36px;border-width:5px">{l}'
+        f'</div><span style="font:700 42px Inter">{v}</span></div>' for l, v in choices.items())
+    return (f'<div style="font:500 40px/1.38 Inter">{stem_html}</div>'
+            + (f'<div style="margin-top:24px">{visual}</div>' if visual else "")
+            + f'<div style="margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:14px">{tiles}</div>'
+            f'<div style="margin-top:24px"><span class=chip>{ask}</span></div>')
+
+
+def visual_step(headline, visual, caption=""):
+    """One idea per slide: a 3 to 7 word headline, the graphic that shows it, one short line."""
+    cap = f'<div style="font:600 42px/1.35 Inter;margin-top:30px">{caption}</div>' if caption else ""
+    return (f'<div style="margin:auto 0"><h2>{headline}</h2><div style="margin-top:40px">{visual}</div>{cap}</div>')
+
+
+def answer_v2(letter, value, note):
+    from brand import bubbles as _b
+    return (f'<div style="margin:auto 0"><div style="display:flex;align-items:center;gap:40px">'
+            f'<div class="bubble on" style="width:220px;height:220px;font-size:120px;border-width:10px">{letter}</div>'
+            f'<div>{g.big_number(value, "The answer", size=170)}</div></div>'
+            f'<div style="margin-top:46px">{_b(letter)}</div>'
+            f'<div style="font:600 44px/1.35 Inter;margin-top:44px">{note}</div></div>')
+
+
+def trap_v2(letter, value, why, right_title="Right way", right_body=""):
+    return (f'<div style="margin:auto 0"><div>{g.sticker("Trap answer", "var(--red)", "#fff", -3)}</div>'
+            f'<div style="margin-top:44px">{g.vs(f"({letter}) {value}", why, right_title, right_body)}</div></div>')
+
+
+def recap_v2(title, rule, example, icon_name="bulb"):
+    """The screenshot slide: an index card with an icon, the rule in bold, one worked line."""
+    return (f'<div style="margin:auto 0;background:var(--soft);border:5px solid var(--acc);border-radius:32px;'
+            f'padding:44px"><div style="display:flex;align-items:center;gap:24px">{g.icon(icon_name, 80, "var(--acc)")}'
+            f'<span class=chip>Save this</span></div><h2 style="margin-top:30px">{title}</h2>'
+            f'<div style="font:700 46px/1.35 Inter;margin-top:24px">{rule}</div>'
+            f'<div class=math style="margin-top:26px">{example}</div></div>')
+
+
+def cta_v2(headline="Save it.", body="New question every day.", handle="@805scorelab"):
+    """Last slide: one big ask plus the follow line, with drawn icons (no logos)."""
+    row = "".join(f'<div style="display:flex;flex-direction:column;align-items:center;gap:14px;flex:1">'
+                  f'<div style="width:150px;height:150px;border-radius:40px;background:var(--soft);display:flex;'
+                  f'align-items:center;justify-content:center">{g.icon(n, 80, c)}</div>'
+                  f'<span style="font:700 34px Inter">{t}</span></div>'
+                  for n, c, t in (("bookmark", "var(--acc)", "Save"), ("share", "var(--ink)", "Send to a friend"),
+                                  ("person", "var(--ink)", "Follow")))
+    return (f'<div style="margin:auto 0"><h1 style="font-size:120px">{headline}</h1>'
+            f'<div style="font:600 46px Inter;margin-top:24px">{body}</div>'
+            f'<div style="display:flex;gap:20px;margin-top:80px">{row}</div>'
+            f'<div style="font:800 52px Montserrat;margin-top:70px">{handle}</div></div>')

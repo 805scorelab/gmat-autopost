@@ -66,7 +66,16 @@ publish order 08:00 carousel, 12:30 reel, 18:00 carousel, 21:00 reel. Update the
   "most people pick X". Say "the trap answer is X".
 
 ## 3. Build
-- Carousels: `build/posts/<id>.py` using `brand.Deck` and `parts` (cover hook 6 words or fewer; stake; question;
+- Carousels: **v2 standard (owner, 28 Nov: "more graphics and more engaging")**. Reference:
+  `build/posts/sample-v2-carousel.py`. Use `parts.cover_v2`, `question_v2`, `trap_v2`, `visual_step`, `answer_v2`,
+  `recap_v2`, `cta_v2` and put a graphic from `build/graphics.py` on EVERY slide after the cover: people grids for
+  counts, bars for comparisons, number lines for ranges/remainders/averages, Venn for overlaps, tables for Data
+  Insights, donuts for parts of a whole, balance for weighted averages, steps for a method, vs panels for the trap.
+  Cover: hook of 6 words or fewer plus a graphic teaser and the swipe hint. Question slide: choices as tiles and the
+  "Comment your letter" chip. Max ~20 words of text per slide. Grad school carousels: big_number / bars / table of
+  the sourced facts with the source on the slide. Memes: our own drawn panels, then a takeaway slide with a graphic.
+  Older parts (cover, solve, ...) remain for reference only.
+- Carousels (v1 notes): `build/posts/<id>.py` using `brand.Deck` and `parts` (cover hook 6 words or fewer; stake; question;
   3 to 5 solve slides, one idea each; answer with the filled bubble; trap; recap; CTA). Run it: `check: PASS`.
   Open a contact sheet and look at it. Fix anything ugly or crowded.
 - Reels: **v2 standard (owner, 26 Nov: "more animation", "more time to read and solve", "a follow invite at the end")**.
