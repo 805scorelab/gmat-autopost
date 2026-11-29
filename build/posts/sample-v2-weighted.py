@@ -73,7 +73,7 @@ HOOK = ('<div class=big style="font-size:96px">Average of<br>all 50 students?</d
 beats = [
     Beat("One class of twenty scores seventy on average. Another class of thirty scores eighty. "
          "What is the average for all fifty?", HOOK, sfx=[("pop", 0.2), ("pop", 0.9)]),
-    Beat("Pick one.", '<div class="mid a" style="animation:in .4s both">Pick one</div>'
+    Beat("Pick your answer.", '<div class="mid a" style="animation:in .4s both">Pick one</div>'
          + choice_list(CH, font="800 96px Montserrat", gap=26), sfx=[("pop", t) for t in (0, .18, .36, .54, .72)],
          min_len=1.8),
     Beat("You have twenty seconds. Go.", think_scene(QUESTION_SMALL, 20, delay=1.6), think=20),
@@ -98,7 +98,7 @@ beats = [
          '<div style="font:700 60px Inter">1400 + 2400</div><div style="font:700 60px Inter;margin-top:10px">'
          '= 3800 ÷ 50</div><div style="margin-top:30px">' + counter([70, 72, 74, 76], 2.4, 0.3, 220) + '</div>'
          + f'<div style="margin-top:30px">{bubbles("C")}</div>', sfx=[("ding", 3.4)]),
-    Beat("Shortcut. The bigger class pulls the average toward eighty. Three fifths of the way. Seventy-six.",
+    Beat("Shortcut. The bigger class pulls the average toward eighty. Three fifths of the way gives seventy-six, every time.",
          '<div class="mid mint a" style="animation:in .4s both">Shortcut: it tips</div>' + number_line(76, 0.8)
          + '<div class="big a" style="margin-top:170px;animation:pop .4s 2.6s both">3/5 of the way → '
            '<span class=mint>76</span></div>', sfx=[("pop", 0.8), ("ding", 2.6)]),
