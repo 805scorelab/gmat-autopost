@@ -6,11 +6,14 @@ own SVG. No meme image, film or TV still, real person, logo or recognisable char
 Takeaway (true, from docs/exam-facts.md): Quant is 21 questions in 45 minutes, about 2 minutes 8 seconds each
 (arithmetic from the official counts, not a GMAC recommendation); you may review and change up to 3 answers per
 section. The "about 2 minutes" cut-off is our advice, labelled as ours.
+Rebuilt 29 Nov 2026 to the v2 carousel standard: graphics.py sticker on the panel, takeaway as visual_step and
+recap_v2 (same id, slot and grid position 40).
 """
 import sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
 from brand import Deck, check, check_html
 import parts
+import graphics as g
 
 ID = "2026-12-01-c2"
 s = 45 * 60 / 21
@@ -45,28 +48,25 @@ def bubble(text, col="#ffffff", ink=NAVY, size=56):
 
 
 d = Deck("Meme", ground="forest")
-d.add('<div style="margin-top:110px"><span class=chip>GMAT meme</span>'
+d.add('<div style="margin:auto 0"><span class=chip>GMAT meme</span>'
       '<h2 style="margin-top:44px;opacity:.7">Nobody:</h2>'
       '<h1 style="margin-top:30px;font-size:96px">Me on Quant<br>question 4:</h1>'
       f'<div style="display:flex;align-items:center;gap:36px;margin-top:40px">{face(True)}'
       f'{bubble("Just one more<br>minute.")}</div></div>')
-d.add('<div style="margin-top:110px"><span class=chip>7 minutes later</span>'
+d.add('<div style="margin:auto 0"><span class=chip>7 minutes later</span>'
       f'<div style="margin-top:50px">{clock("7:00", 250, "#ff6b6b")}</div>'
       f'<div style="display:flex;align-items:center;gap:36px;margin-top:40px">{face(False)}'
       f'{bubble("Okay, ONE more<br>minute.", GOLD)}</div>'
-      '<p style="margin-top:50px;opacity:.85">Questions 5 to 21: still waiting.</p></div>')
-d.add('<div style="margin-top:110px"><span class=chip>The real takeaway</span>'
-      '<h2 style="margin-top:40px">45 minutes, 21 questions.</h2>'
-      f'<div style="margin-top:40px">{clock("≈ 2:08", 75, MINT, 150)}</div>'
-      '<p style="margin-top:30px">That is the average per Quant question.</p>'
-      '<p style="margin-top:30px"><b>Our rule:</b> no plan after about 2 minutes? Make your best guess, note the '
-      'number and move on.</p></div>')
-d.add('<div style="margin-top:150px"><span class=chip>Save this</span>'
-      '<h2 style="margin-top:40px">A guess now is not final.</h2>'
-      '<p style="margin-top:44px">On the GMAT you can review your answers and change <b>up to 3</b> per section, '
-      'if time is left at the end.</p>'
-      '<p style="margin-top:44px">So spend the minutes where you have a plan. Follow for a new question every day.</p>'
+      f'<div style="margin-top:50px">{g.sticker("Questions 5 to 21: still waiting.", "var(--red)", "#fff", -3)}</div>'
       '</div>')
+d.add(parts.visual_step("45 minutes, 21 questions.",
+                        clock("≈ 2:08", 75, "var(--acc)", 130)
+                        + '<div style="font:600 42px Inter;margin-top:20px">Average per Quant question.</div>'
+                        + '<div style="margin-top:40px">'
+                        + g.sticker("Our rule: no plan after<br>about 2 minutes?<br>Guess, note it, move on.",
+                                    "var(--acc)", "var(--acc-ink)", -2) + "</div>"))
+d.add(parts.recap_v2("A guess now is not final.", "You can review and change up to 3 answers per section, if time "
+                     "is left at the end.", "Up to <span class=acc>3</span> changes per section", "check"))
 
 if __name__ == "__main__":
     for i in range(len(d.slides)):

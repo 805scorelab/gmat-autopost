@@ -1,10 +1,10 @@
 A bag holds 3 red and 2 blue marbles. Draw 2 without putting the first back. What is the chance both are red?
 
-This is an original GMAT quant probability question from 805 Score Lab. Pick A to E on slide 3 before you swipe.
+This is an original GMAT quant probability question from 805 Score Lab. Pick A to E on slide 2 before you swipe.
 
 The move on slide 5: after the first red, the bag has 4 marbles and only 2 of them are red. So 3/5 times 2/4 gives 3/10.
 
-Slide 8 shows the trap answer, 9/25. It multiplies 3/5 by 3/5 as if the marble went back in.
+Slide 3 shows the trap answer, 9/25. It multiplies 3/5 by 3/5 as if the marble went back in.
 
 Probability with and without replacement shows up in GMAT Quant, with no calculator. Save this for your next probability drill.
 
