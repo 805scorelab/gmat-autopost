@@ -1,5 +1,5 @@
 """Reel 2026-12-01-r2, series 60-Second Challenge: Critical Reasoning strengthen, office park shuttle. Verbal. Voiced,
-score v1, v2 style (25 s solving time for a Verbal stimulus).
+score v1, v2 style (10 s solving time, owner 28 Nov: also for Verbal).
 
 Original question for 805 Score Lab:
   Last spring, a city started a free shuttle from its train station to a large office park. Since then, a quarter
@@ -21,6 +21,7 @@ Why each wrong choice fails:
 Only B strengthens, so no second choice is defensible. Difficulty: our estimate, medium.
 Quality-log next step applied (30-r2 row: 16 grey icons read as clutter): the car lot shows 8 cars and the 2 that
 leave fade one at a time.
+Rebuilt 29 Nov 2026: narrator EMMA (bf_emma) and 10 s solving time (owner, 28 Nov).
 Usage: python3 posts/2026-12-01-r2.py
 """
 import json
@@ -123,10 +124,10 @@ beats = [
     Beat("A city starts a free shuttle to an office park. Since then, the daily count of parked cars has fallen by "
          "one quarter. The city says the shuttle got workers to stop driving. Which choice supports that best?", STIM,
          sfx=[("pop", 0.3), ("pop", 2.0), ("pop", 2.7)]),
-    Beat("Pick one.", '<div class="mid a" style="animation:in .4s both">Pick one</div>'
+    Beat("Pick your answer.", '<div class="mid a" style="animation:in .4s both">Pick one</div>'
          + choice_list(CHOICES, font="600 42px/1.2 Inter", gap=22),
          sfx=[("pop", t) for t in (0, .18, .36, .54, .72)], min_len=3.0),
-    Beat("You have twenty-five seconds. Go.", think_scene(QUESTION, 25, delay=1.8), think=25),
+    Beat("You have ten seconds. Go.", think_scene(QUESTION, 10, delay=1.8), think=10),
     Beat("Fewer cars could have another cause. Maybe fewer people work there now.",
          OTHER, sfx=[("pop", 1.8), ("thump", 2.2)], min_len=3.6),
     Beat("Choice B says the number of workers stayed the same. That rules out the other cause.",

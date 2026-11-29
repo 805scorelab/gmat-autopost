@@ -15,6 +15,7 @@ Takeaway (no invented numbers, no admissions promise): an average is a middle, n
 Quality-log next steps applied (28-r2: source line close to the subtitles, move it to the top under the progress
 bar; 29-r2: scenes use only the top half of the zone, scale panels to fill the height): the source line sits at the
 top of each fact scene, and the timeline scale and people row fill the zone width and height.
+Rebuilt 29 Nov 2026: narrator EMMA (bf_emma) and 10 s solving time (owner, 28 Nov).
 Usage: python3 posts/2026-11-30-r2.py
 """
 import json
@@ -104,7 +105,7 @@ QUESTION = ('<div style="font:700 56px/1.3 Inter">Wharton MBA, Class of 2028.<br
 beats = [
     Beat("A famous business school in Philadelphia. Its newest class. Guess the average years of work experience.",
          HOOK, sfx=[("pop", 0.3)]),
-    Beat("Pick one.", '<div class="mid a" style="animation:in .4s both">Pick one</div>'
+    Beat("Pick your answer.", '<div class="mid a" style="animation:in .4s both">Pick one</div>'
          + choice_list(GUESS, font="800 104px Montserrat", gap=30), sfx=[("pop", t) for t in (0, .18, .36, .54)],
          min_len=1.8),
     Beat("You have ten seconds. Guess.", think_scene(QUESTION, 10, delay=1.4, note="Lock in your guess."), think=10),

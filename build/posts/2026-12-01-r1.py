@@ -8,6 +8,7 @@ Trap: E (2,550) = 50 x 51, forgetting to halve (every number used twice).
 Difficulty: our estimate, easy to medium.
 Quality-log next step applied (30-r1 row: true peak on the -1.5 gate from a dense pop run): the pair rows pop with
 sfx only on every fifth row, not on each one.
+Rebuilt 29 Nov 2026: narrator EMMA (bf_emma) and 10 s solving time (owner, 28 Nov).
 Usage: python3 posts/2026-12-01-r1.py
 """
 import json
@@ -78,11 +79,11 @@ LAST = PAIRS[-2:]
 
 beats = [
     Beat("Add every whole number from one to fifty. What do you get?", HOOK, sfx=[("pop", 0.3)]),
-    Beat("Pick one.", '<div class="mid a" style="animation:in .4s both">Pick one</div>'
+    Beat("Pick your answer.", '<div class="mid a" style="animation:in .4s both">Pick one</div>'
          + choice_list(CHOICES, font="800 92px Montserrat", gap=24),
          sfx=[("pop", t) for t in (0, .18, .36, .54, .72)], min_len=2.0),
-    Beat("You have twenty seconds. Go.", think_scene(QUESTION, 20, delay=1.6), think=20),
-    Beat("Do not add one by one. Pair the first with the last. One plus fifty is fifty-one.",
+    Beat("You have ten seconds. Go.", think_scene(QUESTION, 10, delay=1.6), think=10),
+    Beat("No need to add them all. Pair first and last. One plus fifty is fifty-one.",
          '<div class=mid style="font-size:64px">Pair the ends</div>'
          '<div style="margin-top:30px">' + pair_rows(PAIRS[:1], 1.2, 0.5, size=96) + '</div>'
          '<div style="margin-top:40px;font:700 46px Inter;color:#999">first + last</div>',

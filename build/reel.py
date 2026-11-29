@@ -312,7 +312,22 @@ def build(reel_id, beats, cover_html, voiced=True, seed=1, out_root=None, music_
     env_v = np.convolve(np.abs(voice), np.ones(int(0.25 * MSR)) / int(0.25 * MSR), "same")
     duck = 1 - 0.55 * np.clip(env_v / (env_v.max() + 1e-9) * 4, 0, 1)            # music dips under speech
     level = music_level if voiced else music_level * 2.2
-    mix = music * (duck[:, None] * level) + (voice * 0.9 + fx * 0.8)[:, None]
+    # solving time has no voice: lift the music bed there (x1.8, 0.4 s ramps) so the mix does not sag to the
+    # loudness floor (quality log, 1 Dec r2 next step)
+    bed = np.ones(n, np.float32)
+    t0 = 0.0
+    for b, L in zip(beats, lengths):
+        if b.think and voiced:
+            a, z = int((t0 + L - b.think) * MSR), int((t0 + L) * MSR)
+            r = int(0.4 * MSR)
+            seg = np.full(max(0, z - a), 1.8, np.float32)
+            k = min(r, len(seg) // 2)
+            if k:
+                seg[:k] = np.linspace(1.0, 1.8, k)
+                seg[-k:] = np.linspace(1.8, 1.0, k)
+            bed[a:a + len(seg)] = seg[:max(0, n - a)]
+        t0 += L
+    mix = music * ((duck * bed)[:, None] * level) + (voice * 0.9 + fx * 0.8)[:, None]
     write_wav(out / "mix.wav", mix.astype(np.float32), MSR)
 
     # encode and master loudness (-16 LUFS, true peak -1.5 dBTP)

@@ -1,5 +1,5 @@
 """Reel 2026-11-30-r1, series Trap Answer: multiples of 3 or 5 from 1 to 100 (overlap counted once). Quant.
-Voiced, score v1, v2 style.
+Voiced (EMMA), score v1, v2 style. Rebuilt 29 Nov: EMMA narration and 10 s solving time (owner, 28 Nov).
 
 Original question for 805 Score Lab: how many integers from 1 to 100, inclusive, are multiples of 3 or 5?
 (A) 41 (B) 47 (C) 53 (D) 59 (E) 67. Answer B, verified in build/items/2026-11-30-r1.py.
@@ -92,10 +92,10 @@ both_only = {n: ((GOLD if n in BOTH else MINT if n % 3 == 0 else BLUE), 0.0) for
 beats = [
     Beat("From one to one hundred, how many whole numbers divide evenly by three or by five?", HOOK,
          sfx=[("pop", 0.3)]),
-    Beat("Pick one.", '<div class="mid a" style="animation:in .4s both">Pick one</div>'
+    Beat("Pick your answer.", '<div class="mid a" style="animation:in .4s both">Pick one</div>'
          + choice_list(CHOICES, font="800 92px Montserrat", gap=24),
          sfx=[("pop", t) for t in (0, .18, .36, .54, .72)], min_len=2.0),
-    Beat("You have twenty seconds. Go.", think_scene(QUESTION, 20, delay=1.6), think=20),
+    Beat("You have ten seconds. Go.", think_scene(QUESTION, 10, delay=1.6), think=10),
     Beat("Count the threes first. One hundred divided by three gives thirty-three.",
          '<div style="display:flex;justify-content:space-between;align-items:baseline">'
          '<div class=mid style="font-size:64px">Multiples of <span class=mint>3</span></div>'

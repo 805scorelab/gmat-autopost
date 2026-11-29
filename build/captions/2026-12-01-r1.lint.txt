@@ -1,5 +1,5 @@
 PASS overall 95
-line 1 (125): 'What is 1 + 2 + 3 + ... + 50? You have 20 seconds, and you do not need to add them one by one.'
+line 1 (125): 'What is 1 + 2 + 3 + ... + 50? You have 10 seconds, and you do not need to add them one by one.'
   slop: 100
   characters: 100
   specificity: 93
