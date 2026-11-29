@@ -249,7 +249,8 @@ def cached_say(line, path):
     meta = path.with_suffix(".json")
     if path.exists() and meta.exists():
         take = json.loads(meta.read_text())
-        if take.get("text") == line and take.get("wer") == 0:
+        from voice import VOICE_NAME
+        if take.get("text") == line and take.get("wer") == 0 and take.get("voice") == VOICE_NAME:
             from voice import read_wav, trim
             return trim(read_wav(str(path))[0]), take
     x, take = say(line, str(path))

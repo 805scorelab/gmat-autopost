@@ -1,4 +1,5 @@
-"""Narration: Kokoro v1.0, voice af_heart, speed 0.9, en-us, through the sherpa-onnx command-line binaries
+"""Narration: Kokoro v1.0, voice bf_emma ("EMMA", owner 28 Nov; was af_heart), speed 0.97, US English, then a 70 Hz
+high-pass and a -1.5 dB cut at 7.2 kHz, through the sherpa-onnx command-line binaries
 (Apache 2.0; synthetic voice, nobody cloned). Every line is checked with Parakeet speech-to-text: the transcript must
 match the script word for word (wer 0) or the line is re-synthesised with a slightly different speed, up to 4 tries.
 
@@ -21,8 +22,10 @@ T = os.path.expanduser(os.environ.get("VOICE_TOOLS", "~/voice-tools"))
 SHERPA = f"{T}/sherpa-onnx-v2.0.1-linux-x64-shared"
 K = f"{T}/kokoro-multi-lang-v1_0"
 P = f"{T}/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8"
-AF_HEART = 3            # speaker id of af_heart in kokoro-multi-lang-v1_0
-SPEED = 0.9
+AF_HEART = 3            # speaker id of af_heart in kokoro-multi-lang-v1_0 (retired 28 Nov)
+BF_EMMA = 21            # speaker id of bf_emma: its style vector matches kokoro-onnx voices-v1.0 "bf_emma" exactly
+VOICE_NAME = "bf_emma"  # owner, 28 Nov: EMMA is the Reels voice (Kokoro v1.0 bf_emma, speed 0.97, US English, light EQ)
+SPEED = 0.97
 SR = 24000
 ENV = dict(os.environ, LD_LIBRARY_PATH=f"{SHERPA}/lib")
 
@@ -77,8 +80,16 @@ def synth(text, out, speed=SPEED):
                     f"--kokoro-voices={K}/voices.bin", f"--kokoro-tokens={K}/tokens.txt",
                     f"--kokoro-data-dir={K}/espeak-ng-data", f"--kokoro-dict-dir={K}/dict",
                     f"--kokoro-lexicon={K}/lexicon-us-en.txt", f"--kokoro-length-scale={1 / speed:.4f}",
-                    "--num-threads=4", f"--sid={AF_HEART}", f"--output-filename={out}", text],
+                    "--num-threads=4", f"--sid={BF_EMMA}", f"--output-filename={out}", text],
                    check=True, capture_output=True, env=ENV)
+
+
+def finish(wav_path):
+    """EMMA's finishing EQ, as specified by the owner: a 70 Hz high-pass and a -1.5 dB cut at 7.2 kHz."""
+    tmp = wav_path + ".eq.wav"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", wav_path, "-af",
+                    "highpass=f=70,equalizer=f=7200:t=q:w=1:g=-1.5", "-ar", str(SR), tmp], check=True)
+    os.replace(tmp, wav_path)
 
 
 def transcribe(wav_path):
@@ -113,11 +124,12 @@ def say(text, out, tries=4):
     for pattern, repl in EXPAND.items():
         text = re.sub(pattern, repl, text)
     for attempt in range(tries):
-        speed = SPEED + (0, -0.03, 0.03, -0.05)[attempt]
+        speed = SPEED + (0, -0.02, 0.02, -0.04)[attempt]
         synth(text, out, speed)
+        finish(out)
         heard = transcribe(out)
         score = wer(text, heard)
-        last = dict(text=text, heard=heard, wer=round(score, 3), speed=speed, attempt=attempt + 1)
+        last = dict(text=text, heard=heard, wer=round(score, 3), speed=speed, attempt=attempt + 1, voice=VOICE_NAME)
         if score == 0:
             x, sr = read_wav(out)
             assert sr == SR, sr

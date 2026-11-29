@@ -83,3 +83,10 @@
   number lines, Venn, tables, donuts, balance, steps, vs panels, big numbers, stickers, swipe hint) and v2 slides in
   parts.py (cover_v2, question_v2 with option tiles and "Comment your letter", trap_v2, visual_step, answer_v2,
   recap_v2, cta_v2). Every slide after the cover carries a graphic. Reference: build/posts/sample-v2-carousel.py.
+- **Carousel v2 is the standard (owner, 20:21 ET):** "Love this. Make this the standard from now on."
+- **Reels voice: EMMA (owner, 20:21 ET).** Kokoro-82M v1.0, voice bf_emma, speed 0.97, US English pronunciation,
+  finishing EQ: 70 Hz high-pass and -1.5 dB at 7.2 kHz. Apache 2.0; narration stays labelled AI-generated. The owner's
+  emma-voice-kit.zip (exact-match pipeline on onnxruntime) did not arrive in this chat and onnxruntime can't be
+  installed here (package installs are off), so EMMA runs through our sherpa-onnx pipeline: same model, and the
+  bf_emma style vector is identical (sherpa speaker id 21). A few words may differ slightly from the owner's other
+  channel. af_heart is retired. Word check (wer 0) still applies to every line.
