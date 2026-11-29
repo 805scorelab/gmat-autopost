@@ -78,11 +78,12 @@ publish order 08:00 carousel, 12:30 reel, 18:00 carousel, 21:00 reel. Update the
 - Carousels (v1 notes): `build/posts/<id>.py` using `brand.Deck` and `parts` (cover hook 6 words or fewer; stake; question;
   3 to 5 solve slides, one idea each; answer with the filled bubble; trap; recap; CTA). Run it: `check: PASS`.
   Open a contact sheet and look at it. Fix anything ugly or crowded.
-- Reels: **v2 standard (owner, 26 Nov: "more animation", "more time to read and solve", "a follow invite at the end")**.
+- Reels: **v2 standard (owner, 26 Nov: "more animation", "more time to read and solve"; 28 Nov: 10 seconds, "a follow invite at the end")**.
   Reference script: `build/posts/sample-v2-weighted.py`. For every GMAT question Reel:
   1. hook: the question as a picture, on screen at frame 0;  2. "Pick one" with the choices;
-  3. **solving time: `Beat("You have twenty seconds. Go.", reelkit.think_scene(question_html, 20), think=20)`** with
-     the full question and choices on screen while the timer counts down (25 s for a long Verbal stimulus);
+  3. **solving time: `Beat("You have ten seconds. Go.", reelkit.think_scene(question_html, 10), think=10)`** with
+     the full question and choices on screen while the timer counts down (owner, 28 Nov: 10 seconds, not 20;
+     also 10 s for Verbal);
   4. the trap, crossed out;  5. the solve as moving diagrams (counters, bars, number lines, icons that pop),
      a new visual event at least every 2 seconds;  6. the answer with the filled bubble;  7. the shortcut;
   8. **`reelkit.follow_card(letter)` with the line "Follow for a new question every day."**
@@ -90,7 +91,7 @@ publish order 08:00 carousel, 12:30 reel, 18:00 carousel, 21:00 reel. Update the
   ticks in the last 5 s of solving time. Scenes must fit the smaller zone (top 150 to 1310 px) above the subtitles.
   Narrator: **EMMA** (owner, 28 Nov): Kokoro v1.0 `bf_emma` (sherpa speaker id 21), speed 0.97, US English
   lexicon, then a 70 Hz high-pass and a -1.5 dB cut at 7.2 kHz (all in build/voice.py). Rights notes say "synthetic
-  voice Kokoro v1.0 bf_emma (Apache 2.0)". Target 45 to 75 s (gate 20 to 90 s). The old 3-second COUNTDOWN is retired. Narrator pitfalls: "what's"/"that's"
+  voice Kokoro v1.0 bf_emma (Apache 2.0)". Target 35 to 60 s (gate 20 to 90 s). The old 3-second COUNTDOWN is retired. Narrator pitfalls: "what's"/"that's"
   are expanded automatically; a plural noun right after a number ("twenty students") gets dropped, so rephrase
   ("a class of twenty"); a bare letter at the end of a line gets dropped ("So it is answer C." passes).
 - Reels: `build/posts/<id>.py` using `reel.Beat` / `reel.build`, **voiced** (owner, 21 Nov: voiceover on every Reel).

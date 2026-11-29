@@ -56,7 +56,7 @@ def cover(ground, chip, title, size=120):
 
 def timer(seconds, delay=0.0, size=150):
     """A countdown chip: the number ticks down every second while a ring empties (owner, 26 Nov: give viewers about
-    20 seconds to read and solve). delay: when the count starts within the beat (after the spoken line)."""
+    10 seconds to read and solve; 20 s until 28 Nov). delay: when the count starts within the beat (after the spoken line)."""
     nums = ""
     for k in range(seconds, 0, -1):
         at = delay + (seconds - k)
@@ -73,9 +73,9 @@ def timer(seconds, delay=0.0, size=150):
             f'<g style="transform-origin:100px 100px">{nums}</g></svg>')
 
 
-def think_scene(question_html, seconds=20, delay=1.6, note="Pause if you need more time."):
+def think_scene(question_html, seconds=10, delay=1.6, note="Pause if you need more time."):
     """The solving beat: the full question and choices stay on screen while the timer runs. Put it on a Beat with
-    think=seconds and a short line such as "You have twenty seconds. Go." (delay ~ the line's length)."""
+    think=seconds and a short line such as "You have ten seconds. Go." (delay ~ the line's length)."""
     return (f'<div style="display:flex;align-items:center;justify-content:space-between;gap:24px">'
             f'<div class="mid mint" style="font-size:64px">Your turn</div>{timer(seconds, delay)}</div>'
             f'<div style="margin-top:26px">{question_html}</div>'

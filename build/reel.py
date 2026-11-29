@@ -48,7 +48,7 @@ class Beat:
     caption: str = ""              # on-screen line for the silent variant (defaults to the narration)
     pad_after: float = 0.35        # silence after the line
     min_len: float = 0.0           # hold the scene at least this long (e.g. a think pause)
-    think: int = 0                 # seconds of solving time after the line (owner, 26 Nov: about 20 s for a question)
+    think: int = 0                 # seconds of solving time after the line (owner, 28 Nov: 10 s for a question)
 
 
 def reel_css():

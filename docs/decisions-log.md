@@ -90,3 +90,4 @@
   installed here (package installs are off), so EMMA runs through our sherpa-onnx pipeline: same model, and the
   bf_emma style vector is identical (sherpa speaker id 21). A few words may differ slightly from the owner's other
   channel. af_heart is retired. Word check (wer 0) still applies to every line.
+- **Solving time 10 s (owner, 20:32 ET):** "Give 10 seconds instead of 20." think_scene/think=10 for every question Reel (Verbal too); Reels target 35 to 60 s.

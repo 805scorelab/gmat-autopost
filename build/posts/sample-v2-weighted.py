@@ -76,7 +76,7 @@ beats = [
     Beat("Pick your answer.", '<div class="mid a" style="animation:in .4s both">Pick one</div>'
          + choice_list(CH, font="800 96px Montserrat", gap=26), sfx=[("pop", t) for t in (0, .18, .36, .54, .72)],
          min_len=1.8),
-    Beat("You have twenty seconds. Go.", think_scene(QUESTION_SMALL, 20, delay=1.6), think=20),
+    Beat("You have ten seconds. Go.", think_scene(QUESTION_SMALL, 10, delay=1.6), think=10),
     Beat("Seventy-five is the trap. That treats both classes as the same size.",
          '<div class="big a" style="animation:in .4s both"><span style="position:relative">75' + strike(0.8, 14)
          + '</span> is the trap</div><div style="display:flex;align-items:flex-end;gap:40px;margin-top:80px">'
