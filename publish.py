@@ -13,7 +13,8 @@ Modes:
     python publish.py                  publish anything due (cron default)
     python publish.py --selftest       create one image container, publish nothing, print PASS
     python publish.py --reel-selftest <branch> <file>   upload a Reel container, publish nothing
-    python publish.py --insights       record recent post performance into docs/daily/performance.*
+    python publish.py --insights       record recent post performance into docs/daily/performance.*, plus the
+                                       follower count into docs/daily/followers.csv
 
 Invariants:
     - A post with a published_id is never touched again (the only guard against a double publish).
@@ -22,6 +23,7 @@ Invariants:
     - The token is stripped from every error body before printing (the repo and its logs are public).
 """
 
+import csv
 import json
 import os
 import sys
@@ -421,6 +423,58 @@ def write_performance(perf):
         handle.write("\n".join(lines) + "\n")
 
 
+FOLLOWERS_CSV = os.path.join(ROOT, "docs", "daily", "followers.csv")
+FOLLOWERS_HEADER = ("date_et", "followers_count", "media_count")
+
+
+def collect_account(ig_user_id):
+    """One extra call per insights run (30 Nov): the account's follower and media counts."""
+    res = call_graph(ig_user_id, {"fields": "followers_count,media_count"})
+    if not isinstance(res.get("followers_count"), int):
+        raise RuntimeError("followers_count missing from the account answer")
+    return dict(followers_count=res["followers_count"], media_count=res.get("media_count"),
+                updated_utc=datetime.now(timezone.utc).isoformat(timespec="seconds"))
+
+
+def record_followers(account, path=None):
+    """One row per Eastern day in followers.csv; a later run on the same day updates that day's row."""
+    path = path or FOLLOWERS_CSV
+    day = utc(account["updated_utc"]).astimezone(EASTERN).strftime("%Y-%m-%d")
+    media = account.get("media_count")
+    row = [day, str(account["followers_count"]), "" if media is None else str(media)]
+    try:
+        with open(path, encoding="utf-8", newline="") as handle:
+            rows = [r for r in csv.reader(handle) if r][1:]
+    except FileNotFoundError:
+        rows = []
+    rows = sorted([r for r in rows if r[0] != day] + [row], key=lambda r: r[0])
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="") as handle:
+        writer = csv.writer(handle, lineterminator="\n")
+        writer.writerow(FOLLOWERS_HEADER)
+        writer.writerows(rows)
+
+
+def with_account(ig_user_id, perf):
+    """Add perf["account"] and the day's followers.csv row. Never raises: a failure is logged and the last known
+    account object is kept, so the insights refresh and publishing are unaffected."""
+    try:
+        account = collect_account(ig_user_id)
+        record_followers(account)
+        perf["account"] = account
+        print(f"  account: {account['followers_count']} followers, {account['media_count']} media")
+    except Exception as error:
+        print(f"  follower count not recorded: {_scrub(str(error))[:200]}", file=sys.stderr)
+        try:
+            with open(PERF_JSON, encoding="utf-8") as handle:
+                previous = json.load(handle).get("account")
+            if previous:
+                perf["account"] = previous
+        except Exception:
+            pass
+    return perf
+
+
 def insights_if_stale(ig_user_id, max_age_hours=20):
     try:
         with open(PERF_JSON, encoding="utf-8") as handle:
@@ -428,7 +482,7 @@ def insights_if_stale(ig_user_id, max_age_hours=20):
     except Exception:
         age = 1e9
     if age >= max_age_hours:
-        write_performance(collect_insights(ig_user_id))
+        write_performance(with_account(ig_user_id, collect_insights(ig_user_id)))
         print("  performance recorded")
 
 
@@ -483,7 +537,8 @@ def main():
         i = sys.argv.index("--reel-selftest")
         return reel_selftest(resolve_ig_user_id(), manifest, sys.argv[i + 1], sys.argv[i + 2])
     if "--insights" in sys.argv:
-        write_performance(collect_insights(resolve_ig_user_id()))
+        ig_user_id = resolve_ig_user_id()
+        write_performance(with_account(ig_user_id, collect_insights(ig_user_id)))
         print("performance recorded")
         return 0
 

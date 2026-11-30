@@ -1,5 +1,11 @@
 # Decisions log (newest first; a newer explicit decision outranks every skill and doc)
 
+## 30 Nov 2026 (VP GMAT Prep, onboarded by the owner today)
+- **VP takes over operations:** Pietro appointed a VP of GMAT Prep that runs the channel under its Operating Manual (Claude Docs) and HQ (artifact). Autopost tasks keep running unchanged; the VP may improve them without raising credit use and reports every change.
+- **Story task prompt:** corrected the Reels task time it mentions (13:37 to 14:23 ET). Text only.
+- **Follower count (VP, QD-reviewed):** the insights refresh now makes one extra call (followers_count, media_count), stores it as performance.json "account" and one row per ET day in docs/daily/followers.csv. Failures are logged and ignored; publishing is unaffected. Offline test: build/test_followers.py.
+- **Audit of 45 posts published 21-30 Nov:** 41 OK, 4 WARN, 0 ERROR (docs/audits/2026-11-30.md). New rule: build/items/<id>.py must match what was published or be marked replaced; a stale item passes verify_math, so it proves nothing.
+
 ## 21 Nov 2026
 - **Fully automatic (owner, 17:18 ET):** "Posts and reels are created daily and queued without the need of my approval. All is automated." This replaces the setup prompt's "nothing is queued without my yes". The automated gates (math verified in code, caption lint, render checks, rights note) are now the only review; a post that fails any gate is dropped and replaced, never queued.
 - **Milestone (owner):** build all three formats (carousel, Reel, Story) before going live; then one of each published and confirmed on the profile before the daily cadence starts.
