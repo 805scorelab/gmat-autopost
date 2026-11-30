@@ -1,0 +1,7 @@
+PASS overall 96
+line 1 (125): "Guess the share of Kellogg's newest MBA class who majored in STEM before the reveal."
+  slop: 100
+  characters: 100
+  specificity: 82
+  burstiness: 98
+  structure: 100

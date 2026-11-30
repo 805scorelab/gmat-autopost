@@ -1,0 +1,7 @@
+PASS overall 96
+line 1 (125): 'Brightwell Gym cut its fee by 20% and still made more money. How?'
+  slop: 100
+  characters: 100
+  specificity: 82
+  burstiness: 100
+  structure: 100

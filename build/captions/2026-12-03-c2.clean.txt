@@ -1,0 +1,13 @@
+Four friends, one row of seats, and Ana must take an end. How many seatings?
+
+This is an original GMAT Quant counting question from 805 Score Lab. Pick your answer on slide 2 first.
+
+The method on slides 4 to 6: seat the person with the rule first. Ana has 2 end seats, and the other three fill the rest in 3 x 2 x 1 = 6 ways.
+
+Slide 3 shows the trap answer, 24. That counts every order and forgets the rule.
+
+Counting and arrangements show up in GMAT Problem Solving. Save this for your next Quant set.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+
+#GMAT #GMATprep #GMATquant #ProblemSolving #MBA

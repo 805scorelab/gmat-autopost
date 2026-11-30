@@ -1,0 +1,7 @@
+PASS overall 98
+line 1 (125): 'Four friends, one row of seats, and Ana must take an end. How many seatings?'
+  slop: 100
+  characters: 100
+  specificity: 97
+  burstiness: 95
+  structure: 100

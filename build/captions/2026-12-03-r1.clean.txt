@@ -1,0 +1,15 @@
+How many two-digit numbers have digits that add up to 5? You get 10 seconds.
+
+This is an original GMAT Quant question from 805 Score Lab. Comment your letter before the reveal.
+
+The method: let the tens digit run from 1 to 5 and the units digit follows. That gives 14, 23, 32, 41 and 50.
+
+The trap answer is B. It forgets 50, because a units digit of 0 is allowed.
+
+Digit questions show up in GMAT Problem Solving.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #ProblemSolving #MBA

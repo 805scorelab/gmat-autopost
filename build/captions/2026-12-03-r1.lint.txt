@@ -1,0 +1,7 @@
+PASS overall 94
+line 1 (125): 'How many two-digit numbers have digits that add up to 5? You get 10 seconds.'
+  slop: 100
+  characters: 100
+  specificity: 90
+  burstiness: 78
+  structure: 100

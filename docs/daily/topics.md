@@ -58,3 +58,8 @@
 | 2026-12-02 | 2026-12-02-r1 | Quant | reel | 3 coin tosses, P(at least one head) = 1 - 1/8 = 7/8; trap 3/8 exactly one | E |
 | 2026-12-02 | 2026-12-02-c2 | Grad school | guess-first carousel | HBS MBA Class of 2028 undergrad majors: business 26%, engineering 23%, economics 18%, math/phys sci 18%, social sci 10%, arts/humanities 5%; 74% not business (source HBS class profile, checked 29 Nov) | - |
 | 2026-12-02 | 2026-12-02-r2 | Meme | meme reel | POV: you found x = 5 but the question asked for x + 2 = 7; percents: $10 discount vs $40 sale price; underline what they ask | - |
+| 2026-12-03 | 2026-12-03-s1 | Quant | story | 125% of 80 = 80 + 20 = 100, trap 105 adding 25 | C |
+| 2026-12-03 | 2026-12-03-c1 | Verbal | CR explain the discrepancy | Brightwell Gym fee cut 20%, same members, revenue up; C members spend more on training and drinks; trap E more visits | C |
+| 2026-12-03 | 2026-12-03-r1 | Quant | reel | two-digit numbers with digit sum 5: 14 23 32 41 50 = 5; trap 4 forgetting 50 | C |
+| 2026-12-03 | 2026-12-03-c2 | Quant | PS carousel | 4 people in a row, Ana at an end, 2 x 3! = 12; trap 24 ignoring the rule | B |
+| 2026-12-03 | 2026-12-03-r2 | Grad school | guess-first reel | Kellogg MBA Class of 2028 majors: STEM 45%, economics or business 46%, humanities 22%, sum 113% because of double majors; overlap takeaway (source Kellogg class profile blog 12 Nov 2026, checked 30 Nov) | C |
