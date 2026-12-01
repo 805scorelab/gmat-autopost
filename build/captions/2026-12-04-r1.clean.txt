@@ -1,0 +1,15 @@
+How many positive factors does 36 have? You get 10 seconds.
+
+This is an original GMAT Quant question from 805 Score Lab. Comment your letter before the reveal.
+
+The method: list the factor pairs. 1 x 36, 2 x 18, 3 x 12, 4 x 9 and 6 x 6. Four full pairs give 8 factors, and 6 adds one more.
+
+The trap answer is E. It counts the 6 twice.
+
+Shortcut: every perfect square has an odd number of factors. Number properties show up in GMAT Problem Solving.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #ProblemSolving #MBA

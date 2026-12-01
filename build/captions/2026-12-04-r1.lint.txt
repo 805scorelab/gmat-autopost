@@ -1,0 +1,7 @@
+PASS overall 91
+line 1 (125): 'How many positive factors does 36 have? You get 10 seconds.'
+  slop: 100
+  characters: 100
+  specificity: 79
+  burstiness: 77
+  structure: 100

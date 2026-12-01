@@ -63,3 +63,8 @@
 | 2026-12-03 | 2026-12-03-r1 | Quant | reel | two-digit numbers with digit sum 5: 14 23 32 41 50 = 5; trap 4 forgetting 50 | C |
 | 2026-12-03 | 2026-12-03-c2 | Quant | PS carousel | 4 people in a row, Ana at an end, 2 x 3! = 12; trap 24 ignoring the rule | B |
 | 2026-12-03 | 2026-12-03-r2 | Grad school | guess-first reel | Kellogg MBA Class of 2028 majors: STEM 45%, economics or business 46%, humanities 22%, sum 113% because of double majors; overlap takeaway (source Kellogg class profile blog 12 Nov 2026, checked 30 Nov) | C |
+| 2026-12-04 | 2026-12-04-s1 | Quant | story | 20% of 20% of 500 = 100 then 20, trap 100 stopping after one 20% | B |
+| 2026-12-04 | 2026-12-04-c1 | Quant | PS carousel | compound interest $1,000 at 10% for 2 years, 100 + 110 = $210; trap $200 simple interest | C |
+| 2026-12-04 | 2026-12-04-r1 | Quant | reel | positive factors of 36, pairs 1x36 2x18 3x12 4x9 6x6 = 9; trap 10 counting 6 twice; perfect square odd count | D |
+| 2026-12-04 | 2026-12-04-c2 | Meme | meme carousel | "Easy, find the one that weakens it" vs "does NOT weaken"; NOT/EXCEPT: 4 choices weaken, pick the odd one out | - |
+| 2026-12-04 | 2026-12-04-r2 | Verbal | CR weaken reel | gym survey of the 6 a.m. class, 9 in 10 exercise daily, so most adults in town do; A unrepresentative sample; trap B 200+ answered | A |

@@ -1,0 +1,13 @@
+$1,000 at 10% a year for 2 years. The interest is not $200. How much is it?
+
+This is an original GMAT Quant percent question from 805 Score Lab. Pick your answer on slide 2 first.
+
+The method on slides 4 to 6: compound interest takes 10% of the newest balance. Year 1 earns $100, year 2 earns 10% of $1,100, which is $110.
+
+Slide 3 shows the trap answer, $200. That is simple interest, and it ignores the interest on interest.
+
+Percent change and interest questions show up in GMAT Problem Solving. Save this for your next Quant set.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+
+#GMAT #GMATprep #GMATquant #ProblemSolving #MBA

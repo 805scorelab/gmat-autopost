@@ -1,0 +1,7 @@
+PASS overall 95
+line 1 (125): '$1,000 at 10% a year for 2 years. The interest is not $200. How much is it?'
+  slop: 100
+  characters: 100
+  specificity: 100
+  burstiness: 77
+  structure: 100

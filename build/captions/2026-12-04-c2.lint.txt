@@ -1,0 +1,7 @@
+PASS overall 90
+line 1 (125): 'Me, reading a CR question: "Easy, find the one that weakens it." The question: "...does NOT weaken..."'
+  slop: 100
+  characters: 100
+  specificity: 56
+  burstiness: 94
+  structure: 100
