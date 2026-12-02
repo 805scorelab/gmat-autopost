@@ -1,0 +1,13 @@
+2 coffees and 3 muffins cost $16. 3 coffees and 2 muffins cost $14. What do 1 of each cost?
+
+This is an original GMAT Quant word problem from 805 Score Lab. Pick your answer on slide 2 first.
+
+The method on slides 4 to 6: add the two orders. That gives 5 coffees and 5 muffins for $30, so 1 coffee and 1 muffin cost $30 divided by 5.
+
+Slide 3 shows the trap answer, $30. That is the cost of 5 of each, not 1 of each.
+
+Systems of equations show up in GMAT Problem Solving, and when the question asks for x + y you often never need x or y alone. Save this for your next Quant set.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+
+#GMAT #GMATprep #GMATquant #ProblemSolving #MBA

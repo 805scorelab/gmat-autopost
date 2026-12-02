@@ -1,0 +1,15 @@
+Two cyclists start 60 km apart and ride toward each other at 12 and 18 km/h. When do they meet? You get 10 seconds.
+
+This is an original GMAT Quant rate question from 805 Score Lab. Comment your letter before the reveal.
+
+The method: riders facing each other close the gap at the sum of their speeds. 12 + 18 = 30 km every hour, and 60 divided by 30 is 2 hours.
+
+The trap answer is E. Subtracting the speeds only works when one rider chases the other.
+
+Shortcut: toward each other, add the speeds; same direction, subtract them. Rate and distance questions show up in GMAT Problem Solving.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #ProblemSolving #MBA

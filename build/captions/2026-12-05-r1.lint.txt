@@ -1,0 +1,7 @@
+PASS overall 89
+line 1 (125): 'Two cyclists start 60 km apart and ride toward each other at 12 and 18 km/h. When do they meet? You get 10 seconds.'
+  slop: 100
+  characters: 100
+  specificity: 61
+  burstiness: 86
+  structure: 100

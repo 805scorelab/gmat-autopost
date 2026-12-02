@@ -1,0 +1,7 @@
+PASS overall 97
+line 1 (125): "Guess which industry sent the most students to Chicago Booth's newest full-time MBA class before you swipe."
+  slop: 100
+  characters: 100
+  specificity: 98
+  burstiness: 86
+  structure: 100

@@ -1,0 +1,7 @@
+PASS overall 100
+line 1 (125): '2 coffees and 3 muffins cost $16. 3 coffees and 2 muffins cost $14. What do 1 of each cost?'
+  slop: 100
+  characters: 100
+  specificity: 100
+  burstiness: 100
+  structure: 100

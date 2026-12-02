@@ -68,3 +68,8 @@
 | 2026-12-04 | 2026-12-04-r1 | Quant | reel | positive factors of 36, pairs 1x36 2x18 3x12 4x9 6x6 = 9; trap 10 counting 6 twice; perfect square odd count | D |
 | 2026-12-04 | 2026-12-04-c2 | Meme | meme carousel | "Easy, find the one that weakens it" vs "does NOT weaken"; NOT/EXCEPT: 4 choices weaken, pick the odd one out | - |
 | 2026-12-04 | 2026-12-04-r2 | Verbal | CR weaken reel | gym survey of the 6 a.m. class, 9 in 10 exercise daily, so most adults in town do; A unrepresentative sample; trap B 200+ answered | A |
+| 2026-12-05 | 2026-12-05-s1 | Quant | story | (-2)^4 = 16, even power of a negative is positive; trap -16 | D |
+| 2026-12-05 | 2026-12-05-c1 | Quant | PS carousel | 2 coffees + 3 muffins $16, 3 + 2 $14, add the orders 5 + 5 = $30, 1 of each $6; trap $30 not divided by 5 | B |
+| 2026-12-05 | 2026-12-05-r1 | Quant | reel | cyclists 60 km apart toward each other at 12 and 18 km/h, closing speed 30, meet after 2 h; trap 10 subtracting speeds | B |
+| 2026-12-05 | 2026-12-05-c2 | Grad school | guess-first carousel | Chicago Booth Full-Time MBA Class of 2028 pre-MBA industries: consulting 24%, financial services 19%, tech 14%, non-profit/gov 11%, healthcare 6%; 76% not consulting; 640 students, 4,383 apps, 57 countries (source Booth class profile, checked 2 Dec) | - |
+| 2026-12-05 | 2026-12-05-r2 | Grad school | guess-first reel | Tuck MBA Class of 2028 test submitted: GRE 59%, GMAT 27%, GMAT 10th Edition 6%; GMAT section averages Q 85 V 85 DI 81 (source Tuck class profile as of 10 Aug 2026, checked 2 Dec) | C |
