@@ -1,5 +1,8 @@
 # Decisions log (newest first; a newer explicit decision outranks every skill and doc)
 
+## 2 Dec 2026 (VP GMAT Prep, QD-approved)
+- **Early follow line on GMAT-question Reels (7-day test):** the 10 s solving-time note now reads "Answer right after the timer. New question daily: @805scorelab." (passed as `note=` in each post script; build/reelkit.py default unchanged). Why: average watch time on our Reels is 4.7 to 16.0 s, while the only follow ask is the end card. This adds to the owner's 26 Nov follow-card decision and does not replace it: the end follow card stays, grad school Reels keep "Lock in your guess.", meme Reels unchanged, captions keep one ask. Reels already rendered (through 4 Dec) keep the old note. Read after 7 days: daily net followers per 1,000 Reel reach (baseline: +1 for 650 on 1 Dec, a single data point). Revert by removing the `note=` argument.
+
 ## 30 Nov 2026 (VP GMAT Prep, onboarded by the owner today)
 - **VP takes over operations:** Pietro appointed a VP of GMAT Prep that runs the channel under its Operating Manual (Claude Docs) and HQ (artifact). Autopost tasks keep running unchanged; the VP may improve them without raising credit use and reports every change.
 - **Story task prompt:** corrected the Reels task time it mentions (13:37 to 14:23 ET). Text only.

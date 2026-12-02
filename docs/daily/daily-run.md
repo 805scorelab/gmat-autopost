@@ -81,9 +81,10 @@ publish order 08:00 carousel, 12:30 reel, 18:00 carousel, 21:00 reel. Update the
 - Reels: **v2 standard (owner, 26 Nov: "more animation", "more time to read and solve"; 28 Nov: 10 seconds, "a follow invite at the end")**.
   Reference script: `build/posts/sample-v2-weighted.py`. For every GMAT question Reel:
   1. hook: the question as a picture, on screen at frame 0;  2. "Pick one" with the choices;
-  3. **solving time: `Beat("You have ten seconds. Go.", reelkit.think_scene(question_html, 10), think=10)`** with
+  3. **solving time: `Beat("You have ten seconds. Go.", reelkit.think_scene(question_html, 10, note="Answer right after the timer. New question daily: @805scorelab."), think=10)`** with
      the full question and choices on screen while the timer counts down (owner, 28 Nov: 10 seconds, not 20;
-     also 10 s for Verbal);
+     also 10 s for Verbal). The note is the early follow line (VP, 2 Dec, test): GMAT-question Reels only; grad school
+     Reels keep note="Lock in your guess."; the end follow card (step 8) stays; captions keep one ask;
   4. the trap, crossed out;  5. the solve as moving diagrams (counters, bars, number lines, icons that pop),
      a new visual event at least every 2 seconds;  6. the answer with the filled bubble;  7. the shortcut;
   8. **`reelkit.follow_card(letter)` with the line "Follow for a new question every day."**
