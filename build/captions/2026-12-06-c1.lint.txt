@@ -1,0 +1,7 @@
+PASS overall 93
+line 1 (125): 'Lena borrowed two library books. What must be true? Only one choice is forced by the facts.'
+  slop: 100
+  characters: 100
+  specificity: 70
+  burstiness: 95
+  structure: 100

@@ -73,3 +73,8 @@
 | 2026-12-05 | 2026-12-05-r1 | Quant | reel | cyclists 60 km apart toward each other at 12 and 18 km/h, closing speed 30, meet after 2 h; trap 10 subtracting speeds | B |
 | 2026-12-05 | 2026-12-05-c2 | Grad school | guess-first carousel | Chicago Booth Full-Time MBA Class of 2028 pre-MBA industries: consulting 24%, financial services 19%, tech 14%, non-profit/gov 11%, healthcare 6%; 76% not consulting; 640 students, 4,383 apps, 57 countries (source Booth class profile, checked 2 Dec) | - |
 | 2026-12-05 | 2026-12-05-r2 | Grad school | guess-first reel | Tuck MBA Class of 2028 test submitted: GRE 59%, GMAT 27%, GMAT 10th Edition 6%; GMAT section averages Q 85 V 85 DI 81 (source Tuck class profile as of 10 Aug 2026, checked 2 Dec) | C |
+| 2026-12-06 | 2026-12-06-s1 | Quant | story | LCM of 6 and 8 = 24, trap 48 (6 x 8) | C |
+| 2026-12-06 | 2026-12-06-c1 | Verbal | CR inference (must be true) | Ridgeway Library: overdue book blocks borrowing, Lena borrowed 2 books; C nothing overdue then (contrapositive); trap B returned an overdue book | C |
+| 2026-12-06 | 2026-12-06-r1 | Quant | reel | handshakes in a group of 6, 5 + 4 + 3 + 2 + 1 = 15 = 6 x 5 / 2; trap 30 counting each twice | B |
+| 2026-12-06 | 2026-12-06-c2 | Grad school | guess-first carousel | Yale SOM MBA Class of 2028 median GMAT Focus 675, 80% range 625 to 715; GRE medians V 163 Q 165; 333 students, 50 countries, 5 years average work experience (source Yale SOM class profile, checked 3 Dec) | - |
+| 2026-12-06 | 2026-12-06-r2 | Meme | meme reel | "Nobody: / Me in GMAT Quant: looking for the calculator"; no calculator in Quant, on screen in DI; 25 x 48 = 100 x 12 = 1,200; 99 x 7 = 700 - 7 = 693 | - |

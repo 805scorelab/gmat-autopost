@@ -1,0 +1,7 @@
+PASS overall 95
+line 1 (125): 'In a group of 6 people, everyone shakes hands once with everyone else. How many handshakes? You get 10 seconds.'
+  slop: 100
+  characters: 100
+  specificity: 79
+  burstiness: 95
+  structure: 100

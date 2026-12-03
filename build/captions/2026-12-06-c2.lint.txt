@@ -1,0 +1,7 @@
+PASS overall 98
+line 1 (125): "Guess the median GMAT Focus score in Yale SOM's newest MBA class before you swipe."
+  slop: 100
+  characters: 100
+  specificity: 98
+  burstiness: 91
+  structure: 100

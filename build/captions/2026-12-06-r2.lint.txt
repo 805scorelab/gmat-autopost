@@ -1,0 +1,7 @@
+PASS overall 99
+line 1 (125): 'Nobody: Me in GMAT Quant: looking for the calculator that is not there.'
+  slop: 100
+  characters: 100
+  specificity: 97
+  burstiness: 99
+  structure: 100

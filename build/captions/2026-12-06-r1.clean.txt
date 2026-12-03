@@ -1,0 +1,15 @@
+In a group of 6 people, everyone shakes hands once with everyone else. How many handshakes? You get 10 seconds.
+
+This is an original GMAT Quant counting question from 805 Score Lab. Comment your letter before the reveal.
+
+The method: person 1 shakes 5 hands, the next person has 4 new ones, then 3, 2 and 1. That adds up to 15.
+
+The trap answer is D. 6 times 5 is 30, but that counts every handshake twice, once from each side.
+
+Shortcut: multiply the group size by one less, then halve it. Counting questions like this show up in GMAT Problem Solving.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #ProblemSolving #MBA
