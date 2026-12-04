@@ -1,0 +1,15 @@
+65 x 65 in your head in 5 seconds? There is a trick for every square ending in 5. You get 10 seconds.
+
+This is an original GMAT Quant mental math question from 805 Score Lab. Comment your letter before the reveal.
+
+The trick: take the tens digit, 6, and multiply it by the next number up, 7. That gives 42. Then write 25 on the end: 4,225.
+
+The trap answer is A. 6 times 6 gives 3,625; it has to be the next number, 6 times 7.
+
+It works for any square ending in 5: 35 x 35 = 1,225 and 85 x 85 = 7,225. Fast arithmetic like this saves time in GMAT Problem Solving.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #MentalMath #MBA

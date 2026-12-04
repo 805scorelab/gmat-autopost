@@ -1,0 +1,7 @@
+PASS overall 96
+line 1 (125): 'Two clues, each useless alone. Can they find the remainder by 6 together?'
+  slop: 100
+  characters: 100
+  specificity: 82
+  burstiness: 96
+  structure: 100

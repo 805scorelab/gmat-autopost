@@ -1,0 +1,7 @@
+PASS overall 98
+line 1 (125): '65 x 65 in your head in 5 seconds? There is a trick for every square ending in 5. You get 10 seconds.'
+  slop: 100
+  characters: 100
+  specificity: 99
+  burstiness: 92
+  structure: 100

@@ -1,0 +1,7 @@
+PASS overall 93
+line 1 (125): "Guess the share of Michigan Ross's full-time MBA class listed as U.S. military before the reveal."
+  slop: 100
+  characters: 100
+  specificity: 86
+  burstiness: 81
+  structure: 100

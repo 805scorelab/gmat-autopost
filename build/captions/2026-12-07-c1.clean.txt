@@ -1,0 +1,15 @@
+Two clues, each useless alone. Can they find the remainder by 6 together?
+
+This is an original GMAT Data Insights question from 805 Score Lab, in Data Sufficiency format. Pick A to E on slide 2 before you swipe.
+
+Statement (1): n leaves 2 when divided by 3, so n could be 2, 5, 8 or 11. By 6 that gives remainders 2 and 5. Not sufficient.
+
+Statement (2): n is even, so the remainder by 6 could be 0, 2 or 4. Not sufficient.
+
+Together, keep only the even numbers from (1): 2, 8, 14, 20. Each is 2 more than a multiple of 6, so the answer is C.
+
+The trap answer is E. When each clue fails alone, list the numbers that pass both before you give up. Save this for your next Data Sufficiency set.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+
+#GMAT #GMATprep #DataInsights #DataSufficiency #MBA

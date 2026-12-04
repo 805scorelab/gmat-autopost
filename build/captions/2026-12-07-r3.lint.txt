@@ -1,0 +1,7 @@
+PASS overall 96
+line 1 (125): "Don't multiply 51 x 49. There is a 3-second way to get it. You get 10 seconds."
+  slop: 100
+  characters: 100
+  specificity: 88
+  burstiness: 94
+  structure: 100

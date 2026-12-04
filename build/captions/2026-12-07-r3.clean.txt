@@ -1,0 +1,15 @@
+Don't multiply 51 x 49. There is a 3-second way to get it. You get 10 seconds.
+
+This is an original GMAT Quant mental math question from 805 Score Lab. Comment your letter before the reveal.
+
+The trick: 51 and 49 sit 1 above and 1 below 50. So 51 x 49 = 50 x 50 minus 1 x 1 = 2,500 - 1 = 2,499.
+
+The trap answer is E. Adding the 1 gives 2,501; the square of the gap is always taken away.
+
+Use it whenever two numbers sit evenly around a round number: 62 x 58 = 3,600 - 4 = 3,596. This difference of squares idea also shows up in GMAT algebra.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #MentalMath #MBA

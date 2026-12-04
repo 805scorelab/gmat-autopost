@@ -78,3 +78,8 @@
 | 2026-12-06 | 2026-12-06-r1 | Quant | reel | handshakes in a group of 6, 5 + 4 + 3 + 2 + 1 = 15 = 6 x 5 / 2; trap 30 counting each twice | B |
 | 2026-12-06 | 2026-12-06-c2 | Grad school | guess-first carousel | Yale SOM MBA Class of 2028 median GMAT Focus 675, 80% range 625 to 715; GRE medians V 163 Q 165; 333 students, 50 countries, 5 years average work experience (source Yale SOM class profile, checked 3 Dec) | - |
 | 2026-12-06 | 2026-12-06-r2 | Meme | meme reel | "Nobody: / Me in GMAT Quant: looking for the calculator"; no calculator in Quant, on screen in DI; 25 x 48 = 100 x 12 = 1,200; 99 x 7 = 700 - 7 = 693 | - |
+| 2026-12-07 | 2026-12-07-s1 | Quant | story | half of 2^10 = 2^9, trap 2^5 halving the exponent | B |
+| 2026-12-07 | 2026-12-07-c1 | DI | DS carousel | remainder of n by 6, (1) n leaves 2 by 3, (2) n even; together 2, 8, 14, 20 = remainder 2; trap E | C |
+| 2026-12-07 | 2026-12-07-r1 | Quant | GMAT trick reel | 65 x 65 = 6 x 7 then 25 = 4,225; trap 3,625 using 6 x 6 | C |
+| 2026-12-07 | 2026-12-07-r3 | Quant | GMAT trick trial reel | 51 x 49 = 50^2 - 1 = 2,499, difference of squares; trap 2,501; hook test "Don't multiply this." | D |
+| 2026-12-07 | 2026-12-07-r2 | Grad school | guess-first reel | Michigan Ross Full-Time MBA Class of 2027: 15% U.S. military, class size 379, 39% women, 5.8 years average work experience (source Ross class profile, checked 4 Dec) | C |
