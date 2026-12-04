@@ -12,19 +12,32 @@ Read `docs/decisions-log.md` first: anything newer there outranks this file.
    `api_block`, `duplicate_published_ids`, posts with `attempts >= 1`, and anything overdue. If `api_block` is set,
    queue nothing new and tell the owner plainly: only he can clear Meta's checkpoint.
 
-## 0.5 Weekly content plan (owner, 26 Nov: grad school content and memes, "anything that will help us grow")
-| Day | 08:00 carousel c1 | 12:30 Reel r1 | 18:00 carousel c2 | 21:00 Reel r2 |
+## 0.5 Weekly content plan (from Mon 7 Dec 2026; owner, 4 Dec: 3 Reels + 1 carousel a day)
+Insights 23 Nov to 3 Dec: Reels median reach 194, carousels 4; average watch about 11 s; best Reel a math trick with
+a curiosity hook. So the day is now: 07:30 Story, **08:00 carousel c1**, **12:30 Reel r1**, **18:00 TRIAL Reel r3**,
+**21:00 Reel r2**. No 18:00 carousel (c2) from 7 Dec.
+| Day | 08:00 carousel c1 | 12:30 Reel r1 | 18:00 trial Reel r3 | 21:00 Reel r2 |
 |---|---|---|---|---|
-| Mon | Quant/DI | GMAT question | Verbal | **Grad school** |
-| Tue | Quant/DI | GMAT question | **Meme** | GMAT question |
-| Wed | Quant/DI | GMAT question | **Grad school** | **Meme** |
-| Thu | Verbal | GMAT question | Quant/DI | **Grad school** |
-| Fri | Quant/DI | GMAT question | **Meme** | GMAT question |
-| Sat | Quant/DI | GMAT question | **Grad school** | **Grad school** |
-| Sun | Verbal | GMAT question | **Grad school** | **Meme** |
-Per week: 9 GMAT Reels, 3 grad school Reels, 2 meme Reels; 9 GMAT carousels, 3 grad school, 2 meme. Stories stay the
-daily GMAT quiz. Strategy (timing, pacing) can replace one GMAT carousel a week. This table outranks the section
-labels in the slot table below and in the daily task prompts.
+| Mon | Quant/DI | GMAT trick | GMAT trick (new hook test) | **Grad school** |
+| Tue | Verbal | GMAT trick | **Meme** | GMAT question |
+| Wed | **Grad school** | GMAT trick | GMAT trick (new hook test) | **Meme** |
+| Thu | Quant/DI | GMAT trick | Verbal question | **Grad school** |
+| Fri | Verbal | GMAT trick | **Meme** | GMAT question |
+| Sat | **Grad school** | GMAT trick | GMAT trick (new hook test) | **Grad school** |
+| Sun | Quant/DI | GMAT trick | Verbal question | **Meme** |
+"GMAT trick": a question with a fast method (mental math, patterns, shortcuts, estimation, smart number picking),
+the format of our best Reel so far. Stories stay the daily GMAT quiz.
+
+**Trial Reel (r3, 18:00):** queued with `schedule.py ... --trial` (no grid position; trial_params
+graduation_strategy SS_PERFORMANCE: shown to non-followers first, added to followers' feeds if it performs). Use it to
+test a new hook or format. If Meta refuses the trial setting, the publisher posts it as a normal Reel and notes it.
+Grid order per day: c1 = N, r1 = N+1, r2 = N+2; the plan's "Next position" advances by 3.
+
+**Retention (owner, 4 Dec; average watch was 11 s of ~45 s):** Reels target 25 to 40 s.
+- Frame 0 to 2 s: the question AND a promise ("There's a 5-second trick." / "Most people do this the slow way.").
+- Choices and the 10 s timer, then the ANSWER straight away, then the trick in 2 or 3 quick beats, then the follow
+  card. The long trap and recap beats are cut: the trap is one line at most.
+- A new visual event at least every 1.5 s.
 
 **Grad school posts** (MBA and master's admissions, applications, deadlines, schools, careers, surprising facts):
 every fact must be true and current, looked up the same day on a primary source (the school's own class profile or

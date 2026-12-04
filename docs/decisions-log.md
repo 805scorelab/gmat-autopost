@@ -100,3 +100,13 @@
   bf_emma style vector is identical (sherpa speaker id 21). A few words may differ slightly from the owner's other
   channel. af_heart is retired. Word check (wer 0) still applies to every line.
 - **Solving time 10 s (owner, 20:32 ET):** "Give 10 seconds instead of 20." think_scene/think=10 for every question Reel (Verbal too); Reels target 35 to 60 s.
+
+## 4 Dec 2026 (owner, 11:17 ET; approved proposals 1 to 4)
+- **Mix:** 3 Reels + 1 carousel + 1 Story a day from Mon 7 Dec (days already queued stay as they are). Data: Reels median
+  reach 194 vs carousels 4. The 18:00 carousel becomes an 18:00 Reel (id <date>-r3).
+- **Retention:** Reels 25 to 40 s; promise in the first 2 s; answer right after the 10 s timer, then the trick; more
+  "GMAT trick" topics (our best Reel was the 1 + 2 + ... + 50 trick: reach 486).
+- **Weekly review:** a scheduled task every Monday reads the Insights and adjusts topics, Reel length and slot use,
+  writes docs/plans/weekly/<date>.md and reports to the owner.
+- **Trial Reels:** the 18:00 Reel is a trial Reel (trial_params, graduation SS_PERFORMANCE; supported by the Content
+  Publishing API since Dec 2025). Fallback to a normal Reel if Meta refuses it.

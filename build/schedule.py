@@ -47,6 +47,7 @@ def main():
     ap.add_argument("--ground", default=None)
     ap.add_argument("--pos", type=int, default=None, help="grid position (feed posts)")
     ap.add_argument("--answer", default=None, help="the correct letter (stories: shown in the next story)")
+    ap.add_argument("--trial", action="store_true", help="trial Reel (non-followers first, auto-graduates on performance); takes no grid position")
     ap.add_argument("--silent", action="store_true", help="reel without narration (retired 21 Nov; voiced is standard)")
     a = ap.parse_args()
 
@@ -78,7 +79,10 @@ def main():
         lint = BUILD / "captions" / f"{a.id}.lint.txt"
         assert cap.exists() and lint.exists() and lint.read_text().startswith("PASS"), f"caption for {a.id} not PASS"
         entry["caption_file"] = f"build/captions/{a.id}.clean.txt"
-        entry.update(ground=a.ground, grid_position=a.pos)
+        entry.update(ground=a.ground, grid_position=None if a.trial else a.pos)
+        if a.trial:
+            assert a.type == "reel", "--trial is for Reels only"
+            entry["trial"] = "SS_PERFORMANCE"
     entry.update(ai_generated=(a.type == "reel" and not a.silent), published_id=None, attempts=0, last_error=None)
 
     manifest = json.loads((ROOT / "posts.json").read_text())

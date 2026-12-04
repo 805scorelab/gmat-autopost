@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 EASTERN = ZoneInfo("America/New_York")
-CAP = {"carousel": 2, "reel": 2, "story": 1}
+CAP = {"carousel": 2, "reel": 3, "story": 1}
 CYCLE = ("forest", "paper", "mint")
 
 

@@ -39,7 +39,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 MANIFEST = os.path.join(ROOT, "posts.json")
 REPO = os.environ.get("GITHUB_REPOSITORY", "805scorelab/gmat-autopost")
 
-DAILY_CAP = {"carousel": 2, "reel": 2, "story": 1}          # per Eastern day, all from the manifest
+DAILY_CAP = {"carousel": 2, "reel": 3, "story": 1}   # 4 Dec: 3 Reels + 1 carousel a day (cap kept at 2 carousels)          # per Eastern day, all from the manifest
 MAX_ATTEMPTS = 3                                              # a post that failed 3 times waits for a person
 LATE_HOURS = 6                                                # later than this, a post moves to its slot's next turn
 PROBE_HOURS = 6                                               # while Meta blocks the app, probe once every 6 hours
@@ -194,6 +194,8 @@ def reel_container(ig_user_id, post, manifest):
               "caption": caption_of(post), "share_to_feed": "true"}
     if post.get("ai_generated"):
         params["is_ai_generated"] = "true"        # only accepted at container creation
+    if post.get("trial"):                          # trial Reel: shown to non-followers first (Meta changelog, Dec 2025)
+        params["trial_params"] = json.dumps({"graduation_strategy": post["trial"]})
     cover = video_location(manifest, post, "cover")
     if cover:
         params["cover_url"] = cover
@@ -203,7 +205,16 @@ def reel_container(ig_user_id, post, manifest):
 
 
 def publish_reel(ig_user_id, post, manifest, publish=True):
-    container = reel_container(ig_user_id, post, manifest)
+    try:
+        container = reel_container(ig_user_id, post, manifest)
+    except RuntimeError as error:
+        if not post.get("trial") or "trial" not in str(error).lower():
+            raise
+        # Meta refused the trial setting (e.g. account not eligible yet): nothing was created, so post it as a normal Reel
+        print(f"  trial Reel refused ({str(error)[:160]}); publishing as a normal Reel")
+        post["note"] = "trial refused by Meta; published as a normal Reel"
+        post["trial_refused"] = post.pop("trial")
+        container = reel_container(ig_user_id, post, manifest)
     print(f"  reel container {container}")
     wait_until_ready(container, attempts=VIDEO_POLL_ATTEMPTS)
     if not publish:
