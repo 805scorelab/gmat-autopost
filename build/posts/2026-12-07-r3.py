@@ -1,5 +1,5 @@
 """Reel 2026-12-07-r3, series GMAT Trick, TRIAL Reel (18:00, no grid position): 51 x 49 without multiplying. Quant.
-Voiced EMMA, score v1, v2 style with the 4 Dec retention rules (25 to 40 s; answer right after the timer).
+Voiced af_heart (rebuilt 5 Dec), score v1, v2 style with the 4 Dec retention rules (25 to 40 s; answer right after the timer).
 Hook test for the trial slot (weekly plan, Mon: "new hook test"): opens with a command, "Don't multiply this.",
 instead of a question title; compare 3-second hold with the 12:30 Reel's "5-second trick" chip hook.
 
@@ -92,7 +92,7 @@ beats = [
          pad_after=1.2),
 ]
 
-COVER = cover("forest", "GMAT Trick", "Don't multiply<br>51 × 49.", 120)
+COVER = cover("mint", "GMAT Trick", "Don't multiply<br>51 × 49.", 120)
 
 if __name__ == "__main__":
     res = build(ID, beats, COVER, voiced=True, seed=227)

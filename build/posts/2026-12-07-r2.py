@@ -1,5 +1,5 @@
 """Reel 2026-12-07-r2, series Grad School: guess the share of Michigan Ross's full-time MBA Class of 2027 listed as
-U.S. military. Voiced EMMA, score v1, v2 style, guess-first, 4 Dec retention rules (25 to 40 s target).
+U.S. military. Voiced af_heart (rebuilt 5 Dec), score v1, v2 style, guess-first, 4 Dec retention rules (25 to 40 s target).
 
 Weekly plan (docs/daily/daily-run.md 0.5): Monday 21:00 Reel = grad school.
 Facts read on 4 Dec 2026 from the primary source,

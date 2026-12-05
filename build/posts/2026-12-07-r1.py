@@ -1,4 +1,4 @@
-"""Reel 2026-12-07-r1, series GMAT Trick: 65 x 65 in your head. Quant. Voiced EMMA, score v1, v2 style with the
+"""Reel 2026-12-07-r1, series GMAT Trick: 65 x 65 in your head. Quant. Voiced af_heart (rebuilt 5 Dec), score v1, v2 style with the
 4 Dec retention rules (25 to 40 s; question and promise at frame 0; answer right after the timer, then the trick in
 quick beats; the trap in one line).
 

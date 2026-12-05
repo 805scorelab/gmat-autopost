@@ -1,5 +1,5 @@
 """Reel 2026-12-05-r2, series Grad School: guess the share of Tuck's MBA Class of 2028 who submitted the GRE.
-Voiced EMMA, score v1, v2 style, guess-first.
+Voiced af_heart (rebuilt 5 Dec), score v1, v2 style, guess-first.
 
 Weekly plan (docs/daily/daily-run.md 0.5): Saturday 21:00 Reel = grad school.
 Facts read on 2 Dec 2026 from the primary source, https://tuck.dartmouth.edu/admissions/class-profile (MBA Class of

@@ -1,4 +1,4 @@
-"""Reel 2026-12-06-r1, series 60-Second Challenge: handshakes in a group of 6. Quant. Voiced EMMA, score v1,
+"""Reel 2026-12-06-r1, series 60-Second Challenge: handshakes in a group of 6. Quant. Voiced af_heart (rebuilt 5 Dec), score v1,
 v2 style.
 
 Original question for 805 Score Lab: in a group of 6 people, each person shakes hands exactly once with every other

@@ -1640,7 +1640,7 @@
       "cover": "2026-12-07-r3-cover.jpg",
       "audio": "voiced",
       "caption_file": "build/captions/2026-12-07-r3.clean.txt",
-      "ground": "forest",
+      "ground": "mint",
       "grid_position": null,
       "trial": "SS_PERFORMANCE",
       "ai_generated": true,

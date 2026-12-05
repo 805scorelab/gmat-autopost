@@ -1,4 +1,4 @@
-"""Reel 2026-12-06-r2, series Meme: "Nobody: / Me in GMAT Quant: looking for the calculator". Voiced EMMA, score v1,
+"""Reel 2026-12-06-r2, series Meme: "Nobody: / Me in GMAT Quant: looking for the calculator". Voiced af_heart (rebuilt 5 Dec), score v1,
 v2 style.
 
 Weekly plan (docs/daily/daily-run.md 0.5): Sunday 21:00 Reel = meme.
