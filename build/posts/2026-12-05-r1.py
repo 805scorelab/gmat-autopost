@@ -1,4 +1,4 @@
-"""Reel 2026-12-05-r1, series 60-Second Challenge: two riders ride toward each other. Quant. Voiced EMMA, score v1,
+"""Reel 2026-12-05-r1, series 60-Second Challenge: two riders ride toward each other. Quant. Voiced (af_heart), score v1,
 v2 style.
 
 Original question for 805 Score Lab: two cyclists start 60 km apart and ride toward each other, one at 12 km/h and
@@ -111,15 +111,15 @@ SHORT = ('<div class="mid mint a" style="animation:in .4s both">Shortcut</div>'
 NOTE = "Answer right after the timer. New question daily: @805scorelab."
 
 beats = [
-    Beat("Two riders start at the two ends of a sixty kilometer road and ride toward each other. "
+    Beat("Two cyclists start at the two ends of a sixty kilometer road and ride toward each other. "
          "When do they meet?", HOOK, sfx=[("pop", 0.3), ("pop", 1.0)]),
     Beat("Pick your answer.", '<div class="mid a" style="animation:in .4s both">Pick your answer</div>'
          + choice_list(CHOICES, font="800 92px Montserrat", gap=24),
          sfx=[("pop", t) for t in (0, .18, .36, .54, .72)], min_len=1.8),
     Beat("You have ten seconds. Go.", think_scene(QUESTION, 10, delay=1.6, note=NOTE), think=10),
-    Beat("Ten is the trap. Subtracting the speeds only works when one rider chases the other.", TRAP,
+    Beat("Ten is the trap. You only subtract speeds when one cyclist chases the other.", TRAP,
          sfx=[("thump", 0.9), ("pop", 1.3), ("pop", 2.6)], min_len=3.6),
-    Beat("In the first hour, one rider covers twelve and the other covers eighteen.", HOUR1,
+    Beat("In the first hour, one cyclist covers twelve and the other covers eighteen.", HOUR1,
          sfx=[("pop", 0.9), ("pop", 2.3), ("pop", 4.0)], min_len=4.6),
     Beat("Together they close thirty every hour.", CLOSE,
          sfx=[("pop", 0.5), ("pop", 1.0), ("ding", 1.8)], min_len=3.4),
