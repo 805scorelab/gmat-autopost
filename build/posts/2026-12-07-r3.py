@@ -86,7 +86,7 @@ beats = [
          sfx=[("pop", 0.6), ("pop", 1.0), ("pop", 1.4), ("ding", 2.4)], min_len=3.2),
     Beat("So square the fifty, then take away one squared.", STEP,
          sfx=[("pop", 0.1), ("pop", 1.1), ("ding", 2.2)], min_len=3.0),
-    Beat("Adding the one is the trap. Use this whenever two numbers sit evenly around a round number.", TRAP,
+    Beat("Adding the one is the trap. Use this whenever two numbers sit the same distance from a round number.", TRAP,
          sfx=[("thump", 0.6), ("pop", 2.0)], min_len=3.6),
     Beat("Follow for a new question every day.", follow_card("D"), sfx=[("pop", 0.6), ("ding", 2.3)],
          pad_after=1.2),
