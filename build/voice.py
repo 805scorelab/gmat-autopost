@@ -22,10 +22,13 @@ T = os.path.expanduser(os.environ.get("VOICE_TOOLS", "~/voice-tools"))
 SHERPA = f"{T}/sherpa-onnx-v2.0.1-linux-x64-shared"
 K = f"{T}/kokoro-multi-lang-v1_0"
 P = f"{T}/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8"
-AF_HEART = 3            # speaker id of af_heart in kokoro-multi-lang-v1_0 (retired 28 Nov)
-BF_EMMA = 21            # speaker id of bf_emma: its style vector matches kokoro-onnx voices-v1.0 "bf_emma" exactly
-VOICE_NAME = "bf_emma"  # owner, 28 Nov: EMMA is the Reels voice (Kokoro v1.0 bf_emma, speed 0.97, US English, light EQ)
-SPEED = 0.97
+AF_HEART = 3            # speaker id of af_heart in kokoro-multi-lang-v1_0
+BF_EMMA = 21            # speaker id of bf_emma (EMMA, used 28 Nov to 5 Dec; retired by the owner 5 Dec)
+# Owner, 5 Dec 2026: "change the voice back to the one we used before" -> af_heart, speed 0.9, no extra EQ.
+VOICE_NAME = "af_heart"
+VOICE_SID = AF_HEART
+SPEED = 0.9
+USE_EMMA_EQ = False     # EMMA's 70 Hz high-pass / -1.5 dB at 7.2 kHz belonged to EMMA only
 SR = 24000
 ENV = dict(os.environ, LD_LIBRARY_PATH=f"{SHERPA}/lib")
 
@@ -80,7 +83,7 @@ def synth(text, out, speed=SPEED):
                     f"--kokoro-voices={K}/voices.bin", f"--kokoro-tokens={K}/tokens.txt",
                     f"--kokoro-data-dir={K}/espeak-ng-data", f"--kokoro-dict-dir={K}/dict",
                     f"--kokoro-lexicon={K}/lexicon-us-en.txt", f"--kokoro-length-scale={1 / speed:.4f}",
-                    "--num-threads=4", f"--sid={BF_EMMA}", f"--output-filename={out}", text],
+                    "--num-threads=4", f"--sid={VOICE_SID}", f"--output-filename={out}", text],
                    check=True, capture_output=True, env=ENV)
 
 
@@ -124,9 +127,10 @@ def say(text, out, tries=4):
     for pattern, repl in EXPAND.items():
         text = re.sub(pattern, repl, text)
     for attempt in range(tries):
-        speed = SPEED + (0, -0.02, 0.02, -0.04)[attempt]
+        speed = SPEED + (0, -0.03, 0.03, -0.05)[attempt]
         synth(text, out, speed)
-        finish(out)
+        if USE_EMMA_EQ:
+            finish(out)
         heard = transcribe(out)
         score = wer(text, heard)
         last = dict(text=text, heard=heard, wer=round(score, 3), speed=speed, attempt=attempt + 1, voice=VOICE_NAME)

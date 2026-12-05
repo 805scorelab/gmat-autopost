@@ -110,3 +110,8 @@
   writes docs/plans/weekly/<date>.md and reports to the owner.
 - **Trial Reels:** the 18:00 Reel is a trial Reel (trial_params, graduation SS_PERFORMANCE; supported by the Content
   Publishing API since Dec 2025). Fallback to a normal Reel if Meta refuses it.
+
+## 5 Dec 2026 (owner, 09:37 ET)
+- **Voice back to the original:** "change the voice back to the one we used before". Narrator is Kokoro v1.0 af_heart,
+  speed 0.9, US English, no EMMA EQ (build/voice.py). EMMA (bf_emma) is retired; queued Reels narrated by EMMA are
+  rebuilt with af_heart. The 10 s timer, v2 style, retention rules and everything else stay.

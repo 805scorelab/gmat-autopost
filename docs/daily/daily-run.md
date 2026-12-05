@@ -103,9 +103,9 @@ publish order 08:00 carousel, 12:30 reel, 18:00 carousel, 21:00 reel. Update the
   8. **`reelkit.follow_card(letter)` with the line "Follow for a new question every day."**
   The engine adds kinetic word-by-word subtitles (numbers shown as digits), an ambient moving background and
   ticks in the last 5 s of solving time. Scenes must fit the smaller zone (top 150 to 1310 px) above the subtitles.
-  Narrator: **EMMA** (owner, 28 Nov): Kokoro v1.0 `bf_emma` (sherpa speaker id 21), speed 0.97, US English
-  lexicon, then a 70 Hz high-pass and a -1.5 dB cut at 7.2 kHz (all in build/voice.py). Rights notes say "synthetic
-  voice Kokoro v1.0 bf_emma (Apache 2.0)". Target 35 to 60 s (gate 20 to 90 s). The old 3-second COUNTDOWN is retired. Narrator pitfalls: "what's"/"that's"
+  Narrator (owner, 5 Dec: back to the original voice): Kokoro v1.0 `af_heart` (sherpa speaker id 3), speed 0.9,
+  US English, no extra EQ (build/voice.py). EMMA (bf_emma) is retired. Rights notes say "synthetic voice Kokoro v1.0
+  af_heart (Apache 2.0)". Target 35 to 60 s (gate 20 to 90 s). The old 3-second COUNTDOWN is retired. Narrator pitfalls: "what's"/"that's"
   are expanded automatically; a plural noun right after a number ("twenty students") gets dropped, so rephrase
   ("a class of twenty"); a bare letter at the end of a line gets dropped ("So it is answer C." passes).
 - Reels: `build/posts/<id>.py` using `reel.Beat` / `reel.build`, **voiced** (owner, 21 Nov: voiceover on every Reel).
