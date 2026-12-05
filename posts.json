@@ -1434,9 +1434,10 @@
       "ground": "forest",
       "grid_position": 55,
       "ai_generated": true,
-      "published_id": null,
+      "published_id": "17977588143191377",
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "published_at_utc": "2026-12-05T17:31:10+00:00"
     },
     {
       "id": "2026-12-05-c2",
