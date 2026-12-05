@@ -1374,9 +1374,10 @@
       "ground": "paper",
       "grid_position": 53,
       "ai_generated": true,
-      "published_id": null,
+      "published_id": "18122109919964301",
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "published_at_utc": "2026-12-05T02:01:00+00:00"
     },
     {
       "id": "2026-12-05-s1",
