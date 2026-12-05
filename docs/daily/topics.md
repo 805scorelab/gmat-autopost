@@ -83,3 +83,8 @@
 | 2026-12-07 | 2026-12-07-r1 | Quant | GMAT trick reel | 65 x 65 = 6 x 7 then 25 = 4,225; trap 3,625 using 6 x 6 | C |
 | 2026-12-07 | 2026-12-07-r3 | Quant | GMAT trick trial reel | 51 x 49 = 50^2 - 1 = 2,499, difference of squares; trap 2,501; hook test "Don't multiply this." | D |
 | 2026-12-07 | 2026-12-07-r2 | Grad school | guess-first reel | Michigan Ross Full-Time MBA Class of 2027: 15% U.S. military, class size 379, 39% women, 5.8 years average work experience (source Ross class profile, checked 4 Dec) | C |
+| 2026-12-08 | 2026-12-08-s1 | Quant | story | 30 is what percent of 40 = 75%, trap 133 1/3% dividing the wrong way | C |
+| 2026-12-08 | 2026-12-08-c1 | Verbal | CR flaw | Harbor Street Bakery sourdough loaves +50%, rye +10%, "so more sourdough"; B starting numbers (100 to 150 vs 1,000 to 1,100); trap A profit per loaf | B |
+| 2026-12-08 | 2026-12-08-r1 | Quant | GMAT trick reel | 11 x 47: split 4 _ 7, sum 11 in the middle, carry: 517; trap 4,117 no carry | D |
+| 2026-12-08 | 2026-12-08-r3 | Meme | meme trial reel | "POV: the GMAT lets you pick the section order"; 3 sections, 6 orders; pick the order before test day and use it in a timed practice test | - |
+| 2026-12-08 | 2026-12-08-r2 | DI | DS reel | is the median of 3, 7 and x > 5, (1) x > 6 (2) x < 9; median x or 7; trap C | A |

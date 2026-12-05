@@ -1,0 +1,7 @@
+PASS overall 93
+line 1 (125): 'Is the median of 3, 7 and x greater than 5? (1) x > 6 (2) x < 9. You get 10 seconds to pick A to E.'
+  slop: 100
+  characters: 100
+  specificity: 99
+  burstiness: 68
+  structure: 100

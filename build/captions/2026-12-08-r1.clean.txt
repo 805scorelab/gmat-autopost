@@ -1,0 +1,15 @@
+11 x 47 in your head in 5 seconds? There is a trick for multiplying any two-digit number by 11. You get 10 seconds.
+
+This is an original GMAT Quant mental math question from 805 Score Lab. Comment your letter before the reveal.
+
+The trick: split the digits, 4 and 7, and put their sum in the middle. 4 + 7 = 11, so write the 1 and carry the other 1 onto the 4. That gives 517.
+
+The trap answer is E. Writing 11 in the middle without carrying gives 4,117.
+
+When the sum is under 10, just drop it in: 11 x 36 = 396 and 11 x 72 = 792. Fast arithmetic like this saves time in GMAT Problem Solving.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #MentalMath #MBA

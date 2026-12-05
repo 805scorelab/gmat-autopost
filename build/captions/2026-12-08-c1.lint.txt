@@ -1,0 +1,7 @@
+PASS overall 92
+line 1 (125): 'Sourdough sales up 50%, rye up 10%. So the bakery sells more sourdough now? Find the flaw.'
+  slop: 100
+  characters: 100
+  specificity: 82
+  burstiness: 79
+  structure: 100

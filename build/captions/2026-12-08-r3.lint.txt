@@ -1,0 +1,7 @@
+PASS overall 92
+line 1 (125): 'POV: the GMAT lets you pick your section order, and you change your mind 3 times the night before.'
+  slop: 100
+  characters: 100
+  specificity: 58
+  burstiness: 100
+  structure: 100

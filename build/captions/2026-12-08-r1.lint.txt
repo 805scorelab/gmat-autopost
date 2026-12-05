@@ -1,0 +1,7 @@
+PASS overall 99
+line 1 (125): '11 x 47 in your head in 5 seconds? There is a trick for multiplying any two-digit number by 11. You get 10 seconds.'
+  slop: 100
+  characters: 100
+  specificity: 99
+  burstiness: 95
+  structure: 100

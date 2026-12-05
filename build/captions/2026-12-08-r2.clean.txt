@@ -1,0 +1,15 @@
+Is the median of 3, 7 and x greater than 5? (1) x > 6 (2) x < 9. You get 10 seconds to pick A to E.
+
+This is an original GMAT Data Sufficiency question from 805 Score Lab. Comment your letter before the reveal.
+
+Statement 1: if x is above 6, the middle number is x or 7. Either way it is above 5, so statement 1 is sufficient.
+
+Statement 2: x = 0 makes the median 3, but x = 8 makes it 7. Two answers, so statement 2 is not sufficient.
+
+The trap answer is C. Statement 1 already answered the question, so you never needed both. Data Sufficiency sits in the GMAT Data Insights section.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #DataSufficiency #DataInsights #MBA
