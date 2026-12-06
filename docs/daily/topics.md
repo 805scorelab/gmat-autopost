@@ -88,3 +88,8 @@
 | 2026-12-08 | 2026-12-08-r1 | Quant | GMAT trick reel | 11 x 47: split 4 _ 7, sum 11 in the middle, carry: 517; trap 4,117 no carry | D |
 | 2026-12-08 | 2026-12-08-r3 | Meme | meme trial reel | "POV: the GMAT lets you pick the section order"; 3 sections, 6 orders; pick the order before test day and use it in a timed practice test | - |
 | 2026-12-08 | 2026-12-08-r2 | DI | DS reel | is the median of 3, 7 and x > 5, (1) x > 6 (2) x < 9; median x or 7; trap C | A |
+| 2026-12-09 | 2026-12-09-s1 | Quant | story | reciprocal of 0.2 = 1/(1/5) = 5, trap 2 flipping the digit | C |
+| 2026-12-09 | 2026-12-09-c1 | Grad school | guess-first carousel | Duke Fuqua Daytime MBA Class of 2028 pre-MBA industries: financial services 21%, #2 government 15%, health 13%, technology 10%, consulting 10%; gov + health 28% vs tech + consulting 20%; class size 359, 44% women, 38% international, 6.0 years (source Fuqua class profile, checked 6 Dec) | C |
+| 2026-12-09 | 2026-12-09-r1 | Quant | GMAT trick reel | 97 x 97: 3 below 100, 97 - 3 = 94 then 3^2 = 09: 9,409; trap 9,991 (10,000 - 9) | B |
+| 2026-12-09 | 2026-12-09-r3 | Quant | GMAT trick trial reel | 2,300 / 25 = 2,300 x 4 / 100 = 92; trap 920 dividing by 10; hook test "You vs a calculator" split | C |
+| 2026-12-09 | 2026-12-09-r2 | Meme | meme reel | expectation vs reality "I'll skip the break"; 2 h 15 min of testing, 3 x 45 min, one optional 10-minute break; sit a full timed practice test with the break | - |

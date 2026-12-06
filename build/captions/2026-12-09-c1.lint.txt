@@ -1,0 +1,7 @@
+PASS overall 99
+line 1 (125): "Guess which industry is number two in Duke Fuqua's newest Daytime MBA class before you swipe."
+  slop: 100
+  characters: 100
+  specificity: 100
+  burstiness: 93
+  structure: 100

@@ -1,0 +1,7 @@
+PASS overall 94
+line 1 (125): '97 x 97 in your head in 5 seconds? There is a trick for squaring any number just below 100. You get 10 seconds.'
+  slop: 100
+  characters: 100
+  specificity: 100
+  burstiness: 71
+  structure: 100

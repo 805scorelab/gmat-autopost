@@ -1,0 +1,15 @@
+97 x 97 in your head in 5 seconds? There is a trick for squaring any number just below 100. You get 10 seconds.
+
+This is an original GMAT Quant mental math question from 805 Score Lab. Comment your letter before the reveal.
+
+The trick: 97 is 3 below 100. Take 3 off 97 again to get 94, the first two digits. Then square the gap: 3 x 3 = 9, written as 09. That gives 9,409.
+
+The trap answer is E. 10,000 - 9 = 9,991 squares only the gap.
+
+Same trick: 96 x 96 = 9,216. Fast arithmetic like this saves time in GMAT Problem Solving.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #MentalMath #MBA

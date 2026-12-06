@@ -1,0 +1,7 @@
+PASS overall 98
+line 1 (125): 'Me before the GMAT: "I\'ll skip the 10-minute break." Me 90 minutes into Quant and Verbal: melting.'
+  slop: 100
+  characters: 100
+  specificity: 89
+  burstiness: 100
+  structure: 100

@@ -1,0 +1,15 @@
+You vs a calculator: 2,300 divided by 25. There is a way to win this one in your head. You get 10 seconds.
+
+This is an original GMAT Quant mental math question from 805 Score Lab, and GMAT Quant gives you no calculator. Comment your letter before the reveal.
+
+The trick: 25 is 100 divided by 4, so dividing by 25 is the same as multiplying by 4 and then dividing by 100. 2,300 x 4 = 9,200, and 9,200 / 100 = 92.
+
+The trap answer is E. Dividing by 10 instead of 100 gives 920.
+
+Same trick: 1,700 / 25 = 6,800 / 100 = 68.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #MentalMath #MBA

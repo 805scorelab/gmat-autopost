@@ -1,0 +1,7 @@
+PASS overall 97
+line 1 (125): 'You vs a calculator: 2,300 divided by 25. There is a way to win this one in your head. You get 10 seconds.'
+  slop: 100
+  characters: 100
+  specificity: 84
+  burstiness: 100
+  structure: 100
