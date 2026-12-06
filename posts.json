@@ -1490,9 +1490,10 @@
         "2026-12-06-s1/2026-12-06-s1.jpg"
       ],
       "ai_generated": false,
-      "published_id": null,
+      "published_id": "18037144607913873",
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "published_at_utc": "2026-12-06T12:30:12+00:00"
     },
     {
       "id": "2026-12-06-c1",
@@ -1515,9 +1516,10 @@
       "ground": "forest",
       "grid_position": 58,
       "ai_generated": false,
-      "published_id": null,
+      "published_id": "18148017997608685",
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "published_at_utc": "2026-12-06T13:02:37+00:00"
     },
     {
       "id": "2026-12-06-r1",
