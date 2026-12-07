@@ -1,6 +1,7 @@
 # Decisions log (newest first; a newer explicit decision outranks every skill and doc)
 
 ## 7 Dec 2026 (weekly review, owner-approved process of 4 Dec)
+- **Trial Reel fallback fixed (Reels task, 18:20 ET):** Meta refused the first trial Reel (7 Dec r3, code 10, subcode 2207081: the account does not yet meet the trial Reel requirements). The fallback to a normal Reel (4 Dec decision) did not fire because Meta's message is in Italian and the check looked for the word "trial"; 3 hourly runs failed and the post hit MAX_ATTEMPTS. publish.py now also matches subcode 2207081; 7 Dec r3 attempts reset to 0 so it posts late as a normal Reel. Until the account qualifies, every 18:00 r3 goes out as a normal Reel and lands on the grid between r1 and r2.
 - **Weekly review 1 (docs/plans/weekly/2026-12-07.md), from Thu 10 Dec:** (1) meme Reels 4 to 2 a week (Wed, Sun 21:00); Tue and Fri 18:00 trials and 21:00 Reels become GMAT tricks. Meme median reach 114 (n = 3) vs GMAT Quant 256.5 (n = 16). (2) GMAT trick Reels favour number properties, counting, digits, remainders, averages (median reach 1,056, n = 11) over percent/rate/price word problems (112, n = 5), which move to carousels and Stories. (3) Grad school Reels 25 to 32 s with the guess as answer tiles at frame 0 (avg watch 5.5 s, n = 4). No posting time changed: 21:00 is the weakest Reel slot two weeks running but carried every non-Quant Reel. Followers 22 (30 Nov) to 31 (7 Dec). Source: weekly review.
 
 ## 2 Dec 2026 (VP GMAT Prep, QD-approved)

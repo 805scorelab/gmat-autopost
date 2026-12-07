@@ -208,7 +208,10 @@ def publish_reel(ig_user_id, post, manifest, publish=True):
     try:
         container = reel_container(ig_user_id, post, manifest)
     except RuntimeError as error:
-        if not post.get("trial") or "trial" not in str(error).lower():
+        text = str(error).lower()
+        # Meta localises error_user_msg (Italian on this account), so match the subcode too: 2207081 = account not
+        # eligible for trial Reels (7 Dec 2026, run 47930189999)
+        if not post.get("trial") or not any(k in text for k in ("trial", "2207081")):
             raise
         # Meta refused the trial setting (e.g. account not eligible yet): nothing was created, so post it as a normal Reel
         print(f"  trial Reel refused ({str(error)[:160]}); publishing as a normal Reel")
