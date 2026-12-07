@@ -19,14 +19,25 @@ a curiosity hook. So the day is now: 07:30 Story, **08:00 carousel c1**, **12:30
 | Day | 08:00 carousel c1 | 12:30 Reel r1 | 18:00 trial Reel r3 | 21:00 Reel r2 |
 |---|---|---|---|---|
 | Mon | Quant/DI | GMAT trick | GMAT trick (new hook test) | **Grad school** |
-| Tue | Verbal | GMAT trick | **Meme** | GMAT question |
+| Tue | Verbal | GMAT trick | GMAT trick (new hook test) | GMAT trick |
 | Wed | **Grad school** | GMAT trick | GMAT trick (new hook test) | **Meme** |
 | Thu | Quant/DI | GMAT trick | Verbal question | **Grad school** |
-| Fri | Verbal | GMAT trick | **Meme** | GMAT question |
+| Fri | Verbal | GMAT trick | GMAT trick (new hook test) | GMAT trick |
 | Sat | **Grad school** | GMAT trick | GMAT trick (new hook test) | **Grad school** |
 | Sun | Quant/DI | GMAT trick | Verbal question | **Meme** |
 "GMAT trick": a question with a fast method (mental math, patterns, shortcuts, estimation, smart number picking),
 the format of our best Reel so far. Stories stay the daily GMAT quiz.
+
+**Weekly review 7 Dec (from Thu 10 Dec; plan docs/plans/weekly/2026-12-07.md):**
+1. Memes are 2 Reels a week (Wed, Sun 21:00), back to the owner's 26 Nov count: meme Reels median reach 114 (n = 3)
+   vs GMAT Quant 256.5 (n = 16, 6 over 1,000). Tue and Fri 18:00 trials are GMAT trick hook tests; Tue and Fri 21:00
+   are GMAT tricks (tests whether 21:00 is weak by slot or by topic).
+2. GMAT trick topics: prefer number properties, counting, digit patterns, last digits, remainders, averages and
+   short algebra (median reach 1,056, n = 11, 6 over 1,000). Percent, rate and price word problems (median 112,
+   n = 5, 0 over 1,000) go to carousels and Stories, not Reels. Mental-arithmetic tricks stay allowed (untested).
+3. Grad school Reels: 25 to 32 s; the guess is on screen at frame 0 as 3 or 4 lettered answer tiles with the
+   question ("Guess: A 5 years, B ..."), no intro line; then the 10 s timer, the reveal with the source, at most one
+   extra fact, the follow card. Avg watch was 5.5 s (n = 4) vs 13.3 s for number-type Quant Reels.
 
 **Trial Reel (r3, 18:00):** queued with `schedule.py ... --trial` (no grid position; trial_params
 graduation_strategy SS_PERFORMANCE: shown to non-followers first, added to followers' feeds if it performs). Use it to

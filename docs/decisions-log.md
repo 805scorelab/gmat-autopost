@@ -1,5 +1,8 @@
 # Decisions log (newest first; a newer explicit decision outranks every skill and doc)
 
+## 7 Dec 2026 (weekly review, owner-approved process of 4 Dec)
+- **Weekly review 1 (docs/plans/weekly/2026-12-07.md), from Thu 10 Dec:** (1) meme Reels 4 to 2 a week (Wed, Sun 21:00); Tue and Fri 18:00 trials and 21:00 Reels become GMAT tricks. Meme median reach 114 (n = 3) vs GMAT Quant 256.5 (n = 16). (2) GMAT trick Reels favour number properties, counting, digits, remainders, averages (median reach 1,056, n = 11) over percent/rate/price word problems (112, n = 5), which move to carousels and Stories. (3) Grad school Reels 25 to 32 s with the guess as answer tiles at frame 0 (avg watch 5.5 s, n = 4). No posting time changed: 21:00 is the weakest Reel slot two weeks running but carried every non-Quant Reel. Followers 22 (30 Nov) to 31 (7 Dec). Source: weekly review.
+
 ## 2 Dec 2026 (VP GMAT Prep, QD-approved)
 - **Early follow line on GMAT-question Reels (7-day test):** the 10 s solving-time note now reads "Answer right after the timer. New question daily: @805scorelab." (passed as `note=` in each post script; build/reelkit.py default unchanged). Why: average watch time on our Reels is 4.7 to 16.0 s, while the only follow ask is the end card. This adds to the owner's 26 Nov follow-card decision and does not replace it: the end follow card stays, grad school Reels keep "Lock in your guess.", meme Reels unchanged, captions keep one ask. Reels already rendered (through 4 Dec) keep the old note. Read after 7 days: daily net followers per 1,000 Reel reach (baseline: +1 for 650 on 1 Dec, a single data point). Revert by removing the `note=` argument.
 
