@@ -1,6 +1,6 @@
 # Performance (written by publish.py; do not edit by hand)
 
-Updated 2026-12-07T02:02:18+00:00 UTC. Posts live 24 hours or more, best reach first.
+Updated 2026-12-07T15:53:07+00:00 UTC. Posts live 24 hours or more, best reach first.
 
 | Posted (ET) | Kind | Reach | Views | Saves | Shares | Comments | Follows | Avg watch ms | Line 1 |
 |---|---|---|---|---|---|---|---|---|---|
@@ -15,8 +15,8 @@ Updated 2026-12-07T02:02:18+00:00 UTC. Posts live 24 hours or more, best reach f
 | 2026-12-02 Wed 18:02 | carousel_album | 8 | 25 | 0 | 0 | 0 | 0 |  | Guess the most common undergrad major in Harvard Business School's newest MBA class before |
 | 2026-12-03 Thu 18:02 | carousel_album | 6 | 12 | 0 | 0 | 0 | 0 |  | Four friends, one row of seats, and Ana must take an end. How many seatings? |
 | 2026-12-03 Thu 08:11 | carousel_album | 6 | 21 | 0 | 0 | 0 | 0 |  | Brightwell Gym cut its fee by 20% and still made more money. How? |
-| 2026-12-05 Sat 18:01 | carousel_album | 5 | 10 | 0 | 0 | 0 | 0 |  | Guess which industry sent the most students to Chicago Booth's newest full-time MBA class  |
+| 2026-12-06 Sun 08:02 | carousel_album | 5 | 11 | 0 | 0 | 0 | 0 |  | Lena borrowed two library books. What must be true? Only one choice is forced by the facts |
+| 2026-12-05 Sat 18:01 | carousel_album | 5 | 12 | 0 | 0 | 0 | 0 |  | Guess which industry sent the most students to Chicago Booth's newest full-time MBA class  |
 | 2026-12-04 Fri 08:02 | carousel_album | 4 | 11 | 0 | 0 | 0 | 0 |  | $1,000 at 10% a year for 2 years. The interest is not $200. How much is it? |
-| 2026-12-02 Wed 08:02 | carousel_album | 4 | 12 | 0 | 0 | 0 | 0 |  | Is the integer n odd? One statement settles it, the other only looks useful. Which one? |
-| 2026-12-05 Sat 08:02 | carousel_album | 3 | 8 | 0 | 0 | 0 | 0 |  | 2 coffees and 3 muffins cost $16. 3 coffees and 2 muffins cost $14. What do 1 of each cost |
-| 2026-12-04 Fri 18:01 | carousel_album | 3 | 9 | 0 | 0 | 0 | 0 |  | Me, reading a CR question: "Easy, find the one that weakens it." The question: "...does NO |
+| 2026-12-05 Sat 08:02 | carousel_album | 3 | 10 | 0 | 0 | 0 | 0 |  | 2 coffees and 3 muffins cost $16. 3 coffees and 2 muffins cost $14. What do 1 of each cost |
+| 2026-12-04 Fri 18:01 | carousel_album | 3 | 11 | 0 | 0 | 0 | 0 |  | Me, reading a CR question: "Easy, find the one that weakens it." The question: "...does NO |
