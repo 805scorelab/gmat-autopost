@@ -1,0 +1,7 @@
+PASS overall 95
+line 1 (125): '6 runners join a club and the ratio moves from 3:5 to 3:4. How many swimmers are there?'
+  slop: 100
+  characters: 100
+  specificity: 75
+  burstiness: 100
+  structure: 100

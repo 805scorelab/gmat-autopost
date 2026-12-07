@@ -1,0 +1,7 @@
+PASS overall 94
+line 1 (125): "Guess the share of UCLA Anderson's full-time MBA Class of 2028 listed as switching careers before the reveal."
+  slop: 100
+  characters: 100
+  specificity: 76
+  burstiness: 95
+  structure: 100

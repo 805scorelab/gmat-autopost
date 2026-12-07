@@ -1,0 +1,7 @@
+PASS overall 92
+line 1 (125): 'Maple Lane Café opens at 6 a.m. instead of 7 a.m. and expects more morning sales. What does that plan assume?'
+  slop: 100
+  characters: 100
+  specificity: 62
+  burstiness: 100
+  structure: 100

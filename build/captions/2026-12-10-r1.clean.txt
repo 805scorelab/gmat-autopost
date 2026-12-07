@@ -1,0 +1,15 @@
+How many multiples of 7 are between 100 and 200? Count them in 5 seconds without listing a single one.
+
+This is an original GMAT Quant counting question from 805 Score Lab. Comment your letter before the reveal.
+
+The trick: 200 / 7 = 28 with 4 left over, so 28 multiples of 7 go up to 200. 99 / 7 = 14 with 1 left over, so 14 of them sit below 100. 28 - 14 = 14.
+
+The trap answer is A. (196 - 105) / 7 = 13 forgets to count both ends. Add 1 when you count from the first to the last.
+
+The same count-and-subtract move works for any range on GMAT Problem Solving.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #MentalMath #MBA

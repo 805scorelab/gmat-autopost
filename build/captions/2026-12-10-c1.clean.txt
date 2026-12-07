@@ -1,0 +1,13 @@
+6 runners join a club and the ratio moves from 3:5 to 3:4. How many swimmers are there?
+
+This is an original GMAT Quant ratio question from 805 Score Lab, in Problem Solving format. Pick A to E on slide 2 before you swipe.
+
+The swimmers never change, so give them the same number of parts in both ratios. 3:5 is 12:20 and 3:4 is 15:20.
+
+Runners went from 12 parts to 15 parts. Those 3 extra parts are the 6 new runners, so 1 part is 2 people and the swimmers are 20 x 2 = 40. The answer is D.
+
+The trap answer is B. Treating the 6 runners as one part gives 5 x 6 = 30, but then 30:36 is not 3:4. Save this for your next ratio question.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+
+#GMAT #GMATprep #GMATquant #Ratios #MBA

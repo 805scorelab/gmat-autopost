@@ -93,3 +93,8 @@
 | 2026-12-09 | 2026-12-09-r1 | Quant | GMAT trick reel | 97 x 97: 3 below 100, 97 - 3 = 94 then 3^2 = 09: 9,409; trap 9,991 (10,000 - 9) | B |
 | 2026-12-09 | 2026-12-09-r3 | Quant | GMAT trick trial reel | 2,300 / 25 = 2,300 x 4 / 100 = 92; trap 920 dividing by 10; hook test "You vs a calculator" split | C |
 | 2026-12-09 | 2026-12-09-r2 | Meme | meme reel | expectation vs reality "I'll skip the break"; 2 h 15 min of testing, 3 x 45 min, one optional 10-minute break; sit a full timed practice test with the break | - |
+| 2026-12-10 | 2026-12-10-s1 | Quant | story | percent increase $40 to $50 = 10/40 = 25%, trap 20% dividing by the new price | C |
+| 2026-12-10 | 2026-12-10-c1 | Quant | PS carousel | ratio runners:swimmers 3:5, +6 runners gives 3:4; fix swimmers at 20 parts (12:20 to 15:20), 3 parts = 6, swimmers 40; trap 30 (6 as one part) | D |
+| 2026-12-10 | 2026-12-10-r1 | Quant | GMAT trick reel | multiples of 7 between 100 and 200: 200/7 = 28, 99/7 = 14, 28 - 14 = 14; trap 13 (196 - 105)/7 forgetting both ends | B |
+| 2026-12-10 | 2026-12-10-r3 | Verbal | CR assumption trial reel | Maple Lane Café opens at 6 a.m. instead of 7, expects more morning sales; A someone buys between 6 and 7 (negation test); trap D regulars come earlier; hook test 9-word spoken hook | A |
+| 2026-12-10 | 2026-12-10-r2 | Grad school | guess-first reel | UCLA Anderson Full-Time MBA Class of 2028: 90% "Students Switching Careers", class size 287 (source Anderson class profile, checked 7 Dec) | D |
