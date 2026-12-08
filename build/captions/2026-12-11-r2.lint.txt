@@ -1,0 +1,7 @@
+PASS overall 93
+line 1 (125): "If x + 1/x = 3, what is x^2 + 1/x^2? Don't solve for x. One move gets it in 5 seconds."
+  slop: 100
+  characters: 100
+  specificity: 82
+  burstiness: 84
+  structure: 100

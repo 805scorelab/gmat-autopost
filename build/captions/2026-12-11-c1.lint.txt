@@ -1,0 +1,7 @@
+PASS overall 93
+line 1 (125): 'A reading hour started, and library checkouts doubled. So the reading hour worked? Find what weakens it.'
+  slop: 100
+  characters: 100
+  specificity: 80
+  burstiness: 87
+  structure: 100

@@ -1,0 +1,7 @@
+PASS overall 97
+line 1 (125): "What is the average of 2, 4, 6, all the way to 100? Bet it's not 50. Find it in 5 seconds without adding."
+  slop: 100
+  characters: 100
+  specificity: 93
+  burstiness: 94
+  structure: 100

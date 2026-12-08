@@ -1,0 +1,15 @@
+What is the average of 2, 4, 6, all the way to 100? Bet it's not 50. Find it in 5 seconds without adding.
+
+This is an original GMAT Quant averages question from 805 Score Lab. Comment your letter before the reveal.
+
+The trick: the numbers are evenly spaced, so the average is the first plus the last, divided by 2. (2 + 100) / 2 = 51.
+
+The trap answer is B. 50 is half of 100, but the list starts at 2, not 0.
+
+Evenly spaced lists show up often on GMAT Problem Solving, and this move saves the adding every time.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #MentalMath #MBA

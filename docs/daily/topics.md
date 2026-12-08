@@ -98,3 +98,8 @@
 | 2026-12-10 | 2026-12-10-r1 | Quant | GMAT trick reel | multiples of 7 between 100 and 200: 200/7 = 28, 99/7 = 14, 28 - 14 = 14; trap 13 (196 - 105)/7 forgetting both ends | B |
 | 2026-12-10 | 2026-12-10-r3 | Verbal | CR assumption trial reel | Maple Lane Café opens at 6 a.m. instead of 7, expects more morning sales; A someone buys between 6 and 7 (negation test); trap D regulars come earlier; hook test 9-word spoken hook | A |
 | 2026-12-10 | 2026-12-10-r2 | Grad school | guess-first reel | UCLA Anderson Full-Time MBA Class of 2028: 90% "Students Switching Careers", class size 287 (source Anderson class profile, checked 7 Dec) | D |
+| 2026-12-11 | 2026-12-11-s1 | Quant | story | smallest prime = 2, trap 1 (only one factor) | B |
+| 2026-12-11 | 2026-12-11-c1 | Verbal | CR weaken | Orchard Hill Middle School reading hour for 7th graders, checkouts doubled; D 6th and 8th graders with no reading hour also about doubled (control group); trap A some found it too long | D |
+| 2026-12-11 | 2026-12-11-r1 | Quant | GMAT trick reel | three-digit numbers with only odd digits, 5 x 5 x 5 = 125; trap 450 counting odd numbers | B |
+| 2026-12-11 | 2026-12-11-r3 | Quant | GMAT trick trial reel | average of 2, 4, ..., 100 = (2 + 100) / 2 = 51; trap 50 half of 100; hook test "Bet it's not 50." sticker on a number line | C |
+| 2026-12-11 | 2026-12-11-r2 | Quant | GMAT trick reel | x + 1/x = 3, square both sides: x^2 + 2 + 1/x^2 = 9, so 7; trap 9 forgetting the middle 2 | B |

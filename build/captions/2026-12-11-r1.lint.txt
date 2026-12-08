@@ -1,0 +1,7 @@
+PASS overall 93
+line 1 (125): 'How many three-digit numbers have only odd digits? Count them in 5 seconds without listing a single one.'
+  slop: 100
+  characters: 100
+  specificity: 80
+  burstiness: 85
+  structure: 100

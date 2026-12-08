@@ -1,0 +1,15 @@
+How many three-digit numbers have only odd digits? Count them in 5 seconds without listing a single one.
+
+This is an original GMAT Quant counting question from 805 Score Lab. Comment your letter before the reveal.
+
+The trick: each of the 3 places can be 1, 3, 5, 7 or 9. That is 5 choices, 3 times: 5 x 5 x 5 = 125.
+
+The trap answer is D. 450 counts every odd number from 100 to 999, but 121 is odd and still has an even digit.
+
+Multiply the choices for each place: the same counting move works across GMAT Problem Solving.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #MentalMath #MBA
