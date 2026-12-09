@@ -1842,11 +1842,13 @@
       "caption_file": "build/captions/2026-12-09-r3.clean.txt",
       "ground": "mint",
       "grid_position": null,
-      "trial": "SS_PERFORMANCE",
       "ai_generated": true,
-      "published_id": null,
+      "published_id": "17902821996396488",
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "note": "trial refused by Meta; published as a normal Reel",
+      "trial_refused": "SS_PERFORMANCE",
+      "published_at_utc": "2026-12-09T23:00:51+00:00"
     },
     {
       "id": "2026-12-09-r2",
