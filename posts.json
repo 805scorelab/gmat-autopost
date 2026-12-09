@@ -1825,9 +1825,10 @@
       "ground": "mint",
       "grid_position": 69,
       "ai_generated": true,
-      "published_id": null,
+      "published_id": "18028362464931011",
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "published_at_utc": "2026-12-09T17:31:03+00:00"
     },
     {
       "id": "2026-12-09-r3",
