@@ -1,0 +1,15 @@
+How many zeros does 25! end with? Count them in 5 seconds without multiplying anything.
+
+This is an original GMAT Quant number properties question from 805 Score Lab. Comment your letter before the reveal.
+
+The trick: every zero at the end is a 10, and 10 = 2 x 5. There are plenty of 2s, so count the 5s. 5, 10, 15, 20 and 25 give 5 of them, and 25 = 5 x 5 adds 1 more: 6.
+
+The trap answer is B. 5 counts the multiples of 5 but misses the second 5 inside 25.
+
+Count the 5s for trailing zeros of any factorial on GMAT Problem Solving.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #MentalMath #MBA

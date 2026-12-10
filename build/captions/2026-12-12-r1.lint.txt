@@ -1,0 +1,7 @@
+PASS overall 97
+line 1 (125): 'How many zeros does 25! end with? Count them in 5 seconds without multiplying anything.'
+  slop: 100
+  characters: 100
+  specificity: 88
+  burstiness: 96
+  structure: 100

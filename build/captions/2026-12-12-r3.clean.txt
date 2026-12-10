@@ -1,0 +1,15 @@
+How many integers from 1 to 100 are divisible by 3 or 5? It is not 53.
+
+This is an original GMAT Quant counting question from 805 Score Lab. Comment your letter before the reveal.
+
+The trick: 100 / 3 gives 33 multiples of 3, and 100 / 5 gives 20 multiples of 5. The multiples of 15 (15, 30, 45, 60, 75, 90) sit in both lists, so subtract those 6: 33 + 20 - 6 = 47.
+
+The trap answer is D. 53 adds the two lists and counts every multiple of 15 twice.
+
+Whenever a GMAT question says "or", add the groups and subtract the overlap once.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #MentalMath #MBA

@@ -103,3 +103,8 @@
 | 2026-12-11 | 2026-12-11-r1 | Quant | GMAT trick reel | three-digit numbers with only odd digits, 5 x 5 x 5 = 125; trap 450 counting odd numbers | B |
 | 2026-12-11 | 2026-12-11-r3 | Quant | GMAT trick trial reel | average of 2, 4, ..., 100 = (2 + 100) / 2 = 51; trap 50 half of 100; hook test "Bet it's not 50." sticker on a number line | C |
 | 2026-12-11 | 2026-12-11-r2 | Quant | GMAT trick reel | x + 1/x = 3, square both sides: x^2 + 2 + 1/x^2 = 9, so 7; trap 9 forgetting the middle 2 | B |
+| 2026-12-12 | 2026-12-12-s1 | Quant | story | 7! / 5! = 7 x 6 = 42, trap 2 (7 - 5) | D |
+| 2026-12-12 | 2026-12-12-c1 | Grad school | guess-first carousel | Berkeley Haas Full-time MBA Class of 2028 undergrad majors: engineering 22% (#1), economics 16%, business/commerce 16%, social sciences 11%; business + finance 22% = engineering alone; 231 enrolled, 47% women, 43% international, 5.8 years (source Haas class profile, checked 10 Dec) | C |
+| 2026-12-12 | 2026-12-12-r1 | Quant | GMAT trick reel | trailing zeros of 25!: count the 5s, 25/5 = 5 plus 1 for 25 = 6; trap 5 | C |
+| 2026-12-12 | 2026-12-12-r3 | Quant | GMAT trick trial reel | integers 1 to 100 divisible by 3 or 5: 33 + 20 - 6 = 47; trap 53 counting multiples of 15 twice; hook test trap-first "It's NOT 53." sticker on a 1 to 100 grid | B |
+| 2026-12-12 | 2026-12-12-r2 | Grad school | guess-first reel | Berkeley Haas Full-time MBA Class of 2028 median GMAT Focus 685, middle 80% 645 to 722 (source Haas class profile, checked 10 Dec) | C |
