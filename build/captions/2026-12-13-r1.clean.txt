@@ -1,0 +1,15 @@
+How many two-digit numbers have digits that add up to 9? Count them in 5 seconds without listing.
+
+This is an original GMAT Quant digit question from 805 Score Lab. Comment your letter before the reveal.
+
+The trick: pick the tens digit, 1 to 9. Each pick forces the units digit (9 minus it), so there are 9 numbers: 18, 27, 36 and so on up to 90.
+
+The trap answer is D. 10 also counts 09, which is just 9, a 1-digit number.
+
+When a digit rule fixes the last digit, count the choices for the first digit on GMAT Problem Solving.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #MentalMath #MBA

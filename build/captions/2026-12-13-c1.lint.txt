@@ -1,0 +1,7 @@
+PASS overall 95
+line 1 (125): 'Statement (2) says the average is y. Is that an answer to a Data Sufficiency question?'
+  slop: 100
+  characters: 100
+  specificity: 74
+  burstiness: 100
+  structure: 100

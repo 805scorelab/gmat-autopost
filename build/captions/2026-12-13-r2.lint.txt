@@ -1,0 +1,7 @@
+PASS overall 93
+line 1 (125): "POV: you read the GMAT Critical Reasoning argument 3 times and still don't know what they are asking."
+  slop: 100
+  characters: 100
+  specificity: 84
+  burstiness: 80
+  structure: 100

@@ -1,0 +1,15 @@
+Every chess club member plays in the math league, and no one in the league is under 12. What must be true?
+
+This is an original GMAT Verbal Critical Reasoning question from 805 Score Lab, an inference (must be true) question. Comment your letter before the reveal.
+
+The answer is A. Draw the 2 rules as 3 circles: Chess inside League inside "Age 12+". So no chess club member is under 12.
+
+The trap answer is C. It runs rule 1 backwards: the League may have players outside the Chess club. D could be true but does not have to be, and E is impossible.
+
+On GMAT must-be-true questions, draw each "every" rule as 1 circle inside another before you read the 5 choices.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATverbal #CriticalReasoning #MBA

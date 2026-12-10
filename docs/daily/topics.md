@@ -108,3 +108,8 @@
 | 2026-12-12 | 2026-12-12-r1 | Quant | GMAT trick reel | trailing zeros of 25!: count the 5s, 25/5 = 5 plus 1 for 25 = 6; trap 5 | C |
 | 2026-12-12 | 2026-12-12-r3 | Quant | GMAT trick trial reel | integers 1 to 100 divisible by 3 or 5: 33 + 20 - 6 = 47; trap 53 counting multiples of 15 twice; hook test trap-first "It's NOT 53." sticker on a 1 to 100 grid | B |
 | 2026-12-12 | 2026-12-12-r2 | Grad school | guess-first reel | Berkeley Haas Full-time MBA Class of 2028 median GMAT Focus 685, middle 80% 645 to 722 (source Haas class profile, checked 10 Dec) | C |
+| 2026-12-13 | 2026-12-13-s1 | Quant | story | 0.5% of 200 = half of 1% = 1, trap 100 (reading 0.5% as one half) | B |
+| 2026-12-13 | 2026-12-13-c1 | DI | DS carousel | average of x, y, z, (1) x + y + z = 24 gives 8, (2) x + z = 2y gives average = y only; trap D | A |
+| 2026-12-13 | 2026-12-13-r1 | Quant | GMAT trick reel | two-digit numbers with digit sum 9: tens digit 1 to 9 forces the units digit, 18 to 90 = 9; trap 10 counting 09 | C |
+| 2026-12-13 | 2026-12-13-r3 | Verbal | CR must-be-true trial reel | Riverside chess club inside the town math league, league has no one under 12; A no chess member under 12; trap C reversing rule 1 (nested circles) | A |
+| 2026-12-13 | 2026-12-13-r2 | Meme | meme reel | "POV: you read the argument 3 times"; read the CR question line first (weaken, assumption, must be true), then read the argument once for that one thing | - |

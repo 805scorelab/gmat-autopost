@@ -1,0 +1,15 @@
+Statement (2) says the average is y. Is that an answer to a Data Sufficiency question?
+
+This is an original GMAT Data Insights question from 805 Score Lab, in Data Sufficiency format. Pick A to E on slide 2 before you swipe.
+
+Statement (1): x + y + z = 24, so the average is 24 / 3 = 8. One number. Sufficient.
+
+Statement (2): x + z = 2y, so the sum is 3y and the average is y. But 1, 1, 1 gives an average of 1 and 2, 4, 6 gives 4. Not sufficient.
+
+The answer is A. The trap answer is D: a letter like y is not a value until you know it.
+
+Average = sum / count, so any statement that fixes the sum fixes the average. Save this for your next Data Sufficiency set.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+
+#GMAT #GMATprep #DataInsights #DataSufficiency #MBA

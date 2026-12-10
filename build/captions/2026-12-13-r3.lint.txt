@@ -1,0 +1,7 @@
+PASS overall 94
+line 1 (125): 'Every chess club member plays in the math league, and no one in the league is under 12. What must be true?'
+  slop: 100
+  characters: 100
+  specificity: 70
+  burstiness: 99
+  structure: 100
