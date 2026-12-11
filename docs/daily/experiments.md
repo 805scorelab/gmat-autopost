@@ -8,3 +8,6 @@
 | Date | Id | Variable | Control (r1) | Test (r3) | Hypothesis | Decides by | Result (48 h+) |
 |---|---|---|---|---|---|---|---|
 | 2026-12-07 to 10 | r3 | trial_params | normal Reel | trial Reel | non-followers first lifts reach | reach | Meta refused trial on all 4; posted as normal Reels |
+| 2026-12-11 | 2026-12-11-r3 | hook type (built 8 Dec, logged 11 Dec) | question-first + "5-second trick" chip | challenge sticker "Bet it's not 50." on a number line at frame 0 | a dare at frame 0 lifts the 3 s hold | 3 s hold, avg watch time | |
+| 2026-12-12 | 2026-12-12-r3 | length | 40.7 s (r1, 25! trailing zeros) | 30.6 s (one trick beat, trap folded in; hook as r1; floor is ~14 s of pick + timer) | a shorter Reel is watched to the end more and lifts avg watch % and reach | avg watch % of length, reach | |
+| 2026-12-13 | 2026-12-13-r3 | topic type (built 10 Dec, logged 11 Dec) | GMAT trick, Quant (r1) | Verbal CR must-be-true with nested circles | a Verbal question reaches as far as a Quant trick | reach, avg watch time | |

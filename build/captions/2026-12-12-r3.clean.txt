@@ -1,4 +1,4 @@
-How many integers from 1 to 100 are divisible by 3 or 5? It is not 53.
+How many integers from 1 to 100 are divisible by 3 or 5? There is a 5-second trick.
 
 This is an original GMAT Quant counting question from 805 Score Lab. Comment your letter before the reveal.
 

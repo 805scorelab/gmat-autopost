@@ -1,5 +1,5 @@
 PASS overall 96
-line 1 (125): 'How many integers from 1 to 100 are divisible by 3 or 5? It is not 53.'
+line 1 (125): 'How many integers from 1 to 100 are divisible by 3 or 5? There is a 5-second trick.'
   slop: 100
   characters: 100
   specificity: 80
