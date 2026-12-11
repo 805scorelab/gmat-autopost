@@ -1,0 +1,15 @@
+What is 1 + 3 + 5 + ... + 39? Add up the first 20 odd numbers in 5 seconds without a calculator.
+
+This is an original GMAT Quant number pattern question from 805 Score Lab. Comment your letter before the reveal.
+
+The trick: 1 = 1, 1 + 3 = 4, 1 + 3 + 5 = 9. Each odd number adds an L of dots and makes a bigger square, so the first 20 odd numbers make a 20 by 20 square: 400.
+
+The trap answer is D. 420 is 20 x 21, the sum of the first 20 even numbers.
+
+When a GMAT Problem Solving sum follows a pattern, test the first 3 terms and look for the rule before you add.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #MentalMath #MBA

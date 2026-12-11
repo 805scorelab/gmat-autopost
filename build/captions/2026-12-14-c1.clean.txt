@@ -1,0 +1,13 @@
+A jacket costs $80 after a 20% discount. Was the original price $96 or $100?
+
+This is an original GMAT Quant percent question from 805 Score Lab, in Problem Solving format. Pick A to E on slide 2 before you swipe.
+
+After 20% off you pay 80% of the original, so $80 is 80% of the price. 10% is $8, and 100% is $100.
+
+The answer is C. The trap answer is B: adding 20% of $80 back gives $96, but the 20% came off the original price.
+
+To undo a discount on GMAT percent questions, divide by the share you paid (80 / 0.8), never add the percent back. Save this for your next percent problem.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+
+#GMAT #GMATprep #GMATquant #Percentages #MBA

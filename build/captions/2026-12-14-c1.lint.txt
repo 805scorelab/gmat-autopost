@@ -1,0 +1,7 @@
+PASS overall 99
+line 1 (125): 'A jacket costs $80 after a 20% discount. Was the original price $96 or $100?'
+  slop: 100
+  characters: 100
+  specificity: 97
+  burstiness: 100
+  structure: 100

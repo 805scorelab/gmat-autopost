@@ -1,0 +1,7 @@
+PASS overall 98
+line 1 (125): "Guess the average age of NYU Stern's full-time MBA Class of 2028 before the reveal."
+  slop: 100
+  characters: 100
+  specificity: 89
+  burstiness: 100
+  structure: 100

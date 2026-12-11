@@ -1,0 +1,7 @@
+PASS overall 99
+line 1 (125): 'What is 1 + 3 + 5 + ... + 39? Add up the first 20 odd numbers in 5 seconds without a calculator.'
+  slop: 100
+  characters: 100
+  specificity: 93
+  burstiness: 100
+  structure: 100

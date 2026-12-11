@@ -1,0 +1,7 @@
+PASS overall 91
+line 1 (125): 'How many perfect squares are there from 1 to 200? Find the biggest one that fits and you are done.'
+  slop: 100
+  characters: 100
+  specificity: 70
+  burstiness: 87
+  structure: 100

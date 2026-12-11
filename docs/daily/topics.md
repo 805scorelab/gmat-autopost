@@ -113,3 +113,8 @@
 | 2026-12-13 | 2026-12-13-r1 | Quant | GMAT trick reel | two-digit numbers with digit sum 9: tens digit 1 to 9 forces the units digit, 18 to 90 = 9; trap 10 counting 09 | C |
 | 2026-12-13 | 2026-12-13-r3 | Verbal | CR must-be-true trial reel | Riverside chess club inside the town math league, league has no one under 12; A no chess member under 12; trap C reversing rule 1 (nested circles) | A |
 | 2026-12-13 | 2026-12-13-r2 | Meme | meme reel | "POV: you read the argument 3 times"; read the CR question line first (weaken, assumption, must be true), then read the argument once for that one thing | - |
+| 2026-12-14 | 2026-12-14-s1 | Quant | story | remainder of 100 / 7: 7 x 14 = 98, remainder 2 | B |
+| 2026-12-14 | 2026-12-14-c1 | Quant | PS carousel | $80 after a 20% discount: 80 is 80% of the original, 80 / 0.8 = $100; trap $96 adding 20% of 80 back | C |
+| 2026-12-14 | 2026-12-14-r1 | Quant | GMAT trick reel | 1 + 3 + ... + 39, first 20 odd numbers = 20 x 20 = 400 (dot squares); trap 420 = 20 x 21, the even sum | C |
+| 2026-12-14 | 2026-12-14-r3 | Quant | GMAT trick experiment reel | perfect squares from 1 to 200: 14 x 14 = 196 fits, 15 x 15 = 225 does not, so 14; trap 15; hook test visual-first (dot square filling, no words for 1.5 s) | C |
+| 2026-12-14 | 2026-12-14-r2 | Grad school | guess-first reel | NYU Stern Full-time MBA Class of 2028 average age 28, age range 23 to 37 (14-year spread) (source Stern class profile, checked 11 Dec) | C |

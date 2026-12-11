@@ -1,0 +1,15 @@
+How many perfect squares are there from 1 to 200? Find the biggest one that fits and you are done.
+
+This is an original GMAT Quant number properties question from 805 Score Lab. Comment your letter before the reveal.
+
+The trick: 14 x 14 = 196 fits under 200, and 15 x 15 = 225 does not. So the squares run from 1 x 1 to 14 x 14: 14 of them.
+
+The trap answer is D. 15 counts 225, which is already past 200.
+
+On GMAT counting questions about squares, find the largest square root that fits instead of listing every square.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #NumberProperties #MBA
