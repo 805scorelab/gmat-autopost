@@ -2032,11 +2032,11 @@
       "caption_file": "build/captions/2026-12-11-r3.clean.txt",
       "ground": "mint",
       "grid_position": null,
-      "trial": "SS_PERFORMANCE",
       "ai_generated": true,
       "published_id": null,
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "experiment": true
     },
     {
       "id": "2026-12-11-r2",
@@ -2120,11 +2120,11 @@
       "caption_file": "build/captions/2026-12-12-r3.clean.txt",
       "ground": "mint",
       "grid_position": null,
-      "trial": "SS_PERFORMANCE",
       "ai_generated": true,
       "published_id": null,
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "experiment": true
     },
     {
       "id": "2026-12-12-r2",
@@ -2210,11 +2210,11 @@
       "caption_file": "build/captions/2026-12-13-r3.clean.txt",
       "ground": "mint",
       "grid_position": null,
-      "trial": "SS_PERFORMANCE",
       "ai_generated": true,
       "published_id": null,
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "experiment": true
     },
     {
       "id": "2026-12-13-r2",

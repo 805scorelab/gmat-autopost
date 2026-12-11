@@ -47,6 +47,7 @@ def main():
     ap.add_argument("--ground", default=None)
     ap.add_argument("--pos", type=int, default=None, help="grid position (feed posts)")
     ap.add_argument("--answer", default=None, help="the correct letter (stories: shown in the next story)")
+    ap.add_argument("--experiment", action="store_true", help="the day's experiment Reel (18:00, r3): no grid position; see docs/daily/experiments.md")
     ap.add_argument("--trial", action="store_true", help="trial Reel (non-followers first, auto-graduates on performance); takes no grid position")
     ap.add_argument("--silent", action="store_true", help="reel without narration (retired 21 Nov; voiced is standard)")
     a = ap.parse_args()
@@ -79,7 +80,9 @@ def main():
         lint = BUILD / "captions" / f"{a.id}.lint.txt"
         assert cap.exists() and lint.exists() and lint.read_text().startswith("PASS"), f"caption for {a.id} not PASS"
         entry["caption_file"] = f"build/captions/{a.id}.clean.txt"
-        entry.update(ground=a.ground, grid_position=None if a.trial else a.pos)
+        entry.update(ground=a.ground, grid_position=None if (a.trial or a.experiment) else a.pos)
+        if a.experiment:
+            entry["experiment"] = True
         if a.trial:
             assert a.type == "reel", "--trial is for Reels only"
             entry["trial"] = "SS_PERFORMANCE"

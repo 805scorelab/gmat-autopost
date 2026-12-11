@@ -39,10 +39,21 @@ the format of our best Reel so far. Stories stay the daily GMAT quiz.
    question ("Guess: A 5 years, B ..."), no intro line; then the 10 s timer, the reveal with the source, at most one
    extra fact, the follow card. Avg watch was 5.5 s (n = 4) vs 13.3 s for number-type Quant Reels.
 
-**Trial Reel (r3, 18:00):** queued with `schedule.py ... --trial` (no grid position; trial_params
-graduation_strategy SS_PERFORMANCE: shown to non-followers first, added to followers' feeds if it performs). Use it to
-test a new hook or format. If Meta refuses the trial setting, the publisher posts it as a normal Reel and notes it.
-Grid order per day: c1 = N, r1 = N+1, r2 = N+2; the plan's "Next position" advances by 3.
+**Experiment Reel (r3, 18:00; owner, 10 Dec: "add a trial reel posted each day with which you will experiment"):**
+Meta refused trial_params on all 4 trial Reels (7 to 10 Dec; the account is not eligible yet), so the 18:00 Reel is a
+normal Reel that tests ONE variable a day against the day's 12:30 Reel (r1, the control: same standard, same topic
+type where possible). Queue it with `schedule.py ... --experiment` (no grid position). Before building, add a row to
+`docs/daily/experiments.md`: date, id, the variable, the control's value, the test's value, the hypothesis, the
+metric that decides it (reach, avg watch time, follows, saves/shares). Rotate variables; one at a time:
+- hook type: question-first vs bold claim ("Nobody solves this in 10 s") vs "Most GMAT takers waste 2 minutes here"
+  (only claims we can stand behind) vs a visual-first opening;
+- length: 20 to 25 s vs 35 to 40 s;  - solving timer shown vs answer-first (trick shown, then the question);
+- topic type: GMAT trick vs grad school fact vs meme vs "test day" relatable;
+- first frame / cover: big number vs face-free drawn scene vs text-only;  - music on vs off;
+- caption: one line vs long explanation; hashtags 0 vs 3 vs 5;  - on-screen text size and subtitle style.
+The Monday weekly review fills in the result column (numbers at 48 h or more, n, and whether it is a real
+difference), keeps a running "what works" list at the top of experiments.md, and moves winners into this file.
+Trial Reels (trial_params) are tried again only when the weekly review sees the account become eligible.
 
 **Retention (owner, 4 Dec; average watch was 11 s of ~45 s):** Reels target 25 to 40 s.
 - Frame 0 to 2 s: the question AND a promise ("There's a 5-second trick." / "Most people do this the slow way.").

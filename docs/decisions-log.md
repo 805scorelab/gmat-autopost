@@ -119,3 +119,11 @@
 - **Voice back to the original:** "change the voice back to the one we used before". Narrator is Kokoro v1.0 af_heart,
   speed 0.9, US English, no EMMA EQ (build/voice.py). EMMA (bf_emma) is retired; queued Reels narrated by EMMA are
   rebuilt with af_heart. The 10 s timer, v2 style, retention rules and everything else stay.
+
+## 10 Dec 2026 (owner, 21:39 ET)
+- **Voice: heart.** "go back to use the voice heart for the reels": af_heart, speed 0.9, no extra EQ. Already the
+  setting since 5 Dec (build/voice.py); confirmed, and the stale EMMA wording removed from its docstring.
+- **A daily experiment Reel.** "we are not gaining traction nor followers so let's add a trial reel posted each day with
+  which you will experiment". Meta refused trial_params on every trial Reel 7 to 10 Dec (the publisher fell back to a
+  normal Reel each time), so the 18:00 Reel (r3) becomes the daily experiment: one variable at a time against the
+  12:30 control, logged in docs/daily/experiments.md and judged by the Monday review. Followers 22 (30 Nov) to 34 (10 Dec).

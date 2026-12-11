@@ -1,5 +1,4 @@
-"""Narration: Kokoro v1.0, voice bf_emma ("EMMA", owner 28 Nov; was af_heart), speed 0.97, US English, then a 70 Hz
-high-pass and a -1.5 dB cut at 7.2 kHz, through the sherpa-onnx command-line binaries
+"""Narration: Kokoro v1.0, voice af_heart ("heart"; owner 5 and 10 Dec), speed 0.9, US English, no extra EQ, through the sherpa-onnx command-line binaries
 (Apache 2.0; synthetic voice, nobody cloned). Every line is checked with Parakeet speech-to-text: the transcript must
 match the script word for word (wer 0) or the line is re-synthesised with a slightly different speed, up to 4 tries.
 
