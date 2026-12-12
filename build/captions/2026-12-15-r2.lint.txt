@@ -1,0 +1,7 @@
+PASS overall 94
+line 1 (125): 'If 2^x = 10, what is 2^(x + 2)? You never need to find x.'
+  slop: 100
+  characters: 100
+  specificity: 80
+  burstiness: 91
+  structure: 100

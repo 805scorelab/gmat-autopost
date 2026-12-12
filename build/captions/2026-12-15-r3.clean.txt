@@ -1,0 +1,15 @@
+Multiply any 3 consecutive positive integers. Which number always divides the product?
+
+This is an original GMAT Quant number properties question from 805 Score Lab. Comment your letter before the reveal.
+
+The trick: in any 3 numbers in a row, one is even and one is a multiple of 3, so the product is always a multiple of 2 x 3 = 6. Test 1 x 2 x 3 = 6 to rule out the rest.
+
+The trap answer is E. 12 works for 2 x 3 x 4, but not for 1 x 2 x 3.
+
+On GMAT "must be divisible" questions, test the smallest case first.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #NumberProperties #MBA

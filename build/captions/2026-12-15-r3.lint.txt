@@ -1,0 +1,7 @@
+PASS overall 94
+line 1 (125): 'Multiply any 3 consecutive positive integers. Which number always divides the product?'
+  slop: 100
+  characters: 100
+  specificity: 70
+  burstiness: 100
+  structure: 100

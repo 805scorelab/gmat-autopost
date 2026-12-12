@@ -1,0 +1,7 @@
+PASS overall 96
+line 1 (125): 'From 1 to 100, how many numbers contain the digit 7? Count them in 5 seconds without listing.'
+  slop: 100
+  characters: 100
+  specificity: 80
+  burstiness: 100
+  structure: 100

@@ -1,0 +1,15 @@
+If 2^x = 10, what is 2^(x + 2)? You never need to find x.
+
+This is an original GMAT Quant exponents question from 805 Score Lab. Comment your letter before the reveal.
+
+The trick: 2^(x + 2) = 2^x times 2^2. That is 10 x 4 = 40.
+
+The trap answer is A. 12 adds 2 to 10, but a plus 2 in the exponent multiplies by 4.
+
+When a GMAT algebra question gives you 2^x, rewrite what it asks in terms of 2^x before you solve anything.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #Exponents #MBA

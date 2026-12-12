@@ -118,3 +118,9 @@
 | 2026-12-14 | 2026-12-14-r1 | Quant | GMAT trick reel | 1 + 3 + ... + 39, first 20 odd numbers = 20 x 20 = 400 (dot squares); trap 420 = 20 x 21, the even sum | C |
 | 2026-12-14 | 2026-12-14-r3 | Quant | GMAT trick experiment reel | perfect squares from 1 to 200: 14 x 14 = 196 fits, 15 x 15 = 225 does not, so 14; trap 15; hook test visual-first (dot square filling, no words for 1.5 s) | C |
 | 2026-12-14 | 2026-12-14-r2 | Grad school | guess-first reel | NYU Stern Full-time MBA Class of 2028 average age 28, age range 23 to 37 (14-year spread) (source Stern class profile, checked 11 Dec) | C |
+| 2026-12-15 | 2026-12-15-s1 | Quant | story | 2x + 3 = 17: subtract 3, halve, x = 7; trap 10 | D |
+| 2026-12-15 | 2026-12-15-c1 | Verbal | CR boldface | Ashford council: parking permit app will cut costs; B1 printing and mailing is a big cost (backs the prediction), B2 yearly software fee (backs "likely wrong"); B; trap D (B1 = the prediction) | B |
+| 2026-12-15 | 2026-12-15-r1 | Quant | GMAT trick reel | integers 1 to 100 containing a 7: units column 10 + 70s row 10 - 77 once = 19; trap 20 counting 77 twice | B |
+| 2026-12-15 | 2026-12-15-r3 | Quant | GMAT trick experiment reel | product of 3 consecutive positive integers always divisible by 6 (one even, one multiple of 3); 1 x 2 x 3 = 6 rules out 4, 5, 9, 12; trap 12; test music off | C |
+| 2026-12-15 | 2026-12-15-r2 | Quant | GMAT trick reel | 2^x = 10, so 2^(x + 2) = 10 x 4 = 40 without finding x; trap 12 adding 2 | D |
+| 2026-12-12 buffer run (16:47 ET task) | coverage fill | - | - | - | - | 12 to 14 Dec fully queued with media (12 Dec s1, c1, r1 published; r3, r2 due tonight); Tue 15 Dec was missing entirely (normal: the daily tasks build only tomorrow), so built all 5 slots: s1 (answer D), c1 pos86 (Verbal boldface), r1 pos87, r3 experiment (music off), r2 pos88; Next position 89; manifest OK, publish dry run "Nothing due." |

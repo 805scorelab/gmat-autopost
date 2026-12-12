@@ -1,0 +1,15 @@
+From 1 to 100, how many numbers contain the digit 7? Count them in 5 seconds without listing.
+
+This is an original GMAT Quant counting question from 805 Score Lab. Comment your letter before the reveal.
+
+The trick: one column of the 1 to 100 grid ends in 7 (7, 17, ..., 97) and one row is the 70s. That is 10 + 10, but 77 sits in both, so 10 + 10 - 1 = 19.
+
+The trap answer is C. 20 counts 77 twice.
+
+When two lists overlap in a GMAT counting question, add them and subtract what they share.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #MentalMath #MBA
