@@ -14,3 +14,8 @@
 | 2026-12-14 | 2026-12-14-r3 | hook type: visual-first (built 11 Dec, buffer run) | question-first text + "5-second trick" chip (r1, sum of first 20 odd numbers) | a 14 x 14 dot square filling layer by layer at frame 0, no words on screen for the first 1.5 s, then the question (perfect squares 1 to 200) | a moving picture with no text holds the first 3 s better than a text question | 3 s hold, avg watch time | |
 | 2026-12-15 | 2026-12-15-r3 | music on vs off (built 12 Dec, buffer run) | score v1 bed under the voice (r1, digit 7 from 1 to 100) | no music: narration and effects only, timer ticks in the last 5 s (product of 3 consecutive integers always divisible by 6) | without a bed the voice is clearer and the Reel holds as well or better | avg watch time, reach | |
 | 2026-12-16 | 2026-12-16-r3 | answer-first: trick shown before the question (built 13 Dec, buffer run) | question-first + "5-second trick" chip, timer, then answer and trick (r1, divisible by 4 and 6 up to 1,000) | frame 0 is the trick itself, (30 + 1)(30 - 1) = 30² - 1, then "Now use it": 31 x 29 with choices and the 10 s timer, answer, follow card | an instant payoff at frame 0 holds viewers, and a question they can now solve keeps them to the end | 3 s hold, avg watch time, saves | |
+
+Note (13 Dec, owner approved the v3 Reel standard): the 14 to 16 Dec Reels, controls and experiments alike, were
+rebuilt in v3 with the same variable: 14 Dec visual-first = the hook scene on screen 1.5 s before any words
+(lead_in=1.5); 15 Dec music off (music=False); 16 Dec trick-first (the trick beat before the question). Compare them
+with their v3 controls only.
