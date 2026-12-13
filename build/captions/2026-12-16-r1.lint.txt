@@ -1,0 +1,7 @@
+PASS overall 94
+line 1 (125): 'From 1 to 1,000, how many numbers are divisible by both 4 and 6? There is a 5-second trick.'
+  slop: 100
+  characters: 100
+  specificity: 80
+  burstiness: 90
+  structure: 100

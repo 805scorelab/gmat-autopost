@@ -1,0 +1,7 @@
+PASS overall 96
+line 1 (125): '31 x 29 in your head: square the middle, then subtract the gap squared.'
+  slop: 100
+  characters: 100
+  specificity: 82
+  burstiness: 100
+  structure: 100

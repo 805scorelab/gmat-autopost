@@ -1,0 +1,7 @@
+PASS overall 96
+line 1 (125): '357 MBA students. How many different universities did they come from? Guess before you swipe.'
+  slop: 100
+  characters: 100
+  specificity: 86
+  burstiness: 96
+  structure: 100

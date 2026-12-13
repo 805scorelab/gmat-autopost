@@ -1,0 +1,15 @@
+31 x 29 in your head: square the middle, then subtract the gap squared.
+
+This is an original GMAT Quant mental math trick from 805 Score Lab. Watch the trick, then try the question before the timer ends and comment your letter.
+
+31 and 29 sit 1 either side of 30, so 31 x 29 = (30 + 1)(30 - 1) = 30 squared minus 1 squared = 900 - 1 = 899.
+
+The trap answer is D. 900 squares the middle and forgets to subtract the 1.
+
+The same pattern works for 52 x 48: 50 squared minus 2 squared = 2,496.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #MentalMath #MBA

@@ -1,0 +1,7 @@
+PASS overall 92
+line 1 (125): "Me halfway through GMAT Quant: I'll fix every hard one at the end. The GMAT: you can change 3 answers per section."
+  slop: 100
+  characters: 100
+  specificity: 70
+  burstiness: 90
+  structure: 100

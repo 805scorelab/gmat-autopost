@@ -1,0 +1,15 @@
+From 1 to 1,000, how many numbers are divisible by both 4 and 6? There is a 5-second trick.
+
+This is an original GMAT Quant number properties question from 805 Score Lab. Comment your letter before the reveal.
+
+The trick: divisible by both 4 and 6 means divisible by their least common multiple, 12. 1,000 / 12 is just over 83, so the answer is 83 (12 x 83 = 996).
+
+The trap answer is A. 41 counts multiples of 24 = 4 x 6 and misses 12, 36, 60 and more.
+
+When a GMAT question says "divisible by both", use the least common multiple, not the product.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #MentalMath #MBA
