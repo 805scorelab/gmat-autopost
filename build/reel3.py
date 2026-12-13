@@ -40,6 +40,7 @@ MAX_WORDS = 7
 HOOK_SCALE = 1.3
 STAGE = (90, 250, 910, 980)            # x0, y0, x1, y1: graphics stage inside the safe zone
 CAPTION_CENTER_Y = 1215
+CAPTION_ZONE = (STAGE[3] + 10, H - 480)    # captions live between the stage and the bottom safe line
 BODY_PX = 84
 LEAD_IN = 0.15
 TAIL_HOLD = 1.0
@@ -330,9 +331,12 @@ class CaptionTrack:
                                                 C("emphasis") if emph else C("text"), italic=emph)
                         toks.append((cache[key], t, emph))
                     lines = self._wrap(toks, px)
-                    if len(lines) <= 4 or scale <= 0.6:
+                    nl = self._nlines                 # rows of text (not words) in this layout
+                    fits = nl * int(px * 1.18) <= CAPTION_ZONE[1] - CAPTION_ZONE[0]
+                    if (nl <= 4 and fits) or scale <= 0.6:
                         break
                     scale *= 0.93
+                self.boxes += self._try_boxes
                 last_of_beat = pi == len(phrases) - 1
                 nxt = None
                 if not last_of_beat:
@@ -358,14 +362,16 @@ class CaptionTrack:
             lines.append(cur)
         lh = int(px * 1.18)
         total_h = lh * len(lines)
-        y = CAPTION_CENTER_Y - total_h // 2
+        self._try_boxes = []                      # only the layout finally used is recorded for QC
+        self._nlines = len(lines)
+        y = max(CAPTION_ZONE[0], min(CAPTION_CENTER_Y - total_h // 2, CAPTION_ZONE[1] - total_h))
         laid = []
         for ln in lines:
             width = sum(s.adv for s, _, _ in ln) + space * (len(ln) - 1)
             x = (W - SAFE["right"] + SAFE["left"]) // 2 - width // 2
             for sp, t, emph in ln:
                 laid.append(dict(sp=sp, t=t, emph=emph, x=x, y=y))
-                self.boxes.append((x, y, x + sp.adv, y + lh))
+                self._try_boxes.append((x, y, x + sp.adv, y + lh))
                 x += sp.adv + space
             y += lh
         return laid
@@ -646,6 +652,8 @@ class CirclesScene(Scene):
         k = ease_in_out(tl / 0.9) if self.continued else 1
         gap = self.gap0 + (self.d["gap"] - self.gap0) * k
         (la, lv, lr), (ra, rv, rrad) = self.d["left"], self.d["right"]
+        fit = min(1.0, (SW - 40) / max(1, 2 * lr + 2 * rrad + max(gap, 0)))   # never wider than the stage
+        lr, rrad, gap = lr * fit, rrad * fit, gap * fit
         cy = SH * .55
         cxl = SW / 2 - gap / 2 - lr
         cxr = SW / 2 + gap / 2 + rrad
@@ -654,7 +662,10 @@ class CirclesScene(Scene):
         for cx, r, col, lab, val in ((cxl, lr, C("series:Grad School"), la, lv), (cxr, rrad, C("accent"), ra, rv)):
             d.ellipse([(cx - r) * SS, (cy - r) * SS, (cx + r) * SS, (cy + r) * SS], fill=tuple(col) + (70,),
                       outline=tuple(col) + (255,), width=5 * SS)
-            txt(d, (cx, cy - 6), str(val), "headline", int(min(130, r * .75)), C("text"), "mm")
+            vpx = int(min(130, r * .75))
+            while vpx > 30 and font("headline", vpx).getlength(str(val)) > 1.6 * r:
+                vpx -= 4
+            txt(d, (cx, cy - 6), str(val), "headline", vpx, C("text"), "mm")
             txt(d, (cx, cy - r - 34), lab, "regular_bold", 46, col, "ms")
         return finish_layer(img)
 

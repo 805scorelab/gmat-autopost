@@ -41,8 +41,8 @@ beats = [
     Beat(say='And the class runs from age twenty three all the way to thirty seven.',
          show='And the class runs from age *23* all the way to *37.*',
          scene=('circles', {'left': ('Youngest', '23', 150), 'right': ('Oldest', '37', 185), 'gap': 100})),
-    Beat(say="That is from the school's own class profile.",
-         show="That is from the school's own *class profile.*",
+    Beat(say="This comes from the official class profile.",
+         show="This comes from the official *class profile.*",
          scene=('list', {'title': 'Class of 2028', 'items': ['Average age: 28', 'Age range: 23 to 37', 'Source: NYU Stern class profile']})),
 ]
 

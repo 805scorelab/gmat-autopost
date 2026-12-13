@@ -45,9 +45,9 @@ beats = [
     Beat(say='One thousand over twelve is just over eighty three. So eighty three numbers.',
          show='1000 over 12 is just over 83. So *83* numbers.',
          scene=('equation', {'lines': ['1000 ÷ 12 = 83.3', '12 × 83 = 996', '83 numbers'], 'at': [0.2, 1.2, 2.4]})),
-    Beat(say='Forty one is the trap. Four times six is twenty four, and that skips twelve, thirty six, and sixty.',
-         show='*41* is the trap. 4 times 6 is 24, and that *skips* 12, 36, and 60.',
-         scene=('chat', {'names': ('Study partner', 'You'), 'messages': [('them', '4 × 6 = 24. So 41.'), ('me', 'That skips 12, 36, 60.'), ('them', 'Right. They meet every 12.')]})),
+    Beat(say='Forty one is the trap. Four times six is twenty four, so it misses twelve and thirty six.',
+         show='*41* is the trap. 4 times 6 is 24, so it *misses* 12 and 36.',
+         scene=('chat', {'names': ('Study partner', 'You'), 'messages': [('them', '4 × 6 = 24. So 41.'), ('me', 'That misses 12 and 36.'), ('them', 'Right. They meet every 12.')]})),
 ]
 
 if __name__ == "__main__":
