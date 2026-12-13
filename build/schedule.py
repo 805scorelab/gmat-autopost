@@ -72,6 +72,11 @@ def main():
         shutil.copy(out / f"{a.id}.jpg", dest / f"{a.id}.jpg")
         entry["media"] = [f"{a.id}/{a.id}.jpg"]
     else:
+        qc = out / "qc.json"                         # v3 engine (owner, 13 Dec): only a Reel that passed QC is queued
+        if qc.exists():
+            rep = json.loads(qc.read_text())
+            assert not rep["problems"], f"{a.id} failed QC: {rep['problems']}"
+            entry["render_version"] = rep["render_version"]
         push_reel_branch(a.id)
         entry.update(media_branch=f"media/{a.id}", video=f"{a.id}.mp4", cover=f"{a.id}-cover.jpg",
                      audio="silent" if a.silent else "voiced")

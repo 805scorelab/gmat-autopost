@@ -1,5 +1,5 @@
 """Reel 2026-12-14-r2, series Grad School: guess the average age of the NYU Stern Full-time MBA Class of 2028.
-Voiced af_heart (speed 0.9), score v1, v2 style.
+Voiced af_heart (speed 0.9), score v1, v3 standard (was v2).
 Weekly plan: Monday 21:00 Reel = grad school. Weekly review 7 Dec: 25 to 32 s, the guess on screen at frame 0 as
 lettered answer tiles with the question, no intro line; then the 10 s timer, the reveal with the source, at most one
 extra fact, the follow card.
@@ -10,78 +10,41 @@ https://www.stern.nyu.edu/programs-admissions/full-time-mba/community/class-prof
 Guess options 24, 26 and 31 are labelled as guesses. No ranking, no admissions promise, no logo, no percentile
 claim. Spoken lines avoid the school name (on screen "NYU Stern").
 Built by the 3-day buffer run 11 Dec.
+
+Rebuilt 13 Dec 2026 in the v3 standard (owner: "Make this the standard from all the videos posted from now on"):
+build/reel3.py, brand.json roles, kinetic captions, stage camera, Follow outro, -14 LUFS, automated QC.
+The "Pick your answer" beat is folded into the countdown (question and choices on screen for the 10 s timer);
+the answer locks right after the timer (owner retention rule, 4 Dec); the trap is acted out as a chat.
 Usage: python3 posts/2026-12-14-r2.py
 """
-import json
 import sys
 import pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
-from brand import bubbles
-from reel import Beat, build
-from reelkit import MINT, cover, follow_card, think_scene
+from reel3 import Beat, main
 
 ID = "2026-12-14-r2"
-GOLD = "#ffd166"
 GUESS = [("A", "24"), ("B", "26"), ("C", "28"), ("D", "31")]
 AVG, LO, HI = 28, 23, 37
 assert HI - LO == 14
 assert GUESS[2][1] == str(AVG) and LO < AVG < HI
 
-
-def tiles(font=96, anim=False):
-    return ('<div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:50px">'
-            + "".join(f'<div class=a style="display:flex;align-items:center;gap:22px;background:#1b1b1b;border:4px solid #333;'
-                      f'border-radius:28px;padding:22px 30px;{"animation:pop .3s " + str(0.15 * i) + "s both" if anim else ""}">'
-                      f'<div style="font:800 64px Montserrat;color:{MINT}">{k}</div>'
-                      f'<div style="font:800 {font}px Montserrat">{v}</div></div>' for i, (k, v) in enumerate(GUESS))
-            + '</div>')
-
-
-
-def range_bar(delay=0.4, width=820):
-    # ages 20 to 40 across the width
-    x = lambda v: (v - 20) / 20 * width
-    return (f'<svg width="{width}" height="230" viewBox="0 0 {width} 230">'
-            f'<rect x="0" y="100" width="{width}" height="16" rx="8" fill="#262626"/>'
-            f'<rect class=a x="{x(LO):.0f}" y="92" width="{x(HI) - x(LO):.0f}" height="32" rx="16" fill="{MINT}" '
-            f'style="transform-origin:{x(LO):.0f}px 108px;animation:grow .8s {delay:.2f}s both"/>'
-            f'<circle class=a cx="{x(AVG):.0f}" cy="108" r="30" fill="{GOLD}" style="animation:pop .4s {delay + 0.9:.2f}s both"/>'
-            f'<text x="{x(LO):.0f}" y="190" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="52" fill="#fff">{LO}</text>'
-            f'<text x="{x(HI):.0f}" y="190" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="52" fill="#fff">{HI}</text>'
-            f'<text x="{x(AVG):.0f}" y="56" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="56" fill="{GOLD}">avg {AVG}</text>'
-            '</svg>')
-
-
-CSS = '<style>@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}</style>'
-SRC = ('<div style="font:600 34px Inter;color:#999;margin-bottom:24px">'
-       'Source: NYU Stern, Full-time MBA Class of 2028 profile</div>')
-
-HOOK = ('<span class=chip style="font-size:40px;width:fit-content">Grad school · guess first</span>'
-        '<div class=big style="font-size:84px;margin-top:30px">NYU Stern MBA.<br>Guess the average<br>'
-        '<span class=mint>age</span> of the class.</div>' + tiles())
-
-QUESTION = ('<div style="font:700 56px/1.3 Inter">NYU Stern, Full-time MBA Class of 2028.<br><b>What is the average '
-            'age of the class?</b></div>' + tiles(80))
-
 beats = [
-    Beat("How old is the average student in this business school class? Guess.", HOOK, sfx=[("pop", 0.0)]),
-    Beat("You have ten seconds.", think_scene(QUESTION, 10, delay=1.2, note="Lock in your guess."), think=10),
-    Beat("Twenty eight years old. So it is answer C.",
-         SRC + '<div class="mid a" style="animation:in .4s both">Average age</div>'
-         f'<div class="big a" style="font-size:220px;color:{GOLD};animation:pop .4s .3s both">{AVG}</div>'
-         f'<div class=a style="margin-top:30px;animation:in .4s 1.6s both">{bubbles("C", "ABCD")}</div>',
-         sfx=[("pop", 0.3), ("ding", 1.6)], min_len=3.0),
-    Beat("And the class runs from age twenty three all the way to thirty seven.",
-         CSS + SRC + '<div class="mid a" style="animation:in .3s both">Age range of the whole class</div>'
-         '<div class=a style="margin-top:40px;display:flex;justify-content:center;animation:in .3s .2s both">'
-         + range_bar(0.4) + '</div>'
-         '<div class="mid a" style="margin-top:50px;animation:in .4s 2.2s both">A <span class=mint>14-year spread</span> in one class.</div>',
-         sfx=[("pop", 0.4), ("pop", 1.3), ("ding", 2.2)], min_len=3.6),
-    Beat("Follow for a new question every day.", follow_card(), sfx=[("pop", 0.6), ("ding", 2.3)], pad_after=1.2),
+    Beat(say='How old is the average student in this business school class? Guess.',
+         show='How old is the *average* student in this business school class? *Guess.*',
+         scene=('equation', {'lines': ['NYU Stern', 'Full-time MBA, Class of 2028', 'Average age?'], 'at': [0.0, 0.2, 0.4]})),
+    Beat(say='You have ten seconds.',
+         scene=('countdown', {'seconds': 10, 'delay': 1.0, 'question': ['NYU Stern, Full-time MBA Class of 2028.', 'What is the average age?'], 'choices': GUESS}),
+         think=10),
+    Beat(say='Twenty eight years old. So it is answer C.',
+         show='*28* years old. So it is answer C.',
+         scene=('lock', {'answer': 'C', 'label': '28', 'letters': 'ABCD'})),
+    Beat(say='And the class runs from age twenty three all the way to thirty seven.',
+         show='And the class runs from age *23* all the way to *37.*',
+         scene=('circles', {'left': ('Youngest', '23', 150), 'right': ('Oldest', '37', 185), 'gap': 100})),
+    Beat(say="That is from the school's own class profile.",
+         show="That is from the school's own *class profile.*",
+         scene=('list', {'title': 'Class of 2028', 'items': ['Average age: 28', 'Age range: 23 to 37', 'Source: NYU Stern class profile']})),
 ]
 
-COVER = cover("forest", "Grad School", "NYU Stern MBA.<br>Guess the<br>average age.", 110)
-
 if __name__ == "__main__":
-    res = build(ID, beats, COVER, voiced=True, seed=353)
-    print(json.dumps({k: v for k, v in res["measures"].items() if k != "takes"}, default=float))
+    main(ID, beats, series='Grad School', ground='forest', cover_title='Guess the average MBA age')

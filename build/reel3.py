@@ -16,6 +16,7 @@ import os
 import pathlib
 import re
 import subprocess
+import zlib
 from dataclasses import dataclass, field
 
 import cv2
@@ -238,9 +239,9 @@ class Beat:
     sfx: list = field(default_factory=list)
 
 
-def narrate(beats, out):
+def narrate(beats, out, lead_in=LEAD_IN):
     """Synthesise and word-check every line, then time every displayed word. Returns the timeline."""
-    parts, words, t = [], [], LEAD_IN
+    parts, words, t = [], [], lead_in
     timeline = []
     for i, b in enumerate(beats):
         say = b.say + (" Follow for more." if i == len(beats) - 1 and "Follow for more" not in b.say else "")
@@ -583,7 +584,10 @@ class ListScene(Scene):
                     db.line([(pts[1][0] * SS, pts[1][1] * SS), (p[0] * SS, p[1] * SS)], fill=tuple(C("accent")) + (255,), width=9 * SS)
             else:
                 done = k < active
-                txt(dd, (140, y + (row_h - 18) / 2), ("\u2713  " if done else "") + it, "regular", 46, C("secondary"), "lm")
+                fade = clamp((y - (90 if title else 0)) / 70)      # rows scrolling up fade out under the title
+                if fade > 0:
+                    txt(dd, (140, y + (row_h - 18) / 2), ("\u2713  " if done else "") + it, "regular", 46, C("secondary"),
+                        "lm", alpha=int(255 * fade))
         dim_pm = blur_pm(finish_layer(dim), 2.5)
         out = finish_layer(base)
         a = out[..., 3:4] / 255
@@ -678,8 +682,18 @@ class CountdownScene(Scene):
         txt(d, (cx, cy), str(min(n, secs)), "headline", 84, C("text"), "mm")
         txt(d, (40, 90), "Your turn", "headline", 68, C("accent"), "lm")
         y = 220
-        for line in self.d["question"]:
-            txt(d, (40, y), line, "regular", 46, C("text"), "la")
+        qf = font("regular", 46)
+        for para in self.d["question"]:
+            cur = ""
+            for w in para.split():                      # wrap to the stage width
+                nxt = (cur + " " + w).strip()
+                if qf.getlength(nxt) > SW - 80 and cur:
+                    txt(d, (40, y), cur, "regular", 46, C("text"), "la")
+                    y += 64
+                    cur = w
+                else:
+                    cur = nxt
+            txt(d, (40, y), cur, "regular", 46, C("text"), "la")
             y += 64
         y += 20
         for i, (l, v) in enumerate(self.d["choices"]):
@@ -728,12 +742,13 @@ class LockScene(Scene):
     def draw(self, tl):
         img = new_layer()
         d = ImageDraw.Draw(img)
-        letters = "ABCDE"
+        letters = self.d.get("letters", "ABCDE")
         ans = self.d["answer"]
+        mid = (len(letters) - 1) / 2
         cy = SH * .45
         k = ease_in_out(tl / 0.75)
         for i, l in enumerate(letters):
-            spread = (i - 2) * 165
+            spread = (i - mid) * 165
             x = SW / 2 + spread * (1 - k) + (0 if l == ans else spread * .2 * (1 - k))
             r = 70
             if l == ans:
@@ -1001,7 +1016,7 @@ def draw_header(canvas, t, series, episode):
 
 
 # ------------------------------------------------------------------------------------------------- audio (8)
-def build_audio(out, parts, timeline, events, total, seed):
+def build_audio(out, parts, timeline, events, total, seed, music_on=True):
     n = int(total * MSR)
     voice = np.zeros(n, np.float32)
     for start, x in parts:
@@ -1012,6 +1027,9 @@ def build_audio(out, parts, timeline, events, total, seed):
     fx = sfx3.track(events, total)
     _write_mono(str(out / "v3sfx.wav"), fx[:n], MSR)
     music, info = score_mod.compose(total, seed=seed)
+    if not music_on:                    # experiment variable: no music bed (narration and effects only)
+        music = music * 0.0
+        info = dict(info or {}, music="off (experiment)")
     import wave
     with wave.open(str(out / "v3music.wav"), "wb") as w:
         w.setnchannels(2)
@@ -1061,7 +1079,7 @@ def write_srt(path, timeline, outro_start):
 
 
 # ------------------------------------------------------------------------------------------------- cover (9)
-def render_cover(path, hook, series, episode, ground_index):
+def render_cover(path, hook, series, episode, ground_index, quiz=True):
     bg = hex2rgb(BRAND["grid_grounds"][ground_index % 3])
     ink = hex2rgb(BRAND["grid_inks"][ground_index % 3])
     img = Image.new("RGB", (W, H), bg)
@@ -1084,7 +1102,7 @@ def render_cover(path, hook, series, episode, ground_index):
         d.text((120, y), ln, font=f, fill=ink)
         y += 135
     acc = hex2rgb(BRAND["colors"]["accent2"] if ground_index % 3 else BRAND["colors"]["accent"])
-    for i, l in enumerate("ABCDE"):
+    for i, l in enumerate("ABCDE" if quiz else ""):
         cx = 180 + i * 150
         d.ellipse([cx - 55, 1360 - 55, cx + 55, 1360 + 55], outline=ink, width=8)
         d.text((cx, 1360), l, font=font("headline", 54), fill=ink, anchor="mm")
@@ -1154,10 +1172,42 @@ def qc(mp4, timeline, cap_track, srt_cues, quiet_windows, outro_start, music_see
 STATE = ROOT / "docs" / "daily" / "music-state.json"
 
 
-def render(reel_id, beats, series="GMAT Trick", episode=1, ground_index=0, out_root=None, stills=(), cover_title=None):
+GROUNDS = {"forest": 0, "paper": 1, "mint": 2}
+EPISODES = ROOT / "docs" / "daily" / "series-episodes.json"
+
+
+def episode_for(reel_id, series):
+    """Stable episode number per series: the first render of a Reel takes the next number, re-renders keep it."""
+    try:
+        book = json.loads(EPISODES.read_text())
+    except Exception:
+        book = {}
+    ser = book.setdefault(series, {})
+    if reel_id not in ser:
+        ser[reel_id] = max(ser.values(), default=0) + 1
+        EPISODES.parent.mkdir(parents=True, exist_ok=True)
+        EPISODES.write_text(json.dumps(book, indent=1, sort_keys=True) + "\n")
+    return ser[reel_id]
+
+
+def main(reel_id, beats, **kw):
+    """Entry point for build/posts/<id>.py: render, print the QC report, exit 1 if QC failed (never queue that)."""
+    res = render(reel_id, beats, **kw)
+    print(json.dumps(res["report"], indent=1, default=float))
+    if res["report"]["problems"]:
+        raise SystemExit(f"QC FAILED for {reel_id}: {res['report']['problems']}")
+    return res
+
+
+def render(reel_id, beats, series="GMAT Trick", episode=None, ground_index=0, out_root=None, stills=(),
+           cover_title=None, ground=None, music=True, lead_in=LEAD_IN):
+    if ground is not None:
+        ground_index = GROUNDS[ground]
+    if episode is None:
+        episode = episode_for(reel_id, series)
     out = pathlib.Path(out_root or HERE / "out" / reel_id)
     out.mkdir(parents=True, exist_ok=True)
-    timeline, parts = narrate(beats, out)
+    timeline, parts = narrate(beats, out, lead_in)
     last = timeline[-1]
     follow_t = next((t for w, t in last["words"] if w.lower().startswith("follow")), last["end"] - 0.8)
     outro_start = max(last["start"] + 0.6, follow_t - 1.0)
@@ -1174,10 +1224,10 @@ def render(reel_id, beats, series="GMAT Trick", episode=1, ground_index=0, out_r
         prev_seed = json.loads(STATE.read_text()).get("last_seed")
     except Exception:
         prev_seed = None
-    seed = (abs(hash(reel_id)) % 9973) or 1
+    seed = (zlib.crc32(reel_id.encode()) % 9973) or 1
     if seed == prev_seed:
         seed += 1
-    music_info = build_audio(out, parts, timeline, events, total, seed)
+    music_info = build_audio(out, parts, timeline, events, total, seed, music)
 
     silent = out / f"{reel_id}.video.mp4"
     proc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}",
@@ -1204,9 +1254,10 @@ def render(reel_id, beats, series="GMAT Trick", episode=1, ground_index=0, out_r
     os.remove(silent)
     cues = write_srt(out / f"{reel_id}.srt", timeline, outro_start)
     hook = cover_title or beats[0].show or digits_for_screen(beats[0].say)
-    render_cover(out / f"{reel_id}-cover.jpg", hook, series, episode, ground_index)
+    render_cover(out / f"{reel_id}-cover.jpg", hook, series, episode, ground_index,
+                 quiz=any(b.scene[0] in ("countdown", "lock") for b in beats))
     report = qc(mp4, timeline, caps, cues, quiet, outro_start, seed, prev_seed)
-    report.update(render_version=RENDER_VERSION, duration_s=round(total, 2), outro_start=round(outro_start, 2),
+    report.update(series=series, episode=episode, render_version=RENDER_VERSION, duration_s=round(total, 2), outro_start=round(outro_start, 2),
                   music=music_info, music_seed=seed, voice=voice_mod.VOICE_NAME)
     (out / "qc.json").write_text(json.dumps(report, indent=1, default=float))
     (out / "timeline.json").write_text(json.dumps(dict(outro_start=outro_start, beats=[
