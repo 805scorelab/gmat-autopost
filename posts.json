@@ -2291,6 +2291,7 @@
       "type": "reel",
       "series": "GMAT Trick",
       "scheduled_utc": "2026-12-14T17:30:00Z",
+      "render_version": "3.0.0",
       "media_branch": "media/2026-12-14-r1",
       "video": "2026-12-14-r1.mp4",
       "cover": "2026-12-14-r1-cover.jpg",
