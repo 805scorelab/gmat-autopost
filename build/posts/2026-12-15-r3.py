@@ -43,7 +43,7 @@ beats = [
          scene=('lock', {'answer': 'C', 'label': '6'})),
     Beat(say='In any three in a row, one is even and one is a multiple of three. Two times three is six.',
          show='In any 3 in a row, one is *even* and one is a *multiple of 3.* 2 times 3 is *6.*',
-         scene=('list', {'title': 'Any 3 in a row', 'items': ['One is even: × 2', 'One is a multiple of 3: × 3', '2 × 3 = 6']})),
+         scene=('list', {'title': 'Any 3 in a row', 'items': ['One is even', 'One is a multiple of 3', '2 × 3 = 6']})),
     Beat(say='Twelve is the trap. One times two times three is only six.',
          show='*12* is the trap. 1 times 2 times 3 is only *6.*',
          scene=('chat', {'names': ('Study partner', 'You'), 'messages': [('them', '12. 2 × 3 × 4 = 24.'), ('me', 'Try 1 × 2 × 3.'), ('them', '6. Not divisible by 12.')]})),

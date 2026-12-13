@@ -692,26 +692,32 @@ class CountdownScene(Scene):
         secs = max(0, math.ceil(n - (tl - t0))) if tl >= t0 else n
         txt(d, (cx, cy), str(min(n, secs)), "headline", 84, C("text"), "mm")
         txt(d, (40, 90), "Your turn", "headline", 68, C("accent"), "lm")
-        y = 220
-        qf = font("regular", 46)
-        for para in self.d["question"]:
-            cur = ""
-            for w in para.split():                      # wrap to the stage width
-                nxt = (cur + " " + w).strip()
-                if qf.getlength(nxt) > SW - 80 and cur:
-                    txt(d, (40, y), cur, "regular", 46, C("text"), "la")
-                    y += 64
-                    cur = w
-                else:
-                    cur = nxt
-            txt(d, (40, y), cur, "regular", 46, C("text"), "la")
-            y += 64
+        rows_c = (len(self.d["choices"]) + 1) // 2
+        for qpx in (46, 42, 38, 34):                    # shrink the question until question + choices fit the stage
+            qf, lh = font("regular", qpx), int(qpx * 1.38)
+            wrapped = []
+            for para in self.d["question"]:
+                cur = ""
+                for w in para.split():                  # wrap to the stage width
+                    nxt = (cur + " " + w).strip()
+                    if qf.getlength(nxt) > SW - 80 and cur:
+                        wrapped.append(cur)
+                        cur = w
+                    else:
+                        cur = nxt
+                wrapped.append(cur)
+            if 200 + len(wrapped) * lh + 20 + rows_c * 100 <= SH - 10:
+                break
+        y = 200
+        for ln in wrapped:
+            txt(d, (40, y), ln, "regular", qpx, C("text"), "la")
+            y += lh
         y += 20
         for i, (l, v) in enumerate(self.d["choices"]):
             col, row = i % 2, i // 2
-            x0, y0 = 40 + col * (SW - 80) / 2, y + row * 104
-            rr(d, (x0, y0, x0 + (SW - 100) / 2, y0 + 88), 24, fill=tuple(C("card")) + (255,))
-            txt(d, (x0 + 30, y0 + 44), f"{l}   {v}", "headline", 48, C("text"), "lm")
+            x0, y0 = 40 + col * (SW - 80) / 2, y + row * 100
+            rr(d, (x0, y0, x0 + (SW - 100) / 2, y0 + 86), 24, fill=tuple(C("card")) + (255,))
+            txt(d, (x0 + 30, y0 + 43), f"{l}   {v}", "headline", 48, C("text"), "lm")
         return finish_layer(img)
 
 
@@ -799,7 +805,7 @@ class Stage:
         prev = None
         for b, tl in zip(beats, timeline):
             kind, data = b.scene
-            start = tl["start"] - 0.1
+            start = 0.0 if tl["i"] == 0 else tl["start"] - 0.1    # the first scene is on screen from frame 0
             nxt_start = timeline[tl["i"] + 1]["start"] - 0.1 if tl["i"] + 1 < len(timeline) else outro_start + 0.4
             dur = nxt_start - start
             if kind == "none":
@@ -1090,7 +1096,7 @@ def write_srt(path, timeline, outro_start):
 
 
 # ------------------------------------------------------------------------------------------------- cover (9)
-def render_cover(path, hook, series, episode, ground_index, quiz=True):
+def render_cover(path, hook, series, episode, ground_index, quiz="ABCDE"):
     bg = hex2rgb(BRAND["grid_grounds"][ground_index % 3])
     ink = hex2rgb(BRAND["grid_inks"][ground_index % 3])
     img = Image.new("RGB", (W, H), bg)
@@ -1113,7 +1119,7 @@ def render_cover(path, hook, series, episode, ground_index, quiz=True):
         d.text((120, y), ln, font=f, fill=ink)
         y += 135
     acc = hex2rgb(BRAND["colors"]["accent2"] if ground_index % 3 else BRAND["colors"]["accent"])
-    for i, l in enumerate("ABCDE" if quiz else ""):
+    for i, l in enumerate(quiz or ""):
         cx = 180 + i * 150
         d.ellipse([cx - 55, 1360 - 55, cx + 55, 1360 + 55], outline=ink, width=8)
         d.text((cx, 1360), l, font=font("headline", 54), fill=ink, anchor="mm")
@@ -1266,7 +1272,8 @@ def render(reel_id, beats, series="GMAT Trick", episode=None, ground_index=0, ou
     cues = write_srt(out / f"{reel_id}.srt", timeline, outro_start)
     hook = cover_title or beats[0].show or digits_for_screen(beats[0].say)
     render_cover(out / f"{reel_id}-cover.jpg", hook, series, episode, ground_index,
-                 quiz=any(b.scene[0] in ("countdown", "lock") for b in beats))
+                 quiz=next((b.scene[1].get("letters", "ABCDE") for b in beats if b.scene[0] == "lock"),
+                           "ABCDE" if any(b.scene[0] == "countdown" for b in beats) else ""))
     report = qc(mp4, timeline, caps, cues, quiet, outro_start, seed, prev_seed)
     report.update(series=series, episode=episode, render_version=RENDER_VERSION, duration_s=round(total, 2), outro_start=round(outro_start, 2),
                   music=music_info, music_seed=seed, voice=voice_mod.VOICE_NAME)
