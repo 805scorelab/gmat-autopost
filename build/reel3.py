@@ -1265,9 +1265,18 @@ def render(reel_id, beats, series="GMAT Trick", episode=None, ground_index=0, ou
     proc.stdin.close()
     proc.wait()
     mp4 = out / f"{reel_id}.mp4"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(silent), "-i", str(out / "v3master.wav"), "-c:v", "copy",
-                    "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-shortest", "-movflags", "+faststart",
-                    str(mp4)], check=True)
+    for limit_db in (-2.0, -3.0, -4.0):     # AAC can push peaks up: limit, encode, measure, tighten if needed
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(out / "v3master.wav"), "-af",
+                        f"alimiter=limit={10 ** (limit_db / 20):.4f}:attack=1:release=60:level=disabled",
+                        "-ar", "48000", str(out / "v3final.wav")], check=True)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(silent), "-i", str(out / "v3final.wav"), "-c:v", "copy",
+                        "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-shortest", "-movflags", "+faststart",
+                        str(mp4)], check=True)
+        err = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(mp4), "-vn", "-af", "ebur128=peak=true", "-f", "null", "-"],
+                             capture_output=True, text=True).stderr
+        tp = float(re.findall(r"Peak:\s+(-?[\d.]+|-inf) dBFS", err)[-1].replace("-inf", "-99"))
+        if tp <= -1.2:
+            break
     os.remove(silent)
     cues = write_srt(out / f"{reel_id}.srt", timeline, outro_start)
     hook = cover_title or beats[0].show or digits_for_screen(beats[0].say)
