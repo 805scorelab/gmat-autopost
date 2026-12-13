@@ -29,8 +29,8 @@ assert HI - LO == 14
 assert GUESS[2][1] == str(AVG) and LO < AVG < HI
 
 beats = [
-    Beat(say='How old is the average student in this business school class? Guess.',
-         show='How old is the *average* student in this business school class? *Guess.*',
+    Beat(say='Guess the average age in this business school class.',
+         show='*Guess* the *average age* in this business school class.',
          scene=('equation', {'lines': ['NYU Stern', 'Full-time MBA, Class of 2028', 'Average age?'], 'at': [0.0, 0.2, 0.4]})),
     Beat(say='You have ten seconds.',
          scene=('countdown', {'seconds': 10, 'delay': 1.0, 'question': ['NYU Stern, Full-time MBA Class of 2028.', 'What is the average age?'], 'choices': GUESS}),
