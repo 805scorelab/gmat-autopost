@@ -576,7 +576,10 @@ class ListScene(Scene):
                 rr(db, (30, y, SW - 30, y + row_h - 18), 30, fill=tuple(C("card")) + (255,),
                    outline=tuple(C("accent")) + (255,), width=3)
                 txt(db, (70, y + (row_h - 18) / 2), "\u2192", "headline", 56, C("accent"), "lm")
-                txt(db, (140, y + (row_h - 18) / 2), it, "headline", 54, C("text"), "lm")
+                apx = 54
+                while apx > 34 and font("headline", apx).getlength(it) > SW - 140 - 130:   # keep clear of the check
+                    apx -= 2
+                txt(db, (140, y + (row_h - 18) / 2), it, "headline", apx, C("text"), "lm")
                 kk = clamp((tl - (0.5 + k * 0.9) - 0.12) / 0.28)
                 cx, cy = SW - 95, y + (row_h - 18) / 2
                 pts = [(cx - 26, cy), (cx - 6, cy + 20), (cx + 28, cy - 22)]
@@ -592,8 +595,11 @@ class ListScene(Scene):
                 done = k < active
                 fade = clamp((y - (90 if title else 0)) / 70)      # rows scrolling up fade out under the title
                 if fade > 0:
-                    txt(dd, (140, y + (row_h - 18) / 2), ("\u2713  " if done else "") + it, "regular", 46, C("secondary"),
-                        "lm", alpha=int(255 * fade))
+                    lab = ("\u2713  " if done else "") + it
+                    dpx = 46
+                    while dpx > 30 and font("regular", dpx).getlength(lab) > SW - 180:
+                        dpx -= 2
+                    txt(dd, (140, y + (row_h - 18) / 2), lab, "regular", dpx, C("secondary"), "lm", alpha=int(255 * fade))
         dim_pm = blur_pm(finish_layer(dim), 2.5)
         out = finish_layer(base)
         a = out[..., 3:4] / 255
@@ -1267,11 +1273,13 @@ def render(reel_id, beats, series="GMAT Trick", episode=None, ground_index=0, ou
     mp4 = out / f"{reel_id}.mp4"
     for limit_db in (-2.0, -3.0, -4.0):     # AAC can push peaks up: limit, encode, measure, tighten if needed
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(out / "v3master.wav"), "-af",
+                        # sharp clicks above 16 kHz make AAC overshoot by several dB: roll them off first
+                        "lowpass=f=16000:poles=2,lowpass=f=16000:poles=2,"
                         f"alimiter=limit={10 ** (limit_db / 20):.4f}:attack=1:release=60:level=disabled",
                         "-ar", "48000", str(out / "v3final.wav")], check=True)
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(silent), "-i", str(out / "v3final.wav"), "-c:v", "copy",
-                        "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-shortest", "-movflags", "+faststart",
-                        str(mp4)], check=True)
+                        "-c:a", "aac", "-b:a", "192k", "-cutoff", "18000", "-ar", "48000", "-ac", "2", "-shortest",
+                        "-movflags", "+faststart", str(mp4)], check=True)
         err = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(mp4), "-vn", "-af", "ebur128=peak=true", "-f", "null", "-"],
                              capture_output=True, text=True).stderr
         tp = float(re.findall(r"Peak:\s+(-?[\d.]+|-inf) dBFS", err)[-1].replace("-inf", "-99"))

@@ -50,4 +50,4 @@ beats = [
 ]
 
 if __name__ == "__main__":
-    main(ID, beats, series='GMAT Trick', ground='forest', cover_title='2^x = 10. Find 2^(x + 2)')
+    main(ID, beats, series='GMAT Trick', ground='forest', cover_title='Never solve for x')
