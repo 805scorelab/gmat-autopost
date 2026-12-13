@@ -2163,9 +2163,10 @@
         "2026-12-13-s1/2026-12-13-s1.jpg"
       ],
       "ai_generated": false,
-      "published_id": null,
+      "published_id": "18134515165876486",
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "published_at_utc": "2026-12-13T12:30:13+00:00"
     },
     {
       "id": "2026-12-13-c1",
@@ -2187,9 +2188,10 @@
       "ground": "paper",
       "grid_position": 80,
       "ai_generated": false,
-      "published_id": null,
+      "published_id": "17922571632532893",
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "published_at_utc": "2026-12-13T13:02:19+00:00"
     },
     {
       "id": "2026-12-13-r1",
