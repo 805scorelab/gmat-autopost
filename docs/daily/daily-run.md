@@ -66,7 +66,7 @@ every fact must be true and current, looked up the same day on a primary source 
 admissions page, GMAC reports, official statistics), named in the caption ("Source: <school or body>, <year>") and
 linked with the date checked in the rights note. No invented or rounded-up numbers, no rankings without the ranking's
 name and year, no admissions promises, no school logos (names used descriptively only). If a fact can't be verified
-today, pick another fact. Grad school Reels: voiced, v2 visuals, a "guess first" moment (e.g. "Guess the average
+today, pick another fact. Grad school Reels: voiced, v3 visuals, a "guess first" moment (e.g. "Guess the average
 GMAT at this school" with 10 s on a timer) before the reveal, then the follow card.
 
 **Memes**: relatable GMAT and application humour in ORIGINAL formats we draw ourselves: text panels ("Nobody: /
@@ -113,28 +113,42 @@ publish order 08:00 carousel, 12:30 reel, 18:00 carousel, 21:00 reel. Update the
 - Carousels (v1 notes): `build/posts/<id>.py` using `brand.Deck` and `parts` (cover hook 6 words or fewer; stake; question;
   3 to 5 solve slides, one idea each; answer with the filled bubble; trap; recap; CTA). Run it: `check: PASS`.
   Open a contact sheet and look at it. Fix anything ugly or crowded.
-- Reels: **v2 standard (owner, 26 Nov: "more animation", "more time to read and solve"; 28 Nov: 10 seconds, "a follow invite at the end")**.
-  Reference script: `build/posts/sample-v2-weighted.py`. For every GMAT question Reel:
-  1. hook: the question as a picture, on screen at frame 0;  2. "Pick one" with the choices;
-  3. **solving time: `Beat("You have ten seconds. Go.", reelkit.think_scene(question_html, 10, note="Answer right after the timer. New question daily: @805scorelab."), think=10)`** with
-     the full question and choices on screen while the timer counts down (owner, 28 Nov: 10 seconds, not 20;
-     also 10 s for Verbal). The note is the early follow line (VP, 2 Dec, test): GMAT-question Reels only; grad school
-     Reels keep note="Lock in your guess."; the end follow card (step 8) stays; captions keep one ask;
-  4. the trap, crossed out;  5. the solve as moving diagrams (counters, bars, number lines, icons that pop),
-     a new visual event at least every 2 seconds;  6. the answer with the filled bubble;  7. the shortcut;
-  8. **`reelkit.follow_card(letter)` with the line "Follow for a new question every day."**
-  The engine adds kinetic word-by-word subtitles (numbers shown as digits), an ambient moving background and
-  ticks in the last 5 s of solving time. Scenes must fit the smaller zone (top 150 to 1310 px) above the subtitles.
-  Narrator (owner, 5 Dec: back to the original voice): Kokoro v1.0 `af_heart` (sherpa speaker id 3), speed 0.9,
-  US English, no extra EQ (build/voice.py). EMMA (bf_emma) is retired. Rights notes say "synthetic voice Kokoro v1.0
-  af_heart (Apache 2.0)". Target 35 to 60 s (gate 20 to 90 s). The old 3-second COUNTDOWN is retired. Narrator pitfalls: "what's"/"that's"
-  are expanded automatically; a plural noun right after a number ("twenty students") gets dropped, so rephrase
-  ("a class of twenty"); a bare letter at the end of a line gets dropped ("So it is answer C." passes).
-- Reels: `build/posts/<id>.py` using `reel.Beat` / `reel.build`, **voiced** (owner, 21 Nov: voiceover on every Reel).
-  Spoken lines write every number in words ("twenty percent", "one hundred dollars"); on-screen text uses digits.
-  Hook = the question, on screen at frame 0. Every beat has a picture that acts the idea out. 25 to 45 s. Score v1
-  only (`build/score.py`, sampled instruments); never the retired v0. Gates in reel.build must pass (word check,
-  -16 LUFS, true peak <= -1.5, no static run > 2.5 s). Look at `contact.jpg`. Cover on the grid ground.
+- Reels: **v3 standard (owner, 13 Dec 2026: "Make this the standard from all the videos posted from now on").**
+  Engine `build/reel3.py` (config `build/brand.json`: colours by role, fonts, narrator lock, render_version).
+  Reference scripts: `build/posts/2026-12-14-r1.py` (GMAT question), `2026-12-14-r2.py` (grad school),
+  `2026-12-16-r2.py` (meme), `prototype-v3.py` (every scene type). A script is a list of
+  `Beat(say=..., show=..., scene=(kind, data), think=0)` ending in `main(ID, beats, series=..., ground=..., cover_title=...)`.
+  - `say` is what the narrator reads (numbers in words); `show` is the same words on screen (digits, `*stars*` mark
+    1 to 3 emphasis words per beat). On-screen words must equal spoken words (QC checks it). "Follow for more." is
+    added to the last beat automatically: do not write another follow line.
+  - Scene kinds: `chat` (names, messages [("them"|"me", text)]: typing dots, pops), `list` (title, items: roll list),
+    `arrows` (mode, lanes [(left, right, "right"|"left"|"both")]), `circles` (left/right = (label, value, radius),
+    gap; consecutive circles scenes morph the gap), `countdown` (seconds=10, delay, question [lines], choices),
+    `equation` (lines, at [seconds]; last line in mint, auto-fit), `lock` (answer, label, letters="ABCDE": the
+    805 signature). Keep scene text short: the stage is 820 x 730 px.
+  - GMAT question Reel order: hook (the question as a picture + a promise, on screen at frame 0) -> `countdown`
+    with "You have ten seconds. Go." and think=10 (question and choices on screen; owner 28 Nov: 10 s) -> `lock`
+    with "The answer is C, four hundred." (answer right after the timer, owner 4 Dec) -> the trick in 1 to 3 beats
+    (`equation`, `circles`, `list`, `arrows`) -> the trap acted out as a `chat` -> outro (automatic).
+    Grad school: hook -> countdown with lettered guesses -> lock (letters="ABCD" for 4 guesses) -> the extra fact ->
+    a `list` naming the source. Memes: `chat` first, then `circles`/`list` for the takeaway.
+  - Target 25 to 45 s. Use a different scene kind for neighbouring beats where you can; never two beats of plain text.
+  - QC must pass or `main` exits 1 and schedule.py refuses the Reel: -14 LUFS (-15 to -13), true peak <= -1 dBTP,
+    narration silence <= 1.2 s (countdown and outro exempt), captions in the safe zone, words heard = words shown,
+    .srt <= 6 words per cue, 1080x1920 30 fps H.264 + AAC 48 kHz, narrator = brand.json, music seed differs from the
+    last Reel. Then look at 6 to 10 stills (hook, each scene, outro) and the cover; fix anything clipped or crowded.
+  - Experiment variables available in v3: `lead_in=1.5` (scene first, words after 1.5 s), `music=False`, beat order
+    (answer-first, trick-first), length, hook wording, cover title, scene kind. One variable per r3.
+  - Narrator (owner, 5 and 10 Dec): Kokoro v1.0 `af_heart`, speed 0.9, no extra EQ, locked in brand.json. Rights
+    notes say "synthetic voice Kokoro v1.0 af_heart (Apache 2.0)"; music class ORIGINAL_GENERATED (score v1 bed, the
+    licensed library is unreachable from the build machine); sound effects synthesized in build/sfx3.py.
+    Narrator pitfalls: a plural noun right after a number can get dropped ("a class of twenty" is safer); a bare
+    letter at the end of a line can get dropped. If the word check fails, rephrase with plainer words.
+  - Covers: series name and episode number (stable per Reel in docs/daily/series-episodes.json), `cover_title` of
+    6 words or fewer, grid ground from `ground=`; answer bubbles only on quiz Reels.
+  - Re-render: bumping `render_version` in brand.json makes `python3 build/rerender.py` rebuild every queued,
+    unpublished v3 Reel (same id, slot, position). The daily Reels task runs it.
+  - The v2 engine (`reel.py`, `reelkit.py`, `sample-v2-weighted.py`) is retired for new Reels; kept for reference.
 - Story: `story.make_story(...)`.
 - Captions: `build/captions/<id>.clean.txt`, then `python3 build/caption_lint.py` must PASS. Line 1 is the hook within
   125 characters; 2 or 3 search phrases as normal sentences; one ask; max 5 hashtags; the line

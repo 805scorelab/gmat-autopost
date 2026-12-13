@@ -127,3 +127,19 @@
   which you will experiment". Meta refused trial_params on every trial Reel 7 to 10 Dec (the publisher fell back to a
   normal Reel each time), so the 18:00 Reel (r3) becomes the daily experiment: one variable at a time against the
   12:30 control, logged in docs/daily/experiments.md and judged by the Monday review. Followers 22 (30 Nov) to 34 (10 Dec).
+
+## 13 Dec 2026 (owner, 17:34 ET)
+- **Reel v3 is the standard for every video from now on.** The owner sent a benchmark standard (editing, motion,
+  sound, timing, QC; this channel keeps its own colours and fonts), asked for a prototype before any batch work, then
+  approved it: "Make this the standard from all the videos posted from now on." Engine: build/reel3.py with
+  build/brand.json (colours by role, fonts, narrator lock, render_version 3.0.0) and build/sfx3.py. Rules are in
+  docs/daily/daily-run.md section 3 ("Reels: v3 standard"). The v2 engine (reel.py, reelkit.py) is retired for new Reels.
+- Every queued Reel from 13 Dec 21:00 ET onward was rebuilt in v3 under the same id, slot and grid position.
+  13 Dec r3 (18:00 ET) posted in v2: it was due 26 minutes after the approval.
+- Kept from earlier owner decisions, which outrank the benchmark where they differ: the 10 s solving timer (QC lets
+  the countdown off the 1.2 s silence rule), the answer right after the timer (the "lock" scene comes there, not at
+  the very end), the af_heart voice, the daily experiment Reel.
+- Music: the licensed library is not reachable from the build machine, so the composed score v1 bed is used (the
+  standard's fallback). Covers carry the series name and a stable episode number (docs/daily/series-episodes.json).
+- A change to brand.json "render_version" re-renders every queued, unpublished v3 Reel (build/rerender.py, run by
+  the daily Reels task). requirements.txt added.

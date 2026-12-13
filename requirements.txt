@@ -1,0 +1,10 @@
+# Build tools for @805scorelab (versions that rendered the approved v3 prototype, 13 Dec 2026).
+# publish.py (GitHub Actions) uses the standard library only.
+numpy==2.5.3
+opencv-python-headless==5.0.0
+Pillow==12.3.0
+scipy==1.18.1
+playwright==1.63.0        # carousels, Stories and the retired v2 Reel engine (Chromium via `playwright install chromium`)
+fonttools                 # font glyph checks
+# Not on pip, set up by build/setup_voice.sh: sherpa-onnx CLI 2.0.1 with Kokoro multi-lang v1.0 (narrator af_heart)
+# and the Parakeet word check. Also needed on the system: ffmpeg (libx264, AAC, loudnorm), gcc (build/music/sfrender).
