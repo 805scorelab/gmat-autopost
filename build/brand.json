@@ -1,0 +1,46 @@
+{
+  "render_version": "3.0.0",
+  "channel": {
+    "name": "805 Score Lab",
+    "handle": "@805scorelab",
+    "display_name": "805 Score Lab",
+    "bio": "Daily GMAT practice. Independent. Not affiliated with GMAC.",
+    "avatar_text": "805",
+    "niche": "GMAT prep for future MBA and master's students, global audience",
+    "language": "en-US"
+  },
+  "colors": {
+    "background": "#000000",
+    "text": "#FFFFFF",
+    "secondary": "#8C9A93",
+    "accent": "#BFFBD1",
+    "accent2": "#01774D",
+    "emphasis": "#BFFBD1",
+    "accent_ink": "#06142B",
+    "card": "#0E1512",
+    "series": {
+      "GMAT Trick": "#BFFBD1",
+      "60-Second Challenge": "#7FE3B0",
+      "Trap Answer": "#FF8A8A",
+      "Grad School": "#9DB8FF",
+      "Meme": "#FFD166",
+      "Verbal": "#C9B6FF"
+    }
+  },
+  "fonts": {
+    "headline": {"file": "fonts/Montserrat[wght].ttf", "weight": 800},
+    "emphasis": {"file": "fonts/Montserrat[wght].ttf", "weight": 900},
+    "regular": {"file": "fonts/Inter-SemiBold.otf"},
+    "regular_bold": {"file": "fonts/Inter-Bold.otf"}
+  },
+  "narrator": {
+    "engine": "Kokoro v1.0 via sherpa-onnx",
+    "voice": "af_heart",
+    "speed": 0.9,
+    "locked_by": "Pietro Cappellaro",
+    "locked_on": "2026-12-10"
+  },
+  "series": ["GMAT Trick", "60-Second Challenge", "Trap Answer", "Grad School", "Meme", "Verbal"],
+  "grid_grounds": ["#013923", "#F6F8F4", "#BFFBD1"],
+  "grid_inks": ["#FFFFFF", "#013923", "#06142B"]
+}
