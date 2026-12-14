@@ -143,3 +143,9 @@
   standard's fallback). Covers carry the series name and a stable episode number (docs/daily/series-episodes.json).
 - A change to brand.json "render_version" re-renders every queued, unpublished v3 Reel (build/rerender.py, run by
   the daily Reels task). requirements.txt added.
+
+## 14 Dec 2026 (owner, 05:21 ET)
+- "Make sure this is the standard for every video posted from now on." v3 is now enforced in code, not only in docs:
+  publish.py holds any Reel whose render_version is not 3.x; check_manifest.py fails on a queued non-v3 Reel;
+  schedule.py refuses a Reel without a passed v3 QC report; build/reel.py (v2) stops with an error.
+  Status at the time: 13 Dec 21:00 ET was the first v3 Reel to post; all 9 queued Reels (14 to 16 Dec) are v3.

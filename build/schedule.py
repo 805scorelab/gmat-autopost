@@ -73,6 +73,7 @@ def main():
         entry["media"] = [f"{a.id}/{a.id}.jpg"]
     else:
         qc = out / "qc.json"                         # v3 engine (owner, 13 Dec): only a Reel that passed QC is queued
+        assert qc.exists(), f"{a.id}: no qc.json, so not a v3 render. Every video uses reel3 (owner, 13 Dec 2026)"
         if qc.exists():
             rep = json.loads(qc.read_text())
             assert not rep["problems"], f"{a.id} failed QC: {rep['problems']}"

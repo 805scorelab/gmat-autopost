@@ -261,6 +261,9 @@ def cached_say(line, path):
 
 
 def build(reel_id, beats, cover_html, voiced=True, seed=1, out_root=None, music_level=0.16, subtitles=True):
+    if os.environ.get("V2_ARCHIVE") != "1":
+        raise SystemExit("reel.py (v2) is retired: the owner made v3 the standard for every video on 13 Dec 2026. "
+                         "Use build/reel3.py (docs/daily/daily-run.md section 3).")
     out = pathlib.Path(out_root or ROOT / "out" / reel_id)
     out.mkdir(parents=True, exist_ok=True)
     takes, voice_parts, lengths, spoken = [], [], [], []

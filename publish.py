@@ -328,6 +328,10 @@ def select_due(manifest, now):
         scheduled = utc(post["scheduled_utc"])
         if scheduled > now:
             continue
+        if kind == "reel" and not str(post.get("render_version", "")).startswith("3."):
+            # owner, 13 Dec 2026: every video posted from now on uses the v3 standard. Never post an older render.
+            print(f"Holding {post['id']}: not a v3 render (render_version {post.get('render_version')}); rebuild it with reel3")
+            continue
         if (now - scheduled).total_seconds() > LATE_HOURS * 3600:
             moved = next_slot_time(post, now)
             post["scheduled_utc"] = moved.strftime("%Y-%m-%dT%H:%M:%SZ")
