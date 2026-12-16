@@ -1,0 +1,15 @@
+How many positive factors does 72 have? You can answer without listing a single one. There is a 5-second trick.
+
+This is an original GMAT Quant number properties question from 805 Score Lab. Comment your letter before the reveal.
+
+The trick: write 72 as primes, 72 = 2^3 x 3^2. Add 1 to each power and multiply: (3 + 1) x (2 + 1) = 12. The answer is D.
+
+The trap answer is B. 6 multiplies the powers 3 x 2 and forgets the plus one for each.
+
+Use this on any GMAT question that asks how many factors a number has: prime factorization first, then add 1 to each power.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #NumberProperties #MBA

@@ -1,0 +1,15 @@
+Two clues, and each one leaves a list of numbers. Can you still find the two-digit number?
+
+This is an original GMAT Data Insights question from 805 Score Lab, in Data Sufficiency format. Pick A to E on slide 2 before you swipe.
+
+Statement (1): the digits add up to 11. That allows 29, 38, 47, 56, 65, 74, 83 and 92. Not sufficient.
+
+Statement (2): the tens digit is 3 more than the units digit. That allows 30, 41, 52, 63, 74, 85 and 96. Not sufficient.
+
+Together: t + u = 11 and t - u = 3 give t = 7 and u = 4, so n = 74 and nothing else. The answer is C. The trap answer is E: two long lists feel hopeless until you check where they meet.
+
+When each statement leaves options, test them together before you pick E. Save this for your next Data Sufficiency set.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+
+#GMAT #GMATprep #DataInsights #DataSufficiency #MBA

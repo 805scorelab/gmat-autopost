@@ -1,0 +1,7 @@
+PASS overall 97
+line 1 (125): "Guess how many languages UVA Darden's Full-Time MBA Class of 2028 speaks before the reveal."
+  slop: 100
+  characters: 100
+  specificity: 84
+  burstiness: 100
+  structure: 100

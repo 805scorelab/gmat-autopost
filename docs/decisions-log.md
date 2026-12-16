@@ -149,3 +149,8 @@
   publish.py holds any Reel whose render_version is not 3.x; check_manifest.py fails on a queued non-v3 Reel;
   schedule.py refuses a Reel without a passed v3 QC report; build/reel.py (v2) stops with an error.
   Status at the time: 13 Dec 21:00 ET was the first v3 Reel to post; all 9 queued Reels (14 to 16 Dec) are v3.
+
+## 16 Dec 2026 (Reels task, no owner decision)
+- The v3 countdown scene gains an optional `cols: 1` (one full-width choice per row, font shrinks to fit) for Verbal
+  questions, whose choices were cut off in the 2-column tiles. Default stays 2 columns, so every queued and earlier
+  script renders unchanged; render_version not bumped. First used by 2026-12-17-r3.

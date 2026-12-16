@@ -1,0 +1,7 @@
+PASS overall 94
+line 1 (125): 'Two clues, and each one leaves a list of numbers. Can you still find the two-digit number?'
+  slop: 100
+  characters: 100
+  specificity: 70
+  burstiness: 100
+  structure: 100

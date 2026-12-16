@@ -698,7 +698,9 @@ class CountdownScene(Scene):
         secs = max(0, math.ceil(n - (tl - t0))) if tl >= t0 else n
         txt(d, (cx, cy), str(min(n, secs)), "headline", 84, C("text"), "mm")
         txt(d, (40, 90), "Your turn", "headline", 68, C("accent"), "lm")
-        rows_c = (len(self.d["choices"]) + 1) // 2
+        cols = int(self.d.get("cols", 2))               # cols=1: one long choice per row (Verbal), same look
+        row_h, tile_h = (100, 86) if cols == 2 else (76, 64)
+        rows_c = (len(self.d["choices"]) + cols - 1) // cols
         for qpx in (46, 42, 38, 34):                    # shrink the question until question + choices fit the stage
             qf, lh = font("regular", qpx), int(qpx * 1.38)
             wrapped = []
@@ -712,13 +714,22 @@ class CountdownScene(Scene):
                     else:
                         cur = nxt
                 wrapped.append(cur)
-            if 200 + len(wrapped) * lh + 20 + rows_c * 100 <= SH - 10:
+            if 200 + len(wrapped) * lh + 20 + rows_c * row_h <= SH - 10:
                 break
         y = 200
         for ln in wrapped:
             txt(d, (40, y), ln, "regular", qpx, C("text"), "la")
             y += lh
         y += 20
+        if cols == 1:
+            cpx = 40
+            while cpx > 28 and max(font("headline", cpx).getlength(f"{l}   {v}") for l, v in self.d["choices"]) > SW - 80 - 50:
+                cpx -= 2
+            for i, (l, v) in enumerate(self.d["choices"]):
+                x0, y0 = 40, y + i * row_h
+                rr(d, (x0, y0, SW - 40, y0 + tile_h), 20, fill=tuple(C("card")) + (255,))
+                txt(d, (x0 + 25, y0 + tile_h / 2), f"{l}   {v}", "headline", cpx, C("text"), "lm")
+            return finish_layer(img)
         for i, (l, v) in enumerate(self.d["choices"]):
             col, row = i % 2, i // 2
             x0, y0 = 40 + col * (SW - 80) / 2, y + row * 100

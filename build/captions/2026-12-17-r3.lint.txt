@@ -1,0 +1,7 @@
+PASS overall 90
+line 1 (125): 'A coach says new shoes made his sprinters faster. Can you find the hole in the argument in 10 seconds?'
+  slop: 100
+  characters: 100
+  specificity: 61
+  burstiness: 87
+  structure: 100

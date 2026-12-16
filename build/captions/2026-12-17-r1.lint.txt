@@ -1,0 +1,7 @@
+PASS overall 96
+line 1 (125): 'How many positive factors does 72 have? You can answer without listing a single one. There is a 5-second trick.'
+  slop: 100
+  characters: 100
+  specificity: 79
+  burstiness: 100
+  structure: 100
