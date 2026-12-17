@@ -1,0 +1,7 @@
+PASS overall 93
+line 1 (125): 'What is the remainder when 4^21 is divided by 5? 1 pattern answers it in seconds.'
+  slop: 100
+  characters: 100
+  specificity: 84
+  burstiness: 80
+  structure: 100

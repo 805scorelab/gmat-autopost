@@ -1,0 +1,7 @@
+PASS overall 96
+line 1 (125): 'Fernbrook High students who take 1 optional class score higher, so make it required? Spot the flaw.'
+  slop: 100
+  characters: 100
+  specificity: 82
+  burstiness: 100
+  structure: 100

@@ -136,3 +136,8 @@
 | 2026-12-17 | 2026-12-17-r1 | Quant | GMAT trick reel | positive factors of 72 = 2^3 x 3^2: (3 + 1)(2 + 1) = 12; trap 6 multiplying the powers | D |
 | 2026-12-17 | 2026-12-17-r3 | Verbal | CR weaken experiment reel | coach: sprinters faster after new shoes, so the shoes did it; B new training plan the same month (alternative cause); trap E faster in every race (strengthens); test caption with 0 hashtags | B |
 | 2026-12-17 | 2026-12-17-r2 | Grad school | guess-first reel | UVA Darden Full-Time MBA Class of 2028 collectively speaks 44 languages; represents 38 countries and 194 undergraduate institutions (source Darden class profile, checked 16 Dec) | B |
+| 2026-12-18 | 2026-12-18-s1 | Quant | story | 3/4 of 36: 36 / 4 = 9, 3 x 9 = 27; trap 9 stopping at one quarter | D |
+| 2026-12-18 | 2026-12-18-c1 | Verbal | CR flaw | Fernbrook High optional evening math class takers score higher, so require it for all; C self-selected group may differ; trap D head count | C |
+| 2026-12-18 | 2026-12-18-r1 | Quant | GMAT trick reel | digit sum of 10^20 - 1: twenty 9s, 20 x 9 = 180; trap 189 counting 21 digits | C |
+| 2026-12-18 | 2026-12-18-r3 | Quant | GMAT trick experiment reel | remainder of 4^21 by 5: odd powers of 4 leave 4, even leave 1, so 4; trap 1; test first frame and cover as one big expression | E |
+| 2026-12-18 | 2026-12-18-r2 | Quant | GMAT trick reel | x + 1/x = 3, so x^2 + 1/x^2 = 9 - 2 = 7 by squaring; trap 9 dropping the middle 2 | B |

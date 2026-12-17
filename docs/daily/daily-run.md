@@ -139,6 +139,8 @@ publish order 08:00 carousel, 12:30 reel, 18:00 carousel, 21:00 reel. Update the
     last Reel. Then look at 6 to 10 stills (hook, each scene, outro) and the cover; fix anything clipped or crowded.
   - Experiment variables available in v3: `lead_in=1.5` (scene first, words after 1.5 s), `music=False`, beat order
     (answer-first, trick-first), length, hook wording, cover title, scene kind. One variable per r3.
+    Also (17 Dec): equation `big` (last-line size, default 118) and `cover_px` in main (cover title size, default
+    120) for big-number first frames and covers.
   - Narrator (owner, 5 and 10 Dec): Kokoro v1.0 `af_heart`, speed 0.9, no extra EQ, locked in brand.json. Rights
     notes say "synthetic voice Kokoro v1.0 af_heart (Apache 2.0)"; music class ORIGINAL_GENERATED (score v1 bed, the
     licensed library is unreachable from the build machine); sound effects synthesized in build/sfx3.py.

@@ -1,0 +1,7 @@
+PASS overall 92
+line 1 (125): 'If x + 1/x = 3, what is x^2 + 1/x^2? Do not solve for x. There is a faster way.'
+  slop: 100
+  characters: 100
+  specificity: 61
+  burstiness: 100
+  structure: 100

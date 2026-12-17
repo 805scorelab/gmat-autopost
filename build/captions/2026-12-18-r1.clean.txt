@@ -1,0 +1,15 @@
+What do the digits of 10^20 - 1 add up to? No calculator needed. There is a 3-second trick.
+
+This is an original GMAT Quant digit pattern question from 805 Score Lab. Comment your letter before the reveal.
+
+The trick: 1,000 - 1 = 999, so every zero turns into a 9. 10^20 has 20 zeros, so 10^20 - 1 is twenty 9s, and 20 x 9 = 180. The answer is C.
+
+The trap answer is D. 189 counts 21 digits, but the leading 1 is gone after you subtract.
+
+Use this on GMAT number properties questions with powers of 10: try a small case like 10^3 first, then scale up.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #NumberProperties #MBA

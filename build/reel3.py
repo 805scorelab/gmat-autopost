@@ -278,6 +278,7 @@ class Sprite:
     def __init__(self, text, kind, px, rgb, italic=False):
         f = font(kind, px)
         l, t, r, b = f.getbbox(text)
+        t = min(t, f.getbbox("H(")[1])   # shared top: words without ascenders (x, one, over) sat raised until 17 Dec
         pad = 34
         img = Image.new("RGBA", (r - l + 2 * pad + (int(px * .25) if italic else 0), b - t + 2 * pad), (0, 0, 0, 0))
         ImageDraw.Draw(img).text((pad - l, pad - t), text, font=f, fill=rgb + (255,))
@@ -755,7 +756,7 @@ class EquationScene(Scene):
             if k <= 0:
                 break
             last = i == len(lines) - 1
-            px = 118 if last else 84
+            px = int(self.d.get("big", 118)) if last else 84    # optional "big": larger last line (default 118)
             while px > 40 and font("headline", px).getlength(line) > SW - 60:
                 px -= 4
             col = C("accent") if last else C("text")
@@ -852,7 +853,8 @@ class Stage:
             if layer is None:
                 continue
             s, blur, alpha, tilt = 1.0, 0, 1.0, 0.0
-            if not sc.cont_in and tl < ent:
+            first = sc is self.scenes[0] and sc.start <= 0.5   # frame 0 shows the hook at full strength (17 Dec)
+            if not sc.cont_in and tl < ent and not first:
                 k = ease_in_out(tl / ent)
                 s, blur, alpha = 0.9 + 0.1 * k, 10 * (1 - k), k
                 if sc.tilt:
@@ -924,8 +926,18 @@ class Outro:
         d.rounded_rectangle([v * SS for v in fb], radius=40 * SS,
                             fill=(tuple(C("card")) + (255,)) if followed else (tuple(C("accent")) + (255,)),
                             outline=tuple(C("accent")) + (255,), width=3 * SS)
-        d.text(((fb[0] + fb[2]) / 2 * SS, (fb[1] + fb[3]) / 2 * SS), "Following \u2713" if followed else "Follow",
-               font=font("headline", 40 * SS), fill=tuple(C("accent" if followed else "accent_ink")) + (255,), anchor="mm")
+        cx, cy = (fb[0] + fb[2]) / 2, (fb[1] + fb[3]) / 2
+        ink = tuple(C("accent" if followed else "accent_ink")) + (255,)
+        if followed:    # Montserrat has no check glyph (it drew a missing-glyph box until 17 Dec): draw the tick
+            f = font("headline", 40 * SS)
+            tw = d.textlength("Following", font=f) / SS
+            x0 = cx - (tw + 46) / 2
+            d.text((x0 * SS, cy * SS), "Following", font=f, fill=ink, anchor="lm")
+            kx = x0 + tw + 16
+            d.line([(kx * SS, (cy + 1) * SS), ((kx + 10) * SS, (cy + 11) * SS), ((kx + 30) * SS, (cy - 12) * SS)],
+                   fill=ink, width=6 * SS, joint="curve")
+        else:
+            d.text((cx * SS, cy * SS), "Follow", font=font("headline", 40 * SS), fill=ink, anchor="mm")
         mb = (fb[2] + 30, fb[1], cw - 60, fb[3])
         d.rounded_rectangle([v * SS for v in mb], radius=40 * SS, outline=tuple(C("secondary")) + (255,), width=3 * SS)
         d.text(((mb[0] + mb[2]) / 2 * SS, (mb[1] + mb[3]) / 2 * SS), "Message", font=font("headline", 40 * SS),
@@ -1113,7 +1125,7 @@ def write_srt(path, timeline, outro_start):
 
 
 # ------------------------------------------------------------------------------------------------- cover (9)
-def render_cover(path, hook, series, episode, ground_index, quiz="ABCDE"):
+def render_cover(path, hook, series, episode, ground_index, quiz="ABCDE", px=120):
     bg = hex2rgb(BRAND["grid_grounds"][ground_index % 3])
     ink = hex2rgb(BRAND["grid_inks"][ground_index % 3])
     img = Image.new("RGB", (W, H), bg)
@@ -1121,7 +1133,7 @@ def render_cover(path, hook, series, episode, ground_index, quiz="ABCDE"):
     # the 3:4 crop of a 9:16 cover is the centre 1080 x 1440 (y 240..1680); keep everything in y 380..1540
     d.rectangle([120, 420, W - 120, 426], fill=ink)
     d.text((120, 450), f"{series.upper()}  \u00b7  No. {episode}", font=font("regular_bold", 40), fill=ink)
-    f = font("headline", 120)
+    f = font("headline", px)                # px > 120 only for a big-number cover (experiment knob, 17 Dec)
     lines, cur = [], ""
     for w in hook.replace("*", "").split():
         nxt = (cur + " " + w).strip()
@@ -1134,7 +1146,7 @@ def render_cover(path, hook, series, episode, ground_index, quiz="ABCDE"):
     y = 600
     for ln in lines[:4]:
         d.text((120, y), ln, font=f, fill=ink)
-        y += 135
+        y += int(px * 1.125)
     acc = hex2rgb(BRAND["colors"]["accent2"] if ground_index % 3 else BRAND["colors"]["accent"])
     for i, l in enumerate(quiz or ""):
         cx = 180 + i * 150
@@ -1212,10 +1224,9 @@ EPISODES = ROOT / "docs" / "daily" / "series-episodes.json"
 
 def episode_for(reel_id, series):
     """Stable episode number per series: the first render of a Reel takes the next number, re-renders keep it."""
-    try:
-        book = json.loads(EPISODES.read_text())
-    except Exception:
-        book = {}
+    # a missing file starts a new book; an unreadable one stops the render (17 Dec: two renders run at once read it
+    # mid-write, fell back to {} and wiped every episode number)
+    book = json.loads(EPISODES.read_text()) if EPISODES.exists() else {}
     ser = book.setdefault(series, {})
     if reel_id not in ser:
         ser[reel_id] = max(ser.values(), default=0) + 1
@@ -1234,7 +1245,7 @@ def main(reel_id, beats, **kw):
 
 
 def render(reel_id, beats, series="GMAT Trick", episode=None, ground_index=0, out_root=None, stills=(),
-           cover_title=None, ground=None, music=True, lead_in=LEAD_IN):
+           cover_title=None, ground=None, music=True, lead_in=LEAD_IN, cover_px=120):
     if ground is not None:
         ground_index = GROUNDS[ground]
     if episode is None:
@@ -1301,7 +1312,7 @@ def render(reel_id, beats, series="GMAT Trick", episode=None, ground_index=0, ou
     hook = cover_title or beats[0].show or digits_for_screen(beats[0].say)
     render_cover(out / f"{reel_id}-cover.jpg", hook, series, episode, ground_index,
                  quiz=next((b.scene[1].get("letters", "ABCDE") for b in beats if b.scene[0] == "lock"),
-                           "ABCDE" if any(b.scene[0] == "countdown" for b in beats) else ""))
+                           "ABCDE" if any(b.scene[0] == "countdown" for b in beats) else ""), px=cover_px)
     report = qc(mp4, timeline, caps, cues, quiet, outro_start, seed, prev_seed)
     report.update(series=series, episode=episode, render_version=RENDER_VERSION, duration_s=round(total, 2), outro_start=round(outro_start, 2),
                   music=music_info, music_seed=seed, voice=voice_mod.VOICE_NAME)

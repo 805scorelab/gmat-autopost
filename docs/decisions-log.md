@@ -154,3 +154,20 @@
 - The v3 countdown scene gains an optional `cols: 1` (one full-width choice per row, font shrinks to fit) for Verbal
   questions, whose choices were cut off in the 2-column tiles. Default stays 2 columns, so every queued and earlier
   script renders unchanged; render_version not bumped. First used by 2026-12-17-r3.
+
+## 17 Dec 2026 (Reels task, no owner decision)
+- Three engine fixes in build/reel3.py, found on the stills of the 18 Dec Reels. They affected every v3 Reel since 13 Dec:
+  (1) the outro's "Following" button drew a missing-glyph box (Montserrat has no check mark): the tick is now drawn as
+  a line; (2) frame 0 was blank because the first scene faded in over 0.45 s, against the "on screen at frame 0" rule:
+  the first scene now appears at full strength; (3) caption words without ascenders ("x", "one", "over") sat raised
+  above the line because each word sprite was cropped to its own ink: all words now share one top, so one baseline.
+  render_version is NOT bumped: the two Reels due tonight (17 Dec r3 18:00, r2 21:00) keep their renders rather than
+  being re-rendered hours before posting; every Reel built from 18 Dec on has the fixes.
+- Two opt-in knobs, default unchanged (existing scripts render the same): equation scene `big` (size of the last
+  line, default 118 px) and main(..., cover_px=120) (cover title size). First used by the 18 Dec r3 experiment
+  (big-number first frame and cover).
+- 18 Dec had nothing queued again: the 12:13 ET Story and 12:41 ET carousel tasks left no s1 or c1 for the second
+  day running (no commits, no posts.json entries), so this task built all 5.
+- build/reel3.py episode_for: an unreadable docs/daily/series-episodes.json now stops the render instead of starting
+  an empty book. Two 18 Dec renders run at once wiped the file this way; it was restored from git before queueing.
+  Render Reels one at a time, or pre-assign episode numbers before rendering in parallel.

@@ -1,0 +1,15 @@
+If x + 1/x = 3, what is x^2 + 1/x^2? Do not solve for x. There is a faster way.
+
+This is an original GMAT Quant algebra question from 805 Score Lab. Comment your letter before the reveal.
+
+The trick: square both sides. (x + 1/x)^2 = x^2 + 2 + 1/x^2, because x times 1/x is 1. So x^2 + 2 + 1/x^2 = 9, and the answer is B, 7.
+
+The trap answer is D. 9 squares each term and drops the middle 2.
+
+Use this on GMAT algebra questions that give a sum and ask for the sum of squares: square what you have instead of solving.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #Algebra #MBA

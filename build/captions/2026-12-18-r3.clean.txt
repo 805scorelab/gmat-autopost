@@ -1,0 +1,15 @@
+What is the remainder when 4^21 is divided by 5? 1 pattern answers it in seconds.
+
+This is an original GMAT Quant remainder question from 805 Score Lab. Comment your letter before the reveal.
+
+The pattern: 4, 16, 64, 256 leave 4, 1, 4, 1 when divided by 5. Odd powers of 4 leave 4, even powers leave 1. 21 is odd, so the answer is E, 4.
+
+The trap answer is B. 1 is the remainder for even powers like 16 only.
+
+Use this on GMAT remainder questions with big powers: list the first 4 powers and find the cycle.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #NumberProperties #MBA
