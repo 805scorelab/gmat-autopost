@@ -240,6 +240,9 @@ class Beat:
     sfx: list = field(default_factory=list)
 
 
+BEAT_GAP = 0.35                     # pause between narration lines (studio scripts may tighten it)
+
+
 def narrate(beats, out, lead_in=LEAD_IN, cta="Follow for more."):
     """Synthesise and word-check every line, then time every displayed word. Returns the timeline."""
     parts, words, t = [], [], lead_in
@@ -261,7 +264,7 @@ def narrate(beats, out, lead_in=LEAD_IN, cta="Follow for more."):
         timeline.append(dict(i=i, start=start, dur=dur, end=start + dur, think=b.think, words=[
             (w, start + r) for w, r in zip(sw, rel)], aligned=exact, heard=heard, say=say, show=show, take=take))
         parts.append((start, x))
-        t = start + dur + b.think + (0.35 if i < len(beats) - 1 else 0)
+        t = start + dur + b.think + (BEAT_GAP if i < len(beats) - 1 else 0)
     return timeline, parts
 
 
