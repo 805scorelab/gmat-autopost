@@ -2694,9 +2694,10 @@
       "ground": "mint",
       "grid_position": 96,
       "ai_generated": true,
-      "published_id": null,
+      "published_id": "18403862341167167",
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "published_at_utc": "2026-12-18T17:31:46+00:00"
     },
     {
       "id": "2026-12-18-r3",
