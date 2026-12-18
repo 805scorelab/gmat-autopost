@@ -180,7 +180,8 @@ def headline(img, t, items, y=262, color=INK):
         nxt = items[k + 1][0] if k + 1 < len(items) else 1e9
         p_in = 1.0 if t_in <= 0 else prog(t, t_in, .34, PRECISE)
         p_out = prog(t, nxt - .22, .22, NATURAL)
-        masked(img, (CX, y), s, "headline", px, color, p_in, p_out, tag="headline")
+        if s:
+            masked(img, (CX, y), s, "headline", px, color, p_in, p_out, tag="headline")
 
 
 def fly(p0, p1, k, lift=120):

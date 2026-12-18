@@ -240,15 +240,16 @@ class Beat:
     sfx: list = field(default_factory=list)
 
 
-def narrate(beats, out, lead_in=LEAD_IN):
+def narrate(beats, out, lead_in=LEAD_IN, cta="Follow for more."):
     """Synthesise and word-check every line, then time every displayed word. Returns the timeline."""
     parts, words, t = [], [], lead_in
     timeline = []
     for i, b in enumerate(beats):
-        say = b.say + (" Follow for more." if i == len(beats) - 1 and "Follow for more" not in b.say else "")
+        add = cta and i == len(beats) - 1 and cta.rstrip(".") not in b.say      # cta=None: the script ends itself
+        say = b.say + (" " + cta if add else "")
         show = b.show or digits_for_screen(b.say)
-        if i == len(beats) - 1 and "Follow for more" not in show:
-            show += " Follow for more."
+        if add and cta.rstrip(".") not in show:
+            show += " " + cta
         path = str(out / f"v3line{i:02d}.wav")
         x, take = voice_mod.say(say, path)
         voice_mod.write_wav(path, x) if hasattr(voice_mod, "write_wav") else _write_mono(path, x, VSR)
