@@ -26,7 +26,7 @@ Selected: sample 04 (shorter, no dead time, stronger graphics). The opening prop
 metaphor, climax and saveable final frame from sample 03 were kept.
 
 ## Checks on the encoded file
--14.3 LUFS, true peak -1.6 dBTP, longest narration gap 0.55 s, words shown = words heard, 0 text collisions on all 580
+-14.3 LUFS, true peak -1.6 dBTP, longest narration gap 0.55 s, words shown = words heard, 0 text collisions on all 579
 frames, contact sheet every 0.5 s viewed at phone size. Facts asserted in code. Defects found and fixed: an orphan
 "then" left in the headline (2.5 to 3.5 s), busy chip edges, a cramped equation, a flying "x0.5" brushing the "$100"
 label (16.53 s, caught by the checker), a 5-minute render caused by a full-size blur per frame (now 1.4 minutes).
