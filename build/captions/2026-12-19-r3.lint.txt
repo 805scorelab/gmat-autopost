@@ -1,0 +1,7 @@
+PASS overall 89
+line 1 (125): 'What do all the two-digit numbers from 10 to 99 add up to? Comment your letter before the reveal.'
+  slop: 100
+  characters: 100
+  specificity: 60
+  burstiness: 87
+  structure: 100

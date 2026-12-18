@@ -171,3 +171,11 @@
 - build/reel3.py episode_for: an unreadable docs/daily/series-episodes.json now stops the render instead of starting
   an empty book. Two 18 Dec renders run at once wiped the file this way; it was restored from git before queueing.
   Render Reels one at a time, or pre-assign episode numbers before rendering in parallel.
+
+## 18 Dec 2026 (Reels task, no owner decision)
+- build/reel3.py Sprite: the italic shear on emphasis caption words pivoted on the sprite centre, which pushed each
+  emphasis word's baseline about 16 px into the gap before it ("the same." read as "thesame."). It now pivots on the
+  baseline. render_version NOT bumped (tonight's 18 Dec r3 and r2 keep their renders); every Reel built from 19 Dec on
+  has the fix.
+- 19 Dec had nothing queued for the third day running: the 12:13 ET Story and 12:41 ET carousel tasks left no s1 or
+  c1, so this task built all 5. Those two scheduled tasks need checking.

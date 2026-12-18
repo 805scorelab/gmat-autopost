@@ -1,0 +1,7 @@
+PASS overall 94
+line 1 (125): "Yale SOM's MBA Class of 2028 has 333 students. Which undergraduate major is the biggest group? Guess before you swipe."
+  slop: 100
+  characters: 100
+  specificity: 82
+  burstiness: 89
+  structure: 100

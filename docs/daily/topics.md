@@ -141,3 +141,8 @@
 | 2026-12-18 | 2026-12-18-r1 | Quant | GMAT trick reel | digit sum of 10^20 - 1: twenty 9s, 20 x 9 = 180; trap 189 counting 21 digits | C |
 | 2026-12-18 | 2026-12-18-r3 | Quant | GMAT trick experiment reel | remainder of 4^21 by 5: odd powers of 4 leave 4, even leave 1, so 4; trap 1; test first frame and cover as one big expression | E |
 | 2026-12-18 | 2026-12-18-r2 | Quant | GMAT trick reel | x + 1/x = 3, so x^2 + 1/x^2 = 9 - 2 = 7 by squaring; trap 9 dropping the middle 2 | B |
+| 2026-12-19 | 2026-12-19-s1 | Quant | story | 25% of 48 = one quarter of 48 = 12, trap 24 (half) | B |
+| 2026-12-19 | 2026-12-19-c1 | Grad school | guess-first carousel | Yale SOM MBA Class of 2028 undergrad majors: STEM 33% (#1), business 25%, humanities & social sciences 23%, economics 19%; 75% not business; 333 students, 50 countries (source Yale SOM class profile, checked 18 Dec) | C |
+| 2026-12-19 | 2026-12-19-r1 | Quant | GMAT trick reel | 7 consecutive even integers average 40: average = middle (4th), largest 40 + 3 x 2 = 46; trap 43 stepping by 1 | C |
+| 2026-12-19 | 2026-12-19-r3 | Quant | GMAT trick experiment reel | sum of all two-digit integers: 45 pairs of 109 = 4,905 (or 4,950 - 45); trap 4,950 the 1 to 99 sum; test one-line caption | C |
+| 2026-12-19 | 2026-12-19-r2 | Grad school | guess-first reel | Duke Fuqua Daytime MBA Class of 2028: 359 students from 253 employers, 244 undergraduate institutions, average age 29 (source Fuqua class profile, checked 18 Dec) | C |

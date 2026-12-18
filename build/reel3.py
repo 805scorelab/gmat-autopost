@@ -281,12 +281,14 @@ class Sprite:
         l, t, r, b = f.getbbox(text)
         t = min(t, f.getbbox("H(")[1])   # shared top: words without ascenders (x, one, over) sat raised until 17 Dec
         pad = 34
-        img = Image.new("RGBA", (r - l + 2 * pad + (int(px * .25) if italic else 0), b - t + 2 * pad), (0, 0, 0, 0))
+        sh = 0.18
+        base = pad + (b - t)                     # baseline row: the shear pivots here (18 Dec: it pivoted on the
+        extra = int(sh * base) + 4 if italic else 0   # image centre and pushed emphasis words into the gap before them)
+        img = Image.new("RGBA", (r - l + 2 * pad + extra, b - t + 2 * pad), (0, 0, 0, 0))
         ImageDraw.Draw(img).text((pad - l, pad - t), text, font=f, fill=rgb + (255,))
         arr = np.array(img)
         if italic:
-            sh = 0.18
-            M = np.float32([[1, -sh, sh * arr.shape[0] * .5], [0, 1, 0]])
+            M = np.float32([[1, -sh, sh * base], [0, 1, 0]])
             arr = cv2.warpAffine(arr, M, (arr.shape[1], arr.shape[0]), flags=cv2.INTER_LINEAR)
         pm = premul(arr)
         self.levels = {0: pm, 7: blur_pm(pm, 7), 14: blur_pm(pm, 14)}

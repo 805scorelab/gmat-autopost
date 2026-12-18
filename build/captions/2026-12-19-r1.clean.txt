@@ -1,0 +1,15 @@
+7 even numbers in a row average 40. What is the biggest one? You can skip the algebra.
+
+This is an original GMAT Quant averages question from 805 Score Lab. Comment your letter before the reveal.
+
+The trick: evenly spaced numbers balance around the middle, so with 7 of them the average is the 4th number, 40. Three numbers sit above it, each 2 higher: 42, 44, 46. The answer is C.
+
+The trap answer is A. 43 steps up by 1, but consecutive even integers step by 2.
+
+Use this on GMAT questions about consecutive integers: find the middle from the average, then count steps.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #Averages #MBA

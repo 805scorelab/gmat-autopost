@@ -1,0 +1,7 @@
+PASS overall 92
+line 1 (125): '7 even numbers in a row average 40. What is the biggest one? You can skip the algebra.'
+  slop: 100
+  characters: 100
+  specificity: 61
+  burstiness: 99
+  structure: 100

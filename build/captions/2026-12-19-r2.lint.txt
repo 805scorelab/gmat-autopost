@@ -1,0 +1,7 @@
+PASS overall 95
+line 1 (125): "Duke Fuqua's Daytime MBA Class of 2028 has 359 students. Guess how many different employers they came from."
+  slop: 100
+  characters: 100
+  specificity: 76
+  burstiness: 100
+  structure: 100
