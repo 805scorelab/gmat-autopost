@@ -1,0 +1,15 @@
+A number leaves 3 when divided by 5. What does its square leave? Skip the algebra and pick a number.
+
+This is an original GMAT Quant remainders question from 805 Score Lab. Comment your letter before the reveal.
+
+The trick: pick the smallest number that works, 3. 3 squared is 9, and 9 divided by 5 leaves 4. Check with 8: 64 also leaves 4. The answer is D.
+
+The trap answer is E. 9 is the square of the remainder, but a remainder from 5 must be smaller than 5, so divide again.
+
+Use this on GMAT remainder questions: pick a small number that fits, then test the choices.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #NumberProperties #MBA

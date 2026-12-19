@@ -180,6 +180,17 @@
 - 19 Dec had nothing queued for the third day running: the 12:13 ET Story and 12:41 ET carousel tasks left no s1 or
   c1, so this task built all 5. Those two scheduled tasks need checking.
 
+## 19 Dec 2026 (Reels task, no owner decision)
+- build/reel3.py: (1) italic emphasis caption words now reserve the width of their lean (0.18 x ink height) in their
+  advance, so the next word keeps its gap ("busy month." rendered as "busymonth." on the first 20 Dec stills; the
+  18 Dec pivot fix had left the right side leaning into the space). (2) Opt-in knobs, defaults unchanged:
+  render/main `caption_px` (body caption size, default 84) and `caption_words` (most words per caption phrase,
+  default 7), first used by the 20 Dec r3 experiment (104 px, 3 words); chat scene `t0` (start of the first message,
+  default 0.35; negative puts a hook bubble on screen at frame 0), first used by 20 Dec r2.
+  render_version NOT bumped: tonight's 19 Dec r3 and r2 keep their renders; every Reel built from 20 Dec on has (1).
+- 20 Dec had nothing queued for the fourth day running: the 12:13 ET Story and 12:41 ET carousel tasks left no s1 or
+  c1, so this task built all 5. Those two scheduled tasks need checking by the owner.
+
 ## 19 Dec 2026 (owner: Master Prompt V7.1, permanent)
 - The owner adopted Master Prompt V7.1 permanently for studio productions. Procedure: docs/studio/README.md
   (concept first, creative-distance check against the last five productions, three directions, art direction before

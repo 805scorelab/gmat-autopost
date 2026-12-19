@@ -146,3 +146,8 @@
 | 2026-12-19 | 2026-12-19-r1 | Quant | GMAT trick reel | 7 consecutive even integers average 40: average = middle (4th), largest 40 + 3 x 2 = 46; trap 43 stepping by 1 | C |
 | 2026-12-19 | 2026-12-19-r3 | Quant | GMAT trick experiment reel | sum of all two-digit integers: 45 pairs of 109 = 4,905 (or 4,950 - 45); trap 4,950 the 1 to 99 sum; test one-line caption | C |
 | 2026-12-19 | 2026-12-19-r2 | Grad school | guess-first reel | Duke Fuqua Daytime MBA Class of 2028: 359 students from 253 employers, 244 undergraduate institutions, average age 29 (source Fuqua class profile, checked 18 Dec) | C |
+| 2026-12-20 | 2026-12-20-s1 | Quant | story | 99 + 99 + 99 = 300 - 3 = 297, trap 303 adding the 3 | C |
+| 2026-12-20 | 2026-12-20-c1 | DI | DS carousel | a, b positive integers, a + b? (1) ab = 12 gives sums 13, 8, 7; (2) a - b = 1 endless; together 4 and 3 = 7; trap A (only 3 x 4) | C |
+| 2026-12-20 | 2026-12-20-r1 | Quant | GMAT trick reel | n leaves 3 by 5, n^2 leaves? pick n = 3: 9 leaves 4 (check 8: 64 leaves 4); trap 9 not dividing again | D |
+| 2026-12-20 | 2026-12-20-r3 | Verbal | CR strengthen experiment reel | museum free Thursday nights, visits doubled, so free entry caused it; B nearby paid museum no change (rules out a busy month); trap E visitors stayed longer; test larger, shorter captions | B |
+| 2026-12-20 | 2026-12-20-r2 | Meme | meme reel | chat "I learned every circle formula" / "GMAT Quant: no geometry here"; Quant is arithmetic and elementary algebra (21 questions, 45 min); study number properties, percent and ratio, algebra and word problems | - |

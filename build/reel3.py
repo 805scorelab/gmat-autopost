@@ -296,8 +296,8 @@ class Sprite:
         pm = premul(arr)
         self.levels = {0: pm, 7: blur_pm(pm, 7), 14: blur_pm(pm, 14)}
         self.w, self.h, self.pad = pm.shape[1], pm.shape[0], pad
-        self.adv = r - l
-        self.ink_h = b - t
+        self.adv = r - l + (int(sh * (b - t)) if italic else 0)   # 19 Dec: an italic word leans right by about
+        self.ink_h = b - t                                         # sh * ink height; reserve it so the next word keeps its gap
 
 
 def chunk_phrases(words):
@@ -478,8 +478,8 @@ class ChatScene(Scene):
 
     def __init__(self, data, start, dur, prev=None):
         super().__init__(data, start, dur)
-        t, self.sched = 0.35, []
-        for who, text in data["messages"]:
+        t, self.sched = float(data.get("t0", 0.35)), []    # optional "t0" (19 Dec): start of the first message;
+        for who, text in data["messages"]:                  # negative puts a hook bubble on screen at frame 0
             if who == "them":
                 self.sched.append((who, text, t, t + 0.5))      # typing dots from t, pop at t+0.5
                 t += 0.5 + 1.05
@@ -1251,7 +1251,13 @@ def main(reel_id, beats, **kw):
 
 
 def render(reel_id, beats, series="GMAT Trick", episode=None, ground_index=0, out_root=None, stills=(),
-           cover_title=None, ground=None, music=True, lead_in=LEAD_IN, cover_px=120):
+           cover_title=None, ground=None, music=True, lead_in=LEAD_IN, cover_px=120, caption_px=None,
+           caption_words=None):
+    # optional caption style (19 Dec, opt-in; defaults leave every script unchanged): caption_px = body caption size
+    # (default BODY_PX 84), caption_words = most words per caption phrase (default MAX_WORDS 7)
+    global BODY_PX, MAX_WORDS
+    BODY_PX = int(caption_px or 84)
+    MAX_WORDS = int(caption_words or 7)
     if ground is not None:
         ground_index = GROUNDS[ground]
     if episode is None:

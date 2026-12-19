@@ -1,0 +1,15 @@
+3 × 4 = 12 jumps out first. Is it the only pair that gives a + b?
+
+This is an original GMAT Data Insights question from 805 Score Lab, in Data Sufficiency format. Pick A to E on slide 2 before you swipe.
+
+Statement (1): ab = 12. The pairs 1 and 12, 2 and 6, 3 and 4 give sums of 13, 8 and 7. Not sufficient.
+
+Statement (2): a - b = 1. The pairs 2 and 1, 3 and 2, 4 and 3 keep going forever. Not sufficient.
+
+Together: only 4 and 3 multiply to 12 and differ by 1, so a + b = 7. The answer is C. The trap answer is A: 3 × 4 comes to mind first, but 1 × 12 and 2 × 6 work too.
+
+On Data Sufficiency questions with a product, list every factor pair before you decide. Save this for your next DS set.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+
+#GMAT #GMATprep #DataInsights #DataSufficiency #MBA

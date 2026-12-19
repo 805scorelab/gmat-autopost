@@ -1,0 +1,7 @@
+PASS overall 91
+line 1 (125): 'A number leaves 3 when divided by 5. What does its square leave? Skip the algebra and pick a number.'
+  slop: 100
+  characters: 100
+  specificity: 66
+  burstiness: 91
+  structure: 100

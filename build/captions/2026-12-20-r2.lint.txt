@@ -1,0 +1,7 @@
+PASS overall 96
+line 1 (125): 'Me a week before the GMAT: I learned every circle formula. GMAT Quant: no geometry here.'
+  slop: 100
+  characters: 100
+  specificity: 82
+  burstiness: 98
+  structure: 100

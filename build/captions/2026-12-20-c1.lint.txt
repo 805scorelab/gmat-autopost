@@ -1,0 +1,7 @@
+PASS overall 97
+line 1 (125): '3 × 4 = 12 jumps out first. Is it the only pair that gives a + b?'
+  slop: 100
+  characters: 100
+  specificity: 86
+  burstiness: 100
+  structure: 100
