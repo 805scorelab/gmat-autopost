@@ -179,3 +179,19 @@
   has the fix.
 - 19 Dec had nothing queued for the third day running: the 12:13 ET Story and 12:41 ET carousel tasks left no s1 or
   c1, so this task built all 5. Those two scheduled tasks need checking.
+
+## 19 Dec 2026 (owner: Master Prompt V7.1, permanent)
+- The owner adopted Master Prompt V7.1 permanently for studio productions. Procedure: docs/studio/README.md
+  (concept first, creative-distance check against the last five productions, three directions, art direction before
+  code, tests A to E, both 100-point frameworks with unchanged weights, plateau rule, audience database, delivery package).
+- Percent video: 07B (14.27 s) is the preferred candidate (owner scores 89 viral / 82 production); 07A (15.8 s) is
+  kept. No further major revision unless a material defect is found. 07B final checks passed (docs/studio/sample-07-v68.md).
+- The daily automated v3 Reels are unchanged: every posted video stays a v3 Reel until the owner approves a studio
+  format for publishing. Nothing from the studio is posted without the owner's authorization.
+- New reusable studio kit: build/studio/kit (anti-aliased geometry for any circle size, lit spheres, bevelled blocks,
+  bloom, variable-weight kinetic type and captions, procedural sound identity, one production runner with QC).
+  Registry docs/studio/productions.json + kit/distance.py; audience database docs/studio/audience-db.csv.
+- build/voice.py: PRONOUNCE map (synthesiser spelling only; the word check still uses the script's words). Kokoro
+  dropped "centimeters" in every take; "centi-meters" is spoken and heard correctly. Affects no queued Reel.
+- Ten concepts ranked (docs/studio/concepts-v71.md, maths in build/studio/concepts_v71.py); motion tests for the top
+  three: rope around the Earth, 23 birthdays, both averages rise. Not queued.

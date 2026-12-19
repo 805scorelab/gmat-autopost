@@ -4,6 +4,7 @@ Content and publishing for the faceless Instagram page @805scorelab (GMAT practi
 with GMAC. Ported from the sister page pietrocappellaro31-art/ib-autopost; nothing of its brand, music or content is reused.
 
 - `docs/decisions-log.md` outranks everything else. Read it first every session.
+- Studio productions follow docs/studio/README.md (Master Prompt V7.1, owner 19 Dec 2026); nothing from the studio is posted without authorization.
 - `publish.py` runs on GitHub Actions; `posts.json` is the manifest. A post with a `published_id` is never touched again.
 - Every video is a v3 Reel (build/reel3.py, owner 13 Dec 2026). The publisher holds anything else.
 - The token never enters a conversation, a file or a log. Never queue anything while `posts.json` records `api_block`.

@@ -45,3 +45,13 @@ length-test partner when posting is authorized.
 06: viral 72 of 85 assessed, production 81. 07 A: viral 73 of 85 (85.9 normalized), production 85.
 07 B: viral 74 of 85 (87.1 normalized), production 85.
 Per V6.8 section 30, revisions of this video stop here; the next learning comes from audience data or new topics.
+
+## Final checks on 07B (19 Dec, after the owner chose it)
+- Audio: -14.3 LUFS, true peak -1.6 dBTP, longest silence 0.45 s, narration word check wer 0 on every line.
+- Readability at phone size (390 px wide sheet): every number and the CTA read clearly; the handle and the small
+  "target" labels are the smallest text, by design.
+- Maths: asserted in percent_v7.py; per-frame display check found 0 mismatches.
+- Licensing: Montserrat and Inter (SIL OFL, licences in build/fonts), Kokoro voice model (Apache 2.0), GeneralUser GS
+  SoundFont (licence allows commercial music), procedural effects (no samples). No photographs or footage.
+- Technical: H.264 1080x1920 30 fps yuv420p, AAC 48 kHz stereo 192 kb/s, 14.27 s, 2.2 MB, faststart.
+Result: no material defect; 07B stays as rendered.

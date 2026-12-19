@@ -120,6 +120,9 @@ def trim(x, thresh=0.01):
     return x[max(0, idx[0] - int(0.03 * SR)): idx[-1] + int(0.08 * SR)]
 
 
+PRONOUNCE = {r"\bcentimeters\b": "centi-meters"}   # 19 Dec: Kokoro drops "centimeters"; the hyphenated spelling is heard
+
+
 def say(text, out, tries=4):
     """Synthesise one line and prove every word is heard. Returns (mono float32 at 24 kHz, take record)."""
     last = None
@@ -127,7 +130,10 @@ def say(text, out, tries=4):
         text = re.sub(pattern, repl, text)
     for attempt in range(tries):
         speed = SPEED + (0, -0.03, 0.03, -0.05)[attempt]
-        synth(text, out, speed)
+        spoken = text
+        for pattern, repl in PRONOUNCE.items():          # spelling for the synthesiser only; the check uses text
+            spoken = re.sub(pattern, repl, spoken)
+        synth(spoken, out, speed)
         if USE_EMMA_EQ:
             finish(out)
         heard = transcribe(out)
