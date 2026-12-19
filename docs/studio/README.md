@@ -57,3 +57,15 @@ exists; disclose normalisation; never a fabricated perfect score.
 - Audio: the final mix is transcribed against the script (catches effects masking words), plus spectrogram,
   loudness range and clipping. Measurements are not a substitute for listening.
 - Colour: frames are encoded sRGB -> BT.709 limited range and tagged (kit/av.py; round-trip error <= 3 of 255).
+
+## Master Prompt V8.1 additions (adopted 19 Dec 2026, permanent)
+- Entertainment-independence test before approval: would someone with no interest in the subject enjoy the graphics
+  alone, remember them, and want to show them to someone?
+- Effort goes to the single most remarkable discovery; the signature sequence is designed and rendered first.
+- Continuity over crossfades: keep a meaningful element (the rope, the people, the tiles) while the world changes.
+- A clear climax that differs from supporting sequences (scale, light, typography, sound), not just a bigger number.
+- Dense graphics must resolve into something understandable (retract, regroup, transform).
+- Precise wording: "possible birthdays", "at least two", "strictly between"; assumptions stated on screen.
+- Approval gates A to H: style frames, opening, mechanism, signature, hardest transition, takeaway, CTA, full encode.
+- 90-point milestone: below 90, look for a meaningful improvement; at or above 90, fix defects and propose an
+  authorised audience test; otherwise move to new subjects.

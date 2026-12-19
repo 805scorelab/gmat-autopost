@@ -214,3 +214,9 @@
 - Kit: encoder now converts sRGB to BT.709 and tags the stream (before, untagged BT.601-matrix output could shift
   colours in players that assume BT.709); globe.py (textured spheres, original stylised Earth); cta_block; motion-test
   windows in the runner; final-mix transcription in av.audio_review. voice.norm reads the recogniser's "π" as "pi".
+
+## 19 Dec 2026 (owner: Master Prompt V8.1, permanent)
+- V8.1 adopted (docs/studio/README.md). Owner scores of the V7.7 set: rope 90/86 (new benchmark), birthday 88/84,
+  averages 87/84. V7.7 versions kept unchanged; refinements rendered as studio-v81-rope, -birthday, -averages.
+- New: averages alternative test ("nobody improved", combined average 60); ten new concepts (concepts_v81.py) and
+  concept tests for pizza, Monty Hall (100 doors) and the potato paradox. Nothing queued or posted.
