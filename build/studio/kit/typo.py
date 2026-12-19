@@ -174,3 +174,18 @@ class Caption:
             REG.append((tag, tuple(box)))
             return tuple(box)
         return None
+
+
+def cta_block(img, lines, y, t, t0, ink=(6, 20, 43), accent=(1, 119, 77), px1=50, px2=62, gap=78, tag="cta"):
+    """the complete sharing invitation, every word on screen at once from t0 (a short rise), never split across time.
+    lines = (lead-in line, key line); returns the box"""
+    from .motion import prog
+    k = prog(t, t0, .35)
+    if k <= 0:
+        return None
+    dy = 24 * (1 - k)
+    b1 = put(img, lines[0], 540, y + dy, px1, 0, ink, "mm", k, fam="inter_sb")
+    b2 = put(img, lines[1], 540, y + gap + dy, px2, 850, accent, "mm", k)
+    box = (min(b1[0], b2[0]), b1[1], max(b1[2], b2[2]), b2[3])
+    REG.append((tag, box))
+    return box

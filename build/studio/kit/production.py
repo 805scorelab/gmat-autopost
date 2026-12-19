@@ -13,7 +13,7 @@ sys.path.insert(0, str(BUILD))
 
 
 def produce(ID, beats, times, frame, events, dips=lambda T: (), lead=0.0, gap=0.25, tail=0.6, stills=lambda T, end: [],
-            display=None, end_at=None, music=True, seed=7101):
+            display=None, end_at=None, music=True, seed=7101, tests=None, tests_only=False):
     """frame(t, T, tl, end) -> RGB array. times(tl) -> dict of named times. display(t, T) -> [(what, shown, expected)]"""
     import reel3 as R
     out = BUILD / "out" / ID
@@ -23,6 +23,10 @@ def produce(ID, beats, times, frame, events, dips=lambda T: (), lead=0.0, gap=0.
     T = times(tl)
     end = end_at(T, tl) if end_at else tl[-1]["end"] + tail
     T["end"] = end
+    if tests:                                          # opening and signature motion tests before the full render
+        av.test_render(frame, T, tl, end, tests(T), out / f"{ID}-motion-test.mp4")
+        if tests_only:
+            return out / f"{ID}-motion-test.mp4", None, tl, T
     silent = out / "video.mp4"
     enc = av.Encoder(silent)
     collisions, mismatches = [], []

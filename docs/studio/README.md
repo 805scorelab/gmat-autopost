@@ -38,3 +38,22 @@ exists; disclose normalisation; never a fabricated perfect score.
   as "unavailable", never estimated.
 - Delivery package (section 34): video, alternative, code, rationale, factual and technical verification, CTA,
   both assessments, limitations, proposed experiment.
+
+## Master Prompt V7.7 additions (adopted 19 Dec 2026, permanent)
+- Counterintuitive format where it fits: expectation, challenge, a real chance to predict (on-screen guesses while the
+  viewer thinks, no long waits), reveal, why, the transferable principle, the sharing invitation.
+- Proportionality: when pixels represent quantities they come from the same model as the numbers (kit/production.py
+  display checks compare them every frame). Exaggerated or schematic scale is labelled; "true scale" is claimed only
+  when it is true.
+- Intuition versus proof: illustrations (e.g. counting pairs) are labelled as such; exact results come from the exact
+  calculation, and assumptions are on screen.
+- Saturation: accumulating graphics keep a hierarchy (current group lit, finished groups recede).
+- Stages: A concept test, B artistic prototype, C complete production, D publication candidate (every factual,
+  artistic, licensing, audio and technical check done, including a human listen). Never present A or B as D.
+- Tests before a full render: A opening, B hero asset, C mechanism, D signature, E transferable principle, F complete
+  CTA. The runner renders an opening and signature motion test (`tests=`) before the full video.
+- Benchmark: every new production is compared with the strongest previous one (currently 07B) before approval.
+- Final frame independently useful: result, mechanism, principle, assumptions, complete CTA, handle.
+- Audio: the final mix is transcribed against the script (catches effects masking words), plus spectrogram,
+  loudness range and clipping. Measurements are not a substitute for listening.
+- Colour: frames are encoded sRGB -> BT.709 limited range and tagged (kit/av.py; round-trip error <= 3 of 255).

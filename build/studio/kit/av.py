@@ -17,8 +17,12 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]))
 class Encoder:
     def __init__(self, path, fps=FPS):
         self.p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
-                                   "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18",
-                                   "-pix_fmt", "yuv420p", str(path)], stdin=subprocess.PIPE)
+                                   "-r", str(fps), "-i", "-",
+                                   # sRGB frames -> BT.709 limited-range YUV, tagged, so players decode the colours we drew
+                                   "-vf", "scale=out_color_matrix=bt709:out_range=tv:flags=accurate_rnd+full_chroma_int",
+                                   "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p",
+                                   "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
+                                   "-color_range", "tv", str(path)], stdin=subprocess.PIPE)
 
     def write(self, frame):
         self.p.stdin.write(np.ascontiguousarray(frame).tobytes())
@@ -133,3 +137,55 @@ def sheet(frames, path, labels=None, cols=6, wd=300):
 def phone_sheet(mp4, ts, path, cols=5):
     """frames at 390 px wide, the logical width of a phone: viewed at 100 % this is how small the text really is"""
     sheet([grab(mp4, t) for t in ts], path, [f"{t:.2f} s" for t in ts], cols=cols, wd=390)
+
+
+def colour_check(mp4_writer_path="/tmp/colourcheck.mp4"):
+    """encode known patches through Encoder, decode with the tags, report the worst channel error per patch"""
+    pats = [(244, 241, 230), (1, 57, 35), (2, 26, 17), (191, 251, 209), (1, 119, 77), (242, 193, 78), (229, 72, 77),
+            (6, 20, 43), (128, 128, 128), (250, 248, 240)]
+    f = np.zeros((H, W, 3), np.uint8)
+    for i, c in enumerate(pats):
+        f[i * H // len(pats):(i + 1) * H // len(pats)] = c
+    e = Encoder(mp4_writer_path)
+    for _ in range(3):
+        e.write(f)
+    e.close()
+    g = grab(mp4_writer_path, 0.04)
+    out = []
+    for i, c in enumerate(pats):
+        y = (i * H // len(pats) + (i + 1) * H // len(pats)) // 2
+        got = g[y - 20:y + 20, 400:680].reshape(-1, 3).mean(0)
+        out.append((c, tuple(int(round(v)) for v in got), int(np.abs(got - np.array(c)).max().round())))
+    probe = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries",
+                            "stream=color_space,color_primaries,color_transfer,color_range", "-of", "csv=p=0", mp4_writer_path],
+                           capture_output=True, text=True).stdout.strip()
+    return probe, out
+
+
+def audio_review(mp4, scripts, out_png):
+    """what can be checked without ears: the final mix transcribed against the script, a spectrogram to look at,
+    longest silence, clipping, and momentary loudness range"""
+    import voice
+    wav = str(out_png).replace(".png", ".wav")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(mp4), "-ac", "1", "-ar", "16000", wav], check=True)
+    heard = voice.transcribe(wav)
+    ref = " ".join(scripts)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(mp4), "-lavfi",
+                    "showspectrumpic=s=1600x500:legend=1:scale=log:fscale=log", str(out_png)], check=True)
+    e = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(mp4), "-af", "ebur128=peak=true,astats=metadata=0", "-f", "null", "-"],
+                       capture_output=True, text=True).stderr
+    lra = re.search(r"LRA:\s+([\d.]+)", e[e.rindex("Summary:"):])
+    clipped = sum(int(x) for x in re.findall(r"Number of clipped samples:\s+(\d+)", e)) if "clipped" in e else 0
+    return {"final_mix_wer": round(float(voice.wer(ref, heard)), 3), "heard": heard,
+            "loudness_range_lu": float(lra.group(1)) if lra else None, "clipped_samples": clipped}
+
+
+def test_render(frame, T, tl, end, windows, path):
+    """motion test: render only the given (t0, t1) windows (opening, signature) to a silent mp4 for inspection"""
+    from . import typo
+    e = Encoder(path)
+    for a, b in windows:
+        for i in range(int(a * FPS), int(min(b, end) * FPS)):
+            typo.REG.clear()
+            e.write(frame(i / FPS, T, tl, end))
+    e.close()

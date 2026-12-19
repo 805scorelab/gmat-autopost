@@ -60,6 +60,7 @@ def norm(text):
     text = re.sub(r"(\d),(\d{3})", r"\1\2", text)          # 1,400 -> 1400
     text = re.sub(r"\$(\d+)", r"\1 dollars", text)
     text = text.replace("%", " percent")
+    text = text.replace("\u03c0", " pi ")                 # the recogniser writes "2π" for "two pi"
     text = re.sub(r"(\d)([a-z])\b", r"\1 \2", text)
     text = re.sub(r"\d+", lambda m: " " + num_words(m.group()) + " ", text)
     text = re.sub(r"\band\b", " ", text)            # "one hundred and twenty" == "one hundred twenty"

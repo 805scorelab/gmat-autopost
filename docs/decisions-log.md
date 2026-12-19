@@ -206,3 +206,11 @@
   dropped "centimeters" in every take; "centi-meters" is spoken and heard correctly. Affects no queued Reel.
 - Ten concepts ranked (docs/studio/concepts-v71.md, maths in build/studio/concepts_v71.py); motion tests for the top
   three: rope around the Earth, 23 birthdays, both averages rise. Not queued.
+
+## 19 Dec 2026 (owner: Master Prompt V7.7, permanent)
+- V7.7 adopted permanently for studio productions (docs/studio/README.md, V7.7 section).
+- The three V7.1 tests were development renders; rebuilt as complete productions (studio-v77-rope, -averages,
+  -birthday; build/studio/*_v77.py). Not queued; nothing posted.
+- Kit: encoder now converts sRGB to BT.709 and tags the stream (before, untagged BT.601-matrix output could shift
+  colours in players that assume BT.709); globe.py (textured spheres, original stylised Earth); cta_block; motion-test
+  windows in the runner; final-mix transcription in av.audio_review. voice.norm reads the recogniser's "π" as "pi".
