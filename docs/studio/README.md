@@ -69,3 +69,15 @@ exists; disclose normalisation; never a fabricated perfect score.
 - Approval gates A to H: style frames, opening, mechanism, signature, hardest transition, takeaway, CTA, full encode.
 - 90-point milestone: below 90, look for a meaningful improvement; at or above 90, fix defects and propose an
   authorised audience test; otherwise move to new subjects.
+
+## Master Prompt V8.4 additions (adopted 20 Dec 2026, permanent)
+- Everyday to extraordinary: start from something recognisable (pizza, doors, potatoes, a class) and reveal the hidden relationship.
+- Identify the invariant (dry matter, combined total, extra circumference, the first pick's 1 %) and give it a
+  distinct, continuous visual identity (gold edge, gold fulcrum, locked labels).
+- Graphical conservation: anything that represents area, mass, probability or a total is driven by one model and
+  checked every frame (e.g. each pizza slice keeps its area while it changes shape).
+- Probability as a field of grouped outcomes, never as a counter alone; no misleading transfers; assumptions on screen.
+- Worlds, not backgrounds; camera moves only when they reveal something.
+- Remove dead time before the discovery; second-by-second review.
+- Implementation accountability: each revision records the request, the source file, the change, rendered evidence,
+  the previous and new export hashes, and remaining limitations. Explicit version names; old exports kept.

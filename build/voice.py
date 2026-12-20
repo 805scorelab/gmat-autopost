@@ -61,6 +61,8 @@ def norm(text):
     text = re.sub(r"\$(\d+)", r"\1 dollars", text)
     text = text.replace("%", " percent")
     text = text.replace("\u03c0", " pi ")                 # the recogniser writes "2π" for "two pi"
+    text = re.sub(r"(\d+)\.5\b", r"\1 and a half", text)  # "12.5" == "twelve and a half"
+    text = text.replace("per cent", "percent")
     text = re.sub(r"(\d)([a-z])\b", r"\1 \2", text)
     text = re.sub(r"\d+", lambda m: " " + num_words(m.group()) + " ", text)
     text = re.sub(r"\band\b", " ", text)            # "one hundred and twenty" == "one hundred twenty"
@@ -121,7 +123,7 @@ def trim(x, thresh=0.01):
     return x[max(0, idx[0] - int(0.03 * SR)): idx[-1] + int(0.08 * SR)]
 
 
-PRONOUNCE = {r"\bcentimeters\b": "centi-meters"}   # 19 Dec: Kokoro drops "centimeters"; the hyphenated spelling is heard
+PRONOUNCE = {r"\bcentimeters\b": "centi-meters", r"\baverages\b": "ave-ridges"}   # Kokoro drops both   # 19 Dec: Kokoro drops "centimeters"; the hyphenated spelling is heard
 
 
 def say(text, out, tries=4):

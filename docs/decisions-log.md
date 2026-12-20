@@ -220,3 +220,10 @@
   averages 87/84. V7.7 versions kept unchanged; refinements rendered as studio-v81-rope, -birthday, -averages.
 - New: averages alternative test ("nobody improved", combined average 60); ten new concepts (concepts_v81.py) and
   concept tests for pizza, Monty Hall (100 doors) and the potato paradox. Nothing queued or posted.
+
+## 20 Dec 2026 (owner: Master Prompt V8.4, permanent)
+- V8.4 adopted. Owner scores: rope 92/87 (benchmark), birthday 88/84, averages 87/84 (kept as publication candidates
+  pending a human listen); pizza 83, Monty 82, averages-alt 81, potato 74 (development renders).
+- Completed as stage C productions: studio-v84-pizza, -monty, -averages-alt, -potato (build/studio/*_v84.py).
+  Not queued; nothing posted. voice.py: "averages" spoken via "ave-ridges" (synthesiser only); the word check
+  reads "12.5" as "twelve and a half" and "per cent" as "percent".
