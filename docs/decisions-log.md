@@ -237,3 +237,14 @@
   rope, birthday and averages renders fail it and need a relayout before any publication.
 - av.finish trims or pads the mix to the exact video length. New kit: warp.py (area-preserving polar warp),
   space.py (perspective camera, textured quads).
+
+## 20 Dec 2026 (Reels task, no owner decision)
+- build/voice.py PRONOUNCE: "zeros" is spoken via "zee-rows" (synthesiser only; the word check still uses the
+  script's words). Kokoro dropped "zeros" in every take. Affects no queued Reel.
+- A trap chat as the LAST beat shows only about 2.2 s before the outro card covers it, so a third bubble (popping
+  3.0 s in) is never seen. Keep a last-beat chat to 2 bubbles with chat `t0` 0, or move it earlier. Found on the
+  21 Dec r1 and r3 stills; earlier Reels with 3-bubble closing chats were affected the same way.
+- docs/plans/2026-12.md labelled "Next position: 104 (forest)"; by (forest, paper, mint)[(pos-1) % 3] 104 is
+  paper. The 21 Dec posts follow the rule (c1 104 paper, r1 105 mint, r2 106 forest, r3 cover mint); label corrected.
+- 21 Dec had nothing queued for the fifth day running: the 12:13 ET Story and 12:41 ET carousel tasks left no s1
+  or c1, so this task built all 5. Those two scheduled tasks need checking by the owner.

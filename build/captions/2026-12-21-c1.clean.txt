@@ -1,0 +1,15 @@
+x/y > 0. Do you still need to know that x > 0?
+
+This is an original GMAT Data Insights question from 805 Score Lab, in Data Sufficiency format. Pick A to E on slide 2 before you swipe.
+
+Statement (1): x > 0. With y = 3 the product is 6, with y = -3 it is -6. Not sufficient.
+
+Statement (2): x/y > 0. A positive quotient means x and y share a sign, so xy is positive too. Sufficient.
+
+The answer is B. The trap answer is C: statement (1) feels needed, but (2) already decides the sign of the product.
+
+On Data Sufficiency sign questions, remember that x/y and xy always share a sign. Save this for your next DS set.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+
+#GMAT #GMATprep #DataInsights #DataSufficiency #MBA

@@ -1,0 +1,15 @@
+10 seconds left on the GMAT clock: n is odd, which expression must be even?
+
+This is an original GMAT Quant number properties question from 805 Score Lab. Comment your letter before the reveal.
+
+The trick: pick the easiest odd number, 1. The choices give 3, 3, 2, 3 and 1, so only n² + 1 is even. The answer is C. It always works: odd times odd is odd, and adding 1 makes it even.
+
+The trap answer is D. 2n is even, but 2n + 1 is one more, so it is odd.
+
+Use this on GMAT odd and even questions: plug in 1, then check the rule.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #NumberProperties #MBA

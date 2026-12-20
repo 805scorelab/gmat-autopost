@@ -151,3 +151,8 @@
 | 2026-12-20 | 2026-12-20-r1 | Quant | GMAT trick reel | n leaves 3 by 5, n^2 leaves? pick n = 3: 9 leaves 4 (check 8: 64 leaves 4); trap 9 not dividing again | D |
 | 2026-12-20 | 2026-12-20-r3 | Verbal | CR strengthen experiment reel | museum free Thursday nights, visits doubled, so free entry caused it; B nearby paid museum no change (rules out a busy month); trap E visitors stayed longer; test larger, shorter captions | B |
 | 2026-12-20 | 2026-12-20-r2 | Meme | meme reel | chat "I learned every circle formula" / "GMAT Quant: no geometry here"; Quant is arithmetic and elementary algebra (21 questions, 45 min); study number properties, percent and ratio, algebra and word problems | - |
+| 2026-12-21 | 2026-12-21-s1 | Quant | story | 25 x 16 = 25 x 4 x 4 = 400, trap 375 (25 x 15) | D |
+| 2026-12-21 | 2026-12-21-c1 | DI | DS carousel | x, y nonzero, is xy > 0? (1) x > 0 not sufficient, (2) x/y > 0 means same signs, sufficient; trap C | B |
+| 2026-12-21 | 2026-12-21-r1 | Quant | GMAT trick reel | trailing zeros of 2^10 x 5^12: each zero is a 2 x 5, ten pairs = 10 (25 then ten zeros); trap 12 counting fives | B |
+| 2026-12-21 | 2026-12-21-r3 | Quant | GMAT trick experiment reel | n odd, which must be even: pick n = 1, only n^2 + 1 = 2; trap D 2n + 1; test situation hook ("Ten seconds left on your GMAT clock") | C |
+| 2026-12-21 | 2026-12-21-r2 | Grad school | guess-first reel | Texas McCombs Full-Time MBA Class of 2028: 220 students, 129 institutions represented, average age 29 (source McCombs class profile, checked 20 Dec) | C |

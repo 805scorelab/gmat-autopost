@@ -1,0 +1,7 @@
+PASS overall 96
+line 1 (125): 'How many zeros are at the end of 2^10 × 5^12? There is a 3-second trick.'
+  slop: 100
+  characters: 100
+  specificity: 96
+  burstiness: 82
+  structure: 100

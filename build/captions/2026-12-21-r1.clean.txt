@@ -1,0 +1,15 @@
+How many zeros are at the end of 2^10 × 5^12? There is a 3-second trick.
+
+This is an original GMAT Quant number properties question from 805 Score Lab. Comment your letter before the reveal.
+
+The trick: every zero at the end is a 2 times a 5. There are ten 2s and twelve 5s, so only ten pairs. The answer is B, 10. The two extra 5s just put 25 in front.
+
+The trap answer is C. Twelve fives look like twelve zeros, but each zero also needs a 2.
+
+Use this on GMAT trailing zero questions: count the 2s and the 5s, and take the smaller count.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #NumberProperties #MBA

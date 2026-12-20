@@ -1,0 +1,7 @@
+PASS overall 94
+line 1 (125): '10 seconds left on the GMAT clock: n is odd, which expression must be even?'
+  slop: 100
+  characters: 100
+  specificity: 84
+  burstiness: 85
+  structure: 100

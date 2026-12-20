@@ -1,0 +1,7 @@
+PASS overall 96
+line 1 (125): 'x/y > 0. Do you still need to know that x > 0?'
+  slop: 100
+  characters: 100
+  specificity: 82
+  burstiness: 100
+  structure: 100
