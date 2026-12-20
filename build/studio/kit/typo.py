@@ -40,11 +40,15 @@ def measure(s, px, weight=800, fam="mont"):
     return adv, cap
 
 
+TEXT = []          # every string drawn this frame (key, text): read by the numerical-integrity audit
+
+
 def put(img, s, x, y, px, weight=800, col=(6, 20, 43), anchor="mm", alpha=1.0, scale=1.0, fam="mont", tag=None):
     """draw s; anchor letters: l/m/r horizontally, t/m/s (cap top / cap middle / baseline) vertically.
     Returns the ink box and logs it for collision checks when tagged."""
     if not s or alpha <= 0.003:
         return None
+    TEXT.append((tag or f"@{int(round(x / 20)) * 20},{int(round(y / 20)) * 20}", s))
     arr, ox, oy, adv, cap = sprite(s, px, weight, tuple(col), fam)
     bx = {"l": 0, "m": adv / 2, "r": adv}[anchor[0]]
     by = {"t": -cap, "m": -cap / 2, "s": 0}[anchor[1]]

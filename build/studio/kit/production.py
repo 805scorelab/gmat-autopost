@@ -5,6 +5,7 @@ import json
 import pathlib
 import sys
 
+from . import integrity
 from . import av, typo
 from .gfx import FPS
 
@@ -13,7 +14,7 @@ sys.path.insert(0, str(BUILD))
 
 
 def produce(ID, beats, times, frame, events, dips=lambda T: (), lead=0.0, gap=0.25, tail=0.6, stills=lambda T, end: [],
-            display=None, end_at=None, music=True, seed=7101, tests=None, tests_only=False):
+            display=None, end_at=None, music=True, seed=7101, tests=None, tests_only=False, allow=()):
     """frame(t, T, tl, end) -> RGB array. times(tl) -> dict of named times. display(t, T) -> [(what, shown, expected)]"""
     import reel3 as R
     out = BUILD / "out" / ID
@@ -29,11 +30,13 @@ def produce(ID, beats, times, frame, events, dips=lambda T: (), lead=0.0, gap=0.
             return out / f"{ID}-motion-test.mp4", None, tl, T
     silent = out / "video.mp4"
     enc = av.Encoder(silent)
-    collisions, mismatches = [], []
+    collisions, mismatches, texts = [], [], []
     for i in range(int(round(end * FPS))):
         t = i / FPS
         typo.REG.clear()
+        typo.TEXT.clear()
         img = frame(t, T, tl, end)
+        texts.append((t, list(typo.TEXT)))
         collisions += [(round(t, 2), a, b) for a, b in typo.collisions()]
         if display:
             mismatches += [(round(t, 2), w, s, e) for w, s, e in display(t, T) if s != e]
@@ -44,7 +47,8 @@ def produce(ID, beats, times, frame, events, dips=lambda T: (), lead=0.0, gap=0.
     rep.update(duration_s=round(end, 2), words=[dict(say=b["say"], heard=b["heard"], take=b["take"]) for b in tl],
                text_collision_frames=len({c[0] for c in collisions}), text_collisions=collisions[:20],
                numeric_mismatches=mismatches[:20], times={k: round(v, 3) for k, v in T.items()},
-               static_intervals=av.static_intervals(mp4), sync=av.onsets(mp4, ev))
+               static_intervals=av.static_intervals(mp4), sync=av.onsets(mp4, ev),
+               numeric_integrity=integrity.audit(texts, FPS, allow=allow)[:30])
     (out / "qc.json").write_text(json.dumps(rep, indent=1, default=float))
     ts = stills(T, end)
     if ts:

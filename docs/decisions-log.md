@@ -248,3 +248,13 @@
   paper. The 21 Dec posts follow the rule (c1 104 paper, r1 105 mint, r2 106 forest, r3 cover mint); label corrected.
 - 21 Dec had nothing queued for the fifth day running: the 12:13 ET Story and 12:41 ET carousel tasks left no s1
   or c1, so this task built all 5. Those two scheduled tasks need checking by the owner.
+
+## 20 Dec 2026 (owner: V8.6 directive under Master Prompt V9.5, permanent)
+- V9.5 adopted. Owner scores of V8.5: pizza 90/86, Monty 87/82, potato 85/81, averages-alt 83/79; signatures pizza
+  91, potato 85, Monty 84. The V8.6 text received ends inside section 7.
+- Material defect fixed: averages-alt v85 printed spring-animated averages (B 52, A 77). Displayed numbers now come
+  only from the data model; decorative motion never feeds a number (kit/integrity.py, audit_numbers.py; every render
+  is audited). Audit of all completed productions: only averages-alt v85 affected.
+- Rendered studio-v86-pizza, -monty, -potato-a, -potato-b (selected), -averages-alt. Report: docs/studio/v86-report.md.
+  Nothing queued or posted.
+- av.finish fails a render above -1 dBTP after limiting.

@@ -92,3 +92,17 @@ exists; disclose normalisation; never a fabricated perfect score.
   lengths, final-mix transcription.
 - Accountability per production: previous version and hash, request, source, change, evidence, new hash,
   verification, limitations (docs/studio/v85-report.md is the model).
+
+## Master Prompt V9.5 / V8.6 directive (adopted 20 Dec 2026, permanent)
+- Three layers: authoritative data, graphical representation, decoration. A displayed number is computed from the
+  data model only; never print a value read from an eased, sprung or elastic position.
+- Discrete events change state at one defined instant (e.g. a student's class); continuous processes may show real
+  intermediate values (e.g. kg during evaporation).
+- Every render runs kit/integrity.py on all drawn text (reversals, percent range) plus the production's own per-frame
+  assertions; audit older films with build/studio/audit_numbers.py.
+- Map narrative events and audit everything after the revelation; when pacing is uncertain, render complete
+  alternative edits (potato v86 a/b).
+- Audience-facing wording is the minimum accurate explanation; implementation parameters stay in code and reports.
+- Persistent references (ghost outlines, before bars, old-mean rings) for before/after comparisons; make the invariant
+  the final hero.
+- Classify issues as release blockers, meaningful improvements or polish; stop redesigning once blockers are cleared.

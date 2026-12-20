@@ -219,5 +219,45 @@
   "metaphor": "brass mobile of centres of mass",
   "stage": "C",
   "sha256": "3c81f7dc54a4b2293d5c72185af86f269e637988733a019049297b7a0c7d1f7b"
+ },
+ {
+  "id": "studio-v86-pizza",
+  "date": "2026-12-20",
+  "subject": "area: 18-inch vs two 12-inch pizzas",
+  "metaphor": "area-preserving slice warp, Neapolitan",
+  "stage": "C",
+  "sha256": "602666f0344225df56e2d56e5c7bd0d82a5260c2804f366caa5b98a1a431869b"
+ },
+ {
+  "id": "studio-v86-monty",
+  "date": "2026-12-20",
+  "subject": "probability: 100-door Monty Hall",
+  "metaphor": "designed arched corridor, cascade",
+  "stage": "C",
+  "sha256": "80348c7b25b01fe5eec33b4e202aae59ab32283d2f4a4a70de2a9eccb9151d07"
+ },
+ {
+  "id": "studio-v86-potato-a",
+  "date": "2026-12-20",
+  "subject": "percent: potato paradox (concise edit)",
+  "metaphor": "cellular potato, before/after bars",
+  "stage": "C",
+  "sha256": "1104c1e58d8bea324db44a050a65910b5cdbb3bae628830b63716143dd32b39b"
+ },
+ {
+  "id": "studio-v86-potato-b",
+  "date": "2026-12-20",
+  "subject": "percent: potato paradox (selected edit)",
+  "metaphor": "cellular potato, bars re-read as shares",
+  "stage": "C",
+  "sha256": "7df921add190580b091f6dc4d8ae4d69365401abc04ef6268f49394a1c89ccec"
+ },
+ {
+  "id": "studio-v86-averages-alt",
+  "date": "2026-12-20",
+  "subject": "averages: transfer raises both means",
+  "metaphor": "brass mobile, discrete membership event",
+  "stage": "C",
+  "sha256": "0ca45ab8a2914e7fb3ee8dc82b35dfa17391513929fcafa31a166e5917d865b4"
  }
 ]

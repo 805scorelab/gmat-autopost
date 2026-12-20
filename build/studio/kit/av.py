@@ -52,7 +52,7 @@ def finish(out, name, silent, parts, timeline, events, end_t, seed=7101, dips=()
     finally:
         R.score_mod.compose = orig
     mp4 = out / f"{name}.mp4"
-    for limit_db in (-2.0, -3.0, -4.0):
+    for limit_db in (-2.0, -3.0, -4.0, -5.5, -7.0):
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(out / "v3master.wav"), "-af",
                         "lowpass=f=16000:poles=2,lowpass=f=16000:poles=2,"
                         f"alimiter=limit={10 ** (limit_db / 20):.4f}:attack=1:release=60:level=disabled",
@@ -66,6 +66,7 @@ def finish(out, name, silent, parts, timeline, events, end_t, seed=7101, dips=()
         rep = loudness(mp4)
         if rep["true_peak"] <= -1.2:
             break
+    assert rep["true_peak"] <= -1.0, f"true peak {rep['true_peak']} dBTP above -1 after limiting"
     return mp4, rep
 
 
