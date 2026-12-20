@@ -227,3 +227,13 @@
 - Completed as stage C productions: studio-v84-pizza, -monty, -averages-alt, -potato (build/studio/*_v84.py).
   Not queued; nothing posted. voice.py: "averages" spoken via "ave-ridges" (synthesiser only); the word check
   reads "12.5" as "twelve and a half" and "per cent" as "percent".
+
+## 20 Dec 2026 (owner: V8.5 Artistic Development Directive, Master Prompt V9.1, permanent)
+- V9.1 adopted (V9.0 referenced, not supplied). Owner scores after V8.4: rope 92/87 (benchmark), birthday 88/84,
+  averages 87/84, pizza 88/85, Monty 86/84, potato 83/79, averages-alt 80/77.
+- Rendered studio-v85-pizza, -monty, -potato, -averages-alt (build/studio/*_v85.py); V8.4 kept. Report:
+  docs/studio/v85-report.md. Nothing queued or posted.
+- Interface safety is now a delivery check (av.ig_overlay, safe text area x 60-950, y 220-1500). V8.4 and the V8.1
+  rope, birthday and averages renders fail it and need a relayout before any publication.
+- av.finish trims or pads the mix to the exact video length. New kit: warp.py (area-preserving polar warp),
+  space.py (perspective camera, textured quads).

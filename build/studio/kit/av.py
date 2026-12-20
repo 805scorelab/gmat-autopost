@@ -57,8 +57,11 @@ def finish(out, name, silent, parts, timeline, events, end_t, seed=7101, dips=()
                         "lowpass=f=16000:poles=2,lowpass=f=16000:poles=2,"
                         f"alimiter=limit={10 ** (limit_db / 20):.4f}:attack=1:release=60:level=disabled",
                         "-ar", "48000", str(out / "v3final.wav")], check=True)
+        vdur = float(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=duration",
+                                     "-of", "csv=p=0", str(silent)], capture_output=True, text=True).stdout.strip())
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(silent), "-i", str(out / "v3final.wav"), "-c:v", "copy",
-                        "-c:a", "aac", "-b:a", "192k", "-cutoff", "18000", "-ar", "48000", "-ac", "2", "-shortest",
+                        "-af", f"apad,atrim=0:{vdur:.4f}",              # audio exactly as long as the video
+                        "-c:a", "aac", "-b:a", "192k", "-cutoff", "18000", "-ar", "48000", "-ac", "2", "-t", f"{vdur:.4f}",
                         "-movflags", "+faststart", str(mp4)], check=True)
         rep = loudness(mp4)
         if rep["true_peak"] <= -1.2:
@@ -189,3 +192,35 @@ def test_render(frame, T, tl, end, windows, path):
             typo.REG.clear()
             e.write(frame(i / FPS, T, tl, end))
     e.close()
+
+
+SAFE = (60, 220, 950, 1500)          # x0, y0, x1, y1: keep text and key graphics inside (Reels interface)
+
+
+def ig_overlay(frame):
+    """a generic mock of a vertical-video app interface (top bar, right action column, bottom caption block),
+    drawn semi-transparent over a frame to check what the interface would cover; plus the safe-zone outline"""
+    from .gfx import circle, rrect, line
+    f = frame.copy()
+    ui = f.copy()
+    ui[:170] = (ui[:170] * .45).astype(np.uint8)
+    rrect(ui, (40, 70, 230, 110), 12, (255, 255, 255))
+    for i, y in enumerate((1130, 1270, 1410, 1550)):
+        circle(ui, (1010, y), 34, (255, 255, 255), 6)
+        rrect(ui, (985, y + 48, 1035, y + 62), 6, (255, 255, 255))
+    rrect(ui, (980, 1690, 1040, 1750), 12, (255, 255, 255))
+    ui[1620:] = (ui[1620:] * .55).astype(np.uint8)
+    circle(ui, (80, 1690), 30, (255, 255, 255))
+    rrect(ui, (130, 1672, 420, 1706), 10, (255, 255, 255))
+    for y, w in ((1745, 760), (1790, 620)):
+        rrect(ui, (50, y, 50 + w, y + 26), 8, (230, 230, 230))
+    rrect(ui, (50, 1850, 480, 1876), 8, (230, 230, 230))
+    f = cv2.addWeighted(f, .45, ui, .55, 0)
+    x0, y0, x1, y1 = SAFE
+    for a, b in (((x0, y0), (x1, y0)), ((x1, y0), (x1, y1)), ((x1, y1), (x0, y1)), ((x0, y1), (x0, y0))):
+        line(f, a, b, (255, 80, 80), 3)
+    return f
+
+
+def ig_sheet(mp4, ts, path):
+    sheet([ig_overlay(grab(mp4, t)) for t in ts], path, [f"{t:.2f} s" for t in ts], cols=len(ts), wd=300)

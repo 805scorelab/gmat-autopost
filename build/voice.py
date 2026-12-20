@@ -63,6 +63,7 @@ def norm(text):
     text = text.replace("\u03c0", " pi ")                 # the recogniser writes "2π" for "two pi"
     text = re.sub(r"(\d+)\.5\b", r"\1 and a half", text)  # "12.5" == "twelve and a half"
     text = text.replace("per cent", "percent")
+    text = re.sub(r"\bave ?ridges\b", "averages", text)     # the recogniser's spelling of the synthesiser's "ave-ridges"
     text = re.sub(r"(\d)([a-z])\b", r"\1 \2", text)
     text = re.sub(r"\d+", lambda m: " " + num_words(m.group()) + " ", text)
     text = re.sub(r"\band\b", " ", text)            # "one hundred and twenty" == "one hundred twenty"

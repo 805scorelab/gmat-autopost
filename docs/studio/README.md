@@ -81,3 +81,14 @@ exists; disclose normalisation; never a fabricated perfect score.
 - Remove dead time before the discovery; second-by-second review.
 - Implementation accountability: each revision records the request, the source file, the change, rendered evidence,
   the previous and new export hashes, and remaining limitations. Explicit version names; old exports kept.
+
+## Master Prompt V9.1 / V8.5 directive (adopted 20 Dec 2026, permanent)
+- From animated infographics to animated films: a hero object or world that stays on screen; the transformation is
+  the central event; continuous camera or object motion; no static final stretch.
+- Every claimed conservation is drawn from one model and checked each frame (area warp r -> s r, angle -> angle / s^2;
+  exact cell and unit counts; bobs at the computed means).
+- Interface safety: check every delivery with av.ig_sheet; text stays inside x 60-950, y 220-1500.
+- Delivery: 1080x1920, 30 fps, H.264 BT.709 tags, AAC 48 kHz, -14 to -16 LUFS, true peak at most -1 dBTP, equal stream
+  lengths, final-mix transcription.
+- Accountability per production: previous version and hash, request, source, change, evidence, new hash,
+  verification, limitations (docs/studio/v85-report.md is the model).

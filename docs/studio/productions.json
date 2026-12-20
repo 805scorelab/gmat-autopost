@@ -187,5 +187,37 @@
   "ending": "50.7%, wheel, principle, assumptions, CTA",
   "world": "forest night with gold",
   "stage": "C"
+ },
+ {
+  "id": "studio-v85-pizza",
+  "date": "2026-12-20",
+  "subject": "area: 18-inch vs two 12-inch pizzas",
+  "metaphor": "area-preserving slice warp",
+  "stage": "C",
+  "sha256": "8c24cf130aecb27f32a3a6167f161c75177a9d06cc06eda4409cf65173f7ed70"
+ },
+ {
+  "id": "studio-v85-monty",
+  "date": "2026-12-20",
+  "subject": "probability: 100-door Monty Hall",
+  "metaphor": "perspective corridor of doors",
+  "stage": "C",
+  "sha256": "5312e5ded32ab62ea8e50fc440d523abc61051e8ef5e08b896922b97025b3fbf"
+ },
+ {
+  "id": "studio-v85-potato",
+  "date": "2026-12-20",
+  "subject": "percent: potato paradox",
+  "metaphor": "cellular potato cross-section",
+  "stage": "C",
+  "sha256": "22c56733db1fd8c2f16fd18e02fc9215e8812a2f3ac86fb8fe74d050a3e701f2"
+ },
+ {
+  "id": "studio-v85-averages-alt",
+  "date": "2026-12-20",
+  "subject": "averages: transfer raises both means",
+  "metaphor": "brass mobile of centres of mass",
+  "stage": "C",
+  "sha256": "3c81f7dc54a4b2293d5c72185af86f269e637988733a019049297b7a0c7d1f7b"
  }
 ]
