@@ -295,3 +295,14 @@
   as everything before; day-20 glance up the million tower (1.05%); day-27 crossing; original city, cloud, mountain and
   planet environments at true heights; both stacks on the planet at the end. Internal QC: 0 collisions, 0 integrity
   findings, -14.0 LUFS, -2.0 dBTP, final-mix WER 0. Not queued.
+
+## 21 Dec 2026: Penny v93 (directive V9.3, Master Prompt V11.9)
+- build/studio/penny_v93.py renders studio-v93-penny.mp4 (studio only; not queued, not posted).
+- New mechanism: one stack; each day the whole stack is copied and swung over its own top on a hinge, landing on itself,
+  plus one coin (copy = previous total, so the payment = all before + 1 cent; asserted in code). The second column is gone.
+- Opening: a monumental original cash wall vs one penny; "$1 million now." / "Or a penny that doubles daily for 30 days?",
+  "You keep every payment."; first day at ~1.7 s.
+- The million is a fixed gold 152 km altitude line with an off-screen indicator; day 20 glance (1.05%); day 27 crossing
+  instant solved in code from the swing geometry; HUD day starts are set from beat starts (day 27 HUD and caption agree).
+- Finale on the kit.globe stylised Earth with 152 km and 1,632 km altitude rings; CTA on a soft vignette (no box).
+- QC: 18.2 s, -14.0 LUFS, -2.1 dBTP, 0 text collisions, 0 integrity findings, 0 numeric mismatches.
