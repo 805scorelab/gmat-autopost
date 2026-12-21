@@ -321,3 +321,18 @@
 - Opening: two-layer fan of original notes with a $1,000,000 strap, a small penny tossed from frame 0.
 - QC: 18.7 s, -14.0 LUFS, -1.9 dBTP, 0 collisions, 0 numeric mismatches, 0 integrity findings, no static intervals,
   final-mix WER 0.035; crossing SFX lowered so "it passes a million" stays intelligible.
+
+## 21 Dec 2026: Penny v96 (directive V9.6, Master Prompt V14.0)
+- build/studio/penny_v96.py renders studio-v96-penny.mp4 (studio only; not queued, not posted).
+- Math state machine: completed totals change only when a payment has fully landed; during day 27 the moving value is
+  labelled "running total" (copper area landed, integer cents) and the completed $1,342,177.27 pops when the cascade
+  ends. "DAY 27 / THE PENNY WINS." lives in the HUD, fires at the model threshold (running total >= $1,000,000, front
+  at the top of the million) and holds through day 29; the big centre headline and border shards are gone.
+- Days 2-19 filmed as a tilted 2.5D coin landscape (perspective warp), flattening for the day-20 comparison; grouped
+  tokens carry a legend ("each coin drawn = n pennies", n = token block area).
+- Finale: fold, rise, then the whole globe with Earth's radius drawn to the same scale in quarters (6,371 km); stack
+  1,632 km = about a quarter (0.256, asserted). Qualifications at 30 px: "Theoretical stacks: 1.52 mm per penny." /
+  "Heights to scale, widths exaggerated." Penny thickness checked against the US Mint specification (1.52 mm).
+- Narration B5 shortened to "Day thirty: over ten million." Duration 16.4 s.
+- QC: -14.0 LUFS, -1.5 dBTP, 0 collisions, 0 numeric mismatches, 0 integrity findings, no static intervals, final-mix
+  WER 0.039, H.264 High bt709 1080x1920 30 fps, AAC LC 48 kHz stereo.
