@@ -336,3 +336,21 @@
 - Narration B5 shortened to "Day thirty: over ten million." Duration 16.4 s.
 - QC: -14.0 LUFS, -1.5 dBTP, 0 collisions, 0 numeric mismatches, 0 integrity findings, no static intervals, final-mix
   WER 0.039, H.264 High bt709 1080x1920 30 fps, AAC LC 48 kHz stereo.
+
+## 21 Dec 2026: Penny v97 (directive V9.7, Master Prompt V14.7)
+- build/studio/penny_v97.py renders studio-v97-penny.mp4 (studio only; not queued, not posted).
+- Payment state machine: A previous completed day (settled coins = C(n-1)); B the incoming payment, built apart from
+  the balance (days 2-10: the copy rises beside it, its one new cent drops in, a "+N pennies" tag, HUD
+  "incoming +$x"; later days: one sheet), not counted; C at L[n] it joins and the HUD shows C(n). The per-frame check
+  asserts settled coins = completed total and HUD = model (0 mismatches). The old sheet-lands-then-coin-drops window
+  (extra countable coins under an unchanged total) is gone.
+- Camera transitions interpolate the origin corner on screen, removing the day-20 swing through enlarged notes.
+- Each day's block carries its own patina (newest brightest) and a landing light wave.
+- "THE PENNY WINS." only on day 27 (threshold to just after completion); days 28-30 show "n times the million"
+  (2.68, 5.37, 10.74); day 30 holds 1 s with "10.74 times the million".
+- Finale: the day-30 coins travel row by row (million first, copper accelerating) into the two stacks on the Earth,
+  turning edge-on as they settle; radius comparison kept.
+- Re-engraved banknote (intaglio hairlines, rosette chain, slender numerals); background without cloudy noise
+  (engraved navy, faint rosette, fine grain only); field washed toward emerald.
+- QC: 16.4 s, -14.0 LUFS, -2.0 dBTP, 0 collisions, 0 numeric mismatches, 0 integrity findings, no static intervals,
+  final-mix WER 0.039.
