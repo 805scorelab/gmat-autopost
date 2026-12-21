@@ -354,3 +354,21 @@
   (engraved navy, faint rosette, fine grain only); field washed toward emerald.
 - QC: 16.4 s, -14.0 LUFS, -2.0 dBTP, 0 collisions, 0 numeric mismatches, 0 integrity findings, no static intervals,
   final-mix WER 0.039.
+
+## 22 Dec 2026: Penny v98 (directive V9.8, Master Prompt V15.4)
+- build/studio/penny_v98.py renders studio-v98-penny.mp4 (studio only; not queued, not posted). Reuses v97 art.
+- The rectangular mosaic is gone. Growth is a copper sunflower: coin k on a Vogel spiral at radius sqrt(k n / pi),
+  angle k x 137.5 degrees; disc area = value (1 unit = 1 cent), so each day's payment is a new outer ring equal in area
+  to everything inside. Exactly C(n) coins, no empty cell. Grouped coins (4^m pennies) are labelled.
+- The million is a concentric disc of 100,000,000 units (radius 5,641.9), textured with the notes; area = dollar value.
+  Copper radius / million radius: 0.102 on day 20, 1.159 on day 27, 3.277 on day 30 (asserted).
+- State machine kept: the next payment waits as a separate ring outside the disc ("next payment: +N pennies", HUD
+  "Day n total" / "next payment: +$x") and closes onto the disc at L[n]. Day 27: an inward storm of coins; the landing
+  front sets the running total (floor(pi r^2)); "THE PENNY WINS." fires as the front crosses the ring. After that:
+  "n times the million".
+- Opening: the fan of notes opens into a full rosette around the cent, then the camera dives into the cent (coin 0).
+- Finale: the disc moves aside and unwinds in payment order (centre first, day 30's half last) into the copper stack,
+  whose height is proportional to the cents that have arrived; the million's disc becomes the 152 km stack; then the
+  globe with Earth's radius to scale. Qualifications at 32 px.
+- QC: 16.4 s, -14.0 LUFS, -1.3 dBTP, 0 collisions, 0 numeric mismatches (HUD = model, settled coins = completed total
+  every frame), 0 integrity findings, no static intervals, final-mix WER 0.02.
