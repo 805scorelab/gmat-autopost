@@ -106,3 +106,14 @@ exists; disclose normalisation; never a fabricated perfect score.
 - Persistent references (ghost outlines, before bars, old-mean rings) for before/after comparisons; make the invariant
   the final hero.
 - Classify issues as release blockers, meaningful improvements or polish; stop redesigning once blockers are cleared.
+
+## Master Prompt V9.9 / V8.7 directive (adopted 21 Dec 2026, permanent)
+- Visual argument first: name the expectation, contradiction, governing relationship, invariant, transformation,
+  result and transferable principle before building; the animation must show why.
+- One meaning per colour or effect (Monty: gold = your door only, mint = the other 99). States must read to an
+  unfamiliar viewer (opened rooms show an empty plinth, not just light).
+- Always name the reference base of a percentage; never label a part with a percentage of a different total
+  (pizza: "Extra area = 2 small-pizza slices").
+- Show changes of base visibly (potato: kg on one scale, then % of each own total, both labelled).
+- Label schematic and symbolic elements as such; never invent audience behaviour; ask instead.
+- Silent visual-reasoning review before approval; hybrids only when they combine strengths coherently.

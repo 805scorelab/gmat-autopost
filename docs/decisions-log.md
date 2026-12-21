@@ -258,3 +258,10 @@
 - Rendered studio-v86-pizza, -monty, -potato-a, -potato-b (selected), -averages-alt. Report: docs/studio/v86-report.md.
   Nothing queued or posted.
 - av.finish fails a render above -1 dBTP after limiting.
+
+## 21 Dec 2026 (owner: V8.7 directive under Master Prompt V9.9, permanent)
+- V9.9 adopted. Owner scores of V8.6: Monty 88/86 (cascade test 90), pizza 87/84, potato B 83/78, A 82/77,
+  averages-alt 82/79.
+- Rendered studio-v87-monty, -pizza, -potato-c (hybrid). Averages-alt not developed (opportunity cost); original
+  averages V8.1 and v86 alternative preserved. Report: docs/studio/v87-report.md. Nothing queued or posted.
+- No invented audience behaviour in any film ("Would you guess 99 kg?" replaces "Most people guess 99 kg").
