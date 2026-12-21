@@ -282,3 +282,9 @@
   thought experiment: no real stack could stand this tall." Model and narration unchanged; final-mix transcript exact.
 - Noted against V10.5 s.4: the Double Discount and Average Speed signature tests are still close to conventional
   diagrams (ruler/bar, clock/ribbon); their next round must find an original mechanism and hero asset.
+
+## 21 Dec 2026 (owner: Master Prompt V10.8 single-video workflow; penny directive V9.1)
+- One deliverable per cycle: studio-v91-penny.mp4 only (sha256 1f5e1866d00cd35a9f566afbff2f9c5ed65dcbc9463ed88f0d5f00dee9f920e2). Redesigned: premium cash pyramid and original
+  cent, clone-doubling mechanism, persistent $1M gauge (1.05% on day 20, crossing on day 27), the Earth as the ground at
+  every scale with a planetary finale (1,632 km; theoretical; width not to scale), copper sound design.
+  Internal QC: 0 collisions, 0 integrity findings, -14.0 LUFS, -2.1 dBTP, final-mix WER 0. Not queued.

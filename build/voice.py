@@ -124,7 +124,7 @@ def trim(x, thresh=0.01):
     return x[max(0, idx[0] - int(0.03 * SR)): idx[-1] + int(0.08 * SR)]
 
 
-PRONOUNCE = {r"\bcentimeters\b": "centi-meters", r"\baverages\b": "ave-ridges", r"\bzeros\b": "zee-rows"}   # Kokoro drops all three (20 Dec: "zeros")   # 19 Dec: Kokoro drops "centimeters"; the hyphenated spelling is heard
+PRONOUNCE = {r"\bkilometers\b": "kilo-meters", r"\bcentimeters\b": "centi-meters", r"\baverages\b": "ave-ridges", r"\bzeros\b": "zee-rows"}   # Kokoro drops all three (20 Dec: "zeros")   # 19 Dec: Kokoro drops "centimeters"; the hyphenated spelling is heard
 
 
 def say(text, out, tries=4):
