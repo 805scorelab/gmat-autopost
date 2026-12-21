@@ -306,3 +306,18 @@
   instant solved in code from the swing geometry; HUD day starts are set from beat starts (day 27 HUD and caption agree).
 - Finale on the kit.globe stylised Earth with 152 km and 1,632 km altitude rings; CTA on a soft vignette (no box).
 - QC: 18.2 s, -14.0 LUFS, -2.1 dBTP, 0 text collisions, 0 integrity findings, 0 numeric mismatches.
+
+## 21 Dec 2026: Penny v95 (directive V9.5, Master Prompt V13.6)
+- build/studio/penny_v95.py renders studio-v95-penny.mp4 (studio only; not queued, not posted). v94 mosaic mechanism kept.
+- Three principal changes: (1) no flat copper: below 44 px per cent the mosaic shows grouped coin tokens (power-of-two
+  blocks, log-periodic), the million shows grouped notes; (2) day 27 is a cascade of flipping cents whose HUD counter is
+  the copper area landed (8,192 x rows - 1 cents), so it reads $1,000,000 exactly as the front crosses the top of the
+  million; the million's border breaks and it stays on screen as a dashed green reference; "DAY 27 / THE PENNY WINS.";
+  (3) finale: the mosaic folds back along its own sheets (days 30 to 21), lands as a footprint and rises in ten
+  doublings into the theoretical stack on a re-inked muted Earth, then the camera withdraws to the whole planet as the
+  light moves: "1,632 km of pennies", "about a quarter of Earth's radius" (1,632 / 6,371 = 0.256, asserted).
+- Value-to-area correction: "area = dollar value" replaces "notes laid flat, same scale". The million field is
+  8,192 x 12,207.03 cells (exactly 100,000,000 cents; asserted to be covered only on day 27).
+- Opening: two-layer fan of original notes with a $1,000,000 strap, a small penny tossed from frame 0.
+- QC: 18.7 s, -14.0 LUFS, -1.9 dBTP, 0 collisions, 0 numeric mismatches, 0 integrity findings, no static intervals,
+  final-mix WER 0.035; crossing SFX lowered so "it passes a million" stays intelligible.
