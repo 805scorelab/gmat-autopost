@@ -65,6 +65,8 @@ def norm(text):
     text = text.replace("per cent", "percent")
     text = re.sub(r"\bave[ y]?ridges\b", "averages", text)     # the recogniser's spellings ("ave ridges", "aveyridges") of the synthesiser's "ave-ridges"
     text = re.sub(r"\bthee\b", "the", text)                    # recogniser spelling of a stressed "the"
+    teens = ["eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"]
+    text = re.sub(r"\b(" + "|".join(teens) + r") hundred\b", lambda m: str((teens.index(m.group(1)) + 11) * 100), text)  # "sixteen hundred" == "1600"
     text = re.sub(r"(\d)([a-z])\b", r"\1 \2", text)
     text = re.sub(r"\d+", lambda m: " " + num_words(m.group()) + " ", text)
     text = re.sub(r"\band\b", " ", text)            # "one hundred and twenty" == "one hundred twenty"

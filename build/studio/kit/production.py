@@ -46,7 +46,7 @@ def produce(ID, beats, times, frame, events, dips=lambda T: (), lead=0.0, gap=0.
     mp4, rep = av.finish(out, ID, silent, parts, tl, ev, end, seed=seed, dips=dips(T), music=music)
     rep.update(duration_s=round(end, 2), words=[dict(say=b["say"], heard=b["heard"], take=b["take"]) for b in tl],
                text_collision_frames=len({c[0] for c in collisions}), text_collisions=collisions[:20],
-               numeric_mismatches=mismatches[:20], times={k: round(v, 3) for k, v in T.items()},
+               numeric_mismatches=mismatches[:20], times={k: round(v, 3) for k, v in T.items() if isinstance(v, (int, float))},
                static_intervals=av.static_intervals(mp4), sync=av.onsets(mp4, ev),
                numeric_integrity=integrity.audit(texts, FPS, allow=allow)[:30])
     (out / "qc.json").write_text(json.dumps(rep, indent=1, default=float))
