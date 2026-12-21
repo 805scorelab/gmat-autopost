@@ -288,3 +288,10 @@
   cent, clone-doubling mechanism, persistent $1M gauge (1.05% on day 20, crossing on day 27), the Earth as the ground at
   every scale with a planetary finale (1,632 km; theoretical; width not to scale), copper sound design.
   Internal QC: 0 collisions, 0 integrity findings, -14.0 LUFS, -2.1 dBTP, final-mix WER 0. Not queued.
+
+## 21 Dec 2026 (owner: penny directive V9.2 under Master Prompt V11.3; single-video rule)
+- Delivered only studio-v92-penny.mp4 (sha256 6c54b3329feb0a9ce44337c123a2335740b66c0ec5e1b45a7e2b6dd8b8288828). New mechanism: the $1,000,000 converted into the same unit (a
+  152 km stack of cents) stands beside the penny stack on one scale; days 1-6 as falling coins, later days as blocks as tall
+  as everything before; day-20 glance up the million tower (1.05%); day-27 crossing; original city, cloud, mountain and
+  planet environments at true heights; both stacks on the planet at the end. Internal QC: 0 collisions, 0 integrity
+  findings, -14.0 LUFS, -2.0 dBTP, final-mix WER 0. Not queued.
