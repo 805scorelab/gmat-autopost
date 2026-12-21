@@ -265,3 +265,12 @@
 - Rendered studio-v87-monty, -pizza, -potato-c (hybrid). Averages-alt not developed (opportunity cost); original
   averages V8.1 and v86 alternative preserved. Report: docs/studio/v87-report.md. Nothing queued or posted.
 - No invented audience behaviour in any film ("Would you guess 99 kg?" replaces "Most people guess 99 kg").
+
+## 21 Dec 2026 (owner: V8.7 final release gate and V9.0 portfolio, under Master Prompt V10.1)
+- V10.1 adopted. Owner scores of V8.7: pizza 92/88, Monty 91/89, potato C 89/84. Creative stopping point reached for
+  all three: no redesigns. Limited corrections (studio-v87b-*): Monty host-rule contrast plate, pizza pi/4 note size,
+  potato percentage-point wording. Release gate: docs/studio/v87-release-gate.md. Release candidates, unpublished.
+- Hash discrepancy: the hashes quoted in the directive do not match the local v87 files; compare downloaded copies.
+- Averages-alt: no further work; v86 verified clean; original Averages V8.1 preferred.
+- V9.0 portfolio: complete film studio-v90-penny (The Penny That Doubles); signature tests for the Average Speed
+  Trap and the Double Discount. docs/studio/v90-portfolio.md; benchmark library docs/studio/benchmarks.md.

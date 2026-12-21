@@ -117,3 +117,13 @@ exists; disclose normalisation; never a fabricated perfect score.
 - Show changes of base visibly (potato: kg on one scale, then % of each own total, both labelled).
 - Label schematic and symbolic elements as such; never invent audience behaviour; ask instead.
 - Silent visual-reasoning review before approval; hybrids only when they combine strengths coherently.
+
+## Master Prompt V10.1 (adopted 21 Dec 2026, permanent)
+- Finish, verify, preserve: a new master-prompt version does not by itself mean a new video version. Limited
+  corrections get new filenames; earlier exports are kept.
+- Release gate per production: final export and hash, source-level model validation (e.g. validate_monty.py),
+  intermediate states, automated motion scan (frame differences), automated audio, licensing, phone readability,
+  interface safety, limitations, recommendation; human listen and viewing before publication.
+- Progress indicators come from the event state; anchor percentages with absolute quantities; name the denominator.
+- Resource split about 65% new films, 20% finishing, 15% capabilities. Keep docs/studio/benchmarks.md current;
+  separate internal scores from audience results.

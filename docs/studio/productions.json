@@ -283,5 +283,37 @@
   "metaphor": "absolute then % of own total",
   "stage": "C",
   "sha256": "dbfd6f47081fe43b8e8de6907a9a5b3b14a7ae803f873461bcc1bf8ed5838f71"
+ },
+ {
+  "id": "studio-v87b-pizza",
+  "date": "2026-12-21",
+  "subject": "area: 18-inch vs two 12-inch (release candidate)",
+  "metaphor": "limited correction of v87",
+  "stage": "release candidate",
+  "sha256": "60dec3c9cf49df8ad95f0fec4f4b9e864ba554fc5fb8ba6e6b3f4f8ee0924166"
+ },
+ {
+  "id": "studio-v87b-monty",
+  "date": "2026-12-21",
+  "subject": "probability: 100-door Monty Hall (release candidate)",
+  "metaphor": "limited correction of v87",
+  "stage": "release candidate",
+  "sha256": "8391efa9670ccfdb2d4ef33823b1b0272ba6569695292cb0765ebf90c83e9c24"
+ },
+ {
+  "id": "studio-v87b-potato-c",
+  "date": "2026-12-21",
+  "subject": "percent: potato paradox C (release candidate)",
+  "metaphor": "limited correction of v87",
+  "stage": "release candidate",
+  "sha256": "e1b0d249889b39959ad102353f80cfedb159c1c6151db52402c82d1a7e980e50"
+ },
+ {
+  "id": "studio-v90-penny",
+  "date": "2026-12-21",
+  "subject": "exponential growth: penny doubling 30 days",
+  "metaphor": "to-scale penny stack",
+  "stage": "C",
+  "sha256": "39748a48c9fb3d6c085a23cc5d37ac9267360ee931c491395aaff01e463e6219"
  }
 ]
