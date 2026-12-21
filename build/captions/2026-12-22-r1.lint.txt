@@ -1,0 +1,7 @@
+PASS overall 97
+line 1 (125): 'How many positive integers below 50 have exactly 3 factors? One rule finds them all.'
+  slop: 100
+  characters: 100
+  specificity: 88
+  burstiness: 95
+  structure: 100

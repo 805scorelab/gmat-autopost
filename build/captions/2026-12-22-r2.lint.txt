@@ -1,0 +1,7 @@
+PASS overall 88
+line 1 (125): 'x - y = 3 and x² - y² = 33. Find x + y without solving for x or y.'
+  slop: 100
+  characters: 100
+  specificity: 61
+  burstiness: 81
+  structure: 100

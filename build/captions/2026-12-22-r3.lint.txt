@@ -1,0 +1,7 @@
+PASS overall 95
+line 1 (125): '(2 + 4 + ... + 100) minus (1 + 3 + ... + 99). There is a 2-second trick.'
+  slop: 100
+  characters: 100
+  specificity: 82
+  burstiness: 92
+  structure: 100

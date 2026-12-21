@@ -1,0 +1,13 @@
+Pinecrest Market swaps 2 staffed lanes for 6 self-checkouts and expects shorter waits. What must be true?
+
+This is an original GMAT Critical Reasoning assumption question from 805 Score Lab. Comment your letter from slide 3 before you swipe.
+
+Use the negation test on all 5 choices. Flip choice B: if the 6 machines served fewer shoppers per hour than the 2 staffed lanes, lines at Elm Street would grow. The conclusion falls, so B is the assumption Pinecrest needs.
+
+The trap answer is A. Shoppers who like the machines are not always shoppers who pay faster, so A can fail and waits at Pinecrest still drop.
+
+On GMAT Verbal assumption questions, negate each choice and keep the one that breaks the conclusion.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+
+#GMAT #GMATprep #GMATverbal #CriticalReasoning #MBA

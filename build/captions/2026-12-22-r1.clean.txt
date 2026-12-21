@@ -1,0 +1,15 @@
+How many positive integers below 50 have exactly 3 factors? One rule finds them all.
+
+This is an original GMAT Quant number properties question from 805 Score Lab. Comment your letter before the reveal.
+
+The rule: a number with exactly 3 factors is a prime squared, because its factors are 1, the prime and the square. Square 2, 3, 5 and 7 to get 4, 9, 25 and 49. The next prime, 11, gives 121, too big. The answer is B, 4.
+
+The trap answer is D. There are 7 perfect squares below 50, but 16 has 5 factors and 36 has 9.
+
+Use this on GMAT factor questions: exactly 3 factors always means a prime squared.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #NumberProperties #MBA

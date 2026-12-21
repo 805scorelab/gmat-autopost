@@ -1,0 +1,7 @@
+PASS overall 99
+line 1 (125): 'Pinecrest Market swaps 2 staffed lanes for 6 self-checkouts and expects shorter waits. What must be true?'
+  slop: 100
+  characters: 100
+  specificity: 97
+  burstiness: 100
+  structure: 100

@@ -156,3 +156,8 @@
 | 2026-12-21 | 2026-12-21-r1 | Quant | GMAT trick reel | trailing zeros of 2^10 x 5^12: each zero is a 2 x 5, ten pairs = 10 (25 then ten zeros); trap 12 counting fives | B |
 | 2026-12-21 | 2026-12-21-r3 | Quant | GMAT trick experiment reel | n odd, which must be even: pick n = 1, only n^2 + 1 = 2; trap D 2n + 1; test situation hook ("Ten seconds left on your GMAT clock") | C |
 | 2026-12-21 | 2026-12-21-r2 | Grad school | guess-first reel | Texas McCombs Full-Time MBA Class of 2028: 220 students, 129 institutions represented, average age 29 (source McCombs class profile, checked 20 Dec) | C |
+| 2026-12-22 | 2026-12-22-s1 | Quant | story | 48 / 0.5 = 48 x 2 = 96, dividing by a half doubles; trap 24 halving | B |
+| 2026-12-22 | 2026-12-22-c1 | Verbal | CR assumption carousel | Pinecrest Market swaps 2 staffed lanes for 6 self-checkouts, expects shorter waits; B machines serve at least as many per hour (negation test); trap A shoppers prefer them | B |
+| 2026-12-22 | 2026-12-22-r1 | Quant | GMAT trick reel | integers below 50 with exactly 3 factors = prime squares 4, 9, 25, 49 = 4; trap 7 counting every perfect square | B |
+| 2026-12-22 | 2026-12-22-r3 | Quant | GMAT trick experiment reel | (2 + 4 + ... + 100) - (1 + 3 + ... + 99): 50 pairs worth 1 = 50; trap 0 "they cancel"; test trick shown as arrows and circles only | C |
+| 2026-12-22 | 2026-12-22-r2 | Quant | GMAT trick reel | x - y = 3, x^2 - y^2 = 33: (x + y)(x - y) so x + y = 11 (7 and 4); trap 30 subtracting | C |

@@ -1,0 +1,15 @@
+(2 + 4 + ... + 100) minus (1 + 3 + ... + 99). There is a 2-second trick.
+
+This is an original GMAT Quant number patterns question from 805 Score Lab. Comment your letter before the reveal.
+
+The trick: pair each even number with the odd number just below it. 2 minus 1 is 1, 4 minus 3 is 1, all the way to 100 minus 99. That is 50 pairs worth 1 each, so the answer is C, 50.
+
+The trap answer is A. The 2 lists do not cancel: every even number is 1 bigger than its partner.
+
+Use this on GMAT sum questions: before you add a long list, look for pairs.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #MentalMath #MBA

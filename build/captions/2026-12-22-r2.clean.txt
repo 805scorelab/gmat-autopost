@@ -1,0 +1,15 @@
+x - y = 3 and x² - y² = 33. Find x + y without solving for x or y.
+
+This is an original GMAT Quant algebra question from 805 Score Lab. Comment your letter before the reveal.
+
+The identity: x² - y² = (x + y)(x - y). So 33 = 3 times (x + y), and x + y = 11. The answer is C. Check with x = 7 and y = 4: 49 - 16 = 33.
+
+The trap answer is D. Subtracting 33 - 3 gives 30, but the identity is a product, so divide.
+
+Use this on GMAT algebra questions: when you see a difference of squares, factor it before you solve.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#GMAT #GMATprep #GMATquant #GMATalgebra #MBA
