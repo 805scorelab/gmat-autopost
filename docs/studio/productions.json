@@ -315,5 +315,13 @@
   "metaphor": "to-scale penny stack",
   "stage": "C",
   "sha256": "39748a48c9fb3d6c085a23cc5d37ac9267360ee931c491395aaff01e463e6219"
+ },
+ {
+  "id": "studio-v90b-penny",
+  "date": "2026-12-21",
+  "subject": "exponential growth: penny doubling 30 days",
+  "metaphor": "to-scale penny stack, premium cent, live scale bar",
+  "stage": "C",
+  "sha256": "b18a0ba501c60f790497e7d1057a57689940d237915b3bea8970d34b76b9324d"
  }
 ]

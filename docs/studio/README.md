@@ -127,3 +127,13 @@ exists; disclose normalisation; never a fabricated perfect score.
 - Progress indicators come from the event state; anchor percentages with absolute quantities; name the denominator.
 - Resource split about 65% new films, 20% finishing, 15% capabilities. Keep docs/studio/benchmarks.md current;
   separate internal scores from audience results.
+
+## Master Prompt V10.5 (adopted 21 Dec 2026, permanent; the text received ends inside section 10)
+- Quality floor: new films inherit the studio's strongest craft; no return to bare primitives for hero assets
+  (silhouette, geometry, material, lighting, detail, identity).
+- Judge concept potential and execution separately; reject disguised conventional diagrams (a bar that looks like a
+  price tag is still a bar chart).
+- Extreme quantities must be experienced (scale, landmarks, continuous camera). When the camera reframes, show how:
+  a live scale indicator, persistent references, an on-screen note. Say which dimensions are proportional.
+- Separate the mathematical model from physical feasibility, in one concise line.
+- Opening comparisons: show both alternatives as objects, not one as text.

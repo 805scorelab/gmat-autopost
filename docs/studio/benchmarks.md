@@ -9,7 +9,7 @@
 | Percentage 07B | studio-sample-07B | 89 / 82 | candidate | ruler rebase | ruler overshoot (graphic only) |
 | Birthday V8.1 | studio-v81-birthday | 88 / 84 | candidate; needs interface relayout | pair network | text under the bottom interface |
 | Averages V8.1 | studio-v81-averages | 87 / 84 | candidate; needs interface relayout | balancing system | text under the bottom interface |
-| Penny That Doubles | studio-v90-penny | not yet scored | new, unpublished | to-scale penny stack, day-vs-all-earlier brackets | human listen needed |
+| Penny That Doubles | studio-v90b-penny | not yet scored | new, unpublished | to-scale penny stack with live scale bar; day-vs-all-earlier brackets | human listen and viewing needed |
 
 No production has been published, so there are no audience results yet. Once publication is authorised, track reach,
 views, average watch time, completion, replays, shares and saves per reach, non-follower reach and follows, with

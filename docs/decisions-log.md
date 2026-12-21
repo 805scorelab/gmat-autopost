@@ -274,3 +274,11 @@
 - Averages-alt: no further work; v86 verified clean; original Averages V8.1 preferred.
 - V9.0 portfolio: complete film studio-v90-penny (The Penny That Doubles); signature tests for the Average Speed
   Trap and the Double Discount. docs/studio/v90-portfolio.md; benchmark library docs/studio/benchmarks.md.
+
+## 21 Dec 2026 (owner: Master Prompt V10.5, permanent; received text truncated in section 10)
+- Applied to the penny film as a limited revision, studio-v90b-penny (sha256 b18a0ba501c60f790497e7d1057a57689940d237915b3bea8970d34b76b9324d); v90 kept:
+  original premium cent (no real coin design reproduced), cylinder-shaded stack, the $1,000,000 drawn as 100 bundles of
+  $10,000, a live scale bar to day 27 (then the 152 km line), "The camera zooms out to keep the top in view.", and "A
+  thought experiment: no real stack could stand this tall." Model and narration unchanged; final-mix transcript exact.
+- Noted against V10.5 s.4: the Double Discount and Average Speed signature tests are still close to conventional
+  diagrams (ruler/bar, clock/ribbon); their next round must find an original mechanism and hero asset.

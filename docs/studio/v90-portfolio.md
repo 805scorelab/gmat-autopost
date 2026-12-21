@@ -40,3 +40,11 @@
   stay as ghosts, and a marker shows that 40% off would be $60.
 - Style frames: kraft-on-green and noir (v90-discount-style-frames.jpg). Status: strong mechanism; next step is
   hero-asset craft (a real-feeling tag, scissors, falling offcuts) and narration.
+
+## V10.5 revision: `studio-v90b-penny.mp4` (supersedes v90 as the candidate; v90 kept)
+- sha256 `b18a0ba501c60f790497e7d1057a57689940d237915b3bea8970d34b76b9324d` (17.22 s, -14.0 LUFS, true peak -2.2 dBTP, final-mix WER 0.0, 0 text
+  collisions, 0 integrity findings).
+- Changes: premium original cent and spin; the million as an object (100 bundles of $10,000); a live scale bar; a zoom
+  note; the thought-experiment line. Evidence: v90b-penny-before-after.jpg, v90b-penny-interface.jpg.
+- Self-assessment against V10.5 s.4: the Double Discount ruler and the Average Speed clock/ribbon are still close to
+  conventional diagrams; not ready for production.
