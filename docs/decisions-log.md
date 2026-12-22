@@ -387,3 +387,17 @@
   appear during the build; radius and 152 km labels at 34 px.
 - Opening question stays until the first state appears.
 - QC: 16.4 s, -14.0 LUFS, -2.0 dBTP, 0 collisions, 0 numeric mismatches, 0 integrity findings, no static intervals.
+
+## 22 Dec 2026: Penny v100 (directive V10.0, Master Prompt V15.9), publication candidate
+- build/studio/penny_v100.py renders studio-v100-penny.mp4 (studio only; not queued, not posted). v99 kept.
+- Captions: the day-27 line now covers days 28-29 ("it passes a million, and keeps doubling"); B5 "Day thirty: over
+  ten million." is followed by a 1.25 s silent hold, so the stack and the globe land before the CTA (CTA at 16.0 s,
+  globe established 15.3 s).
+- Incoming payments wait further out (min 1.9 units) and are drawn lighter, translucent and gold-rimmed until each coin
+  joins; the running total counts exactly the joined cents.
+- After the crossing the million is a translucent veil (26%) with an engraved double contour; the copper stays visible.
+- Unspool terminal phase: the last of the disc travels to the top of the stack and merges (no dangling tail).
+- Dive: procedural engraving takes over earlier, so the enlarged note never pixelates.
+- Finale keeps moving under the CTA (the planet turns). Duration 18.8 s (CTA delay and the caption fix added time).
+- QC: -14.1 LUFS, -1.4 dBTP, 0 collisions, 0 numeric mismatches, 0 integrity findings, no static intervals,
+  final-mix WER 0.038 (the transcript reads "Day 20, about 1% of a million"; the narration says "the million").
