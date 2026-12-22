@@ -425,3 +425,17 @@
 - Day-27 line: "it passes a million. Each payment still doubles." (payments double; the balance is 2^n - 1).
 - Ribbon coins tumble and turn edge-on only as they settle (no tube look). Ending tightened; 18.35 s.
 - QC: -14.1 LUFS, -1.9 dBTP, 0 collisions, 0 numeric mismatches, 0 integrity findings, no static intervals.
+
+## 22 Dec 2026: Penny v103 (directive V10.3, Master Prompt V16.8), definitive release master
+- build/studio/penny_v103.py renders studio-v103-penny.mp4 (studio only; not queued, not posted). It imports v102
+  (locked) and replaces three parts only.
+- Material: inside the million the repeated note grid is replaced by one continuous engraved guilloche (two shallow
+  log-spiral families, rosette-waved, self-similar under zoom: no tiles, no seams, no pixelation) with a key light and
+  vignette (kit/engrave.py). Notes stay where they are small and read as notes (opening, days 20-26).
+- Terminal transformation: no ribbon. Coins leave in 16 compact patches (outer band first, the disc stays whole); each
+  gathers into a rigid roll (coins turn edge-on, constant thickness), flies on a curve while rotating upright and docks
+  where its share begins (kit/rigid.py). New per-frame check: disc + rolls in flight + stack = 1,073,741,823 cents.
+- Typography: qualifiers in a left column (36/34 px) from the build to the end; results beside the stack top
+  ("1,632 km" 62 px, "about a quarter of Earth's radius" gold 38 px); 152 km and Earth's radius labels 38 px; finale
+  text drawn after the HUD shading band. Days 29-30 framed at 1.2 x the day-30 radius (shared scale).
+- Benchmark knowledge recorded in docs/studio/benchmark-penny.md. No publication schedule activated for this channel.
