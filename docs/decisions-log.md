@@ -401,3 +401,15 @@
 - Finale keeps moving under the CTA (the planet turns). Duration 18.8 s (CTA delay and the caption fix added time).
 - QC: -14.1 LUFS, -1.4 dBTP, 0 collisions, 0 numeric mismatches, 0 integrity findings, no static intervals,
   final-mix WER 0.038 (the transcript reads "Day 20, about 1% of a million"; the narration says "the million").
+
+## 22 Dec 2026: Penny v101 (directive V10.1, Master Prompt V16.4), release master
+- build/studio/penny_v101.py renders studio-v101-penny.mp4 (studio only; not queued, not posted). v100 locked.
+- Coins no longer overlap (spiral offset k + 0.6, drawn 0.95 units wide); incoming coins keep their gold-rimmed look
+  until the same event that adds them to the running total.
+- The 1.05% note leaves when day 21's payment starts (day 20 holds 1.0 s; day 21's window 0.32 s).
+- Days 28-30 arrive like day 27, as a growing rim with a labelled running total (floor(pi r^2)); no detached outer
+  rings; the camera fits each new disc with a 10% margin (no cropping).
+- Stack terminal: arriving coins settle at the full stack width and coin thickness; the last coins tighten onto the top.
+- Ending tightened (hold 0.85 s; unspool 0.8 s; globe pull 0.95 s); 18.3 s (the longer day-27 line and the
+  post-revelation hold account for the time over 17.5 s).
+- QC: -14.1 LUFS, -1.9 dBTP, 0 collisions, 0 numeric mismatches, 0 integrity findings, no static intervals.
