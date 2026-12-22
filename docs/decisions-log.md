@@ -451,4 +451,4 @@
   queued 22 Dec 18:00 ET.
 - Story every day in the new premium static style (build/studio/story_studio.py), GMAT and master's applications.
 - Captions: hook with the main search phrase, 3-5 specific hashtags (Instagram cap 5 since Dec 2025).
-- Production moves to the scheduled task "805 Score Lab Studio" (3 runs a day); "Daily Reels" is turned off.
+- Production moves to the scheduled task "805 Score Lab Studio" (3 runs a day). "Daily Reels" is still on (turning it off needs the owner): it builds only missing Stories and carousels and no Reels, so the two do not duplicate.
