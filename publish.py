@@ -303,6 +303,30 @@ def next_slot_time(post, now):
     return candidate.astimezone(timezone.utc)
 
 
+APPROVALS = os.path.join(ROOT, "docs", "studio", "approvals")
+
+
+def benchmark_approved(post):
+    """(ok, reason). The quality floor in code: the approval file must exist, name this post and this video, and record
+    a passed gate (every hard check true, independent review >= 98, no hard failure)."""
+    path = os.path.join(APPROVALS, f"{post['id']}.json")
+    if not os.path.exists(path):
+        return False, "no benchmark approval (constitution 22 Dec: nothing below V10.3 is published)"
+    try:
+        with open(path, encoding="utf-8") as handle:
+            ap = json.load(handle)
+    except Exception as error:
+        return False, f"unreadable approval ({_scrub(str(error))[:60]})"
+    if ap.get("id") != post["id"] or ap.get("video") != post.get("video"):
+        return False, "approval does not match this post and video"
+    if ap.get("gate") != "pass" or ap.get("hard_failures") or not all((ap.get("checks") or {"x": False}).values()):
+        return False, "benchmark gate not passed"
+    review = ap.get("review") or {}
+    if (review.get("total") or 0) < 98 or not review.get("independent"):
+        return False, "no independent review at 98/100 or above"
+    return True, ""
+
+
 def select_due(manifest, now):
     """Pick what to publish this run.
 
@@ -328,10 +352,13 @@ def select_due(manifest, now):
         scheduled = utc(post["scheduled_utc"])
         if scheduled > now:
             continue
-        if kind == "reel" and not str(post.get("render_version", "")).startswith("3."):
-            # owner, 13 Dec 2026: every video posted from now on uses the v3 standard. Never post an older render.
-            print(f"Holding {post['id']}: not a v3 render (render_version {post.get('render_version')}); rebuild it with reel3")
-            continue
+        if kind == "reel":
+            # owner, 22 Dec 2026 (805 Score Lab constitution V1.0): no video below The Penny That Doubles V10.3 may be
+            # published. A Reel goes out only with a passed benchmark-gate approval (build/studio/gate.py) on main.
+            ok, why = benchmark_approved(post)
+            if not ok:
+                print(f"Holding {post['id']}: {why}")
+                continue
         if (now - scheduled).total_seconds() > LATE_HOURS * 3600:
             moved = next_slot_time(post, now)
             post["scheduled_utc"] = moved.strftime("%Y-%m-%dT%H:%M:%SZ")

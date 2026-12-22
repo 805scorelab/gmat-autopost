@@ -3085,7 +3085,11 @@
       "ai_generated": true,
       "published_id": null,
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "held": {
+        "since_utc": "2026-12-22T12:56:27+00:00",
+        "reason": "v3 quiz Reel below the V10.3 benchmark floor (805 Score Lab constitution V1.0, owner 22 Dec 2026); never to be published"
+      }
     },
     {
       "id": "2026-12-22-r3",
@@ -3104,7 +3108,11 @@
       "ai_generated": true,
       "published_id": null,
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "held": {
+        "since_utc": "2026-12-22T12:56:27+00:00",
+        "reason": "v3 quiz Reel below the V10.3 benchmark floor (805 Score Lab constitution V1.0, owner 22 Dec 2026); never to be published"
+      }
     },
     {
       "id": "2026-12-22-r2",
@@ -3122,7 +3130,11 @@
       "ai_generated": true,
       "published_id": null,
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "held": {
+        "since_utc": "2026-12-22T12:56:27+00:00",
+        "reason": "v3 quiz Reel below the V10.3 benchmark floor (805 Score Lab constitution V1.0, owner 22 Dec 2026); never to be published"
+      }
     }
   ]
 }

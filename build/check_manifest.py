@@ -37,8 +37,9 @@ def main():
         else:
             if f"refs/heads/{p['media_branch']}" not in branches:
                 problems.append(f"{p['id']}: branch {p['media_branch']} not on origin")
-            if not str(p.get("render_version", "")).startswith("3."):
-                problems.append(f"{p['id']}: not a v3 Reel (owner, 13 Dec: v3 for every video); rebuild with reel3")
+            if not (ROOT / "docs" / "studio" / "approvals" / f"{p['id']}.json").exists() and not p.get("held"):
+                problems.append(f"{p['id']}: queued Reel without a benchmark approval (constitution 22 Dec); "
+                                "approve it with build/studio/gate.py or mark it held")
             if p.get("audio") != "silent" and not p.get("ai_generated"):
                 problems.append(f"{p['id']}: voiced reel without ai_generated")
         if p["type"] != "story":
