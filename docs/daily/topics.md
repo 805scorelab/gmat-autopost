@@ -161,3 +161,6 @@
 | 2026-12-22 | 2026-12-22-r1 | Quant | GMAT trick reel | integers below 50 with exactly 3 factors = prime squares 4, 9, 25, 49 = 4; trap 7 counting every perfect square | B |
 | 2026-12-22 | 2026-12-22-r3 | Quant | GMAT trick experiment reel | (2 + 4 + ... + 100) - (1 + 3 + ... + 99): 50 pairs worth 1 = 50; trap 0 "they cancel"; test trick shown as arrows and circles only | C |
 | 2026-12-22 | 2026-12-22-r2 | Quant | GMAT trick reel | x - y = 3, x^2 - y^2 = 33: (x + y)(x - y) so x + y = 11 (7 and 4); trap 30 subtracting | C |
+| 2026-12-23 | 2026-12-23-s1 | Quant | story | 15% of 60 = 10% (6) + 5% (3) = 9, trap 6 stopping at 10% | C |
+| 2026-12-23 | 2026-12-23-c1 | Grad school | guess-first carousel | CMU Tepper Full-Time MBA Class of 2027: 144 students, 21 countries, 38% international citizens, average age 29 (middle 80% 25 to 33), GMAT Focus median 655, average 659, middle 80% 595 to 715, average work 5.2 years (source Tepper class profile, checked 22 Dec) | A |
+| 2026-12-23 | r1, r3, r2 | - | not built | Constitution V1.0 (owner, 22 Dec): the publisher holds every Reel without a passed benchmark approval (docs/studio/approvals/<id>.json via build/studio/gate.py, which does not exist yet) and the v3 quiz Reels are below the floor, so no 23 Dec Reels were made | - |

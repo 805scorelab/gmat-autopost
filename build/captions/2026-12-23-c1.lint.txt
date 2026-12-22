@@ -1,0 +1,7 @@
+PASS overall 98
+line 1 (125): "How many students are in Carnegie Mellon Tepper's Full-Time MBA Class of 2027? Guess before you swipe."
+  slop: 100
+  characters: 100
+  specificity: 89
+  burstiness: 100
+  structure: 100
