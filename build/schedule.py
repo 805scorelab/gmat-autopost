@@ -50,6 +50,8 @@ def main():
     ap.add_argument("--experiment", action="store_true", help="the day's experiment Reel (18:00, r3): no grid position; see docs/daily/experiments.md")
     ap.add_argument("--trial", action="store_true", help="trial Reel (non-followers first, auto-graduates on performance); takes no grid position")
     ap.add_argument("--silent", action="store_true", help="reel without narration (retired 21 Nov; voiced is standard)")
+    ap.add_argument("--studio", default=None, help="studio production id: a Reel that passed build/studio/gate.py "
+                    "(constitution 22 Dec 2026: the only kind of video that may be queued)")
     a = ap.parse_args()
 
     local = datetime.strptime(a.eastern, "%Y-%m-%d %H:%M").replace(tzinfo=EASTERN)
@@ -72,12 +74,15 @@ def main():
         shutil.copy(out / f"{a.id}.jpg", dest / f"{a.id}.jpg")
         entry["media"] = [f"{a.id}/{a.id}.jpg"]
     else:
-        qc = out / "qc.json"                         # v3 engine (owner, 13 Dec): only a Reel that passed QC is queued
-        assert qc.exists(), f"{a.id}: no qc.json, so not a v3 render. Every video uses reel3 (owner, 13 Dec 2026)"
-        if qc.exists():
-            rep = json.loads(qc.read_text())
-            assert not rep["problems"], f"{a.id} failed QC: {rep['problems']}"
-            entry["render_version"] = rep["render_version"]
+        # constitution V1.0 (owner, 22 Dec 2026): no video below The Penny That Doubles V10.3. Only a Reel with a passed
+        # benchmark-gate approval is queued; the v3 quiz engine is retired for publication.
+        assert a.studio, f"{a.id}: Reels are queued only as studio productions that passed build/studio/gate.py (--studio)"
+        appr = ROOT / "docs" / "studio" / "approvals" / f"{a.id}.json"
+        assert appr.exists(), f"{a.id}: no benchmark approval"
+        rep = json.loads(appr.read_text())
+        assert rep["gate"] == "pass" and rep["production"] == a.studio and rep["video"] == f"{a.id}.mp4", f"{a.id}: approval mismatch"
+        assert (out / f"{a.id}.mp4").exists() and (out / f"{a.id}-cover.jpg").exists(), f"{a.id}: gate output missing"
+        entry.update(studio=a.studio, approval=f"docs/studio/approvals/{a.id}.json")
         push_reel_branch(a.id)
         entry.update(media_branch=f"media/{a.id}", video=f"{a.id}.mp4", cover=f"{a.id}-cover.jpg",
                      audio="silent" if a.silent else "voiced")

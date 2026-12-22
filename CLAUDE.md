@@ -1,12 +1,18 @@
 # gmat-autopost: working rules
 
-Content and publishing for the faceless Instagram page @805scorelab (GMAT practice). Independent, not affiliated
+Content and publishing for the faceless Instagram page @805scorelab: since 22 Dec 2026 a fully autonomous premium
+mathematical entertainment channel plus daily GMAT / master's application Stories and carousels (owner's
+constitution V1.0, docs/studio/constitution.md). Independent, not affiliated
 with GMAC. Ported from the sister page pietrocappellaro31-art/ib-autopost; nothing of its brand, music or content is reused.
 
 - `docs/decisions-log.md` outranks everything else. Read it first every session.
-- Studio productions follow docs/studio/README.md (Master Prompt V7.1, owner 19 Dec 2026); nothing from the studio is posted without authorization.
+- Fully autonomous (owner, 22 Dec 2026): no owner approval for any post. Videos must pass build/studio/gate.py
+  (independent review >= 98, facts recomputed, encoded file measured) and are queued only by build/studio/reserve.py.
+  Nothing below The Penny That Doubles V10.3 is ever published; an empty slot stays empty.
+- Email pietrocappellaro31@gmail.com ONLY in an emergency (docs/studio/constitution.md, "Emergencies"); no reports.
 - `publish.py` runs on GitHub Actions; `posts.json` is the manifest. A post with a `published_id` is never touched again.
-- Every video is a v3 Reel (build/reel3.py, owner 13 Dec 2026). The publisher holds anything else.
+- The publisher holds any Reel without a passed approval in docs/studio/approvals/. The v3 quiz Reel engine
+  (build/reel3.py) is retired for publication; queued v3 Reels are marked `held` and never posted.
 - The token never enters a conversation, a file or a log. Never queue anything while `posts.json` records `api_block`.
 - Never commit MP4s or WAVs to main: a queued Reel's video lives on a temporary `media/<id>` branch, deleted once posted.
 - Every question is original. Every Quant/DI answer is verified in code (`build/verify_math.py`). Never invent a number,

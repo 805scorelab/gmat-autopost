@@ -25,6 +25,8 @@ def main():
     branches = subprocess.run(["git", "-C", str(ROOT), "ls-remote", "--heads", "origin", "media/*"],
                               capture_output=True, text=True).stdout
     for p in m["posts"]:
+        if p.get("held") and not p.get("published_id"):
+            continue                                   # held forever (below the benchmark): not part of any day
         day = datetime.fromisoformat(p["scheduled_utc"].replace("Z", "+00:00")).astimezone(EASTERN).date()
         per_day[(day, p["type"])] += 1
         per_day[(day, "all")] += 1

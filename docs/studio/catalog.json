@@ -1,0 +1,243 @@
+{
+ "doc": "805 Score Lab content database (constitution V1.0 section 13). One entry per production concept. status: concept selected | research verified | in production | internal review | corrections required | quality approved | technically verified | ready for publication | scheduled | publication submitted | publication confirmed | publication failed | rejected. Fields: production, post_id, concept, pillar, hook, mechanism, environment, palette, cta, duration_s, status, verification, review, approval, scheduled_utc, published_id, performance, lessons. build/studio/reserve.py keeps statuses in step with posts.json. The GMAT quiz posts published before 22 Dec are listed in docs/daily/topics.md.",
+ "entries": [
+  {
+   "production": "studio-v104-penny",
+   "post_id": "sl-penny-v104",
+   "concept": "a penny doubling daily for 30 days vs $1 million now",
+   "pillar": "A counterintuitive mathematics (exponential growth)",
+   "hook": "$1 million now, or a penny that doubles every day for 30 days?",
+   "mechanism": "area-true copper sunflower crossing a million-dollar disc; rigid coin rolls into a to-scale stack on Earth",
+   "environment": "navy security paper, emerald guilloche, copper",
+   "palette": "navy/emerald/copper/gold",
+   "cta": "Send this to someone who would take the million.",
+   "duration_s": 18.3,
+   "status": "scheduled",
+   "verification": "docs/studio/verification/studio-v104-penny.md",
+   "review": "owner approval in writing of V10.3, 22 Dec 2026; v104 changes only text placement for Instagram safe areas, on the owner's instruction of 22 Dec",
+   "approval": null,
+   "scheduled_utc": "2026-12-22T23:00:00Z",
+   "published_id": null,
+   "performance": {},
+   "lessons": "docs/studio/benchmark-penny.md"
+  },
+  {
+   "production": "studio-sample-05",
+   "post_id": null,
+   "concept": "percent -50/+50",
+   "pillar": null,
+   "hook": null,
+   "mechanism": null,
+   "environment": null,
+   "status": "rejected",
+   "note": "studio development sample before 22 Dec; below the V10.3 floor; the topic may be revisited only with a distinct new interpretation"
+  },
+  {
+   "production": "studio-v71-test-rope",
+   "post_id": null,
+   "concept": "geometry: rope around the Earth",
+   "pillar": null,
+   "hook": null,
+   "mechanism": null,
+   "environment": null,
+   "status": "rejected",
+   "note": "studio development sample before 22 Dec; below the V10.3 floor; the topic may be revisited only with a distinct new interpretation"
+  },
+  {
+   "production": "studio-v71-test-birthday",
+   "post_id": null,
+   "concept": "probability: 23 birthdays",
+   "pillar": null,
+   "hook": null,
+   "mechanism": null,
+   "environment": null,
+   "status": "rejected",
+   "note": "studio development sample before 22 Dec; below the V10.3 floor; the topic may be revisited only with a distinct new interpretation"
+  },
+  {
+   "production": "studio-v71-test-averages",
+   "post_id": null,
+   "concept": "statistics: both averages rise",
+   "pillar": null,
+   "hook": null,
+   "mechanism": null,
+   "environment": null,
+   "status": "rejected",
+   "note": "studio development sample before 22 Dec; below the V10.3 floor; the topic may be revisited only with a distinct new interpretation"
+  },
+  {
+   "production": "studio-v85-pizza",
+   "post_id": null,
+   "concept": "area: 18-inch vs two 12-inch pizzas",
+   "pillar": null,
+   "hook": null,
+   "mechanism": null,
+   "environment": null,
+   "status": "rejected",
+   "note": "studio development sample before 22 Dec; below the V10.3 floor; the topic may be revisited only with a distinct new interpretation"
+  },
+  {
+   "production": "studio-v85-monty",
+   "post_id": null,
+   "concept": "probability: 100-door Monty Hall",
+   "pillar": null,
+   "hook": null,
+   "mechanism": null,
+   "environment": null,
+   "status": "rejected",
+   "note": "studio development sample before 22 Dec; below the V10.3 floor; the topic may be revisited only with a distinct new interpretation"
+  },
+  {
+   "production": "studio-v85-potato",
+   "post_id": null,
+   "concept": "percent: potato paradox",
+   "pillar": null,
+   "hook": null,
+   "mechanism": null,
+   "environment": null,
+   "status": "rejected",
+   "note": "studio development sample before 22 Dec; below the V10.3 floor; the topic may be revisited only with a distinct new interpretation"
+  },
+  {
+   "production": "studio-v85-averages-alt",
+   "post_id": null,
+   "concept": "averages: transfer raises both means",
+   "pillar": null,
+   "hook": null,
+   "mechanism": null,
+   "environment": null,
+   "status": "rejected",
+   "note": "studio development sample before 22 Dec; below the V10.3 floor; the topic may be revisited only with a distinct new interpretation"
+  },
+  {
+   "production": "studio-v86-potato-a",
+   "post_id": null,
+   "concept": "percent: potato paradox (concise edit)",
+   "pillar": null,
+   "hook": null,
+   "mechanism": null,
+   "environment": null,
+   "status": "rejected",
+   "note": "studio development sample before 22 Dec; below the V10.3 floor; the topic may be revisited only with a distinct new interpretation"
+  },
+  {
+   "production": "studio-v86-potato-b",
+   "post_id": null,
+   "concept": "percent: potato paradox (selected edit)",
+   "pillar": null,
+   "hook": null,
+   "mechanism": null,
+   "environment": null,
+   "status": "rejected",
+   "note": "studio development sample before 22 Dec; below the V10.3 floor; the topic may be revisited only with a distinct new interpretation"
+  },
+  {
+   "production": "studio-v87-pizza",
+   "post_id": null,
+   "concept": "area: 18-inch vs two 12-inch",
+   "pillar": null,
+   "hook": null,
+   "mechanism": null,
+   "environment": null,
+   "status": "rejected",
+   "note": "studio development sample before 22 Dec; below the V10.3 floor; the topic may be revisited only with a distinct new interpretation"
+  },
+  {
+   "production": "studio-v87-potato-c",
+   "post_id": null,
+   "concept": "percent: potato paradox (hybrid C)",
+   "pillar": null,
+   "hook": null,
+   "mechanism": null,
+   "environment": null,
+   "status": "rejected",
+   "note": "studio development sample before 22 Dec; below the V10.3 floor; the topic may be revisited only with a distinct new interpretation"
+  },
+  {
+   "production": "studio-v87b-pizza",
+   "post_id": null,
+   "concept": "area: 18-inch vs two 12-inch (release candidate)",
+   "pillar": null,
+   "hook": null,
+   "mechanism": null,
+   "environment": null,
+   "status": "rejected",
+   "note": "studio development sample before 22 Dec; below the V10.3 floor; the topic may be revisited only with a distinct new interpretation"
+  },
+  {
+   "production": "studio-v87b-monty",
+   "post_id": null,
+   "concept": "probability: 100-door Monty Hall (release candidate)",
+   "pillar": null,
+   "hook": null,
+   "mechanism": null,
+   "environment": null,
+   "status": "rejected",
+   "note": "studio development sample before 22 Dec; below the V10.3 floor; the topic may be revisited only with a distinct new interpretation"
+  },
+  {
+   "production": "studio-v87b-potato-c",
+   "post_id": null,
+   "concept": "percent: potato paradox C (release candidate)",
+   "pillar": null,
+   "hook": null,
+   "mechanism": null,
+   "environment": null,
+   "status": "rejected",
+   "note": "studio development sample before 22 Dec; below the V10.3 floor; the topic may be revisited only with a distinct new interpretation"
+  },
+  {
+   "production": "studio-v90-penny",
+   "post_id": null,
+   "concept": "exponential growth: penny doubling 30 days",
+   "pillar": null,
+   "hook": null,
+   "mechanism": null,
+   "environment": null,
+   "status": "rejected",
+   "note": "studio development sample before 22 Dec; below the V10.3 floor; the topic may be revisited only with a distinct new interpretation"
+  },
+  {
+   "production": "studio-v87b-pizza",
+   "post_id": null,
+   "concept": "Pizza paradox (area of one large vs two smalls)",
+   "status": "rejected",
+   "note": "release candidate before 22 Dec, below the V10.3 floor; revisit only as a new benchmark-level production"
+  },
+  {
+   "production": "studio-v87b-monty",
+   "post_id": null,
+   "concept": "100-door Monty Hall",
+   "status": "rejected",
+   "note": "release candidate before 22 Dec, below the V10.3 floor; revisit only as a new benchmark-level production"
+  },
+  {
+   "production": "studio-v87b-potato-c",
+   "post_id": null,
+   "concept": "Potato paradox",
+   "status": "rejected",
+   "note": "release candidate before 22 Dec, below the V10.3 floor; revisit only as a new benchmark-level production"
+  },
+  {
+   "production": "studio-v81-rope",
+   "post_id": null,
+   "concept": "Rope around the Earth",
+   "status": "rejected",
+   "note": "release candidate before 22 Dec, below the V10.3 floor; revisit only as a new benchmark-level production"
+  },
+  {
+   "production": "studio-v81-birthday",
+   "post_id": null,
+   "concept": "Birthday paradox",
+   "status": "rejected",
+   "note": "release candidate before 22 Dec, below the V10.3 floor; revisit only as a new benchmark-level production"
+  },
+  {
+   "production": "studio-v81-averages",
+   "post_id": null,
+   "concept": "Averages (balancing)",
+   "status": "rejected",
+   "note": "release candidate before 22 Dec, below the V10.3 floor; revisit only as a new benchmark-level production"
+  }
+ ]
+}

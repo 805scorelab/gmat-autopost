@@ -3117,6 +3117,25 @@
       }
     },
     {
+      "id": "sl-penny-v104",
+      "type": "reel",
+      "series": "805 Score Lab",
+      "scheduled_utc": "2026-12-22T23:00:00Z",
+      "studio": "studio-v104-penny",
+      "approval": "docs/studio/approvals/sl-penny-v104.json",
+      "media_branch": "media/sl-penny-v104",
+      "video": "sl-penny-v104.mp4",
+      "cover": "sl-penny-v104-cover.jpg",
+      "audio": "voiced",
+      "caption_file": "build/captions/sl-penny-v104.clean.txt",
+      "ground": null,
+      "grid_position": null,
+      "ai_generated": true,
+      "published_id": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
       "id": "2026-12-22-r2",
       "type": "reel",
       "series": "GMAT Trick",

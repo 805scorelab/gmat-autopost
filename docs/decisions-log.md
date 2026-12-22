@@ -439,3 +439,16 @@
   ("1,632 km" 62 px, "about a quarter of Earth's radius" gold 38 px); 152 km and Earth's radius labels 38 px; finale
   text drawn after the HUD shading band. Days 29-30 framed at 1.2 x the day-30 radius (shared scale).
 - Benchmark knowledge recorded in docs/studio/benchmark-penny.md. No publication schedule activated for this channel.
+
+## 22 Dec 2026: 805 Score Lab constitution V1.0, full autonomy (owner)
+- Owner: the creative development phase is complete; The Penny That Doubles V10.3 is the permanent minimum benchmark;
+  3 original videos a day; "Make it so there is no need for my approval anymore. All should be autonomous from now
+  on." and "an email ... only in case of emergency". Durable configuration: docs/studio/constitution.md (outranks
+  older studio and Reel rules).
+- Publisher: a Reel is published only with a passed benchmark approval (build/studio/gate.py). The v3 quiz Reels are
+  retired; the queued ones are held forever.
+- First film: sl-penny-v104 (V10.3 with all text inside Instagram's safe areas, designed cover, search-first caption),
+  queued 22 Dec 18:00 ET.
+- Story every day in the new premium static style (build/studio/story_studio.py), GMAT and master's applications.
+- Captions: hook with the main search phrase, 3-5 specific hashtags (Instagram cap 5 since Dec 2025).
+- Production moves to the scheduled task "805 Score Lab Studio" (3 runs a day); "Daily Reels" is turned off.
