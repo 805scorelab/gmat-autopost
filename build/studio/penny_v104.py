@@ -28,8 +28,8 @@ ID = "studio-v104-penny"
 SAFE_TOP, SAFE_BOTTOM, SAFE_RIGHT = 250, 1580, 960
 
 _put = Ty.put
-FIXED = {"o1": 280, "o2": 370, "o3": 430, "day": 280, "aft": 276, "run": 328, "win": 436, "ratio": 424,
-         "ratio2": 424, "same": 424, "leg": 1400}
+FIXED = {"o1": 280, "o2": 370, "o3": 430, "day": 280, "aft": 276, "run": 340, "win": 452, "ratio": 424,
+         "ratio2": 434, "same": 434, "leg": 1400}
 
 
 def put(img, s, x, y, *a, **k):
@@ -37,9 +37,9 @@ def put(img, s, x, y, *a, **k):
     if tag in FIXED:
         y = FIXED[tag]
     elif tag == "tot":
-        y = 386 if abs(y - 334) < .01 else 352 + 2 * (316 - y) / 42   # running total / big total (316 -> 274 old)
+        y = 390 if abs(y - 334) < .01 else 356 - 2 * (316 - y) / 42   # running total / big total (316 -> 274 old)
     elif tag == "today":
-        y = 436 if abs(y - 392) < .01 else 418
+        y = 442 if abs(y - 392) < .01 else 412
     return _put(img, s, x, y, *a, **k)
 
 
@@ -75,10 +75,10 @@ def qualifiers(img, a):
     if a <= 0:
         return
     x = 64
-    V3.put(img, "Theoretical stacks,", x, 462, 36, 900, P.IVORY, "lm", a, tag="fq1")
-    V3.put(img, "1.52 mm per penny.", x, 508, 34, 800, V3.QCOL, "lm", a, tag="fq2")
-    V3.put(img, "Heights to scale,", x, 556, 34, 800, V3.QCOL, "lm", a, tag="fq3")
-    V3.put(img, "widths exaggerated.", x, 602, 34, 800, V3.QCOL, "lm", a, tag="fq4")
+    V3.put(img, "Theoretical stacks,", x, 452, 36, 900, P.IVORY, "lm", a, tag="fq1")
+    V3.put(img, "1.52 mm per penny.", x, 498, 34, 800, V3.QCOL, "lm", a, tag="fq2")
+    V3.put(img, "Heights to scale,", x, 546, 34, 800, V3.QCOL, "lm", a, tag="fq3")
+    V3.put(img, "widths exaggerated.", x, 592, 34, 800, V3.QCOL, "lm", a, tag="fq4")
 
 
 V3.qualifiers = qualifiers
