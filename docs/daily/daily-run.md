@@ -79,7 +79,7 @@ follow card. Captions still pass the lint.
 ## 1. Plan tomorrow (US Eastern)
 | ET | Format | Rule |
 |---|---|---|
-| 07:30 | Story | top: yesterday's Story answer (`answer` field of the last Story) + 1-line reason; middle: a 5-second question |
+| 07:30 | Story (every day, owner 22 Dec) | premium static Story (`build/studio/story_studio.py`): yesterday's answer + 1-line reason; a 5-second question on GMAT Focus (Quant, Verbal, DI) or on master's applications (rounds, test policy, essays, scores; facts verified the same day on the school's or GMAC's own page, named on the card); one original graphic that sets up the question without giving it away |
 | 08:00 | Carousel | Quant PS or Data Insights (DS, table, graph, two-part) |
 | 12:30 | Reel (voiced) | one punchy Quant or DI insight: 60-Second Challenge, Trap Answer or Shortcut |
 | 18:00 | Carousel | Verbal (Critical Reasoning or a short RC passage) on most days; strategy once a week |
@@ -153,9 +153,15 @@ publish order 08:00 carousel, 12:30 reel, 18:00 carousel, 21:00 reel. Update the
   - Re-render: bumping `render_version` in brand.json makes `python3 build/rerender.py` rebuild every queued,
     unpublished v3 Reel (same id, slot, position). The daily Reels task runs it.
   - The v2 engine (`reel.py`, `reelkit.py`, `sample-v2-weighted.py`) is retired for new Reels; kept for reference.
-- Story: `story.make_story(...)`.
+- Story (owner, 22 Dec 2026: daily, static, same quality level as the films): `build/studio/story_studio.make_story`
+  with a graphic callable (e.g. `coin_grid`, or a new one drawn in the same palette). Navy security paper, emerald
+  guilloche, copper and gold; nothing essential above y 250 or below y 1640. The old `story.make_story` black card is
+  retired. Look at the JPEG at full size before queuing.
 - Captions: `build/captions/<id>.clean.txt`, then `python3 build/caption_lint.py` must PASS. Line 1 is the hook within
-  125 characters; 2 or 3 search phrases as normal sentences; one ask; max 5 hashtags; the line
+  125 characters and carries the main search phrase people actually type (Instagram search matches caption words;
+  hashtags are capped at 5 per post since Dec 2025). Then 2 or 3 search phrases as normal sentences, the key numbers,
+  the assumptions; one ask tied to the discovery (send/save); 3 to 5 hashtags, specific topic tags first (e.g.
+  #exponentialgrowth, #GMATquant, #MBAapplication), never generic reach tags; the line
   "Independent. Not affiliated with GMAC."; Reels add "Original audio by 805 Score Lab." and
   "Narration: AI-generated voice; script is our original work." No em dashes, links, bait or guarantees.
 - Rights note `docs/rights/posts/<id>.md` (who made each element; music class ORIGINAL_GENERATED).

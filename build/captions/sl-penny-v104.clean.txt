@@ -1,0 +1,15 @@
+Would you take $1 million now, or a penny that doubles every day for 30 days? The penny wins on day 27.
+
+The penny doubling challenge is exponential growth you can see. Each day pays double the day before and you keep every payment, so after day n you hold 2^n minus 1 cents.
+
+Day 10: $10.23. Day 20: $10,485.75, about 1% of the million. Day 27: $1,342,177.27. Day 30: $10,737,418.23, about 10.74 times the million.
+
+In the animation, area equals dollar value. Stacked at 1.52 mm per penny (US Mint specification), those 1,073,741,823 pennies would reach about 1,632 km, roughly a quarter of Earth's 6,371 km mean radius (NASA). A theoretical stack, not a buildable one.
+
+Send this to someone who would take the million.
+
+Original animation by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#exponentialgrowth #moneymath #wouldyourather #mathfacts #personalfinance
