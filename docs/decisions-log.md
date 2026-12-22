@@ -413,3 +413,15 @@
 - Ending tightened (hold 0.85 s; unspool 0.8 s; globe pull 0.95 s); 18.3 s (the longer day-27 line and the
   post-revelation hold account for the time over 17.5 s).
 - QC: -14.1 LUFS, -1.9 dBTP, 0 collisions, 0 numeric mismatches, 0 integrity findings, no static intervals.
+
+## 22 Dec 2026: Penny v102 (directive V10.2, Master Prompt V16.6), final publication master
+- build/studio/penny_v102.py renders studio-v102-penny.mp4 (studio only; not queued, not posted). v101 locked.
+- Root cause of the "pixelated" banknote field found and fixed: the note texture was sampled through a float32
+  coordinate offset (+1e6), which quantised each note into ~16 steps. Coordinates are now float64; the field is crisp
+  at every scale. (Lesson for the kit: never add large offsets to float32 texture coordinates.)
+- Regrouping no longer fades both coin levels at once (the disc stayed opaque).
+- Grouped coins labelled "each coin drawn = about N pennies"; HUD balances stay exact.
+- Camera for days 20-26 fits the million and the waiting payment; the shared scale widens smoothly into day 27.
+- Day-27 line: "it passes a million. Each payment still doubles." (payments double; the balance is 2^n - 1).
+- Ribbon coins tumble and turn edge-on only as they settle (no tube look). Ending tightened; 18.35 s.
+- QC: -14.1 LUFS, -1.9 dBTP, 0 collisions, 0 numeric mismatches, 0 integrity findings, no static intervals.
