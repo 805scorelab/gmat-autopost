@@ -372,3 +372,18 @@
   globe with Earth's radius to scale. Qualifications at 32 px.
 - QC: 16.4 s, -14.0 LUFS, -1.3 dBTP, 0 collisions, 0 numeric mismatches (HUD = model, settled coins = completed total
   every frame), 0 integrity findings, no static intervals, final-mix WER 0.02.
+
+## 22 Dec 2026: Penny v99 (directive V9.9, Master Prompt V15.7)
+- build/studio/penny_v99.py renders studio-v99-penny.mp4 (studio only; not queued, not posted). v98 circular
+  architecture kept.
+- Four payment states from one shared function (closing()): A completed ("Day n total"); B the next payment orbits
+  apart with gold-rimmed coins ("next payment"); C each coin joins as it lands and the HUD shows a labelled running total
+  of exactly the joined cents ("Day n+1 / running total / day n+1 payment joining"); D the completed day. The per-frame
+  check compares the HUD with the same model (0 mismatches).
+- Grouped coins: the outermost drawn coin is sized to its residual value; each whole disc gets an exact rim at
+  r = R x sqrt(V / 1,000,000); label "area = dollar value (whole discs)".
+- Finale: the finished disc stays whole and unspools from its edge as one continuous ribbon of coins that curls onto the
+  top of the stack (height = cents arrived); the million's disc folds into its 152 km stack first. Qualifications
+  appear during the build; radius and 152 km labels at 34 px.
+- Opening question stays until the first state appears.
+- QC: 16.4 s, -14.0 LUFS, -2.0 dBTP, 0 collisions, 0 numeric mismatches, 0 integrity findings, no static intervals.
