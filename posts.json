@@ -3212,9 +3212,10 @@
       "ground": null,
       "grid_position": null,
       "ai_generated": true,
-      "published_id": null,
+      "published_id": "18460254415130153",
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "published_at_utc": "2026-12-23T23:01:33+00:00"
     },
     {
       "id": "sl-buffon-v1",
