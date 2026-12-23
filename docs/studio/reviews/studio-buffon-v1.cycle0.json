@@ -1,0 +1,174 @@
+{
+ "production": "studio-buffon-v1",
+ "reviewer_session": "independent-reviewer-agent 2026-12-23T07:57:47Z",
+ "producer_session": "session_01GGU1R1EpQWw4LRopVjYCAA",
+ "scores": {
+  "hook": 9,
+  "originality_value": 8,
+  "math_integrity": 14,
+  "artwork": 10,
+  "animation_signature": 12,
+  "narrative_clarity": 8,
+  "typography_readability": 5,
+  "efficiency_retention": 6,
+  "payoff": 6,
+  "share_replay": 4,
+  "technical_audio": 3
+ },
+ "total": 85,
+ "hard_failures": {
+  "math_error": false,
+  "wrong_conclusion": false,
+  "misleading_graphic": false,
+  "unsupported_claim": false,
+  "unreadable_essential": false,
+  "unlicensed_asset": false,
+  "corrupted_animation": false,
+  "placeholder": false,
+  "inferior_artwork": false,
+  "slideshow_aesthetic": false,
+  "defective_transformation": false,
+  "cropped_content": false,
+  "missing_payoff": false,
+  "regression_vs_v103": true,
+  "platform_violation": false,
+  "wrong_account_config": false
+ },
+ "benchmark_comparison": "Hook: V10.3 opens on a personal money dilemma (a million now or a doubling penny) that makes every viewer pick a side; 'Throw matches on a floor. They find pi.' is a bold, clean claim with a falling match on frame 0, but it asks no question of the viewer and Buffon's needle is one of the most widely covered results in popular maths, so the curiosity gap is smaller. Math: both films are driven by one authoritative model; here the counters are the running values of one seeded 100,000-throw experiment (recomputed: 63,759 crossings, 3.1368), which is honest and better than a faked convergence. But V10.3 proves its claim completely on screen (2^n against the million), while this film's 'why' skips the key step: the ring shows 2 cuts for pi match lengths, then 'so one match: 2 over pi' needs the proportionality of expected cuts to length (Barbier), which is never shown or said; a careful viewer is left with an assertion. The ending also writes '2 x 100,000 / 63,759 = 3.14' with '=' for a rounded value. Artwork: V10.3 has a dense engraved guilloche, a patinated coin sprite, emerald references and a planet-scale finale; this film's lit matches, glowing crossing points and staggered plank floor are attractive in act 1, but the 100,000-match field becomes an undifferentiated grain (6.6-8.6 s), act 2 is one 280 px ring on an empty floor for about 5 s, and the final pile is a busy texture behind small text with a small ring. Animation: the throw-and-light accumulation and the bend of pi matches into a ring are real ideas, but both act changes (8.8-9.4 s and 14.6-15.6 s) are dissolves, not rigid transformations of the counted objects like V10.3's roll docking; the ring itself only translates and hops. Pacing: 19.6 s against 18.35 s, with a 1.4 s hold on 3.14 and a 3.3 s CTA hold; act 1 is brisk. Typography: karaoke dimming puts grey unspoken words over busy match fields (4.8-6.6 s), the transitional caption is unreadable at 9.0-9.2 s, and the '0.14' label runs to x 992, outside the 960 rail; V10.3's 62/38 px result column is cleaner. Payoff: the loop closes (ring logic explains the 3.14) but there is no second, bigger reveal comparable to the stack reaching a quarter of Earth's radius. Audio: parity (-14.0 LUFS, -2.1 dBTP, clean af_heart narration, strikes synced within about 0.11 s). Overall a correct, attractive film that does not reach the V10.3 bar.",
+ "frames_inspected": [
+  {
+   "t": 0.0,
+   "note": "Frame 0: 'Throw matches on a floor.' (white) / 'They find pi.' (gold, large) at y~300-470, x~205-875; one match falling over a staggered plank floor; handle @805scorelab at y~1568. Clean and inside the safe area."
+  },
+  {
+   "t": 0.3,
+   "note": "Matches land; a strike flash where a match crosses a seam. Sync records show strikes 95-110 ms late on the first throws (acceptable)."
+  },
+  {
+   "t": 1.2,
+   "note": "Several matches on the floor, crossing ones lit with a glowing ember at the seam; good material (heads, shadows, glow)."
+  },
+  {
+   "t": 2.5,
+   "note": "About a dozen matches; hook text still up. Note the floor also has horizontal plank-end joints, which matches visibly cross without being counted."
+  },
+  {
+   "t": 3.2,
+   "note": "HUD appears: THROWS 19 / CROSSING A LINE 12, assumption 'each match is one board wide'. Caption 'Count the ones that cross a line.' with karaoke dimming."
+  },
+  {
+   "t": 3.8,
+   "note": "Full-res crop: vertical seams highlighted with thin gold lines, crossing points marked with white dots; board 200 px, match ~195-200 px, consistent with length = width. A translucent in-flight match reads as a ghost."
+  },
+  {
+   "t": 4.8,
+   "note": "First estimate '2 x 30 / 18 = 3.33' fading in grey; caption 'Twice the throws, over the crossings:' entirely in dim grey at first."
+  },
+  {
+   "t": 5.3,
+   "note": "Full-res crop of HUD: '2 x 87 / 54 = 3.22' correct; flying matches pass over/near 'CROSSING A LINE' and '54' labels (busy but readable)."
+  },
+  {
+   "t": 6.0,
+   "note": "Dense field, 1,853 throws / 1,220 crossings -> 3.04 (the honest wobble). Full-res crop of caption: dim words 'the crossings:' are grey over bright match clutter, low contrast."
+  },
+  {
+   "t": 6.6,
+   "note": "26,509 / 16,872 -> 3.14; the field turns into a glowing grain; individual matches no longer read."
+  },
+  {
+   "t": 7.2,
+   "note": "Final count 100,000 / 63,759, '2 x 100,000 / 63,759 = 3.14' in gold; caption 'three point one four.' Matches recomputed facts."
+  },
+  {
+   "t": 7.6,
+   "note": "'pi = 3.14159...' appears beside 3.14; hold on the grain field begins (to ~8.6 s), little new information."
+  },
+  {
+   "t": 8.8,
+   "note": "HUD gone, 'Why?' caption on the grain; mostly empty frame."
+  },
+  {
+   "t": 9.0,
+   "note": "Transition: grain resolves into a full match carpet, 'Why pi?' in muted gold; caption 'Bend pi matches into a ring,' is unreadable over the carpet (~0.3 s)."
+  },
+  {
+   "t": 9.2,
+   "note": "Cross-dissolve from carpet to clean floor while one match slides out: a dissolve, not a rigid transformation of the field."
+  },
+  {
+   "t": 9.4,
+   "note": "Matches dock end to end into a line; one incoming match briefly at x up to ~1000 (transient, non-text)."
+  },
+  {
+   "t": 9.8,
+   "note": "Full-res crop of ruler: '1 2 3 0.14' over 'pi match lengths', bracket; segments ~280 px = board width. '0.14' label right edge at x 992, beyond the 960 rail (inside frame, not clipped)."
+  },
+  {
+   "t": 10.8,
+   "note": "The chain bends into an arc; clean geometry, contact shadow."
+  },
+  {
+   "t": 11.3,
+   "note": "Ring nearly closed, 3 match heads and the 0.14 piece visible; smooth bend."
+  },
+  {
+   "t": 11.6,
+   "note": "Closed ring with 'pi around' and '1 board wide' dimension; caption 'one board wide.' Ring diameter ~280 px = one board."
+  },
+  {
+   "t": 12.0,
+   "note": "HUD 'THE RING CUTS THE LINES 2 times, wherever it lands'; ring slides, highlighted seam, two white cut points."
+  },
+  {
+   "t": 12.4,
+   "note": "Full-res crop: near-tangent position, two cut points close together on the right seam; the ring's left rim sits just inside the next seam (visually touches its thickness, but only one seam highlighted). Large empty floor around the ring."
+  },
+  {
+   "t": 12.8,
+   "note": "Ring straddles a seam, 2 cuts; chime synced."
+  },
+  {
+   "t": 13.3,
+   "note": "Ring moves up, still 2 cuts; motion is plain translation."
+  },
+  {
+   "t": 13.9,
+   "note": "Header changes to 'pi match lengths: always 2 cuts' (fading in); caption 'so one match: 2 over pi.'"
+  },
+  {
+   "t": 14.2,
+   "note": "Ring lifted (bigger shadow) for a throw; no seam cut shown mid-air (correct)."
+  },
+  {
+   "t": 14.9,
+   "note": "Ring lands, 2 cuts; '1 match: 2 / pi cuts on average' fading in gold. The step from ring to single match (linearity of expectation) is asserted, never shown."
+  },
+  {
+   "t": 15.5,
+   "note": "Match pile dissolves in behind the ring as the camera pulls out; ring now ~180 px."
+  },
+  {
+   "t": 16.1,
+   "note": "Third line 'so 2 x 100,000 / 63,759 ~ pi' added; CTA starting to fade in grey."
+  },
+  {
+   "t": 17.0,
+   "note": "CTA 'Send this to someone / who thinks pi is just circles.' at y~1400-1500, handle at 1568; all inside safe area."
+  },
+  {
+   "t": 18.0,
+   "note": "CTA hold, slow drift; ring small in a busy, high-contrast pile."
+  },
+  {
+   "t": 19.53,
+   "note": "Last frame, full-res: three finale lines at y~290-450 (x 185-895) readable over a scrim; ring with two cut points on the glowing seam; mean pixel change vs 17.0 s is ~20/255, so not static. No em dashes anywhere."
+  }
+ ],
+ "weakest_points": [
+  "The proof skips its key step (13.9-16.1 s): the film shows that pi match lengths always cut 2 times, then asserts '1 match: 2 / pi cuts on average' without showing why expected cuts are proportional to length. Add one beat: e.g. cut the ring back into its pi matches and drop them separately, with a tally converging to 2 cuts per ring (each match carrying 2/pi on average), or show a bent noodle of 1 match length cutting as often on average as a straight one. Also write '~ 3.14' (or '= 3.1368...') instead of '= 3.14' at 7.2 s.",
+  "Spectacle and composition drop after act 1: the 100,000-match field collapses into a glowing grain (6.6-8.6 s, with a ~1.4 s hold), act 2 is one ~280 px ring on an empty floor for about 5 s (10.5-15.0 s), both act changes (8.8-9.4 s and 14.6-15.6 s) are dissolves, and the finale is a small ring in a busy pile. Keep individual matches legible at high counts (zoom out over a growing tiled floor, or aggregate into a visible histogram of crossings), turn the field into the ring with a rigid gather (matches flying in and docking) rather than a dissolve, frame the ring larger with several thrown rings leaving cut marks, and end on a clean, darker final image. Trim the 3.14 hold to ~0.5 s and the 3.3 s CTA hold to ~2 s.",
+  "Typography and visual rules: karaoke-dimmed unspoken words are grey over bright match clutter (4.8-6.6 s); the caption 'Bend pi matches into a ring,' is unreadable over the carpet at 9.0-9.2 s; the '0.14' label reaches x 992 at 9.8-10.6 s (outside the 960 rail); and the floor's horizontal plank-end joints are visible lines that matches and later the ring visibly cross but which are not counted (2.5-4.5 s, 12-15 s), which muddies 'cross a line'. Drop or brighten the dimming and add a scrim under captions, shift the ruler left about 40 px, and use full-length boards (no end joints) or dim the end joints to near invisibility."
+ ],
+ "notes": "Encoded file /home/claude/gmat-autopost/build/out/studio-buffon-v1/studio-buffon-v1.mp4: 1080x1920, 30 fps, H.264 High, yuv420p bt709, AAC LC 48 kHz stereo, 19.567 s (note: video.mp4 in the same folder differs byte-wise; only studio-buffon-v1.mp4 was reviewed). Measured with ebur128: -14.0 LUFS integrated, true peak -2.1 dBTP, LRA 3.0 LU; matches qc.json. qc.json: 0 text collisions, 0 numeric mismatches, 0 numeric-integrity findings, no static intervals; 66 sync events, max offset 114 ms (7 events over 50 ms, all strikes/rain/fill onsets, perceptually acceptable). Narration (qc words, all WER 0): 'Throw matches on a floor, and they find pi. Count the ones that cross a line. Twice the throws, over the crossings: three point one four. Why? Bend pi matches into a ring, one board wide. It always cuts the lines twice, so one match: two over pi. Send this to someone who thinks pi is just circles.' Facts recomputed by running the verification block: P(cross) = 2/pi by quadrature, film experiment seed 805 gives 63,759 crossings of 100,000 (3.13681), 3.52 at 51 throws, independent 4M Monte Carlo agrees, ring of diameter 1 meets seams at exactly 2 points in 500 sampled positions, polyline linearity check passes. On-screen spot checks: 2x87/54 = 3.22, 2x30/18 = 3.33, 2x1853/1220 = 3.04, 2x26509/16872 = 3.14; ring diameter ~280 px = board width; act-1 match length ~200 px = board width. No math error or wrong conclusion; the weak point is the unshown proportionality step. Handle @805scorelab visible on every inspected frame at y~1568; essential text inside y 250-1580; x within 65-960 except the '0.14' ruler label (right edge x 992, not clipped). No em dashes seen. Original synthesized assets per production; no licensing concern observed. Only hard failure: regression_vs_v103 (overall craft and retention below the benchmark). Total 85/100, below the 98 gate."
+}

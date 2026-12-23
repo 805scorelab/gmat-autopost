@@ -1,0 +1,166 @@
+{
+ "production": "studio-buffon-v1",
+ "reviewer_session": "independent-reviewer-agent 2026-12-23T08:21:01Z",
+ "producer_session": "session_01GGU1R1EpQWw4LRopVjYCAA",
+ "scores": {
+  "hook": 9,
+  "originality_value": 8,
+  "math_integrity": 13,
+  "artwork": 10,
+  "animation_signature": 12,
+  "narrative_clarity": 8,
+  "typography_readability": 5,
+  "efficiency_retention": 6,
+  "payoff": 6,
+  "share_replay": 4,
+  "technical_audio": 3
+ },
+ "hard_failures": {
+  "math_error": false,
+  "wrong_conclusion": false,
+  "misleading_graphic": false,
+  "unsupported_claim": false,
+  "unreadable_essential": false,
+  "unlicensed_asset": false,
+  "corrupted_animation": false,
+  "placeholder": false,
+  "inferior_artwork": false,
+  "slideshow_aesthetic": false,
+  "defective_transformation": false,
+  "cropped_content": false,
+  "missing_payoff": false,
+  "regression_vs_v103": true,
+  "platform_violation": false,
+  "wrong_account_config": false
+ },
+ "benchmark_comparison": "Hook: V10.3 opens on a personal money dilemma that forces every viewer to pick a side and predict. 'Throw matches on a floor. They find pi.' over a falling match on frame 0 is a clean, bold claim, but it poses no choice, and Buffon's needle is a widely covered result, so the curiosity gap is smaller. Math: every counter is the running value of one seeded 100,000-throw experiment (recomputed: 63,759 crossings, 3.1368, shown with an approximately sign), and the cycle-1 defect is gone: the ring no longer parts radially, the white cut markers sit exactly on the glowing seam in every inspected frame from 11.8 s to the last frame. But the key step (cuts add up piece by piece, so one match averages 2/pi) is still only written and pulsed piece by piece; it is not demonstrated, while V10.3 shows its threshold as a crossing event of the model itself. Artwork: lit matches, embers and the oak floor are attractive in act 1; the 100,000-match field still dissolves into undifferentiated grain held from about 6.6 to 8.2 s, and act 2 is one ring on a dark floor, against V10.3's engraved guilloche, patinated coins and planet-scale finale. Animation: the throw-and-light accumulation and the bend of pi matches into a ring are genuine ideas, but the carpet-to-clean-floor change (8.3-8.5 s) is still a cross-dissolve rather than a rigid transformation of the counted objects like V10.3's roll docking, and the piece highlights at 13.8-15.2 s read as a soft doubled band. Pacing: 19.4 s against 18.35 s with a long 3.3 s CTA hold on a slowly turning ring. Payoff: logically closed, but there is no second, bigger reveal comparable to the stack reaching a quarter of Earth's radius. Audio is at parity. Overall craft and retention remain below the benchmark.",
+ "frames_inspected": [
+  {
+   "t": 0.0,
+   "note": "Frame 0: 'Throw matches on a floor.' / gold 'They find pi.' at y~140-230 (scaled sheet) i.e. y~280-460 full res, x~205-875; one falling match; handle @805scorelab y~1568. Inside safe area."
+  },
+  {
+   "t": 0.4,
+   "note": "First matches land; crossing match lights with an ember at the seam; strike sync within ~0.1 s (qc sync)."
+  },
+  {
+   "t": 1.2,
+   "note": "Six or seven matches; lit crossers versus dull non-crossers read clearly."
+  },
+  {
+   "t": 2.5,
+   "note": "Fifteen-plus matches; good material (red heads, contact shadows, glow)."
+  },
+  {
+   "t": 3.3,
+   "note": "HUD THROWS 20 / CROSSING A LINE 12; assumption 'each match is one board wide'; caption 'Count the ones that cross a line.' readable."
+  },
+  {
+   "t": 4.8,
+   "note": "30 / 18, '2 x 30 / 18 ~' and 3.33 in grey (forming); correct. Full-res crop: caption 'Twice the throws, over the crossings:' in pale grey karaoke, still legible on dark floor."
+  },
+  {
+   "t": 5.5,
+   "note": "188 / 116 -> 3.24 (2x188/116 = 3.241, correct); field of matches dense but individual sticks read."
+  },
+  {
+   "t": 6.2,
+   "note": "4,753 / 3,086 -> 3.08 (correct); field becoming grain; caption over the clutter."
+  },
+  {
+   "t": 6.8,
+   "note": "51,897 / 33,066 -> 3.14 (3.139, correct); individual matches no longer read: uniform grain."
+  },
+  {
+   "t": 7.3,
+   "note": "Full-res crop: 100,000 / 63,759, '2 x 100,000 / 63,759 ~', gold 3.14 and 'pi = 3.14159...' in light grey; legible now; matches the facts record."
+  },
+  {
+   "t": 7.6,
+   "note": "Same HUD held over the grain, caption 'three point one four.'; little new information."
+  },
+  {
+   "t": 8.0,
+   "note": "HUD gone, grain only, caption still up: a near-empty beat."
+  },
+  {
+   "t": 8.2,
+   "note": "Camera in the carpet, 'Why pi?' title gold; matches visible again."
+  },
+  {
+   "t": 8.35,
+   "note": "Carpet half transparent over the clean floor, one match lifted: cross-dissolve, not a rigid transformation."
+  },
+  {
+   "t": 8.45,
+   "note": "Clean floor, two matches docking end to end; dissolve complete."
+  },
+  {
+   "t": 8.7,
+   "note": "Ruler 1, 2, 3, 0.14 with bracket 'pi match lengths' inside the 960 rail; '0.14' label small and dim."
+  },
+  {
+   "t": 9.5,
+   "note": "Ruler complete; caption 'Bend pi matches into a ring,' readable."
+  },
+  {
+   "t": 10.8,
+   "note": "Chain bends into an arc; clean geometry and contact shadow; caption 'one board wide.'"
+  },
+  {
+   "t": 11.5,
+   "note": "Ring closed, 'pi around' and '1 board wide' dimension (ring diameter = board width)."
+  },
+  {
+   "t": 12.0,
+   "note": "HUD 'THE RING CUTS THE LINES 2 times, wherever it lands'; ring near tangent to the seam, cut points on the seam."
+  },
+  {
+   "t": 12.6,
+   "note": "Ring straddles the seam, two white cut points exactly on the glowing line."
+  },
+  {
+   "t": 13.3,
+   "note": "Ring re-landed, two cuts on the seam, HUD '2'."
+  },
+  {
+   "t": 13.8,
+   "note": "Header 'ring = pi match lengths: always 2 cuts'; pieces stay in place (no radial split); cut markers on the seam (cycle-1 defect fixed)."
+  },
+  {
+   "t": 14.0,
+   "note": "Full-res crop: 'cuts add up piece by piece' grey; one piece highlighted with a glow band slightly offset from the stroke, reads as a doubled stroke; small gaps between the four pieces."
+  },
+  {
+   "t": 14.9,
+   "note": "'1 match: 2 / pi cuts on average' gold appears; pieces pulse in turn; markers on seam."
+  },
+  {
+   "t": 15.6,
+   "note": "All pieces lit; ring turns slowly; markers still on the seam."
+  },
+  {
+   "t": 16.3,
+   "note": "CTA 'Send this to someone / who thinks pi is just circles.' at y~1660-1710 sheet scale -> y~1400-1515 full res; 'so 2 x 100,000 / 63,759 ~ pi' added at top."
+  },
+  {
+   "t": 17.2,
+   "note": "CTA hold; ring turning, camera slow push; cut markers on seam."
+  },
+  {
+   "t": 18.2,
+   "note": "CTA hold continues; little change for over 2 s."
+  },
+  {
+   "t": 19.38,
+   "note": "Last frame full-res crops: top block 'ring = pi match lengths: always 2 cuts' / 'cuts add up piece by piece' / gold '1 match: 2 / pi cuts on average' / 'so 2 x 100,000 / 63,759 ~ pi' at y~270-500, x~165-930; both cut markers exactly on the seam at x~790; CTA inside x 130-950; handle visible; no em dashes."
+  }
+ ],
+ "weakest_points": [
+  "The linearity step is still asserted, not shown (13.8-15.6 s): 'cuts add up piece by piece' and '1 match: 2 / pi cuts on average' are text while the four pieces merely pulse in place; the glow highlight even reads as a slightly offset doubled stroke at 14.0 s. Show it: throw the pi pieces separately a few times with a running cuts-per-piece tally converging to 2/pi, or drop a bent noodle and a straight match side by side with matching average counts.",
+  "Middle sag and a dissolve where a transformation belongs (6.6-8.5 s): from about 6.6 s the 100,000-match field is undifferentiated grain, 3.14 is held over it until ~8.0 s with an almost empty beat at 8.0 s, and the carpet cross-dissolves into the clean floor at 8.3-8.5 s instead of the counted matches being rigidly lifted out and docked into the ruler.",
+  "Weak finale and long CTA hold (16.1-19.4 s): the ending is the same ring slowly turning under four text lines for 3.3 s, with no second, bigger reveal in a new representation (V10.3's stack reaching a quarter of Earth's radius). Trim the hold and add a closing payoff, for example the 63,759 lit matches regrouping into the ring count or the estimate converging on screen."
+ ],
+ "notes": "Encoded file build/out/studio-buffon-v1/studio-buffon-v1.mp4: 1080x1920, 30 fps, H.264, AAC 48 kHz stereo, 19.43 s. ebur128: -14.0 LUFS integrated, true peak -2.0 dBTP, LRA 2.8 LU (matches qc.json). qc.json: 0 text collisions, 0 numeric mismatches, 0 integrity findings, no static intervals; sync offsets mostly under 10 ms, a few strikes ~100-110 ms. Narration all takes WER 0; af_heart. Verification block run: all checks pass (63,759 crossings, 3.13681). On-screen arithmetic spot-checked at 4.8, 5.5, 6.2, 6.8, 7.3 s: correct. Change versus cycle 1: SPLIT = 0 in buffon_v1.py, the pieces no longer move apart, so the cut markers (computed from the circle, which only rotates about its centre) stay exactly on the seam through the CTA and last frame; misleading_graphic is therefore false now. 'pi = 3.14159...' is now light enough to read. Remaining: linearity asserted, grain hold, carpet dissolve, no second reveal, karaoke grey captions. All essential text within y 250-1580, x 65-960; handle visible on every frame; no em dashes; original procedural art and synthesized sound. regression_vs_v103 = true: craft and retention below the benchmark. Total 84/100, below the 98 gate.",
+ "total": 84
+}

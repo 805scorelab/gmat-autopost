@@ -1,0 +1,17 @@
+Buffon's needle: throw matches on a wooden floor and they find pi. We threw 100,000 and got 3.14.
+
+How to estimate pi with random matches: each match is exactly as long as a floorboard is wide. Count the throws, count the matches that cross a line between boards, then divide twice the throws by the crossings.
+
+Our run: 100,000 random throws (one fixed random seed, chosen before the first run), 63,759 crossings. 2 x 100,000 / 63,759 = 3.137, which rounds to 3.14. Real pi is 3.14159...
+
+Why it works: bend pi match lengths into a ring one board wide. Wherever it lands, it cuts the lines at exactly 2 points. Expected crossings grow in proportion to length, so one match crosses 2/pi of the time.
+
+Assumptions: random position and angle, matches treated as thin segments, match length equal to board width.
+
+Save this for the next time someone asks what pi has to do with chance.
+
+Original animation by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#buffonsneedle #pi #probability #mathfacts #montecarlo

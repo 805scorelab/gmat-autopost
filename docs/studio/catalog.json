@@ -43,6 +43,26 @@
    "lessons": "Rejected 22 Dec 2026 after 2 correction cycles: independent reviews 87, 85, 87, each with regression_vs_v103 (craft and retention below V10.3). Maths, audio, safe areas and handle passed every time. Recurring gaps: length 22-26 s vs 18.35 s, frame density (two gears on a plain plate, straight-track section shrinks the subject), holds after reveals. The unroll-and-curl mechanism was rated the strongest, original part; code build/studio/gears_v1.py, cover build/studio/gears_cover.py, caption build/captions/sl-gears-v1.clean.txt kept for reuse."
   },
   {
+   "production": "studio-buffon-v1",
+   "post_id": null,
+   "concept": "Buffon's needle: matches one board wide thrown on floorboards; 2 x throws / crossings tends to pi; ring proof (pi match lengths always cut the seams twice)",
+   "pillar": "C probability and chance",
+   "hook": "Throw matches on a floor, and they find pi.",
+   "mechanism": "seeded 100,000-throw experiment (crossing matches lit gold, live counters and estimate 3.14) with an exponential pull-back; pi match lengths line up, bend into a ring one board wide that always cuts the seams at 2 points",
+   "environment": "dark smoked-oak plank floor in warm low light, pale matches with red heads, gold light on crossings",
+   "palette": "smoked oak/pale wood/match red/gold/ivory",
+   "cta": "Send this to someone who thinks pi is just circles.",
+   "duration_s": 19.43,
+   "status": "rejected",
+   "verification": "docs/studio/verification/studio-buffon-v1.md",
+   "review": "docs/studio/reviews/studio-buffon-v1.json (final 84); cycle0 85, cycle1 83 (misleading_graphic: cut markers left the seam when the ring split, fixed in cycle 2)",
+   "approval": null,
+   "scheduled_utc": null,
+   "published_id": null,
+   "performance": {},
+   "lessons": "Rejected 23 Dec 2026 after 2 correction cycles: independent reviews 85, 83, 84, each with regression_vs_v103. Facts, audio (-14.0 LUFS, -2.0 dBTP), render QC and safe areas passed. Recurring gaps: the linearity step (why one match gives 2/pi) is told in text, not shown; the 100,000-match field reads as uniform grain and the act change is a cross-dissolve instead of moving the counted objects; no second, bigger reveal in the finale. Strongest parts: the honest seeded experiment with live counters, and the line-up and bend of pi match lengths into a ring that fits one board. Code build/studio/buffon_v1.py, cover build/studio/buffon_cover.py, caption build/captions/sl-buffon-v1.clean.txt kept for reuse."
+  },
+  {
    "production": "studio-sample-05",
    "post_id": null,
    "concept": "percent -50/+50",

@@ -1,0 +1,7 @@
+PASS overall 89
+line 1 (125): "Buffon's needle: throw matches on a wooden floor and they find pi. We threw 100,000 and got 3.14."
+  slop: 100
+  characters: 100
+  specificity: 66
+  burstiness: 81
+  structure: 100
