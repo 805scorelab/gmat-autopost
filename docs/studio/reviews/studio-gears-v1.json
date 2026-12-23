@@ -1,0 +1,150 @@
+{
+ "production": "studio-gears-v1",
+ "reviewer_session": "independent-reviewer-agent 2026-12-23T01:26:11Z",
+ "producer_session": "session_01GGU1R19a8qVoWXM1HMeUmU",
+ "scores": {
+  "hook": 9,
+  "originality_value": 8,
+  "math_integrity": 15,
+  "artwork": 10,
+  "animation_signature": 13,
+  "narrative_clarity": 9,
+  "typography_readability": 5,
+  "efficiency_retention": 5,
+  "payoff": 6,
+  "share_replay": 4,
+  "technical_audio": 3
+ },
+ "total": 87,
+ "hard_failures": {
+  "math_error": false,
+  "wrong_conclusion": false,
+  "misleading_graphic": false,
+  "unsupported_claim": false,
+  "unreadable_essential": false,
+  "unlicensed_asset": false,
+  "corrupted_animation": false,
+  "placeholder": false,
+  "inferior_artwork": false,
+  "slideshow_aesthetic": false,
+  "defective_transformation": false,
+  "cropped_content": false,
+  "missing_payoff": false,
+  "regression_vs_v103": true,
+  "platform_violation": false,
+  "wrong_account_config": false
+ },
+ "benchmark_comparison": "Hook: V10.3 opens with a money-stakes dilemma (a million now or a doubling penny) that creates tension; this film's 'How many turns?' is crisp and visual but lower-stakes, and the coin rotation paradox is far better known than the penny question, so curiosity is smaller for many viewers. Math: both are exact and model-driven (counter = floor of model turns, hand angle = psi), and here every claim checks (2, 1 at halfway at the cusp, 1 on the straight track, +1 from curvature 2 pi, 45/15 + 1 = 4); parity with V10.3. Artwork: V10.3 has a dense engraved guilloche field, a studio coin sprite with patina, emerald references and a planet-scale finale; this film has two well-lit metal gears, a glowing trace and a fish-scale field, elegant but sparse, with large empty areas during the straight-track act. Animation: the unroll-into-rack and curl-back transformation is a real signature on the level of V10.3's rigid roll docking, but there is only one such idea and the second lap is a repeat of the first at another ratio. Pacing: 22.6 s against 18.35 s, with a 1.4 s post-lap hold and about 4 s of near-static ending; V10.3 never idles that long. Typography: V10.3 kept results in a column at 62/38 px; here the karaoke dimming, the split 'Curving the track into a' card and a 3-frame 'TURNS 0 unrolling not 1' contradiction are below that finish. Payoff: 'Four turns, not three' plus the equation is satisfying and correct but smaller than V10.3's two-stage reveal (crossing the million, then stack to Earth). Audio: equal (-14.0 LUFS, -1.7 dBTP, clean narration, events synced). Overall a clean, correct, good film that does not reach the V10.3 bar.",
+ "frames_inspected": [
+  {
+   "t": 0.0,
+   "note": "Hook card: 'One lap around an identical gear. / How many turns?' (gold 92px-class) at y~280-420, x 105-920; brass and steel gears meshed, red hand up; handle @805scorelab at y~1567. Clean, inside safe area. Frame 0 is static apart from the hand; motion starts at 0.3 s."
+  },
+  {
+   "t": 0.8,
+   "note": "Lap begins, cardioid trace starts at the hand tip; teeth mesh cleanly."
+  },
+  {
+   "t": 1.6,
+   "note": "Full-res crop of the mesh: teeth interleave without visible interpenetration; bevels carry a brushed striation that reads slightly noisy at 2x but acceptable."
+  },
+  {
+   "t": 2.4,
+   "note": "HUD replaces the hook ('TURNS 0 around'); trace a quarter done."
+  },
+  {
+   "t": 3.17,
+   "note": "Halfway: counter flips to 1 exactly as the hand points straight at the fixed gear (cusp of the cardioid); chime lands within 2 ms. Strong moment."
+  },
+  {
+   "t": 4.5,
+   "note": "Second half of lap; caption 'Halfway around, it has already turned once.' karaoke-highlighted; unspoken words dimmed to ~40% grey."
+  },
+  {
+   "t": 6.03,
+   "note": "End of lap: complete cardioid, counter 2, '1 lap  not 1' in red, caption 'One lap, two turns.' Layout clean."
+  },
+  {
+   "t": 6.8,
+   "note": "Hold on the completed lap, ~1.4 s of near-static picture."
+  },
+  {
+   "t": 7.45,
+   "note": "Defect: counter resets 2 -> 0 with 'unrolling' while the red 'not 1' tag is still fading out for ~3 frames, so the HUD momentarily reads 'TURNS 0 unrolling not 1'."
+  },
+  {
+   "t": 7.95,
+   "note": "Unroll: the steel gear loses hub and spokes and its toothed rim opens from the contact point into an arc; continuous and readable, a genuine transformation rather than a cut."
+  },
+  {
+   "t": 8.1,
+   "note": "Unroll mid-way, camera pulling out; the free end of the rack swings to x~980 (beyond 960 rail, non-text, transient, not cropped by the frame)."
+  },
+  {
+   "t": 8.44,
+   "note": "Track straight; gear now small (about 90 px radius) and the composition uses only the middle third of the frame; lots of empty field."
+  },
+  {
+   "t": 9.5,
+   "note": "Roll along the rack at half distance: hand points down at the contact point, counter ring half full at 0, cycloid trace drawn behind the gear. Crop: rack teeth and gear teeth mesh plausibly."
+  },
+  {
+   "t": 10.52,
+   "note": "End of straight roll: counter 1, two cycloid half-arches meeting at a cusp, caption 'it turns just once.'; chime synced."
+  },
+  {
+   "t": 11.1,
+   "note": "Curl begins: '1 rolling' sub-label; caption card reads 'Curving the track into a' (phrase broken mid noun phrase, continued on the next card)."
+  },
+  {
+   "t": 12.4,
+   "note": "Curl in progress: track bends, gear rides the free end and rotates; caption 'circle adds one more turn.'"
+  },
+  {
+   "t": 13.72,
+   "note": "Track closed into the gear again, counter 2, '1 rolling + 1 lap = 2'; chime on the closing frame."
+  },
+  {
+   "t": 14.45,
+   "note": "Gear grows 'gear size x1.6' with integer tooth counts (no tooth popping seen), spokes redrawn; camera reframes smoothly."
+  },
+  {
+   "t": 15.4,
+   "note": "'gear size x3.0' fades and HUD 'TURNS 0  3x bigger gear' returns; no overlap between the two labels."
+  },
+  {
+   "t": 16.6,
+   "note": "Second lap, fast; ticks per tooth (some 50-110 ms off in dense run but perceptually continuous)."
+  },
+  {
+   "t": 17.23,
+   "note": "Counter 3 at two-thirds; small gear at x~75 (inside 65 margin, tight); trace behind the gear openings."
+  },
+  {
+   "t": 18.49,
+   "note": "Lap complete: 3-cusped epicycloid, counter 4, '3 rolling + 1 lap = 4', caption 'Four turns, not three.' Correct and clear."
+  },
+  {
+   "t": 19.3,
+   "note": "Hold; slow push only."
+  },
+  {
+   "t": 20.1,
+   "note": "CTA 'Send this to someone / who would say one.' at y~1400-1515, handle at 1567: inside safe area."
+  },
+  {
+   "t": 21.0,
+   "note": "CTA hold, slow zoom; trace lobes span x~78-945."
+  },
+  {
+   "t": 22.5,
+   "note": "Last frame: visible seam/colour step in the epicycloid trace on the right lobe near (935, 965) in the held final image; otherwise clean."
+  }
+ ],
+ "weakest_points": [
+  "Pacing and length: 22.6 s vs 18.35 s for V10.3, with ~1.4 s static hold after the first lap (6.0-7.5 s) and ~4 s of near-static ending (18.5-22.6 s). Cut the post-lap hold to ~0.5 s, overlap the 'bigger gear' setup with the curl close, and start the CTA right after 'Four turns, not three' to land near 18-19 s.",
+  "Visual density and spectacle below V10.3: two gears on a plain fish-scale field, and in the straight-track act (8.4-11 s) the gear shrinks to ~90 px radius with the middle third of the frame used. Keep the camera tighter on the rack, add richer material (engraved plate/guilloche, light sweep on the metal, contact shadows on the rack) and a second representation in the payoff (e.g., ghost copies of the gear at each full turn around the big gear, or the 3 + 1 split shown on the trace).",
+  "Typography/state polish: the HUD reads 'TURNS 0 unrolling not 1' for ~3 frames at 7.45 s (clear the 'not 1' tag before the counter resets); caption card 'Curving the track into a' breaks the phrase (re-split as 'Curve the track into a circle' / 'and it adds one more turn'); fix the seam in the final epicycloid trace at about (935, 965) on the held CTA frame; raise the dimmed unspoken caption words above ~40% grey or drop karaoke dimming."
+ ],
+ "notes": "Encoded file: 1080x1920 30 fps H.264, AAC 48 kHz, 22.567 s. Measured: -14.0 LUFS integrated, -1.7 dBTP, LRA 1.8 LU. Final-mix transcript matches the script word for word ('One lap around an identical gear. How many turns? Halfway around, it has already turned once. One lap two turns. On a straight track of the same length, it turns just once. Curving the track into a circle adds one more turn. Around a gear three times bigger. Four turns not three. Send this to someone who would say one.'). Math recomputed: turns per external lap = R/r + 1, 135/135 -> 2, 405/135 (45/15 teeth) -> 4; at theta = pi on equal gears psi = 2 pi and the tip lies on the fixed pitch circle (cusp), matching the frame at 3.17 s; straight track 2 pi R / 2 pi r = 1; curvature (1/R)(2 pi R) = 2 pi adds one turn; cusp positions (bottom for the cardioid; 60/180/300 deg for ratio 3 with the hand starting outward) match the drawn curves. No unsupported claims, no em dashes seen, handle @805scorelab on every frame inspected, all essential text inside y 250-1580 / x 65-960. Only hard failure: regression_vs_v103 (overall craft and retention below the benchmark). Total 87/100, below the 98 gate."
+}

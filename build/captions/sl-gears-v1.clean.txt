@@ -1,0 +1,15 @@
+Roll a gear once around an identical gear: how many turns does it make? 2, not 1.
+
+This is the coin rotation paradox, shown with 2 watch gears of 15 teeth each. Halfway around, the rolling gear has already turned once, and its hand touches the fixed gear at that moment.
+
+Why 2? Rolled along a straight track as long as the lap, the gear turns exactly 1 time. Curl that track back into a circle and the gear rides around it, which adds 1 more turn. Around a gear 3 times bigger (45 teeth), it makes 4 turns, not 3.
+
+The rule: turns = (big radius / small radius) + 1, for rolling around the outside without slipping. The gold curves are the paths of the hand tip: a cardioid, then an epicycloid with 3 cusps.
+
+Send this to someone who would say one.
+
+Original animation by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#coinrotationparadox #geometry #mathpuzzle #epicycloid #mathfacts

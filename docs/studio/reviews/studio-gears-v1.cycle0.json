@@ -1,0 +1,186 @@
+{
+ "production": "studio-gears-v1",
+ "reviewer_session": "independent-reviewer-agent 2026-12-23T01:00:23Z",
+ "producer_session": "session_01GGU1R19a8qVoWXM1HMeUmU",
+ "scores": {
+  "hook": 8,
+  "originality_value": 8,
+  "math_integrity": 15,
+  "artwork": 11,
+  "animation_signature": 13,
+  "narrative_clarity": 9,
+  "typography_readability": 5,
+  "efficiency_retention": 5,
+  "payoff": 6,
+  "share_replay": 4,
+  "technical_audio": 3
+ },
+ "total": 87,
+ "hard_failures": {
+  "math_error": false,
+  "wrong_conclusion": false,
+  "misleading_graphic": false,
+  "unsupported_claim": false,
+  "unreadable_essential": false,
+  "unlicensed_asset": false,
+  "corrupted_animation": false,
+  "placeholder": false,
+  "inferior_artwork": false,
+  "slideshow_aesthetic": false,
+  "defective_transformation": false,
+  "cropped_content": false,
+  "missing_payoff": false,
+  "regression_vs_v103": true,
+  "platform_violation": false,
+  "wrong_account_config": false
+ },
+ "benchmark_comparison": "Hook: V10.3 opened with a stakes question and immediate motion (the note fan opening, the dive into the cent); this film holds two static meshed gears for 3.9 s with only a slow push-in, and repeats 'How many turns?' at top and bottom, so its first seconds are weaker. Math integrity matches V10.3: one model (psi = s/r + k s) drives counter, hand and traces, and every claim (2 turns, 1 at halfway, 1 on the straight track, +1 from curling, 4 around a 3x gear, cardioid and 3-cusp epicycloid) is correct. Artwork: brushed gold and steel gears with bevels, shadows and clean meshing are premium, but the scene is sparser than V10.3's layered guilloche, notes and globe. Animation signature: the rim unrolling into a rack and the rack curling back into a circle are a genuine, well-executed transformation on the level of V10.3's rigid rolls; the switch to the bigger gear, however, is a crossfade, whereas V10.3 never dissolved one object into another. Narrative: eight clear beats with a good causal decomposition, comparable to V10.3's six. Retention: 25.9 s against V10.3's 18.35 s, with a static hook, a 1.5 s hold after lap one and a largely static 2.7 s CTA; V10.3 kept the finale moving. Payoff: '3 rolling + 1 lap = 4' is clean but smaller in emotional scale than 'the penny wins' plus the Earth comparison. Audio is on spec (-14.0 LUFS, -1.4 dBTP, clean narration). Overall clearly good, but below the V10.3 benchmark, mainly on hook, pacing and the gear-change transition.",
+ "frames_inspected": [
+  {
+   "t": 0.0,
+   "note": "Frame 0: two meshed gears (gold with red hand above, steel below), title 'One lap around an identical gear. / How many turns?' at top, caption 'Roll this gear once', handle @805scorelab at y~1450. All inside safe area. Gears are static; only a slow push-in."
+  },
+  {
+   "t": 0.5,
+   "note": "Same composition; caption karaoke advancing. No gear motion."
+  },
+  {
+   "t": 1.5,
+   "note": "Same; 'around an identical one.' Still no rolling. Question text duplicated top and bottom."
+  },
+  {
+   "t": 3.0,
+   "note": "Same; 'How many turns?' at both top and bottom. 3 s into the film nothing has moved except an ~8% push-in."
+  },
+  {
+   "t": 3.9,
+   "note": "Title fades out, camera pulls back; HUD appears. Roll begins at A0 = 3.93 s."
+  },
+  {
+   "t": 5.0,
+   "note": "HUD 'TURNS 0 / 1 lap' with progress ring; gold gear on the upper right of steel gear, trace starting. '1 lap' reads ambiguously while 0 laps are done."
+  },
+  {
+   "t": 5.5,
+   "note": "Quarter lap: hand points straight down (psi = pi, correct). Caption for the next line already visible but dimmed."
+  },
+  {
+   "t": 6.03,
+   "note": "Halfway: gold gear below, hand points up at the fixed gear centre, counter ticks to 1, trace at the cusp. Narration 'Halfway around, it has already turned once' agrees."
+  },
+  {
+   "t": 7.2,
+   "note": "Three-quarter lap, counter 1, cardioid nearly closed. Clean."
+  },
+  {
+   "t": 8.2,
+   "note": "Lap complete: counter 2, red 'not 1' label above the hand tip (about 45 px clearance, no collision), full cardioid with glow. 'One lap, two turns.'"
+  },
+  {
+   "t": 9.5,
+   "note": "Hold on result, minimal motion (~1.5 s of near-static hold 8.6-10.0)."
+  },
+  {
+   "t": 10.15,
+   "note": "Unroll begins: fixed gear's hub and spokes vanish, leaving a toothed ring; HUD switches to 'straight track'."
+  },
+  {
+   "t": 10.3,
+   "note": "Ring opens at the top; previous trace removed."
+  },
+  {
+   "t": 10.5,
+   "note": "Rim unrolling as a toothed arc with the gold gear sitting on its start. Smooth, no tearing."
+  },
+  {
+   "t": 11.0,
+   "note": "Fully straight rack; its right end reaches x~965, marginally past the x 960 line (non-essential object, not cropped)."
+  },
+  {
+   "t": 11.6,
+   "note": "Camera re-frames; gear begins to roll along the rack, rack teeth mesh cleanly at full resolution."
+  },
+  {
+   "t": 11.8,
+   "note": "Full-res crop: gear teeth interleave correctly with rack teeth; cycloid trace starts at the top of the gear."
+  },
+  {
+   "t": 12.2,
+   "note": "Past the cycloid cusp, counter 0 (floor), 'it turns just once.'"
+  },
+  {
+   "t": 12.9,
+   "note": "End of track: counter 1, hand straight up, one cycloid arch traced. Gear centre at the rack end."
+  },
+  {
+   "t": 13.7,
+   "note": "'track curled' label already in HUD before curling has begun (label leads the action)."
+  },
+  {
+   "t": 14.8,
+   "note": "Track curling into a circle with the gear riding its end at the bottom; hand points down, '1 rolling' formula visible. Strongest original moment of the film."
+  },
+  {
+   "t": 15.6,
+   "note": "Circle almost closed (small gap at top), gear on top, counter still 1 with ring near full."
+  },
+  {
+   "t": 16.1,
+   "note": "Circle closed into the fixed gear (hub and spokes return), counter 2, '1 rolling + 1 lap = 2'. Chime lands on the event."
+  },
+  {
+   "t": 16.75,
+   "note": "HUD already reads 'TURNS 0 / 3x bigger gear' while the identical gear and the old '= 2' formula are still on screen: a brief label/visual mismatch."
+  },
+  {
+   "t": 17.1,
+   "note": "Change to bigger gear is a dissolve: the old fixed gear ghosts out, the gold gear rides up; not a physical transformation."
+  },
+  {
+   "t": 17.4,
+   "note": "45-tooth gear appears, small gold gear on top. Clean art."
+  },
+  {
+   "t": 18.8,
+   "note": "Second lap under way, counter 0 with ring, epicycloid trace."
+  },
+  {
+   "t": 19.4,
+   "note": "Halfway around the big gear, counter 2 (theta = pi gives psi = 4 pi, correct). Full-res crop: meshing clean."
+  },
+  {
+   "t": 19.8,
+   "note": "Three-quarter lap, counter 3, correct."
+  },
+  {
+   "t": 20.2,
+   "note": "Counter 3, gear at upper left, three-lobed trace nearly complete."
+  },
+  {
+   "t": 21.1,
+   "note": "Lap complete: counter 4, '3 rolling + 1 lap = 4', 3-cusped epicycloid; left lobe at x~120, inside safe area. 'Four turns, not three.'"
+  },
+  {
+   "t": 22.3,
+   "note": "Hold; caption fully lit."
+  },
+  {
+   "t": 23.2,
+   "note": "CTA 'Send this to someone / who would say one.' in two weights; outro swell."
+  },
+  {
+   "t": 24.5,
+   "note": "CTA hold, slow push-in only."
+  },
+  {
+   "t": 25.9,
+   "note": "Last frame: same CTA composition, all text inside y 250-1580 and x 65-960, handle @805scorelab correct."
+  }
+ ],
+ "weakest_points": [
+  "Hook (0-3.9 s): the gears do not move at all, there is only a slow push-in, and 'How many turns?' appears twice (title and caption). Start the roll (or a teaser spin with the counter) within 0.5 s, keep one copy of the question, and cut the opening to about 2 s.",
+  "Change to the bigger gear (16.6-17.6 s) is a crossfade: the old fixed gear ghosts out while the HUD already reads '3x bigger gear / TURNS 0' over the old gear and the stale '1 rolling + 1 lap = 2'. Replace this with a physical transformation (for example the fixed gear growing tooth by tooth from 15 to 45 with the gold gear riding outward), and switch the HUD label at the same frame as the visual.",
+  "Pacing and length: 25.9 s against the benchmark's 18.35 s, with near-static holds at 8.6-10.0 s and 16.2-16.6 s and a mostly static 2.7 s CTA. Tighten the holds, keep the finale moving under the CTA (for example the gold gear completing a slow second lap), and make the HUD context labels ('1 lap', 'track curled') read as goals or switch at their event instead of ahead of it."
+ ],
+ "notes": "Measured: 1080x1920 H.264 30 fps, AAC LC 48 kHz stereo, 25.93 s; ebur128 -14.0 LUFS integrated, -1.4 dBTP true peak, LRA 3.7 LU. Whisper transcript of the final mix matches the script word for word (only punctuation differs). Math checked independently: turns per lap = (R + r)/r gives 2 for equal gears and 4 for 45:15 teeth; on equal gears at theta = pi, psi = 2 pi with the hand tip on the fixed pitch circle (cardioid cusp); straight track 2 pi R with R = r gives 1 turn; curling a length 2 pi R track to curvature 1/R turns its end tangent by 2 pi, giving +1; the on-screen counter is consistent at the 1/4, 1/2, 3/4 and full lap points I checked (0,1,1,2 and 2,3,4). No unsupported claims, the SAT anecdote is correctly left out. Safe areas respected for all essential text; the straight rack's end briefly reaches x~965 (decorative, not cropped). Gear meshing is clean at full resolution, no aliasing or compression artifacts seen. Sound: chimes land on counter events and the low tone on lap completion; some meshing ticks are off their tooth events by up to about 110 ms (qc sync list), which is audible as a slightly loose rattle but not a defect. regression_vs_v103 is marked true because the overall film (hook, pacing, the gear-change dissolve) is below the V10.3 benchmark; no other hard failure is present. Total 87/100, below the 98 publication threshold."
+}
