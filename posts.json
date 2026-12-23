@@ -3272,6 +3272,25 @@
       "published_id": null,
       "attempts": 0,
       "last_error": null
+    },
+    {
+      "id": "sl-cubes-v1",
+      "type": "reel",
+      "series": "805 Score Lab",
+      "scheduled_utc": "2026-12-24T17:30:00Z",
+      "studio": "studio-cubes-v1",
+      "approval": "docs/studio/approvals/sl-cubes-v1.json",
+      "media_branch": "media/sl-cubes-v1",
+      "video": "sl-cubes-v1.mp4",
+      "cover": "sl-cubes-v1-cover.jpg",
+      "audio": "voiced",
+      "caption_file": "build/captions/sl-cubes-v1.clean.txt",
+      "ground": null,
+      "grid_position": null,
+      "ai_generated": true,
+      "published_id": null,
+      "attempts": 0,
+      "last_error": null
     }
   ]
 }

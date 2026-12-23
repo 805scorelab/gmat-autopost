@@ -1,0 +1,17 @@
+Sum of cubes is a perfect square: 1 + 8 + 27 + 64 = 100, which is 10 squared.
+
+Add up the first few cube numbers and the total is always a square. This is Nicomachus's theorem, shown here with sugar cubes.
+
+How it works: each cube of side n splits into n flat layers of n x n. Those layers wrap around the corner of the square built so far as an L-shaped border n wide. When n is even, one layer splits into two halves to close both ends.
+
+The square's side grows by 1, then 2, then 3, then 4. So the side is 1 + 2 + 3 + 4 = 10, and the four cubes make 10 x 10 = 100.
+
+Keep going to 10 cubes: 1 + 8 + ... + 1,000 = 3,025 = 55 squared, and 55 = 1 + 2 + ... + 10. It works for every n.
+
+Send this to someone who thinks cubes can't make a square.
+
+Original animation by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#sumofcubes #numbertheory #mathproof #visualmath #mathfacts

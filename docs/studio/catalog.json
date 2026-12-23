@@ -280,6 +280,26 @@
    "concept": "Averages (balancing)",
    "status": "rejected",
    "note": "release candidate before 22 Dec, below the V10.3 floor; revisit only as a new benchmark-level production"
+  },
+  {
+   "production": "studio-cubes-v1",
+   "post_id": "sl-cubes-v1",
+   "concept": "the sum of the first n cubes is always a square: 1+8+27+64 = 100 = 10^2 (Nicomachus's theorem)",
+   "pillar": "D patterns and proofs without words",
+   "hook": "Add up these cubes. What do you get?",
+   "mechanism": "each n x n x n sugar-cube block splits into n flat layers that wrap the corner of the square as an L-shaped border of width n (even n: one layer splits into two halves); edge read as 1+2+3+4; cubes 5-10 rain in to a 55 x 55 square",
+   "environment": "dark slate counter with chalk outlines, warm pendant light, pastel rock-sugar cubes",
+   "palette": "slate/ivory/rose/mint/sky/lilac/apricot/coral/teal/magenta/lemon, gold type",
+   "cta": "Send this to someone who thinks cubes can't make a square.",
+   "duration_s": 19.71,
+   "status": "scheduled",
+   "verification": "docs/studio/verification/studio-cubes-v1.md",
+   "review": "docs/studio/reviews/studio-cubes-v1.json (cycle 0, 81/100, kept as best); cycle 1 80/100 (docs/studio/reviews/studio-cubes-v1.cycle1.json)",
+   "approval": "docs/studio/approvals/sl-cubes-v1.json",
+   "scheduled_utc": "2026-12-24T17:30:00Z",
+   "published_id": null,
+   "performance": {},
+   "lessons": "Cycle 0 (81): counter lagged overlapping flood cubes, static hook 1.0-2.3 s and uncaptioned question, second-reveal marks too small. Cycle 1 (build/studio/cubes_v1b.py: sequential flood, earlier split, captioned hook, bolder brackets, ten distinct colours) scored 80: flood too fast to follow, finale is the same square bigger rather than a new representation, plain pastel art on a generic backdrop. Lesson: the second reveal must change representation (not scale), and the material needs more richness than flat pastel faces."
   }
  ]
 }
