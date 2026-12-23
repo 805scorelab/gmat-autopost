@@ -593,7 +593,8 @@ def main():
         # here for the next post due within the hour and publishes it on time.
         limit = float(sys.argv[sys.argv.index("--wait") + 1]) * 60
         upcoming = sorted(utc(p["scheduled_utc"]) for p in manifest["posts"]
-                          if not p.get("published_id") and 0 < (utc(p["scheduled_utc"]) - now).total_seconds() <= limit)
+                          if not p.get("published_id") and not p.get("held")
+                          and 0 < (utc(p["scheduled_utc"]) - now).total_seconds() <= limit)
         if upcoming:
             pause = (upcoming[0] - now).total_seconds() + 5
             print(f"Next post due at {upcoming[0]:%H:%M} UTC; waiting {pause / 60:.1f} min")

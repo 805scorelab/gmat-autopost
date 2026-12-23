@@ -44,7 +44,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 330
     env:
       IG_USER_ID: ${{ vars.IG_USER_ID }}
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
@@ -82,37 +82,22 @@ jobs:
         if: github.event_name != 'workflow_dispatch' || inputs.mode == 'publish'
         run: |
           if [ "${{ github.event_name }}" = "schedule" ]; then
-            # up to 3 rounds: e.g. the 07:30 Story and the 08:00 carousel both go out on time from one hourly run
-            for round in 1 2 3; do python publish.py --wait 62 || exit 1; done
+            # GitHub drops many scheduled runs (23 Dec: none fired 10:00-17:00 UTC; the Story and carousel went out
+            # 5 h late). So whichever scheduled run does fire stays for up to 4 hours: every round it pulls main
+            # (posts queued since) and waits for the next post due within 62 minutes. Same concurrency group: one
+            # publishing run at a time.
+            end=$(( $(date +%s) + 240 * 60 ))
+            while [ $(date +%s) -lt $end ]; do
+              git pull --ff-only -q origin main || true
+              python publish.py --wait 62 || exit 1
+              bash .github/scripts/record.sh           # record each id at once, not hours later
+              sleep 600
+            done
           else
-            # dispatched (the "805 Score Lab Publish Kick" task starts a run ~8 min before each slot, because GitHub
-            # drops scheduled runs: 23 Dec it skipped every run from 10:00 to 17:00 UTC). Wait for posts due soon.
+            # dispatched by hand or by a task: publish what is due and wait for posts due in the next 45 minutes
             for round in 1 2; do python publish.py --wait 45 || exit 1; done
           fi
 
       - name: Record what was published
         if: always() && (github.event_name != 'workflow_dispatch' || inputs.mode == 'publish' || inputs.mode == 'insights')
-        run: |
-          files=$(ls posts.json docs/daily/performance.json docs/daily/performance.md docs/daily/followers.csv 2>/dev/null)
-          if [ -n "$(git status --porcelain -- $files)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -- $files
-            git commit -m "Record published posts [skip ci]"
-            # the daily content run pushes to main too: rebase on it rather than fail
-            python publish.py --export-records /tmp/records.json
-            ok=0
-            for i in 1 2 3; do
-              if git pull --rebase -q; then git push && ok=1 && break; fi
-              # conflict: start again from the newest main and re-apply this run's records (ids are never dropped)
-              git rebase --abort 2>/dev/null || true
-              git fetch -q origin main && git reset -q --hard origin/main
-              python publish.py --apply-records /tmp/records.json
-              git add -- $files && git commit -qm "Record published posts [skip ci]" || true
-              git push && ok=1 && break
-              sleep 5
-            done
-            if [ "$ok" != 1 ]; then echo "::error::published ids could NOT be recorded on main"; exit 1; fi
-          else
-            echo "No manifest changes."
-          fi
+        run: bash .github/scripts/record.sh
