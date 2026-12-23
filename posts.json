@@ -3168,9 +3168,10 @@
         "2026-12-23-s1/2026-12-23-s1.jpg"
       ],
       "ai_generated": false,
-      "published_id": null,
+      "published_id": "18117784034163461",
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "published_at_utc": "2026-12-23T17:12:50+00:00"
     },
     {
       "id": "2026-12-23-c1",
@@ -3191,9 +3192,10 @@
       "ground": "paper",
       "grid_position": 110,
       "ai_generated": false,
-      "published_id": null,
+      "published_id": "17982454578171318",
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "published_at_utc": "2026-12-23T17:14:56+00:00"
     }
   ]
 }
