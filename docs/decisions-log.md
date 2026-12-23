@@ -452,3 +452,10 @@
 - Story every day in the new premium static style (build/studio/story_studio.py), GMAT and master's applications.
 - Captions: hook with the main search phrase, 3-5 specific hashtags (Instagram cap 5 since Dec 2025).
 - Production moves to the scheduled task "805 Score Lab Studio" (3 runs a day). "Daily Reels" is still on (turning it off needs the owner): it builds only missing Stories and carousels and no Reels, so the two do not duplicate.
+
+## 23 Dec 2026: quality floor 80, aim 90 (owner)
+- A blind independent reviewer scored V10.3 itself 90/100 (docs/studio/reviews/calibration-studio-v104-penny.json), so
+  the 98 floor could never be met. Owner: "Lower the accepted standard to 80/100 but always aim for 90 or more."
+  gate.py and publish.py now pass a film at 80+; "regression_vs_v103" is informational. Productions still aim at 90+.
+- Publisher: a scheduled run that fires stays up to 4 h, so GitHub's dropped cron runs no longer delay posts by hours
+  (23 Dec Story and carousel went out 5 h late).

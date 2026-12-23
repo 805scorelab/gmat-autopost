@@ -308,7 +308,7 @@ APPROVALS = os.path.join(ROOT, "docs", "studio", "approvals")
 
 def benchmark_approved(post):
     """(ok, reason). The quality floor in code: the approval file must exist, name this post and this video, and record
-    a passed gate (every hard check true, independent review >= 98, no hard failure)."""
+    a passed gate (every hard check true, independent review >= 80, no hard failure)."""
     path = os.path.join(APPROVALS, f"{post['id']}.json")
     if not os.path.exists(path):
         return False, "no benchmark approval (constitution 22 Dec: nothing below V10.3 is published)"
@@ -322,8 +322,8 @@ def benchmark_approved(post):
     if ap.get("gate") != "pass" or ap.get("hard_failures") or not all((ap.get("checks") or {"x": False}).values()):
         return False, "benchmark gate not passed"
     review = ap.get("review") or {}
-    if (review.get("total") or 0) < 98 or not review.get("independent"):
-        return False, "no independent review at 98/100 or above"
+    if (review.get("total") or 0) < 80 or not review.get("independent"):      # owner, 23 Dec 2026: floor 80, aim 90
+        return False, "no independent review at 80/100 or above"
     return True, ""
 
 

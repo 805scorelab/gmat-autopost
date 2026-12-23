@@ -7,8 +7,8 @@ with GMAC. Ported from the sister page pietrocappellaro31-art/ib-autopost; nothi
 
 - `docs/decisions-log.md` outranks everything else. Read it first every session.
 - Fully autonomous (owner, 22 Dec 2026): no owner approval for any post. Videos must pass build/studio/gate.py
-  (independent review >= 98, facts recomputed, encoded file measured) and are queued only by build/studio/reserve.py.
-  Nothing below The Penny That Doubles V10.3 is ever published; an empty slot stays empty.
+  (independent review >= 80/100, aim 90+; facts recomputed, encoded file measured) and are queued only by build/studio/reserve.py.
+  Owner, 23 Dec: floor 80, always aim for 90 or more; below 80 an empty slot stays empty.
 - Email pietrocappellaro31@gmail.com ONLY in an emergency (docs/studio/constitution.md, "Emergencies"); no reports.
 - `publish.py` runs on GitHub Actions; `posts.json` is the manifest. A post with a `published_id` is never touched again.
 - The publisher holds any Reel without a passed approval in docs/studio/approvals/. The v3 quiz Reel engine
