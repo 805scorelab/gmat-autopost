@@ -3217,6 +3217,25 @@
       "last_error": null
     },
     {
+      "id": "sl-buffon-v1",
+      "type": "reel",
+      "series": "805 Score Lab",
+      "scheduled_utc": "2026-12-24T02:00:00Z",
+      "studio": "studio-buffon-v1",
+      "approval": "docs/studio/approvals/sl-buffon-v1.json",
+      "media_branch": "media/sl-buffon-v1",
+      "video": "sl-buffon-v1.mp4",
+      "cover": "sl-buffon-v1-cover.jpg",
+      "audio": "voiced",
+      "caption_file": "build/captions/sl-buffon-v1.clean.txt",
+      "ground": null,
+      "grid_position": null,
+      "ai_generated": true,
+      "published_id": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
       "id": "2026-12-24-s1",
       "type": "story",
       "series": "Story Quiz",

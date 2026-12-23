@@ -45,7 +45,7 @@
   },
   {
    "production": "studio-buffon-v1",
-   "post_id": null,
+   "post_id": "sl-buffon-v1",
    "concept": "Buffon's needle: matches one board wide thrown on floorboards; 2 x throws / crossings tends to pi; ring proof (pi match lengths always cut the seams twice)",
    "pillar": "C probability and chance",
    "hook": "Throw matches on a floor, and they find pi.",
@@ -54,14 +54,14 @@
    "palette": "smoked oak/pale wood/match red/gold/ivory",
    "cta": "Send this to someone who thinks pi is just circles.",
    "duration_s": 19.43,
-   "status": "rejected",
+   "status": "scheduled",
    "verification": "docs/studio/verification/studio-buffon-v1.md",
    "review": "docs/studio/reviews/studio-buffon-v1.json (final 84); cycle0 85, cycle1 83 (misleading_graphic: cut markers left the seam when the ring split, fixed in cycle 2)",
    "approval": null,
-   "scheduled_utc": null,
+   "scheduled_utc": "2026-12-24T02:00:00Z",
    "published_id": null,
    "performance": {},
-   "lessons": "Rejected 23 Dec 2026 after 2 correction cycles: independent reviews 85, 83, 84, each with regression_vs_v103. Facts, audio (-14.0 LUFS, -2.0 dBTP), render QC and safe areas passed. Recurring gaps: the linearity step (why one match gives 2/pi) is told in text, not shown; the 100,000-match field reads as uniform grain and the act change is a cross-dissolve instead of moving the counted objects; no second, bigger reveal in the finale. Strongest parts: the honest seeded experiment with live counters, and the line-up and bend of pi match lengths into a ring that fits one board. Code build/studio/buffon_v1.py, cover build/studio/buffon_cover.py, caption build/captions/sl-buffon-v1.clean.txt kept for reuse."
+   "lessons": "Rejected 23 Dec 2026 after 2 correction cycles: independent reviews 85, 83, 84, each with regression_vs_v103. Facts, audio (-14.0 LUFS, -2.0 dBTP), render QC and safe areas passed. Recurring gaps: the linearity step (why one match gives 2/pi) is told in text, not shown; the 100,000-match field reads as uniform grain and the act change is a cross-dissolve instead of moving the counted objects; no second, bigger reveal in the finale. Strongest parts: the honest seeded experiment with live counters, and the line-up and bend of pi match lengths into a ring that fits one board. Code build/studio/buffon_v1.py, cover build/studio/buffon_cover.py, caption build/captions/sl-buffon-v1.clean.txt kept for reuse. 23 Dec: approved under the owner's new floor (80, aim 90) with its final independent review 84."
   },
   {
    "production": "studio-sample-05",

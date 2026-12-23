@@ -1,0 +1,43 @@
+{
+  "id": "sl-buffon-v1",
+  "production": "studio-buffon-v1",
+  "video": "sl-buffon-v1.mp4",
+  "benchmark": "studio-v103-penny",
+  "gate": "pass",
+  "checks": {
+    "video_1080x1920_h264_30fps": true,
+    "rec709": true,
+    "aac_stereo_48k": true,
+    "duration_6_to_60s": true,
+    "decodes_clean": true,
+    "no_black_stretch": true,
+    "loudness_-16_to_-14": true,
+    "true_peak_le_-1": true,
+    "no_text_collisions": true,
+    "no_numeric_mismatches": true,
+    "no_integrity_findings": true,
+    "no_static_intervals": true,
+    "verification_record": true,
+    "verification_code_runs": true,
+    "rubric_complete": true,
+    "score_ge_floor": true,
+    "hard_failures_all_answered": true,
+    "benchmark_comparison_written": true,
+    "independent_reviewer": true,
+    "watched_encoded_mp4": true,
+    "in_catalog": true,
+    "distinct_from_catalog": true
+  },
+  "hard_failures": [],
+  "review": {
+    "total": 84,
+    "independent": true,
+    "reviewer": "independent-reviewer-agent 2026-12-23T08:21:01Z"
+  },
+  "measured": {
+    "duration_s": 19.43,
+    "lufs": -14.0,
+    "true_peak": -2.1
+  },
+  "gated_utc": "2026-12-23T18:41:22+00:00"
+}
