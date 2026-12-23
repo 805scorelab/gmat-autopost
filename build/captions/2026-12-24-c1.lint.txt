@@ -1,0 +1,7 @@
+PASS overall 97
+line 1 (125): 'Packs of 3 and 5: what is the largest number of pens you cannot buy?'
+  slop: 100
+  characters: 100
+  specificity: 100
+  burstiness: 83
+  structure: 100

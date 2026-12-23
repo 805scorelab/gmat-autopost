@@ -1,0 +1,15 @@
+Packs of 3 and 5: what is the largest number of pens you cannot buy?
+
+This is an original GMAT Quant problem solving question from 805 Score Lab. Pick A to E on slide 2 before you swipe.
+
+List what you can buy: 3, 5, 6, 8, 9, 10. Once 8, 9 and 10 all work, one more 3-pack reaches 11, 12 and 13, and so on forever.
+
+The numbers you cannot buy are 1, 2, 4 and 7. The answer is B, 7. Check for two pack sizes with no common factor: 3 x 5 - 3 - 5 = 7.
+
+The trap answer is A: 4 is the first number you cannot buy, but the question asks for the largest.
+
+On number properties questions, look for a run of buyable numbers as long as the smaller pack. Save this for your next Quant set.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+
+#GMATquant #GMAT #numberproperties #GMATprep #MBA

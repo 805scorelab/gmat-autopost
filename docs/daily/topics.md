@@ -164,3 +164,5 @@
 | 2026-12-23 | 2026-12-23-s1 | Quant | story | 15% of 60 = 10% (6) + 5% (3) = 9, trap 6 stopping at 10% | C |
 | 2026-12-23 | 2026-12-23-c1 | Grad school | guess-first carousel | CMU Tepper Full-Time MBA Class of 2027: 144 students, 21 countries, 38% international citizens, average age 29 (middle 80% 25 to 33), GMAT Focus median 655, average 659, middle 80% 595 to 715, average work 5.2 years (source Tepper class profile, checked 22 Dec) | A |
 | 2026-12-23 | r1, r3, r2 | - | not built | Constitution V1.0 (owner, 22 Dec): the publisher holds every Reel without a passed benchmark approval (docs/studio/approvals/<id>.json via build/studio/gate.py, which does not exist yet) and the v3 quiz Reels are below the floor, so no 23 Dec Reels were made | - |
+| 2026-12-24 | 2026-12-24-s1 | Quant | story | captain and vice-captain from 5 players: 5 x 4 = 20 (order matters); trap 10 unordered pairs | B |
+| 2026-12-24 | 2026-12-24-c1 | Quant | PS carousel | packs of 3 and 5, largest number of pens not buyable: 8, 9, 10 all buyable so no gaps after, gaps 1, 2, 4, 7, answer 7 (3 x 5 - 3 - 5); trap 4 the first gap | B |
