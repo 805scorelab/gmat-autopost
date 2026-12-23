@@ -24,7 +24,7 @@
   },
   {
    "production": "studio-gears-v1",
-   "post_id": null,
+   "post_id": "sl-gears-v1",
    "concept": "coin rotation paradox with watch gears: one lap around an identical gear makes 2 turns; 3x bigger gear makes 4",
    "pillar": "B geometry in motion",
    "hook": "One lap around an identical gear. How many turns?",
@@ -33,14 +33,15 @@
    "palette": "graphite/steel/brass/ruby/gold",
    "cta": "Send this to someone who would say one.",
    "duration_s": 22.56,
-   "status": "rejected",
+   "status": "scheduled",
    "verification": "docs/studio/verification/studio-gears-v1.md",
    "review": "docs/studio/reviews/studio-gears-v1.json (final 87); cycle0 87, cycle1 85",
    "approval": null,
-   "scheduled_utc": null,
+   "scheduled_utc": "2026-12-23T23:00:00Z",
    "published_id": null,
    "performance": {},
-   "lessons": "Rejected 22 Dec 2026 after 2 correction cycles: independent reviews 87, 85, 87, each with regression_vs_v103 (craft and retention below V10.3). Maths, audio, safe areas and handle passed every time. Recurring gaps: length 22-26 s vs 18.35 s, frame density (two gears on a plain plate, straight-track section shrinks the subject), holds after reveals. The unroll-and-curl mechanism was rated the strongest, original part; code build/studio/gears_v1.py, cover build/studio/gears_cover.py, caption build/captions/sl-gears-v1.clean.txt kept for reuse."
+   "lessons": "Rejected 22 Dec 2026 after 2 correction cycles: independent reviews 87, 85, 87, each with regression_vs_v103 (craft and retention below V10.3). Maths, audio, safe areas and handle passed every time. Recurring gaps: length 22-26 s vs 18.35 s, frame density (two gears on a plain plate, straight-track section shrinks the subject), holds after reveals. The unroll-and-curl mechanism was rated the strongest, original part; code build/studio/gears_v1.py, cover build/studio/gears_cover.py, caption build/captions/sl-gears-v1.clean.txt kept for reuse. 23 Dec: approved under the owner's new floor (80, aim 90) with its final independent review 87.",
+   "distinct_because": null
   },
   {
    "production": "studio-buffon-v1",

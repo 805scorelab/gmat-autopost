@@ -1,7 +1,7 @@
-PASS overall 96
-line 1 (125): 'Roll a gear once around an identical gear: how many turns does it make? 2, not 1.'
+PASS overall 95
+line 1 (125): 'Coin rotation paradox: roll a gear once around an identical gear. How many turns? Guess before you watch.'
   slop: 100
   characters: 100
-  specificity: 88
-  burstiness: 94
+  specificity: 74
+  burstiness: 99
   structure: 100

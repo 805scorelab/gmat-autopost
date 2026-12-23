@@ -1,4 +1,4 @@
-Roll a gear once around an identical gear: how many turns does it make? 2, not 1.
+Coin rotation paradox: roll a gear once around an identical gear. How many turns? Guess before you watch.
 
 This is the coin rotation paradox, shown with 2 watch gears of 15 teeth each. Halfway around, the rolling gear has already turned once, and its hand touches the fixed gear at that moment.
 
