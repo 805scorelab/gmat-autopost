@@ -1,0 +1,7 @@
+PASS overall 93
+line 1 (125): 'Block stacking puzzle: can 4 blocks hang more than a whole block past the edge of a table? Yes, by 25/24.'
+  slop: 100
+  characters: 100
+  specificity: 66
+  burstiness: 100
+  structure: 100

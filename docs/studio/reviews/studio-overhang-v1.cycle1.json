@@ -1,0 +1,146 @@
+{
+  "production": "studio-overhang-v1",
+  "reviewer_session": "independent-reviewer-agent 2026-12-24T01:00:17Z",
+  "producer_session": "session_01GGU1R1dMDwz3uW3U2Efp51",
+  "scores": {
+    "hook": 8,
+    "originality_value": 7,
+    "math_integrity": 14,
+    "artwork": 9,
+    "animation_signature": 11,
+    "narrative_clarity": 8,
+    "typography_readability": 5,
+    "efficiency_retention": 6,
+    "payoff": 6,
+    "share_replay": 4,
+    "technical_audio": 3
+  },
+  "total": 81,
+  "hard_failures": {
+    "math_error": false,
+    "wrong_conclusion": false,
+    "misleading_graphic": false,
+    "unsupported_claim": false,
+    "unreadable_essential": false,
+    "unlicensed_asset": false,
+    "corrupted_animation": false,
+    "placeholder": false,
+    "inferior_artwork": false,
+    "slideshow_aesthetic": false,
+    "defective_transformation": false,
+    "cropped_content": false,
+    "missing_payoff": false,
+    "regression_vs_v103": true,
+    "platform_violation": false,
+    "wrong_account_config": false
+  },
+  "benchmark_comparison": "V10.3 opens on a dilemma with stakes (a million now or a doubling penny); this film opens on a clean physical question, 'Can four blocks hang a whole block past the table?', with a dashed goal box that makes the target visible from frame 0. That is a good hook, though frame 0 itself is quiet (one block on a table, upper half empty). Like V10.3 the first reveal is a genuine crossing event against a persistent reference: the top block's inner end passes the dashed edge line at 4 blocks, the HUD turns gold at 25/24 and a 1/24 'clear of the edge' label appears; I measured the drawn steps (1/8, 7/24, 13/24, 25/24 of a 424 px block) and they are exact. Like V10.3 there is a second reveal in a new representation: the gold step tabs fly off the stack onto a number line that fills to 2 at 31 blocks and 3 at 227 blocks, a nice literal 'end to end' transformation. The art (wood-grain blocks, walnut table, green paper ground) is clean and coherent but much plainer than V10.3's engraved coins, banknote fan and globe, with large empty areas and a 1.1 Mbps encode that reflects how simple the imagery is. The finale is less spectacular than the Earth-scale stack, the topic (book-stacking / harmonic overhang) is a well-known classic, and a few craft slips (block end clipped by the frame at 10-11 s, floating lift, HUD truncation) keep it about a grade below the benchmark.",
+  "frames_inspected": [
+    {
+      "t": 0.0,
+      "note": "Frame 0: single wood block on walnut table, HUD 'OVERHANG 0 / 1 block, one per level', dashed 'edge' line and dashed goal box 'goal: fully past the edge'. Caption karaoke 'Can four blocks hang a', handle @805scorelab at y~1568. Upper 250 px and right side empty; static-looking first frame."
+    },
+    {
+      "t": 0.4,
+      "note": "Block sliding right toward the edge, centre-of-mass marker (dot + dashed drop line) moving with it. HUD still 0."
+    },
+    {
+      "t": 0.8,
+      "note": "Block at the limit: COM dot exactly over the edge, HUD '1/2 block'. Correct (half its length past the edge)."
+    },
+    {
+      "t": 1.4,
+      "note": "Translucent ghost block pushed further and tipping (left end lifting), illustrating claim 1. Caption 'whole block past the table?'."
+    },
+    {
+      "t": 1.9,
+      "note": "Ghost fading/falling below the table, real block at 1/2. Mild hold, but grain and ghost motion keep it alive."
+    },
+    {
+      "t": 2.7,
+      "note": "Second block enters from the left under the stack; HUD '2 blocks, one per level' while overhang still 1/2 (correct, not yet slid)."
+    },
+    {
+      "t": 3.6,
+      "note": "Stack lifted, new block sliding under it from the left; top block floats in mid-air above the table for the insertion (stylised, physically odd)."
+    },
+    {
+      "t": 4.8,
+      "note": "New block placed with its right end under the top block's COM; combined COM marker 1/4 inside the edge. HUD already reads 3/4 although the slide-out is still in progress (HUD leads geometry by ~0.2 s)."
+    },
+    {
+      "t": 5.0,
+      "note": "Slide-out complete: bottom block 1/4 past the edge, top 3/4. Matches HUD."
+    },
+    {
+      "t": 6.5,
+      "note": "Third block placed, three steps; HUD 3/4 with '3 blocks'; caption 'Steps of one half,'. Gold COM tab on block edges."
+    },
+    {
+      "t": 7.6,
+      "note": "After slide: HUD 11/12, combined COM marker on the table edge. Geometry consistent."
+    },
+    {
+      "t": 8.3,
+      "note": "Three-block stack lifted clear of the table and shifted while the fourth block is inserted; whole stack floats ~90 px above the table for a moment."
+    },
+    {
+      "t": 9.1,
+      "note": "Crossing: top block passes the dashed goal / edge line, glowing gold edge bar, HUD turns gold '25/24 blocks / more than one whole block'. Caption 'and one eighth.' highlighted. Headline fires on the geometric crossing."
+    },
+    {
+      "t": 9.5,
+      "note": "Measured: block 424 px, edge x=472; block right ends at +53, +126, +230, +442 px = 1/8, 7/24, 13/24, 25/24. Exact. Small step-fraction labels beside the steps are nearly invisible (very low contrast)."
+    },
+    {
+      "t": 10.3,
+      "note": "Push-in: 'clear of the edge 1/24' label next to glowing edge bar; top block's right end runs into the frame edge (x~1060-1080), outside the x<=960 safe zone and under where Instagram's action column sits."
+    },
+    {
+      "t": 11.0,
+      "note": "Top block's outer end and side face clipped by the right frame edge for ~1 s (10.1-11.2 s). Essential info (1/24 gap) stays fully visible on the left."
+    },
+    {
+      "t": 11.6,
+      "note": "Act change: HUD swaps to 'steps laid end to end: 1/2 + 1/4 + 1/6 + 1/8 + ...' and 'one block per level, balanced at the limit' (grey, low contrast, ~30 px). Camera starting to pull back."
+    },
+    {
+      "t": 12.15,
+      "note": "Second reveal begins: gold step tabs fly off the small stack and land on a number line 0-3 starting at the table edge; same scale as the stack (top block front face ends at 1.04 units)."
+    },
+    {
+      "t": 13.1,
+      "note": "Counter '19 blocks overhang 1.773' (true 1.7739: HUD truncates to 3 decimals, consistent but not rounded). '4 blocks' label under 1. A thin vertical table-edge line continues below the table body through the caption area to the frame bottom."
+    },
+    {
+      "t": 13.9,
+      "note": "Crossing at 2: '31 blocks overhang 2.013' with ring on tick 2, '31 blocks' label gold; caption 'blocks reach two,'. True value 2.01362, so 2.013 is a truncation; the verification record claims the HUD shows 2.014."
+    },
+    {
+      "t": 14.6,
+      "note": "Counter accelerating '125 blocks 2.704' (true 2.7046), bar thinning into fine slats; caption 'two hundred twenty-seven reach three.'"
+    },
+    {
+      "t": 15.8,
+      "note": "Crossing at 3: '227 blocks overhang 3.002' (true 3.0022), ring on tick 3, '227 blocks' label fading in. Correct least n values (31, 227) confirmed independently."
+    },
+    {
+      "t": 16.4,
+      "note": "CTA fades in 'Send this to someone who thinks the edge is the limit.' (gold second line); counter continues 255 blocks 3.060, arrow on the axis implying unbounded growth."
+    },
+    {
+      "t": 17.5,
+      "note": "CTA fully legible at ~44/52 px inside the safe zone; counter 333 blocks 3.193; thin edge line crosses the 'S' of 'Send'."
+    },
+    {
+      "t": 19.6,
+      "note": "Final frame: 450 blocks overhang 3.343 (true 3.3438), number line with 4/31/227 labels, CTA, handle @805scorelab. Ends while the counter is still running, no settled final composition."
+    }
+  ],
+  "weakest_points": [
+    "Composition at the main reveal: during the 10.1-11.2 s push-in the top block's outer end runs off the right frame edge (x>1060, well past the x<=960 safe zone and under Instagram's action column). Cap the push-in so the full 4-block stack stays inside x 65-960, or pan instead of zooming.",
+    "Art and frame use are plain next to V10.3: flat green ground, two materials, the upper third and right side empty for most of act 1, a stray thin table-edge line running below the table through the caption in act 2, and near-invisible step-fraction labels at 9.5 s. Add a richer table/ground material, fill the frame with the stack, remove the stray line and make step labels at least 34 px with real contrast.",
+    "Small model/display inconsistencies: the HUD truncates (31 blocks shows 2.013, the verification record says 2.014; 19 shows 1.773 for 1.7739), the HUD jumps to 3/4 before the slide-out finishes (~4.8 s), and the stack floats in mid-air during each insertion. Round (or state truncation) and fix the record, drive the HUD from the drawn positions, and insert blocks without lifting the stack off the table (e.g. lower the stack onto the new block)."
+  ],
+  "notes": "Specs measured on the encoded MP4: 1080x1920, 30 fps, H.264 High yuv420p bt709, 19.70 s; AAC LC 48 kHz stereo; ebur128 integrated -14.0 LUFS, true peak -1.6 dBTP, LRA 1.9 LU. Video bitrate only 1.13 Mbps (simple imagery; no visible blocking at full resolution). Frame-difference scan found no hold of 0.4 s or longer; qc.json shows 0 collisions, 0 numeric mismatches, no static intervals. Narration (af_heart, 6 lines, WER 0) matches the verification record. Mathematics checked independently: overhangs 1/2, 3/4, 11/12, 25/24; steps 1/(2k); 25/24 - 1 = 1/24; least n with H_n/2 >= 2 is 31 and >= 3 is 227; all HUD counters checked (19, 31, 39, 70, 125, 172, 208, 227, 255, 333, 450) are correct truncations of H_n/2. Assumptions ('one block per level, balanced at the limit') are on screen, so no optimality or unsupported claim; the film never claims the harmonic stack is the best possible overall. The verification record lists 1000 blocks / 3.743, which never appears on screen (harmless), and its sources are dated 'Checked 24 Dec 2026', a day after today's date (23 Dec 2026); fix the record. cropped_content left false because no text and no essential measurement is cut (the clipped part is the block's outer end for ~1 s), but it is a real defect. regression_vs_v103 true: craft is below the benchmark (90). Handle present on every inspected frame; captions and HUD inside y 250-1580 and x 65-960."
+}

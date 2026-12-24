@@ -33,15 +33,16 @@
    "palette": "graphite/steel/brass/ruby/gold",
    "cta": "Send this to someone who would say one.",
    "duration_s": 22.56,
-   "status": "scheduled",
+   "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-gears-v1.md",
    "review": "docs/studio/reviews/studio-gears-v1.json (final 87); cycle0 87, cycle1 85; 23 Dec 19:00 UTC: re-rendered final master (the file on media/sl-gears-v1) re-gated with a fresh independent review, 84/100, no hard failure: docs/studio/reviews/studio-gears-v1.rerun.json",
    "approval": "docs/studio/approvals/sl-gears-v1.json",
    "scheduled_utc": "2026-12-23T23:00:00Z",
-   "published_id": null,
+   "published_id": "18460254415130153",
    "performance": {},
    "lessons": "Rejected 22 Dec 2026 after 2 correction cycles: independent reviews 87, 85, 87, each with regression_vs_v103 (craft and retention below V10.3). Maths, audio, safe areas and handle passed every time. Recurring gaps: length 22-26 s vs 18.35 s, frame density (two gears on a plain plate, straight-track section shrinks the subject), holds after reveals. The unroll-and-curl mechanism was rated the strongest, original part; code build/studio/gears_v1.py, cover build/studio/gears_cover.py, caption build/captions/sl-gears-v1.clean.txt kept for reuse. 23 Dec: approved under the owner's new floor (80, aim 90) with its final independent review 87.",
-   "distinct_because": null
+   "distinct_because": null,
+   "published_at_utc": "2026-12-23T23:01:33+00:00"
   },
   {
    "production": "studio-buffon-v1",
@@ -300,6 +301,26 @@
    "published_id": null,
    "performance": {},
    "lessons": "Cycle 0 (81): counter lagged overlapping flood cubes, static hook 1.0-2.3 s and uncaptioned question, second-reveal marks too small. Cycle 1 (build/studio/cubes_v1b.py: sequential flood, earlier split, captioned hook, bolder brackets, ten distinct colours) scored 80: flood too fast to follow, finale is the same square bigger rather than a new representation, plain pastel art on a generic backdrop. Lesson: the second reveal must change representation (not scale), and the material needs more richness than flat pastel faces."
+  },
+  {
+   "production": "studio-overhang-v1",
+   "post_id": "sl-overhang-v1",
+   "concept": "harmonic block stack (book-stacking problem): 4 blocks overhang 25/24, the top block clears the table; overhang H_n/2 grows forever (31 blocks reach 2, 227 reach 3)",
+   "pillar": "E mathematics of the physical world",
+   "hook": "Can four blocks hang a whole block past the table?",
+   "mechanism": "build from the top: each new block slides under the stack with its end below the centre of mass (gold balance points, plumb line), then the stack slides out by 1/(2k); the top block crosses a dashed goal outline; the steps fall onto a number line end to end and 1,000 steps stream in, passing 2 at 31 and 3 at 227",
+   "environment": "walnut library desk edge at night, maple blocks, brass trim, teal panelled wall, warm lamp light",
+   "palette": "teal/walnut/maple/gold",
+   "cta": "Send this to someone who thinks the edge is the limit.",
+   "duration_s": 19.7,
+   "status": "scheduled",
+   "verification": "docs/studio/verification/studio-overhang-v1.md",
+   "review": "docs/studio/reviews/studio-overhang-v1.json (final = cycle 1, 81); cycle0 81 (docs/studio/reviews/studio-overhang-v1.cycle0.json)",
+   "approval": "docs/studio/approvals/sl-overhang-v1.json",
+   "scheduled_utc": "2026-12-24T23:00:00Z",
+   "published_id": null,
+   "performance": {},
+   "lessons": "Cycle 0 (81): second act static and stack cropped, HUD 3.000 rounding at 226 blocks, counter lag, lifted stack, goal label covered. Cycle 1 (81, kept: safe-area and counter fixes): reframed reveal, truncated decimals, labels clear, steps keep landing to 450 under the CTA. Remaining gaps: plain flat art and empty upper area in act 1, top block runs off frame in the push-in (10.1-11.2 s), the finale is a bar on a line rather than a big scale moment. Lesson: a physical stack plus number line is clear and exact but reads as a diagram; the 90 needs a richer environment and a finale with spectacle."
   }
  ]
 }

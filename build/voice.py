@@ -66,6 +66,9 @@ def norm(text):
     text = re.sub(r"\bave[ y]?ridges\b", "averages", text)     # the recogniser's spellings ("ave ridges", "aveyridges") of the synthesiser's "ave-ridges"
     text = re.sub(r"\bthee\b", "the", text)                    # recogniser spelling of a stressed "the"
     text = re.sub(r"\bpies?\b", "pi", text)                   # recogniser spelling of "pi" (23 Dec, studio-buffon-v1)
+    ords = {"1st": "first", "2nd": "second", "3rd": "third", "4th": "fourth", "5th": "fifth", "6th": "sixth",
+            "7th": "seventh", "8th": "eighth", "9th": "ninth", "10th": "tenth", "12th": "twelfth"}
+    text = re.sub(r"\b(\d+(?:st|nd|rd|th))\b", lambda m: ords.get(m.group(1), m.group(1)), text)  # "1 8th" (23 Dec, overhang)
     teens = ["eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"]
     text = re.sub(r"\b(" + "|".join(teens) + r") hundred\b", lambda m: str((teens.index(m.group(1)) + 11) * 100), text)  # "sixteen hundred" == "1600"
     text = re.sub(r"(\d)([a-z])\b", r"\1 \2", text)

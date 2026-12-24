@@ -1,0 +1,19 @@
+Block stacking puzzle: can 4 blocks hang more than a whole block past the edge of a table? Yes, by 25/24.
+
+This is the book stacking problem, also called the leaning tower of blocks or the harmonic stack.
+
+How it works: build from the top. Slide each new block under the stack so the stack's centre of mass sits exactly on the new block's end, then slide everything out until the whole stack balances on the table edge. The steps are 1/2, 1/4, 1/6, 1/8 of a block.
+
+With 4 blocks: 1/2 + 1/4 + 1/6 + 1/8 = 25/24. The top block ends 1/24 past the edge, so none of it is over the table.
+
+Laid end to end, the steps are half the harmonic series, 1/2 x (1 + 1/2 + 1/3 + ...), which never stops growing: 31 blocks reach 2 block lengths, 227 reach 3.
+
+Assumptions: identical uniform rigid blocks, one block per level, each balanced right at the limit. With more than one block per level you can do even better.
+
+Send this to someone who thinks the table edge is the limit.
+
+Original animation by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#harmonicseries #bookstacking #physicsmath #visualmath #mathfacts
