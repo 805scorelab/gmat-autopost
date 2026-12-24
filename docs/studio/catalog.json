@@ -18,7 +18,20 @@
    "approval": null,
    "scheduled_utc": "2026-12-22T23:00:00Z",
    "published_id": "18151282078604948",
-   "performance": {},
+   "performance": {
+    "24h": {
+     "source": "docs/daily/performance.json updated 2026-12-24T02:21Z",
+     "hours_live": 27.3,
+     "reach": 105,
+     "views": 126,
+     "avg_watch_ms": 6662,
+     "shares": 0,
+     "saves": 0,
+     "likes": 0,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    }
+   },
    "lessons": "docs/studio/benchmark-penny.md",
    "published_at_utc": "2026-12-22T23:01:21+00:00"
   },
@@ -322,6 +335,26 @@
    "published_id": null,
    "performance": {},
    "lessons": "Cycle 0 (81): second act static and stack cropped, HUD 3.000 rounding at 226 blocks, counter lag, lifted stack, goal label covered. Cycle 1 (81, kept: safe-area and counter fixes): reframed reveal, truncated decimals, labels clear, steps keep landing to 450 under the CTA. Remaining gaps: plain flat art and empty upper area in act 1, top block runs off frame in the push-in (10.1-11.2 s), the finale is a bar on a line rather than a big scale moment. Lesson: a physical stack plus number line is clear and exact but reads as a diagram; the 90 needs a richer environment and a finale with spectacle."
+  },
+  {
+   "production": "studio-hotel-v1",
+   "post_id": "sl-hotel-v1",
+   "concept": "Hilbert's infinite hotel: a full hotel with infinitely many rooms takes one new guest (n to n+1) and then an endless coach (n to 2n, new guest k to room 2k-1)",
+   "pillar": "F infinity and scale",
+   "hook": "Infinitely many rooms, all full. Room for one more?",
+   "mechanism": "odd rooms on the left wall, even on the right; every guest lamp hops n to n+1 as a zigzag wave; doubling sends the whole hotel to the right wall and the left wall goes dark; coach lamps step into the odd rooms; camera cranes to a plan view and the lamps merge into one line 1, 2, 3, ... alternating new and earlier guests",
+   "environment": "Art Deco hotel corridor at night: emerald walls, walnut doors with frosted glass, brass frames, burgundy carpet with gold diamonds, ceiling lamps, a vanishing-point glow",
+   "palette": "emerald/burgundy/brass/amber/ice blue",
+   "cta": "Send this to someone who says full means full.",
+   "duration_s": 18.59,
+   "status": "scheduled",
+   "verification": "docs/studio/verification/studio-hotel-v1.md",
+   "review": "docs/studio/reviews/studio-hotel-v1.json (final master, 81); cycle0 82, cycle1 82, cycle2 80 (cycle-2 changes reverted; the cycle-1 code re-rendered as the final master and reviewed fresh)",
+   "approval": "docs/studio/approvals/sl-hotel-v1.json",
+   "scheduled_utc": "2026-12-25T02:00:00Z",
+   "published_id": null,
+   "performance": {},
+   "lessons": "Independent reviews 82/82/80/81. Strongest: the Art Deco corridor (best art of the studio so far per reviewers), odd/even walls making the doubling visible as the left wall going dark. Gaps: the hops that carry the argument happen in deep perspective (only rooms 1-4 readable), the glow washes door numbers, familiar premise and a modest finale (one line of lamps) next to V10.3's Earth-scale surprise. Lesson: a famous puzzle caps originality at about 6/10; the 90 needs a less familiar concept or a finale with a scale surprise, plus flat readable counted objects during the key move."
   }
  ]
 }

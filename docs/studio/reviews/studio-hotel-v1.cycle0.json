@@ -1,0 +1,150 @@
+{
+  "production": "studio-hotel-v1",
+  "reviewer_session": "independent-reviewer-agent 2026-12-24T07:40:04Z",
+  "producer_session": "session_01GGU1R5ahr1kcEC1A5sKxFi",
+  "scores": {
+    "hook": 8,
+    "originality_value": 6,
+    "math_integrity": 14,
+    "artwork": 10,
+    "animation_signature": 12,
+    "narrative_clarity": 8,
+    "typography_readability": 5,
+    "efficiency_retention": 6,
+    "payoff": 6,
+    "share_replay": 4,
+    "technical_audio": 3
+  },
+  "total": 82,
+  "hard_failures": {
+    "math_error": false,
+    "wrong_conclusion": false,
+    "misleading_graphic": false,
+    "unsupported_claim": false,
+    "unreadable_essential": false,
+    "unlicensed_asset": false,
+    "corrupted_animation": false,
+    "placeholder": false,
+    "inferior_artwork": false,
+    "slideshow_aesthetic": false,
+    "defective_transformation": false,
+    "cropped_content": false,
+    "missing_payoff": false,
+    "regression_vs_v103": true,
+    "platform_violation": false,
+    "wrong_account_config": false
+  },
+  "benchmark_comparison": "V10.3 opens on a dilemma with personal stakes (a million now or a doubling penny) and builds to a scale reveal nobody predicts (a stack a quarter of the way through the Earth). This film opens on a beautiful, instantly legible image, an Art Deco corridor receding to infinity with every window lit, but states a fact ('every room is full') rather than posing the question; the question only arrives at 2 s with '+1 new guest'. The signature mechanics are genuinely good and in the V10.3 spirit of the mathematics being the motion: odd rooms on the left wall and even on the right means n -> 2n is seen as an entire wall going dark at 11.5 s, which is a memorable image, and the n -> n+1 zigzag wave running into the vanishing point is elegant. The art direction is coherent and more premium than recent studio films (palette, brass trim, carpet diamonds, lamp glows), but the guests are generic glowing orbs and the surfaces are flat vector, below V10.3's engraved coins, banknote fan and globe. The second representation (crane to plan view and merge to one line) is weaker than V10.3's disc-to-stack-to-globe: the crane passes through a kaleidoscopic fold at 13.0-13.5 s, door numbers vanish, and the final line labels only 1-4 with no 'room' cue, so the climactic 'two infinite crowds in one list' lands softly. The topic is the single most famous infinity puzzle, so originality rests on execution. Mathematics is correct and the rules are stated on screen. Overall solid professional work about a grade below the benchmark.",
+  "frames_inspected": [
+    {
+      "t": 0.0,
+      "note": "Frame 0: Art Deco corridor (emerald walls, walnut doors with lit frosted windows, burgundy carpet with gold diamonds) receding to a vanishing point; odd doors 1,3,5 left, even 2,4,6 right; a glowing lamp-guest in front of each door. HUD 'INFINITELY MANY ROOMS / EVERY ROOM IS FULL' (gold), caption 'An infinite hotel.', handle @805scorelab. Striking, immediately readable image, but no question is posed yet; the tension only arrives at ~2 s. Ceiling lamp disc cut at the top edge (decorative)."
+    },
+    {
+      "t": 0.8,
+      "note": "Same composition, slow push; karaoke 'infinite' highlighted. Gentle motion only."
+    },
+    {
+      "t": 2.1,
+      "note": "Act change: HUD cross-fading to 'EVERY ROOM IS FULL / +1 new guest' (both lines mid-fade, grey); white newcomer orb enters at the bottom of frame (y~1700, below the caption)."
+    },
+    {
+      "t": 3.2,
+      "note": "Newcomer travels up the carpet toward the doors; HUD settled and legible; caption 'Then one more guest walks'."
+    },
+    {
+      "t": 4.8,
+      "note": "Everyone moves up: HUD 'guest in room n moves to n + 1 / every guest at once'; all near windows dark (guests in transit), orbs hopping across the corridor in a zigzag that runs to the vanishing point. Newcomer waiting centre. Reads as a wave; individual n -> n+1 hops only trackable for rooms 1-4."
+    },
+    {
+      "t": 5.3,
+      "note": "Mid-hop: orbs arcing between walls, wave front visible near the vanishing point. No defects."
+    },
+    {
+      "t": 5.7,
+      "note": "Hops landed; windows re-lit from far to near except door 1 (dark). Tick SFX cascade at 5.57-5.64 s matches the landings (qc sync within 40 ms)."
+    },
+    {
+      "t": 6.9,
+      "note": "'room 1 is free' (gold) and the newcomer, ringed, settles in front of door 1; caption 'Room one is free.' Clear first payoff, bell SFX at 6.94 s."
+    },
+    {
+      "t": 7.6,
+      "note": "Coach: HUD 'still full. Now: / infinitely many new guests' (blue); a river of blue orbs starts up the carpet. The 'still full. Now:' line is small (~32 px) and low contrast."
+    },
+    {
+      "t": 8.6,
+      "note": "Blue orbs queued along the carpet centre converging into the vanishing point: good image of an endless line. Ceiling lamp sits behind the translucent HUD box, slightly cluttering it."
+    },
+    {
+      "t": 9.6,
+      "note": "Full-res crop: corridor composition clean, door plates 1,2,3,4,5,6,7,8 legible, room-1 newcomer ringed in front of door 1. Caption 'Everyone doubles their room number.' starting."
+    },
+    {
+      "t": 10.1,
+      "note": "Doubling begins: HUD 'guest in room n moves to 2n / all to even rooms'; left-wall windows going dark."
+    },
+    {
+      "t": 10.6,
+      "note": "Full-res crop: a very large white orb flies through the centre of the corridor (over the vanishing point) while others arc to the right wall. Which guest goes to which room cannot be followed; the big orb dominates the frame for a moment."
+    },
+    {
+      "t": 11.1,
+      "note": "Orbs landing on the right wall; left wall doors dark; thud SFX 11.17 s."
+    },
+    {
+      "t": 11.5,
+      "note": "'every odd room empty' (gold): whole left wall dark, right wall lit. Strong visual statement of n -> 2n's image; correct."
+    },
+    {
+      "t": 11.9,
+      "note": "Same state held with motion; coach line still waiting on carpet."
+    },
+    {
+      "t": 12.3,
+      "note": "HUD 'new guest k takes room 2k - 1 / odd rooms: new guests'; blue orbs peeling off the carpet into the left-wall doors, windows turning cyan. Colour code (cyan = new, warm yellow = earlier) consistent."
+    },
+    {
+      "t": 12.7,
+      "note": "Most left windows cyan; check-in propagating into the distance. No collisions."
+    },
+    {
+      "t": 13.0,
+      "note": "Crane begins: camera tilts toward a top-down view; walls fold so doors appear as diamond windows. Mid-transition the image becomes kaleidoscopic and the door numbers vanish."
+    },
+    {
+      "t": 13.5,
+      "note": "Plan-ish view: carpet as a vertical strip, cyan and yellow diamond windows on both sides, caption 'Infinitely many new guests, all checked in.' HUD 'odd rooms: new . even rooms: earlier / every room full, nobody turned away'. Geometry readable but abstract; a first-time viewer may not read this as the same corridor."
+    },
+    {
+      "t": 13.9,
+      "note": "Merge: orbs sliding onto one line down the carpet centre; one ringed (the room-1 newcomer, now in room 2)."
+    },
+    {
+      "t": 14.4,
+      "note": "Line formed: labels 1 (blue), 2 (gold, ringed), 3 (blue) beside the orbs; alternation visible but labels only for the first three, and there is no 'room' word on the line."
+    },
+    {
+      "t": 14.9,
+      "note": "Caption gone, line settled with 1,2,3; brief lull before CTA."
+    },
+    {
+      "t": 15.7,
+      "note": "CTA 'Send this to someone who says / full means full.' (gold, ~48 px) in safe area; HUD persists; handle at y~1570."
+    },
+    {
+      "t": 16.8,
+      "note": "Slow drift, label 4 appearing; composition otherwise unchanged."
+    },
+    {
+      "t": 18.55,
+      "note": "Last frame: line 1,2,3,4 alternating blue/gold, CTA and handle legible, HUD 'every room full, nobody turned away'. Settled end composition, loops reasonably to frame 0's corridor colour."
+    }
+  ],
+  "weakest_points": [
+    "Doubling (10.1-11.2 s) cannot be followed guest by guest: orbs fly as a mass and one oversized white orb crosses the centre of frame at ~10.6 s, so n -> 2n reads as 'everything jumps right' rather than 1->2, 2->4, 3->6. Fix: stagger the first three or four hops and tag them briefly ('1 -> 2', '2 -> 4', '3 -> 6') on the doors, keep moving orbs near their resting size, then let the rest go as a wave.",
+    "The new-representation finale (12.9-15.0 s) is abstract and under-labelled: the crane folds the walls into a kaleidoscope of diamond windows (13.0-13.5 s), door numbers disappear, and the merged line carries only labels 1-3 (4 at the very end) with no 'room' word or legend on the line itself. Fix: keep door numbers through the crane (or cross-fade them onto the line), label the line 'rooms 1 2 3 4 5 6 ...' to at least 8 with the blue = new / gold = earlier legend next to it, and land it before the CTA so the payoff has a beat of its own.",
+    "Hook and small-type polish: frame 0 states a fact instead of asking 'Can a full infinite hotel take one more guest?'; secondary HUD lines ('INFINITELY MANY ROOMS', 'still full. Now:') are ~30 px grey and both HUD lines cross-fade at act changes (2.1 s) leaving a moment of two grey lines; a ceiling lamp drifts behind the translucent HUD box at 8.6-11.9 s. Fix: put the question on screen at frame 0, raise secondary lines to >= 36 px with real contrast, make the HUD box opaque or keep lamps out from behind it."
+  ],
+  "notes": "Measured on the encoded MP4: 1080x1920, 30 fps, H.264 High yuv420p bt709, 18.60 s, video 2.87 Mbps; AAC LC 48 kHz stereo 195 kbps. ebur128: integrated -14.1 LUFS, true peak -2.2 dBTP, LRA 2.0 LU. blackdetect (d 0.1, pix_th 0.1): no black segments. silencedetect at -32 dB/0.15 s: only the final 0.37 s tail (18.24-18.60) is quiet, so music/voice bed is continuous; no dead air. qc.json: 0 text collisions, 0 numeric mismatches, no static intervals, narration WER 0 on all lines (af_heart); SFX sync deltas within about -60 to +115 ms (largest: outro swell +115 ms, h_tk0 +99 ms), acceptable. Text checked on all inspected frames: HUD box y~260-470, captions y~1440-1520, handle y~1570, all inside x 65-960 / y 250-1580; handle present on every frame. Mathematics checked: n -> n+1 is injective with image {2,3,...} (room 1 freed); n -> 2n is injective with image the even numbers (every odd room freed); k -> 2k-1 is a bijection onto the odd numbers; evens and odds partition the positive integers, so every room is full exactly once and nobody is turned away; the room-1 newcomer correctly moves to room 2 in the doubling (ringed orb at label 2 in the final line). The film never claims a last room and states each rule in the HUD; it does not say 'thought experiment' on screen (the verification record puts that caveat in the post caption), acceptable since 'an infinite hotel' is self-evidently hypothetical. Art and sound are procedural (source header), so no licensing concern. No hard failures; regression_vs_v103 true (informational: craft below the 90-point benchmark)."
+}

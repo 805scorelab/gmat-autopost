@@ -1,0 +1,19 @@
+Infinite hotel paradox (Hilbert's Hotel): every room is full. Can it take one more guest? Yes, and infinitely many more.
+
+This is Hilbert's infinite hotel, a thought experiment about infinity that David Hilbert used in a 1924 lecture.
+
+One new guest: the guest in room n moves to room n + 1. Nobody loses a room, and room 1 is now free.
+
+An endless coach of new guests: the guest in room n moves to room 2n. Everyone lands in an even room, so every odd room (1, 3, 5, ...) is empty. New guest k takes room 2k - 1, and every room is full again with nobody turned away.
+
+Why it works: an infinite set can be matched one to one with part of itself. The even numbers are as many as all the whole numbers.
+
+Assumptions: a thought experiment, not a real building. Rooms are numbered 1, 2, 3, ... with no last room, and every guest moves at the same moment.
+
+Send this to someone who says full means full.
+
+Original animation by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#hilbertshotel #infinity #settheory #visualmath #mathfacts

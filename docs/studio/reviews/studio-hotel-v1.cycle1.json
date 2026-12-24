@@ -1,0 +1,134 @@
+{
+  "production": "studio-hotel-v1",
+  "reviewer_session": "independent-reviewer-agent 2026-12-24T07:45:53Z",
+  "producer_session": "session_01GGU1R5ahr1kcEC1A5sKxFi",
+  "scores": {
+    "hook": 8,
+    "originality_value": 6,
+    "math_integrity": 14,
+    "artwork": 10,
+    "animation_signature": 12,
+    "narrative_clarity": 8,
+    "typography_readability": 5,
+    "efficiency_retention": 6,
+    "payoff": 6,
+    "share_replay": 4,
+    "technical_audio": 3
+  },
+  "total": 82,
+  "hard_failures": {
+    "math_error": false,
+    "wrong_conclusion": false,
+    "misleading_graphic": false,
+    "unsupported_claim": false,
+    "unreadable_essential": false,
+    "unlicensed_asset": false,
+    "corrupted_animation": false,
+    "placeholder": false,
+    "inferior_artwork": false,
+    "slideshow_aesthetic": false,
+    "defective_transformation": false,
+    "cropped_content": false,
+    "missing_payoff": false,
+    "regression_vs_v103": true,
+    "platform_violation": false,
+    "wrong_account_config": false
+  },
+  "benchmark_comparison": "V10.3 opens on a dilemma with personal stakes and builds to a scale reveal (the Earth-sized stack) in a new representation; this film opens on a beautiful, instantly readable art-deco corridor and a crisp question ('Room for one more?'), and like V10.3 it ends in a genuinely new representation (camera tilts from the corridor to a plan line where odd/even guests interleave as 1, 2, 3, 4, ...). The mathematics is stated exactly on screen (n -> n+1, n -> 2n, k -> 2k-1) and the visual encoding is honest and well chosen: odd rooms on the left wall, even on the right, so 'every odd room empties' is literally one wall going dark, and the colour coding of new (blue) vs earlier (gold) guests carries through to the final line. But Hilbert's Hotel is one of the most retold puzzles on the internet and the film adds no new angle beyond execution; there is no numeric surprise comparable to V10.3's 10.74x / quarter of the Earth. Craft is a notch below the benchmark: the decisive first move (everyone shifts one room) reads as a cluster of glowing orbs bunching at the vanishing point rather than visible door-to-door hops; guests are abstract light blobs whose blooms clip at the frame edge and sit over door numbers; the whole film is one location with one palette, against V10.3's coins, banknote fan and globe; door numbers past 4 are tiny; and the last 2.8 s are a near-static hold. Solid professional piece above the floor, roughly a grade under V10.3.",
+  "frames_inspected": [
+    {
+      "t": 0.0,
+      "note": "Frame 0: art-deco corridor in one-point perspective (green walls, maroon carpet with gold diamonds, lit door windows, receding ceiling lamps). HUD 'INFINITELY MANY ROOMS, ALL FULL / Room for one more?' in gold, legible, box y~262-470. Caption 'An infinite hotel.' karaoke, handle @805scorelab y~1570. Strong, immediately understandable hook image, but static."
+    },
+    {
+      "t": 1.0,
+      "note": "Nearly identical to frame 0 apart from the caption word highlight; first second has almost no motion."
+    },
+    {
+      "t": 2.1,
+      "note": "New guest (white ringed orb) enters at the bottom of frame; HUD swaps to 'EVERY ROOM IS FULL / +1 new guest'. Caption 'Then one more guest walks' mid-fade in."
+    },
+    {
+      "t": 3.0,
+      "note": "Newcomer orb has walked up the carpet to the desk position; rooms 1-6 labelled, odd left / even right."
+    },
+    {
+      "t": 4.8,
+      "note": "Shift begins: HUD 'guest in room n moves to n + 1 / every guest at once'. Windows go dark, guest orbs out at doors 1-4, newcomer waiting centre."
+    },
+    {
+      "t": 5.2,
+      "note": "Full-res crop: mid-shift the guest orbs bunch into an overlapping cluster near the vanishing point; individual door-to-door hops are not readable, it looks like a blob. Weakest act visual."
+    },
+    {
+      "t": 5.7,
+      "note": "Shift settling, windows relighting from room 2 onward, room 1 window still dark. Correct state."
+    },
+    {
+      "t": 6.9,
+      "note": "'room 1 is free' gold in HUD; newcomer orb slides into room 1 doorway. Caption 'Room one is free.' Clear beat."
+    },
+    {
+      "t": 7.6,
+      "note": "Coach act: HUD 'still full, and now: / infinitely many new guests' in blue; a line of blue orbs streams up the carpet from the vanishing point. Nice infinite-queue image."
+    },
+    {
+      "t": 8.6,
+      "note": "Blue coach guests queued along carpet, receding to the vanishing point; caption 'Now an endless coach pulls up outside.'"
+    },
+    {
+      "t": 10.1,
+      "note": "Doubling: HUD 'guest in room n moves to 2n / watch rooms 1, 2, 3'. Newcomer orb at room 1 begins to move."
+    },
+    {
+      "t": 10.4,
+      "note": "Full-res crop: HUD '1 -> 2'. Large ringed orb overlaps door labels 6 and 8 (labels drawn over the orb), and a big gold orb at right is clipped by the frame edge. Readable but busy."
+    },
+    {
+      "t": 11.0,
+      "note": "HUD '1 -> 2   2 -> 4'; one-by-one hops for the first rooms, then 'everyone at once' wave. Odd (left) windows going dark."
+    },
+    {
+      "t": 12.1,
+      "note": "'every odd room empty' gold in HUD; left-wall windows dark, right-wall lit. Clear colour encoding of the claim."
+    },
+    {
+      "t": 12.4,
+      "note": "'new guest k takes room 2k - 1 / odd rooms: new guests'; blue orbs peel off the carpet queue into the left (odd) doors, windows turn pale blue."
+    },
+    {
+      "t": 12.9,
+      "note": "Odd doors now pale-blue lit, even doors yellow; corridor tilting. Caption 'Every odd room empties.' still up while the check-in is shown (caption lags picture slightly)."
+    },
+    {
+      "t": 13.5,
+      "note": "Full-res crop: camera tilting down toward plan view; rooms 1-8 visible with blue (odd) and gold (even) orbs. HUD box mid-crossfade: previous text fading while the room-number row ghosts in (13.4 frame shows a near-empty translucent box). Brief soft transition."
+    },
+    {
+      "t": 13.9,
+      "note": "Top-down-ish view: guests stream from both walls onto the carpet centreline; HUD row '1 2 3 4 5 6 7 8 9 10 ...' alternating blue/gold with 'odd: new guests  even: earlier guests'."
+    },
+    {
+      "t": 14.3,
+      "note": "Merged: guests in one line on the carpet labelled 1 (blue), 2 (white ring, the first newcomer, now even), 3 (blue); HUD adds 'every room full, nobody turned away'. Correct, honest payoff."
+    },
+    {
+      "t": 14.9,
+      "note": "Merge settled, labels 1-4 alternate colours, line recedes to infinity."
+    },
+    {
+      "t": 15.7,
+      "note": "CTA 'Send this to someone who says / full means full.' gold, centred above the handle; HUD retained. Within safe area."
+    },
+    {
+      "t": 18.55,
+      "note": "Last frame: same composition held for ~2.8 s (subtle orb glow only); handle present. Room labels 1-4 legible; colour logic consistent."
+    }
+  ],
+  "weakest_points": [
+    "Act 1 shift (about 4.8-5.7 s) is not legible: the guest orbs swell and bunch near the vanishing point, so a viewer cannot see each guest step to the next door. Stagger the first 3-4 hops individually with a short arc and a '1 -> 2, 2 -> 3' HUD tick, as the doubling act already does, then the wave.",
+    "Guests are bright bloom orbs that overpower the artwork: blooms are clipped by the right frame edge (10.4-12.9 s), cover door labels 6/8, and door numbers beyond 4 are only about 20-25 px tall. Reduce bloom radius, keep orbs inside x 65-1015, and enlarge/raise contrast of numbers 5-8.",
+    "Low novelty and a soft finale: Hilbert's Hotel is a very familiar puzzle, the 13.4 s HUD crossfade shows a near-empty ghost box, and the end holds almost still for about 2.8 s. Add a sharper closing beat (e.g. a final tally or a short 'what about the reals?' tease) and cut or animate the tail hold; tighten the HUD swap so text never sits half-faded."
+  ],
+  "notes": "Encoded file measured: H.264 1080x1920, 30 fps, 558 frames, 18.60 s, video 2.78 Mbps (total 2.98 Mbps), AAC 48 kHz stereo 196 kbps. EBU R128: -14.2 LUFS integrated, LRA 2.3 LU, true peak -2.7 dBTP (matches qc.json). blackdetect (d=0.1, pix_th=0.10): no black segments. silencedetect (-40 dB, 0.4 s): no silences. qc.json: ASR WER 0.0 on all 7 lines, 0 text collisions, 0 numeric mismatches, no static intervals, sync offsets 0. Safe area: HUD box x~70-955, y~262-470; captions y~1400-1500; handle y~1570, present on every inspected frame; no essential text cropped. Math verified: shift n->n+1 frees exactly room 1; doubling n->2n is injective onto evens so all odd rooms empty; coach k->2k-1 is a bijection onto the odds; evens union odds = all rooms. On-screen final row alternates new (odd, blue) / earlier (even, gold) correctly, the first newcomer (room 1 -> 2) is correctly shown as an even/earlier guest. No unsupported claims; Hilbert not named on screen. No em dashes seen in on-screen text."
+}

@@ -1,0 +1,7 @@
+PASS overall 89
+line 1 (125): "Infinite hotel paradox (Hilbert's Hotel): every room is full. Can it take one more guest? Yes, and infinitely many more."
+  slop: 100
+  characters: 100
+  specificity: 70
+  burstiness: 77
+  structure: 100
