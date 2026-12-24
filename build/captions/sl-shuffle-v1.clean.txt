@@ -1,0 +1,21 @@
+Perfect shuffle trick: shuffle a 52-card deck perfectly 8 times and every card is back in its starting order.
+
+A perfect shuffle (a faro out-shuffle) cuts the deck into two halves of 26 and interleaves them one card at a time, with the top card staying on top.
+
+Count the cards in their starting place after each shuffle: 2, 4, 2, 4, 2, 4, 2. After shuffle 8 it is all 52.
+
+Why: number the positions 0 to 51 from the top. One out-shuffle moves the card in position p to position 2p, minus 51 if that passes 50, and the bottom card never moves. Eight doublings multiply every position by 256, and 256 = 5 x 51 + 1, so each card lands exactly where it started.
+
+A deck has 52! possible orders, a number with 68 digits, yet perfect out-shuffles only ever cycle through 8 of them. Perfect in-shuffles (top card goes second) take 52 to come back.
+
+Assumptions: exact 26 and 26 cuts and perfect one-by-one alternation every time. Real hand shuffles are rarely this precise, which is why they do mix a deck.
+
+Send this to a card player who thinks shuffling always mixes.
+
+Source: Diaconis, Graham and Kantor, "The Mathematics of Perfect Shuffles", Advances in Applied Mathematics, 1983.
+
+Original animation by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#perfectshuffle #cardtricks #modulararithmetic #visualmath #mathfacts

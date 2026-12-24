@@ -1,0 +1,7 @@
+PASS overall 99
+line 1 (125): 'Perfect shuffle trick: shuffle a 52-card deck perfectly 8 times and every card is back in its starting order.'
+  slop: 100
+  characters: 100
+  specificity: 100
+  burstiness: 93
+  structure: 100

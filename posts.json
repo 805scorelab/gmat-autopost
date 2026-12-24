@@ -3372,6 +3372,25 @@
       "published_id": null,
       "attempts": 0,
       "last_error": null
+    },
+    {
+      "id": "sl-shuffle-v1",
+      "type": "reel",
+      "series": "805 Score Lab",
+      "scheduled_utc": "2026-12-25T17:30:00Z",
+      "studio": "studio-shuffle-v1",
+      "approval": "docs/studio/approvals/sl-shuffle-v1.json",
+      "media_branch": "media/sl-shuffle-v1",
+      "video": "sl-shuffle-v1.mp4",
+      "cover": "sl-shuffle-v1-cover.jpg",
+      "audio": "voiced",
+      "caption_file": "build/captions/sl-shuffle-v1.clean.txt",
+      "ground": null,
+      "grid_position": null,
+      "ai_generated": true,
+      "published_id": null,
+      "attempts": 0,
+      "last_error": null
     }
   ]
 }

@@ -307,14 +307,15 @@
    "palette": "slate/ivory/rose/mint/sky/lilac/apricot/coral/teal/magenta/lemon, gold type",
    "cta": "Send this to someone who thinks cubes can't make a square.",
    "duration_s": 19.71,
-   "status": "scheduled",
+   "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-cubes-v1.md",
    "review": "docs/studio/reviews/studio-cubes-v1.json (cycle 0, 81/100, kept as best); cycle 1 80/100 (docs/studio/reviews/studio-cubes-v1.cycle1.json)",
    "approval": "docs/studio/approvals/sl-cubes-v1.json",
    "scheduled_utc": "2026-12-24T17:30:00Z",
-   "published_id": null,
+   "published_id": "17956055163357024",
    "performance": {},
-   "lessons": "Cycle 0 (81): counter lagged overlapping flood cubes, static hook 1.0-2.3 s and uncaptioned question, second-reveal marks too small. Cycle 1 (build/studio/cubes_v1b.py: sequential flood, earlier split, captioned hook, bolder brackets, ten distinct colours) scored 80: flood too fast to follow, finale is the same square bigger rather than a new representation, plain pastel art on a generic backdrop. Lesson: the second reveal must change representation (not scale), and the material needs more richness than flat pastel faces."
+   "lessons": "Cycle 0 (81): counter lagged overlapping flood cubes, static hook 1.0-2.3 s and uncaptioned question, second-reveal marks too small. Cycle 1 (build/studio/cubes_v1b.py: sequential flood, earlier split, captioned hook, bolder brackets, ten distinct colours) scored 80: flood too fast to follow, finale is the same square bigger rather than a new representation, plain pastel art on a generic backdrop. Lesson: the second reveal must change representation (not scale), and the material needs more richness than flat pastel faces.",
+   "published_at_utc": "2026-12-24T17:31:10+00:00"
   },
   {
    "production": "studio-overhang-v1",
@@ -355,6 +356,27 @@
    "published_id": null,
    "performance": {},
    "lessons": "Independent reviews 82/82/80/81. Strongest: the Art Deco corridor (best art of the studio so far per reviewers), odd/even walls making the doubling visible as the left wall going dark. Gaps: the hops that carry the argument happen in deep perspective (only rooms 1-4 readable), the glow washes door numbers, familiar premise and a modest finale (one line of lamps) next to V10.3's Earth-scale surprise. Lesson: a famous puzzle caps originality at about 6/10; the 90 needs a less familiar concept or a finale with a scale surprise, plus flat readable counted objects during the key move."
+  },
+  {
+   "production": "studio-shuffle-v1",
+   "post_id": "sl-shuffle-v1",
+   "concept": "eight perfect out-shuffles return a 52-card deck to its exact order; why: each card's position doubles mod 51 and 2^8 = 256 = 5 x 51 + 1",
+   "pillar": "A counterintuitive mathematics (modular arithmetic, perfect shuffles)",
+   "hook": "8 perfect shuffles. Then?",
+   "mechanism": "rainbow-enamelled deck in a ribbon spread, each out-shuffle acted out literally (cut 26/26, halves slide apart, zip together); home counter 2,4,2,4,2,4,2 then 52; the spread flies into a ring of 51 seats and every card hops p -> 2p mod 51 eight times, threads weaving the doubling chord figure",
+   "environment": "midnight-blue velvet close-up mat under a warm spotlight, ivory-edged enamel cards with gilt frames and guilloche",
+   "palette": "midnight velvet/spectrum enamel/ivory/gold",
+   "cta": "Send this to a card player.",
+   "duration_s": 18.04,
+   "status": "scheduled",
+   "verification": "docs/studio/verification/studio-shuffle-v1.md",
+   "review": "docs/studio/reviews/studio-shuffle-v1.json (final 83 = cycle 2); cycle0 80, cycle1 80",
+   "approval": "docs/studio/approvals/sl-shuffle-v1.json",
+   "scheduled_utc": "2026-12-25T17:30:00Z",
+   "published_id": null,
+   "performance": {},
+   "lessons": "Cycles 80 / 80 / 83. Fixes that moved the score: halves kept inside the frame, the counter tied to completed shuffles with gold markers on cards at home, a visible lap count for the gold card, seat labels outside the ring. Remaining gaps: no single card followed from the deck into the ring, hops crowded (8 in 3.5 s), plain flat velvet.",
+   "distinct_because": null
   }
  ]
 }

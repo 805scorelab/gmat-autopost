@@ -1,0 +1,72 @@
+{
+  "production": "studio-shuffle-v1",
+  "reviewer_session": "independent-reviewer-agent 2026-12-24T18:56:32Z",
+  "producer_session": "session_01GGU1R3joEH1wmWKWNRsrxQ",
+  "scores": {
+    "hook": 8,
+    "originality_value": 7,
+    "math_integrity": 13,
+    "artwork": 9,
+    "animation_signature": 12,
+    "narrative_clarity": 8,
+    "typography_readability": 4,
+    "efficiency_retention": 6,
+    "payoff": 6,
+    "share_replay": 4,
+    "technical_audio": 3
+  },
+  "total": 80,
+  "hard_failures": {
+    "math_error": false,
+    "wrong_conclusion": false,
+    "misleading_graphic": false,
+    "unsupported_claim": false,
+    "unreadable_essential": false,
+    "unlicensed_asset": false,
+    "corrupted_animation": false,
+    "placeholder": false,
+    "inferior_artwork": false,
+    "slideshow_aesthetic": false,
+    "defective_transformation": false,
+    "cropped_content": false,
+    "missing_payoff": false,
+    "regression_vs_v103": true,
+    "platform_violation": false,
+    "wrong_account_config": false
+  },
+  "benchmark_comparison": "V10.3 builds one quantity against a persistent reference and fires its headline on a crossing event, then re-reveals the same quantity in a spectacular new representation (disc to stack to planet) with textured, engraved material. This film has a comparably sound mechanism: the rainbow-coloured deck makes the state of the permutation visible at a glance, the faro zip is a real rigid interleave, the colours visibly scatter, and at shuffle 7 the deck reads as two complete rainbows that zip into one, so the threshold at shuffle 8 is earned by the picture rather than a timer. The second representation (the deck unfurling into a 51-seat ring with the bottom card in the middle, then the gold card tracing 1-2-4-8-16-32-13-26-1) is a genuine explanation, not a summary, which is more intellectual value than the hotel film offered. Where it falls short of V10.3: the material is flat neon vector with no texture comparable to the engraved coins and security-paper field; the ring act is visually crowded (string-art web, labels 13 and 16 sitting under cards and the gold path, the 'bottom card never moves' label struck through by chords); the cut halves run off both frame edges; and the second payoff is an equation (256 = 5 x 51 + 1) plus a ring returning to rainbow order, clear but not a jaw-drop like the Earth-scale stack. '5 laps' is said but never shown as laps. Solid, correct, one grade below the benchmark.",
+  "frames_inspected": [
+    {"t": 0.0, "note": "Frame 0: rainbow-edged deck (52 card backs, red top-card face at the bottom of the stack) mid-unfurl; HUD '52 CARDS: A 68-DIGIT NUMBER OF ORDERS' / gold '8 perfect shuffles. Then?'; karaoke caption 'What do eight perfect shuffles'; handle @805scorelab y~1573. Question said and shown in the first second. Composition is static until ~1.35 s apart from the unfurl."},
+    {"t": 0.8, "note": "Deck settled into full rainbow gradient; HUD unchanged. Clean, no defect."},
+    {"t": 1.5, "note": "HUD swaps to 'SHUFFLE 1 / cut exactly in half: 26 and 26'; lower half (cyan to magenta) starts sliding right. Caption 'do to a deck?'."},
+    {"t": 3.5, "note": "Full-res: halves laid side by side, left warm (red-cyan), right cool (cyan-magenta), 26 each. Left pile touches x=0 and right pile x=1079 (pixel check: ~930 bright px in columns 0 and 1079): card bodies cropped by both frame edges, right pile under the Instagram right rail. Bottom of right pile y~1470 grazes caption top y~1480."},
+    {"t": 4.3, "note": "Zip: cards fan from both halves into one stack, top card stays on top; HUD 'zip together, top card stays on top'. A real rigid interleave, legible. Clink sync +106 ms (qc), acceptable."},
+    {"t": 5.5, "note": "SHUFFLES DONE: 2, 'cards in their starting place: 4'; four gold diamond markers beside the stack mark fixed cards. Colours visibly alternating."},
+    {"t": 7.0, "note": "Full-res: SHUFFLES DONE: 4, starting place 4; split halves again run off both frame edges (cols 0 and 1079 bright). Scattered colours clearly shown; caption 'The colors scatter, again and again.'"},
+    {"t": 8.6, "note": "Shuffle 7 split: each half is a complete rainbow (position p holds card 2p mod 51), a lovely visual tell that one more zip restores order. Edges cropped again for ~0.3 s."},
+    {"t": 9.2, "note": "Threshold: gold HUD 'SHUFFLES DONE: 8 / all 52 cards back in order', full rainbow restored, column of 52 gold diamonds beside the deck; thud + bell on the frame (qc +24 ms). Caption 'Shuffle eight: every card is back.' Strong beat."},
+    {"t": 9.7, "note": "'Why?' caption; same deck held ~0.5 s, glow starts at top. Brief, fine."},
+    {"t": 10.4, "note": "Full-res transition: deck peels from the top into an arc around a faint gold ring with tick marks; HUD 'card in seat p hops to seat 2p / past 50? count on round the loop'. Smooth, no tearing."},
+    {"t": 11.2, "note": "Ring formed: 51 seats in rainbow order, bottom (red) card isolated in the centre with label 'bottom card never moves'; seat labels 1 2 4 8 outside, 13 and 16 inside the ring, 26 and 32 outside: inconsistent placement."},
+    {"t": 12.0, "note": "Full-res HOP 2: cards in flight across the bottom, gold ring on seat 2, HUD 'HOP 2 gold card: seat 1 -> 2 / seat p -> 2p, minus 51 if past 50'. Label '13' and '16' half-covered by flying cards; 'bottom card never moves' crossed by chord lines. Seat 0 (top) indexing never explained."},
+    {"t": 13.0, "note": "Full-res HOP 4: ring scrambled into alternating colours, gold path 1-2-4-8 traced along the rim; string-art web under the ring converges at an interior point, so it does not read as the p -> 2p chord diagram (decorative but busy). Caption '2 to the 8th is'."},
+    {"t": 14.0, "note": "HOP 6 gold card reaches 32; HUD path '1 -> 2 -> 4 -> 8 -> 16 -> 32' (HUD line spans ~x 290-905, inside safe area)."},
+    {"t": 14.8, "note": "Full-res: HUD '8 doublings multiply by 256 / 256 = 5 x 51 + 1' (gold, large); gold path 32 -> 13 -> 26 drawn as long chords; gold card at 26; label 13 overlapped by the gold line. Caption '5 laps plus 1.' Laps themselves not visualised."},
+    {"t": 15.3, "note": "Ring back in rainbow order, gold card home at seat 1, glass + bell (qc 0/-50 ms); HUD '256 = 5 x 51 + 1 / every card home'; caption 'Home.' Correct and clear, but a modest second payoff."},
+    {"t": 16.2, "note": "CTA 'Send this to / a card player.' (gold bold) y~1390-1500, handle y~1573, inside safe area; ring slowly rotates with sparkles on the string art."},
+    {"t": 17.9, "note": "Last frame: same CTA composition, ring rotated so gold card sits at ~2 o'clock (whole-ring spin slightly undercuts 'home' but reads as camera motion). No black tail (blackdetect clean)."}
+  ],
+  "weakest_points": [
+    "Cut halves are laid out wider than the frame: at 3.0-4.1 s and on every later split (e.g. 7.0, 8.6 s) the left pile runs off x=0 and the right pile off x=1080, sitting under the Instagram right rail and grazing the caption at y~1470. Fix: scale the split to about 0.85 or overlap the halves so both piles sit within x 65-960 with a visible margin.",
+    "The ring act is cluttered and its labels collide: 13 and 16 are placed inside the ring where flying cards and the gold path cover them, 'bottom card never moves' is struck through by chord lines, and the string-art web converges at an interior point so it does not read as the p -> 2p map. Fix: put all seat labels outside the ring, move the bottom-card label below the centre card on a dark plate, and either draw the true chord diagram (cardioid with cusp at seat 0) or drop the web during the hops.",
+    "The second payoff is an equation rather than a picture: '5 laps plus 1' is said but never shown, and shuffle 1 spends ~3.5 s on the cut while the 8 ring hops get ~0.5 s each. Fix: trim the first cut by ~1 s and spend it on a lap counter or a spiral trace that visibly winds 5 times round the ring and lands one seat on, so 256 = 5 x 51 + 1 is seen before it is read; also label the top as seat 0 once."
+  ],
+  "strengths": [
+    "Rainbow-coloured card edges make the permutation state readable at a glance; the scatter and the shuffle-7 'two rainbows' frame are elegant.",
+    "Threshold fires on the model: SHUFFLES DONE: 8 with thud and bell on the frame, fixed-card counts 2,4,2,4,2,4,2,52 correct.",
+    "Genuine second representation that explains why (deck unfurls into a 51-seat ring, bottom card fixed, gold path 1-2-4-8-16-32-13-26-1).",
+    "Math verified by two methods and sourced (Diaconis, Graham, Kantor 1983); all on-screen numbers correct.",
+    "Clean audio: -14.0 LUFS, LRA 2.6, ASR word check WER 0 on all 7 lines, SFX sync mostly within +/-90 ms."
+  ],
+  "notes": "Measured on the encoded file: 1080x1920 H.264, 30 fps, 18.03 s, AAC. ebur128 integrated -14.0 LUFS, LRA 2.6 LU (matches qc.json -14.0 / TP -2.0). blackdetect: none. qc.json: 0 text collisions, 0 numeric mismatches, no static intervals; largest SFX offset sh_zip0 +106 ms. Independently checked: out-shuffle sends position p (0..50) to 2p mod 51 with position 51 fixed; order of 2 mod 51 is 8; 2^h mod 51 = 1,2,4,8,16,32,13,26,1; fixed points after k = 1..7 are 2,4,2,4,2,4,2. regression_vs_v103 true (informational): correct and well structured but one grade below the benchmark in material, ring-act legibility and finale spectacle. cropped_content left false because only the outer edges of the plain card piles leave frame (no text, no information lost), but it should be fixed."
+}
