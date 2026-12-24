@@ -3272,9 +3272,10 @@
       "ground": "mint",
       "grid_position": 111,
       "ai_generated": false,
-      "published_id": null,
+      "published_id": "18050226686832851",
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "published_at_utc": "2026-12-24T13:02:22+00:00"
     },
     {
       "id": "sl-cubes-v1",
