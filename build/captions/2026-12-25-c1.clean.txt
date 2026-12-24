@@ -1,0 +1,13 @@
+Bike lanes went in and cycling injuries fell 30%. Is the road safer? A GMAT Critical Reasoning weaken question.
+
+This is an original GMAT Critical Reasoning weaken question from 805 Score Lab. Comment your letter from slide 3 before you swipe.
+
+Injuries are a count; safety is a rate. Choice C says bike trips on Harbor Road fell by more than half. Injuries fell 30%, so injuries per trip rose by more than 40% (0.7 / 0.5 = 1.4). Fewer riders, not safer riding.
+
+The trap answer is A. Riders feeling safer is not an injury rate, so it does not touch the gap in the argument.
+
+On GMAT Verbal weaken questions, when a count falls, ask whether the total fell too. The rate is what the conclusion needs.
+
+Original question by 805 Score Lab. Linden and Harbor Road are fictional. Independent. Not affiliated with GMAC.
+
+#GMATverbal #CriticalReasoning #GMATprep #GMAT #MBA

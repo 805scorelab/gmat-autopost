@@ -1,0 +1,7 @@
+PASS overall 93
+line 1 (125): 'Bike lanes went in and cycling injuries fell 30%. Is the road safer? A GMAT Critical Reasoning weaken question.'
+  slop: 100
+  characters: 100
+  specificity: 74
+  burstiness: 89
+  structure: 100

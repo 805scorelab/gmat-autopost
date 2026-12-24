@@ -166,3 +166,5 @@
 | 2026-12-23 | r1, r3, r2 | - | not built | Constitution V1.0 (owner, 22 Dec): the publisher holds every Reel without a passed benchmark approval (docs/studio/approvals/<id>.json via build/studio/gate.py, which does not exist yet) and the v3 quiz Reels are below the floor, so no 23 Dec Reels were made | - |
 | 2026-12-24 | 2026-12-24-s1 | Quant | story | captain and vice-captain from 5 players: 5 x 4 = 20 (order matters); trap 10 unordered pairs | B |
 | 2026-12-24 | 2026-12-24-c1 | Quant | PS carousel | packs of 3 and 5, largest number of pens not buyable: 8, 9, 10 all buyable so no gaps after, gaps 1, 2, 4, 7, answer 7 (3 x 5 - 3 - 5); trap 4 the first gap | B |
+| 2026-12-25 | 2026-12-25-s1 | Quant | story | units digit of 7^20: cycle 7, 9, 3, 1 of length 4, 20 is a multiple of 4, so 1; trap 7 | A |
+| 2026-12-25 | 2026-12-25-c1 | Verbal | CR weaken carousel | Linden bike lanes on Harbor Road, injuries down 30%, council says safer; C bike trips fell by more than half (count vs rate); trap A riders feel safer | C |
