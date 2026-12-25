@@ -1,0 +1,15 @@
+Red and blue marbles: do you need the count to find what fraction is red?
+
+This is an original GMAT Data Sufficiency question from 805 Score Lab. Pick A to E on slide 2 before you swipe.
+
+Statement 1 alone fails: 3 red and 15 blue gives 1/6, but 12 red and 24 blue gives 1/3. Both have 12 more blue than red.
+
+Statement 2 alone works: blue to red is 5 to 3, so every 8 marbles hold 3 red. The red share is 3/8 whatever the jar size. The answer is B.
+
+The trap answer is C: the real number of marbles feels necessary, but a fraction or a percent needs only the ratio.
+
+On Data Insights questions, ask what the question really needs before you combine statements. Save this for your next DS set.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+
+#GMATdatainsights #datasufficiency #GMAT #GMATprep #ratios

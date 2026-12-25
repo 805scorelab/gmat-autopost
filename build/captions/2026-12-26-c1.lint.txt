@@ -1,0 +1,7 @@
+PASS overall 94
+line 1 (125): 'Red and blue marbles: do you need the count to find what fraction is red?'
+  slop: 100
+  characters: 100
+  specificity: 80
+  burstiness: 92
+  structure: 100

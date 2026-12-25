@@ -349,14 +349,15 @@
    "palette": "emerald/burgundy/brass/amber/ice blue",
    "cta": "Send this to someone who says full means full.",
    "duration_s": 18.59,
-   "status": "scheduled",
+   "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-hotel-v1.md",
    "review": "docs/studio/reviews/studio-hotel-v1.json (final master, 81); cycle0 82, cycle1 82, cycle2 80 (cycle-2 changes reverted; the cycle-1 code re-rendered as the final master and reviewed fresh)",
    "approval": "docs/studio/approvals/sl-hotel-v1.json",
    "scheduled_utc": "2026-12-25T02:00:00Z",
-   "published_id": null,
+   "published_id": "18213390412373673",
    "performance": {},
-   "lessons": "Independent reviews 82/82/80/81. Strongest: the Art Deco corridor (best art of the studio so far per reviewers), odd/even walls making the doubling visible as the left wall going dark. Gaps: the hops that carry the argument happen in deep perspective (only rooms 1-4 readable), the glow washes door numbers, familiar premise and a modest finale (one line of lamps) next to V10.3's Earth-scale surprise. Lesson: a famous puzzle caps originality at about 6/10; the 90 needs a less familiar concept or a finale with a scale surprise, plus flat readable counted objects during the key move."
+   "lessons": "Independent reviews 82/82/80/81. Strongest: the Art Deco corridor (best art of the studio so far per reviewers), odd/even walls making the doubling visible as the left wall going dark. Gaps: the hops that carry the argument happen in deep perspective (only rooms 1-4 readable), the glow washes door numbers, familiar premise and a modest finale (one line of lamps) next to V10.3's Earth-scale surprise. Lesson: a famous puzzle caps originality at about 6/10; the 90 needs a less familiar concept or a finale with a scale surprise, plus flat readable counted objects during the key move.",
+   "published_at_utc": "2026-12-25T02:00:53+00:00"
   },
   {
    "production": "studio-shuffle-v1",

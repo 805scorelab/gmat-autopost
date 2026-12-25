@@ -168,3 +168,5 @@
 | 2026-12-24 | 2026-12-24-c1 | Quant | PS carousel | packs of 3 and 5, largest number of pens not buyable: 8, 9, 10 all buyable so no gaps after, gaps 1, 2, 4, 7, answer 7 (3 x 5 - 3 - 5); trap 4 the first gap | B |
 | 2026-12-25 | 2026-12-25-s1 | Quant | story | units digit of 7^20: cycle 7, 9, 3, 1 of length 4, 20 is a multiple of 4, so 1; trap 7 | A |
 | 2026-12-25 | 2026-12-25-c1 | Verbal | CR weaken carousel | Linden bike lanes on Harbor Road, injuries down 30%, council says safer; C bike trips fell by more than half (count vs rate); trap A riders feel safer | C |
+| 2026-12-26 | 2026-12-26-s1 | Quant | story | four numbers average 15, a fifth makes it 17: 5 x 17 - 4 x 15 = 85 - 60 = 25; trap 17 the new average | D |
+| 2026-12-26 | 2026-12-26-c1 | DI | DS carousel | red and blue marbles, fraction red? (1) 12 more blue: 1/6 or 1/3, not sufficient; (2) blue to red 5 to 3 gives 3/8, sufficient; trap C | B |
