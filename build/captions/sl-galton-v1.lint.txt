@@ -1,0 +1,7 @@
+PASS overall 95
+line 1 (125): "Galton board explained: 10 rows of pins give 1,024 paths, and sending each path once fills the bins as Pascal's triangle."
+  slop: 100
+  characters: 100
+  specificity: 77
+  burstiness: 98
+  structure: 100

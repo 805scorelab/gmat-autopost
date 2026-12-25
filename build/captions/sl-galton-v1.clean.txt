@@ -1,0 +1,19 @@
+Galton board explained: 10 rows of pins give 1,024 paths, and sending each path once fills the bins as Pascal's triangle.
+
+At every pin a marble goes left or right. Ten rows means 2 x 2 x ... x 2 = 2^10 = 1,024 different paths from the top to the bins.
+
+Send every one of those paths exactly once and the eleven bins hold 1, 10, 45, 120, 210, 252, 210, 120, 45, 10 and 1 marbles. A marble ends in a bin by how many times it went right, and more paths lead to the middle than to the edges.
+
+Why? The number of routes to each pin is the sum of the two pins above it. That is Pascal's triangle, and its bottom row is the bins. Random marbles follow the same proportions, which is why a big random drop piles up into a bell curve.
+
+The middle bin gets 252 of 1,024 paths: 24.6%, just under 1 in 4. Assumption: a fair 50/50 bounce at every pin, each bounce independent.
+
+Did you expect the middle to get only 1 in 4? Send this to someone who loves probability.
+
+Source: Francis Galton, Natural Inheritance, 1889 (the quincunx).
+
+Original animation by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#galtonboard #pascalstriangle #probability #bellcurve #visualmath
