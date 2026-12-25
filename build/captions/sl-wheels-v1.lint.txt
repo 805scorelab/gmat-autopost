@@ -1,0 +1,7 @@
+PASS overall 92
+line 1 (125): 'Square wheel that rolls smoothly: on a road of 2-unit catenary arches its axle stays level, never rising or falling.'
+  slop: 100
+  characters: 100
+  specificity: 59
+  burstiness: 100
+  structure: 100

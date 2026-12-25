@@ -1,0 +1,71 @@
+{
+ "production": "studio-wheels-v1",
+ "reviewer_session": "independent-reviewer-agent 2026-12-25T01:10:03Z",
+ "producer_session": "session_01GGU1R23YXRNZ6ofjepHkMQ",
+ "scores": {
+  "hook": 8,
+  "originality_value": 7,
+  "math_integrity": 14,
+  "artwork": 9,
+  "animation_signature": 12,
+  "narrative_clarity": 8,
+  "typography_readability": 5,
+  "efficiency_retention": 6,
+  "payoff": 5,
+  "share_replay": 4,
+  "technical_audio": 3
+ },
+ "total": 81,
+ "hard_failures": {
+  "math_error": false,
+  "wrong_conclusion": false,
+  "misleading_graphic": false,
+  "unsupported_claim": false,
+  "unreadable_essential": false,
+  "unlicensed_asset": false,
+  "corrupted_animation": false,
+  "placeholder": false,
+  "inferior_artwork": false,
+  "slideshow_aesthetic": false,
+  "defective_transformation": false,
+  "cropped_content": false,
+  "missing_payoff": false,
+  "regression_vs_v103": true,
+  "platform_violation": false,
+  "wrong_account_config": false
+ },
+ "benchmark_comparison": "V10.3 builds tension toward a crossing event against a persistent reference, fires its headline exactly on the threshold frame, and then pays off a second time in a bigger, surprising representation (the stack reaching a quarter of the way through the Earth). The Square Wheel has a strong, instantly readable premise at frame 0 and one genuinely excellent model-driven moment: the cyan arch peels off the road, straightens and docks beside the cyan side (about 6.4-7.2 s), proving 'one side long' visually instead of only stating it. The level lamp line is a good persistent reference, and the comparison strip ('flat road: axle bounces') is a smart control. It falls short of the benchmark in four ways. First, there is no escalation and no second jaw-drop: the story goes from surprising (square rolls smoothly) to the least surprising image possible (a circle on a flat road), so the last 4 s land softer than the first 4. Second, the act transitions are loose where V10.3's rigid moves were checked frame by frame: at 8.8-9.3 s the big wood floor wipes off with hard vertical edges, a lane's wood strip sits above its own arches so the square looks sunk into the wood, the '5 sides' label crosses the square and the pentagon overlaps the 4-sides road; at 11.3-11.6 s the lanes are truncated by a hard right edge as the octagon grows. Third, material is flatter: neon outline polygons on a pegboard and a procedural wood floor that fills the bottom third with nothing, versus the penny's engraved coins, banknotes and globe. Fourth, set-ups are dropped: the tea glass on the fork (the natural proof that the ride is smooth) silently sinks into the axle at 8.6 s, and the triangle exception is only written, never shown. Correct, clean and watchable; about one grade below V10.3.",
+ "frames_inspected": [
+  {"t": 0.0, "note": "Frame 0: HUD 'A SQUARE WHEEL / can it ride smoothly?', large rainbow-edged square on catenary arches, tea glass on a fork above the axle, level lamp line, comparison strip 'flat road: axle bounces', karaoke caption, handle @805scorelab. Strong immediate premise; text inside safe area."},
+  {"t": 1.8, "note": "HUD 'AXLE HEIGHT: CONSTANT / the lamp draws a level line'. Arches under the square are painted in the colour of the side that rolled on them; nice model-driven detail. Square fills roughly y 600-1150."},
+  {"t": 4.2, "note": "Square tilted, contact on the purple side, axle and lamp line exactly level. Lower third (y 1370-1920) is empty wood floor except caption and handle."},
+  {"t": 5.5, "note": "HUD switches to 'EACH BUMP = ONE SIDE / arch length 2.000 = side 2.000'. Correct (2 sinh(asinh 1) = 2)."},
+  {"t": 6.6, "note": "Strip 6.1-7.2 at 10 fps: the cyan arch lifts off the road, straightens and docks parallel to the cyan side. Best transformation of the film; clear proof of the length claim."},
+  {"t": 7.0, "note": "Full res: unrolled cyan bar lies beside the cyan side, equal length; HUD 'unrolled arch 2.000 = side 2.000'. Corner arrives at the valley between arches as it should."},
+  {"t": 8.3, "note": "Square near flat on the green side; the unrolled bar has migrated to the right side (it follows the cyan side). Caption 'exactly one side long.' Fine."},
+  {"t": 8.7, "note": "HUD already 'EVERY WHEEL, ITS OWN ROAD / 4 sides or more: a triangle hits its road' while the caption is still 'exactly one side long.' (HUD leads narration). Fork and tea glass collapse into the axle with no payoff; unrolled bar end dips into the road surface. HUD subline reads as contradictory ('4 sides or more: a triangle...')."},
+  {"t": 9.1, "note": "Lanes transition, full-res crop: the wood strip of the 4-sides lane is drawn above its arches so the square appears sunk into the wood; '5 sides' label overlaps the square; the pentagon intersects the 4-sides road; the big wood floor exits with a hard vertical edge leaving a dark void. Brief (about 0.4 s) but a visible defect in an intermediate frame."},
+  {"t": 10.4, "note": "Four lanes settled: 4, 5, 6, 8 sides, each with its own coloured road, all axle lines level. Clean and informative. Lane labels about 30 px in low-contrast grey."},
+  {"t": 11.4, "note": "Merge strip 11.1-12.2: lanes truncated by a hard right edge and shrink away while the 8-gon lane grows into the big wheel; reads as a wipe rather than a rigid move, but no cross-dissolve."},
+  {"t": 11.8, "note": "Big regular octagon (8 sides counted, equal lengths) on its road; zone brackets for 16 / 32 sides appear ahead in the wood. HUD still says 'EVERY WHEEL, ITS OWN ROAD'."},
+  {"t": 12.6, "note": "HUD 'SIDES: 16 / bump height: 2.0% of radius' after the side doubling at the zone boundary; zone labels '16 sides', '32 sides', '64 sides', 'flat road' are about 20-24 px, too small to read on a phone."},
+  {"t": 13.0, "note": "Full-res crop: 16-gon with colour segments, wheel touching the nearly flat road, no penetration. 2.0% correct (sec(pi/16)-1 = 1.96%)."},
+  {"t": 13.5, "note": "'SIDES: 32 / 0.48%' then 64 / 0.12%: both correct. Doublings at about 0.6 s intervals; readable rhythm."},
+  {"t": 14.4, "note": "HUD 'A CIRCLE / bump height 0: a flat road' in gold, bell. Correct limit, but visually the least surprising image of the film."},
+  {"t": 16.8, "note": "CTA 'Send this to / an engineer.' (gold) at about y 1400-1500, handle at y 1573. Inside the safe area. The circle keeps rolling, no dead hold."},
+  {"t": 18.6, "note": "Last frame: circle on flat road, CTA and handle present, no black tail. Ending lacks a loop back to the square for replay."}
+ ],
+ "weakest_points": [
+  "No second payoff: the film ends on its least surprising image (a circle on a flat road). Fix: keep the square premise alive at the end. Bring the tea glass back for the finale, with a split showing the square on its catenary road (tea level) against the square on the flat road (tea sloshing), or close the loop by morphing the circle back into the square so the ending connects to frame 0 and invites a replay.",
+  "Loose act transitions at 8.8-9.3 s and 11.3-11.6 s: wood strips drawn above their own arches (the square looks sunk into the wood), the '5 sides' label crosses the square, the pentagon overlaps the 4-sides road, the floor and the lanes exit with hard vertical wipe edges. Fix: build the lanes as rigid units that slide in below the existing road (the road keeps its own wood under it at every frame), put lane labels in a fixed left column outside the wheels' paths, and merge lanes by flying the 8-gon lane rigidly into place rather than truncating the others.",
+  "Dropped set-ups and a confusing claim: the tea glass vanishes into the axle at 8.6 s and the HUD 'a triangle hits its road' is written but never shown, and its wording reads as a contradiction. Fix: show a 1 s triangle on its road clipping the next arch (red flash at the collision) with the HUD 'TRIANGLE: CRASHES', and keep zone and lane labels at 30 px or more in full-contrast ivory (the 16 / 32 / 64 sides labels are about 22 px)."
+ ],
+ "strengths": [
+  "Instant visual premise at frame 0: a square on a bumpy road, with the question said and shown.",
+  "Model-driven art: the arches are painted in the colour of the side that rolled on them, and the axle line is a persistent level reference.",
+  "The arch peeling off the road and docking beside the matching side is a real, legible proof of the 'one side long' claim.",
+  "The side-doubling sequence 8 -> 16 -> 32 -> 64 -> circle, with correct bump percentages, makes the limit visible.",
+  "All on-screen numbers verified; no wheel penetrates its road in settled frames; audio clean (-14.1 LUFS, -2.1 dBTP, LRA 2.6 LU, ASR WER 0 on all 7 lines)."
+ ],
+ "notes": "Measured on the encoded file: 1080x1920 H.264, 30 fps, 559 frames, 18.63 s; AAC 48 kHz stereo. ebur128: integrated -14.1 LUFS, LRA 2.6 LU, true peak -2.1 dBFS. No black segments. qc.json: 0 text collisions, 0 numeric mismatches, no static intervals; SFX sync mostly within 10 ms, worst offsets 92 ms (wh_tock3) and 108 ms (outro swell), acceptable. Math checked independently: arc of y = cosh x over |x| <= asinh(tan(pi/n)) = 2 tan(pi/n), which is 2 for the square; bump height sec(pi/n)-1 = 8.24%, 1.96%, 0.48%, 0.12% for n = 8, 16, 32, 64, so the displayed 8.2% / 2.0% / 0.48% / 0.12% are right; the triangle claim matches Hall and Wagon (1992). Octagon at 11.8 s counted as a regular 8-gon. The 9.1 s lane overlap is a brief intermediate-frame defect, penalised under animation and artwork but not judged a hard failure. regression_vs_v103 true is informational: clean and correct, about one grade below V10.3 in transformation polish, material and finale. Handle @805scorelab present on every inspected frame."
+}

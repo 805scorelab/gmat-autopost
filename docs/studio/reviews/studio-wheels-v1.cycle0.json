@@ -1,0 +1,73 @@
+{
+ "production": "studio-wheels-v1",
+ "reviewer_session": "independent-reviewer-agent 2026-12-25T00:59:39Z",
+ "producer_session": "session_01GGU1R23YXRNZ6ofjepHkMQ",
+ "scores": {
+  "hook": 8,
+  "originality_value": 6,
+  "math_integrity": 14,
+  "artwork": 10,
+  "animation_signature": 12,
+  "narrative_clarity": 8,
+  "typography_readability": 5,
+  "efficiency_retention": 6,
+  "payoff": 5,
+  "share_replay": 4,
+  "technical_audio": 3
+ },
+ "total": 81,
+ "hard_failures": {
+  "math_error": false,
+  "wrong_conclusion": false,
+  "misleading_graphic": false,
+  "unsupported_claim": false,
+  "unreadable_essential": false,
+  "unlicensed_asset": false,
+  "corrupted_animation": false,
+  "placeholder": false,
+  "inferior_artwork": false,
+  "slideshow_aesthetic": false,
+  "defective_transformation": false,
+  "cropped_content": false,
+  "missing_payoff": false,
+  "regression_vs_v103": true,
+  "platform_violation": false,
+  "wrong_account_config": false
+ },
+ "benchmark_comparison": "V10.3 opens on a dilemma with stakes, grows one quantity against a persistent reference, fires its headline on the exact crossing frame and then pays off a second time in a spectacular new representation (the Earth-scale stack). The Square Wheel has a clean, physically exact model: the square really rolls on catenary arches with the axle on a level lamp line, the arches are colour-coded to the side that laid them, the tea glass on the fork stays upright, and the polygon wheel gains sides on zone boundaries until it becomes a circle on a flat road. The math is precise and the motion is continuous with no holds or dissolves. But it lacks the benchmark's tension: there is no contrast state (the square bouncing on a flat road, or the triangle actually crashing), so the 'impossible made possible' never registers as surprising; nothing crosses a threshold, so there is no slam moment; the key 'one side long' proof (unroll) shows a magenta bar next to a ruler for well under a second while the contact side is green, so the arch-to-side identity is asserted more than shown; and the finale (a circle needs a flat road) is a gentle, expected landing rather than a jaw-drop. Material is flatter (neon outlines on pegboard and procedural wood) than the textured coins, banknotes and globe, and the lower third is empty wood for most of the film. Correct, tidy and watchable, clearly a grade below V10.3.",
+ "frames_inspected": [
+  {"t": 0.0, "note": "Frame 0: square wheel mid-roll on catenary road, tea glass on a fork above the glowing axle, level lamp line to the left. HUD 'A SQUARE WHEEL / can it ride smoothly?' (gold 64 px-ish), karaoke caption 'Can a square wheel roll smoothly?', handle @805scorelab at y 1572. Readable hook, but no visual tension: nothing shows why a square should NOT roll."},
+  {"t": 0.6, "note": "Square rotating, contact at arch, traversed arches recoloured to match the side that touched them. Lower ~40% of frame (y 1150-1920) is plain wood grain."},
+  {"t": 2.5, "note": "HUD 'AXLE HEIGHT: CONSTANT / the lamp draws a level line'; caption 'On this road, yes.' Lamp line level; square touches without penetrating."},
+  {"t": 4.5, "note": "Square balanced on a corner at an arch junction (diamond pose), axle still on the line. Exact and convincing."},
+  {"t": 6.5, "note": "HUD 'EACH BUMP = ONE SIDE / arch length 2.000 = side 2.000'; caption 'hanging chain curve'. Good HUD, but nothing on screen shows a hanging chain."},
+  {"t": 7.8, "note": "Arch peels off the road as a magenta curve (unroll beginning). Contact side is green, so the colour mapping between the unrolled arch and a side is not obvious."},
+  {"t": 8.3, "note": "Unrolled arch is a straight magenta bar above a gold ruler roughly the same width as the square side; caption 'exactly one side long.' The bar is not laid against the square side itself."},
+  {"t": 8.6, "note": "Bench label 'unrolled arch = 2.000 = one side' visible while the HUD is already fading to 'EVERY WHEEL, ITS OWN ROAD': essential label on screen well under 1 s, overlapping the act change."},
+  {"t": 8.9, "note": "Act change: scene shrinks/wipes into the top lane, lower wood replaced by dark background; motion, not a dissolve. Ghost '4 sides' label appearing."},
+  {"t": 9.2, "note": "Four lanes: 4, 5, 6, 8 sides, each on its own catenary road with colour-coded arches. HUD '4 sides or more; triangles crash' (the triangle is never shown). '5 sides' label sits right against the 4-sides road. Wheels small (about 150-170 px)."},
+  {"t": 11.0, "note": "Lanes rolling; caption 'every shape has its own road.' Mild contradiction with HUD 'triangles crash'."},
+  {"t": 11.5, "note": "Merge: lanes slide left, HUD already reads 'SIDES: 8' while all four lanes are visible; lane labels cut at the left edge ('es', '3 sides', x < 65) for a few frames."},
+  {"t": 11.8, "note": "Single large octagon on its road, gold zone posts hanging into the wood on the right; dark band at the very bottom (y ~1860-1920) where the wood ends during the transition."},
+  {"t": 12.6, "note": "HUD 'SIDES: 16 / bump height: 2.0% of radius'; zone posts labelled 16/32/64 sides, but each post's vertical line strikes through the previous label ('si|des'). Full-res crop confirms the overlap."},
+  {"t": 13.2, "note": "SIDES: 32, 0.48%. Bumps visibly flatter; road behind the wheel keeps the coloured record. Good continuous transformation."},
+  {"t": 13.8, "note": "SIDES: 64, 0.12%; caption 'A circle needs a road'."},
+  {"t": 14.4, "note": "HUD 'A CIRCLE / bump height 0: a flat road' (gold), bell at 14.37 s; wheel now a smooth ring on the flat road. Payoff is correct but gentle."},
+  {"t": 15.9, "note": "Circle rolling, caption 'that is perfectly flat.' No dead hold (freezedetect found none)."},
+  {"t": 16.8, "note": "CTA 'Send this to / an engineer.' in the caption band, handle present, wheel still rolling."},
+  {"t": 18.6, "note": "End: same CTA composition, wheel moving; clean ending, no loop hook back to the square."}
+ ],
+ "weakest_points": [
+  "No contrast or failure state, so the hook never feels impossible: add a 1.0-1.5 s opening beat where the same square on a flat road makes the axle and the tea glass bounce (lamp line drawing a zigzag), then cut the road into catenary arches and let the line go level; and actually show the triangle cutting into the next arch in its lane instead of only writing 'triangles crash'.",
+  "The central proof ('exactly one side long') is asserted, not shown, and flashes: unroll the arch that the current side just rolled over (same colour as that side), lay it flat directly against that side of the square so the ends visibly coincide, and hold the 'unrolled arch = 2.000 = one side' label at least 1.2 s before the lanes act starts at 8.5 s (do not start the HUD fade until the label has been read).",
+  "Typography and layout defects in acts 2-3: the zone-post lines strike through the '16 sides / 32 sides / 64 sides' labels (offset labels to the right of their own post or end each post above the next label), the lane labels clip off the left edge and the HUD switches to 'SIDES: 8' before the merge completes (keep labels at x >= 65 during the slide and switch the HUD only when the merge lands), and the bottom 40% of the frame is empty wood (raise the road to about y 1250 and enlarge the wheel so the subject fills y 400-1400)."
+ ],
+ "strengths": [
+  "Physically exact model: the square touches the catenary road without penetration in every inspected frame, axle on a level lamp line, numbers (2.000, 8.2%, 2.0%, 0.48%, 0.12%) match the verification record.",
+  "Clever colour-coding: each arch takes the colour of the side that rolled over it, leaving a readable record of the motion.",
+  "Continuous animation with no holds, no dissolves, no scene cuts (freezedetect and scene detection empty); n-gon doubling at zone boundaries is a smooth, satisfying transformation.",
+  "Clean narration (WER 0 on all 7 lines), sound events within about 0.1 s of their visual events, -14.1 LUFS, -2.1 dBTP, AAC 48 kHz stereo, 1080x1920 30 fps.",
+  "Handle @805scorelab on every frame; text inside the safe zones apart from the brief merge transient."
+ ],
+ "notes": "Specs measured: 1080x1920, 30 fps H.264 ~3.75 Mbps, AAC 48 kHz stereo ~196 kbps, 18.70 s, integrated -14.1 LUFS, LRA 2.6 LU, true peak -2.1 dBFS; silencedetect (-45 dB, 0.4 s) found no silences; freezedetect (0.4 s) found no static intervals; no scene cuts above 0.25. Math checked against the verification record: square of inradius 1 on y = -cosh x, arch length 2 sinh(asinh 1) = 2 = side; bump height sec(pi/n) - 1 = 8.24%, 1.96%, 0.48%, 0.12% for n = 8, 16, 32, 64, all shown correctly rounded. 'Every shape has its own road' is a slight overstatement next to the HUD's own 'triangles crash' (and strictly applies to regular polygons here); not a hard failure but costs a point of math integrity. The sources (Hall and Wagon 1992) support the triangle claim, but it is not visualised. The square-wheel road is a well-known demonstration (Exploratorium, Macalester tricycle), so originality rests on the n-to-circle extension. Above the 80 floor but below the 90 aim; the three fixes above would most likely lift hook, narrative, payoff and typography."
+}

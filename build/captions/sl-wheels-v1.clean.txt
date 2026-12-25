@@ -1,0 +1,21 @@
+Square wheel that rolls smoothly: on a road of 2-unit catenary arches its axle stays level, never rising or falling.
+
+The road is a row of arches, each one an upside-down hanging chain curve (a catenary, y = -cosh x). The point of contact is always straight below the axle, so the axle height stays constant.
+
+Each arch is exactly one side long. With the wheel's inner radius as 1, a side of the square is 2 and the arc length of one arch is also 2, so every side lays down onto exactly one arch with no slipping.
+
+It works for every regular polygon with 4 or more sides: each gets its own road of catenary arches. A triangle fails, because its corners cut into the next arch.
+
+More sides, flatter bumps: the bump height is sec(180/n degrees) - 1 of the radius. That is 8.2% for 8 sides, 2.0% for 16, 0.48% for 32 and 0.12% for 64. In the limit the bumps vanish: a circle's road is perfectly flat.
+
+Assumptions: rigid wheel and road, rolling without slipping, constant speed.
+
+Which shape would you put on a bike? Send this to an engineer.
+
+Source: Leon Hall and Stan Wagon, "Roads and Wheels", Mathematics Magazine, 1992.
+
+Original animation by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#squarewheel #catenary #geometry #visualmath #mathfacts

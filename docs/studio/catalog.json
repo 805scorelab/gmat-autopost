@@ -328,14 +328,15 @@
    "palette": "teal/walnut/maple/gold",
    "cta": "Send this to someone who thinks the edge is the limit.",
    "duration_s": 19.7,
-   "status": "scheduled",
+   "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-overhang-v1.md",
    "review": "docs/studio/reviews/studio-overhang-v1.json (final = cycle 1, 81); cycle0 81 (docs/studio/reviews/studio-overhang-v1.cycle0.json)",
    "approval": "docs/studio/approvals/sl-overhang-v1.json",
    "scheduled_utc": "2026-12-24T23:00:00Z",
-   "published_id": null,
+   "published_id": "18362796946170950",
    "performance": {},
-   "lessons": "Cycle 0 (81): second act static and stack cropped, HUD 3.000 rounding at 226 blocks, counter lag, lifted stack, goal label covered. Cycle 1 (81, kept: safe-area and counter fixes): reframed reveal, truncated decimals, labels clear, steps keep landing to 450 under the CTA. Remaining gaps: plain flat art and empty upper area in act 1, top block runs off frame in the push-in (10.1-11.2 s), the finale is a bar on a line rather than a big scale moment. Lesson: a physical stack plus number line is clear and exact but reads as a diagram; the 90 needs a richer environment and a finale with spectacle."
+   "lessons": "Cycle 0 (81): second act static and stack cropped, HUD 3.000 rounding at 226 blocks, counter lag, lifted stack, goal label covered. Cycle 1 (81, kept: safe-area and counter fixes): reframed reveal, truncated decimals, labels clear, steps keep landing to 450 under the CTA. Remaining gaps: plain flat art and empty upper area in act 1, top block runs off frame in the push-in (10.1-11.2 s), the finale is a bar on a line rather than a big scale moment. Lesson: a physical stack plus number line is clear and exact but reads as a diagram; the 90 needs a richer environment and a finale with spectacle.",
+   "published_at_utc": "2026-12-24T23:01:21+00:00"
   },
   {
    "production": "studio-hotel-v1",
@@ -376,6 +377,27 @@
    "published_id": null,
    "performance": {},
    "lessons": "Cycles 80 / 80 / 83. Fixes that moved the score: halves kept inside the frame, the counter tied to completed shuffles with gold markers on cards at home, a visible lap count for the gold card, seat labels outside the ring. Remaining gaps: no single card followed from the deck into the ring, hops crowded (8 in 3.5 s), plain flat velvet.",
+   "distinct_because": null
+  },
+  {
+   "production": "studio-wheels-v1",
+   "post_id": "sl-wheels-v1",
+   "concept": "a square wheel rolls smoothly on a road of inverted catenary arches (each arch exactly one side long, axle at constant height); every regular n-gon with n >= 4 has its own road, bumps shrink as sec(pi/n) - 1, the circle's road is flat",
+   "pillar": "B geometry in motion",
+   "hook": "A square wheel. Can it ride smoothly?",
+   "mechanism": "square wheel with four enamel edges rolls on brass catenary arches, painting each arch in the colour of the side that laid it; axle lamp draws a level line while a flat-road square below bounces; the arch just rolled lifts and straightens along its own side (2.000 = 2.000); road atlas of 4, 5, 6, 8-sided wheels on their own roads; the octagon lane grows and crosses zones of 16, 32, 64 sides into a flat road, doubling its sides at each boundary into a circle",
+   "environment": "toymaker's bench at night: teal pegboard wall, walnut bench, brass road inlay, ebony wheel with rainbow enamel edges, glass of tea on a brass fork",
+   "palette": "teal pegboard/walnut/brass/spectrum enamel/ivory/gold",
+   "cta": "Send this to an engineer.",
+   "duration_s": 18.65,
+   "status": "scheduled",
+   "verification": "docs/studio/verification/studio-wheels-v1.md",
+   "review": "docs/studio/reviews/studio-wheels-v1.json (final 87 = cycle 2); cycle0 81, cycle1 81",
+   "approval": "docs/studio/approvals/sl-wheels-v1.json",
+   "scheduled_utc": "2026-12-25T23:00:00Z",
+   "published_id": null,
+   "performance": {},
+   "lessons": "Cycles 81 / 81 / 87. Moved the score: a flat-road contrast lane (the axle visibly bounces), the arch lifting and straightening along the very side that rolled it, narration matched to the on-screen triangle caveat, and removing a 0.4 s layering defect at the lanes act (wood over arches, label crossing a wheel). Remaining gaps: panel-wipe act changes, predictable circle finale with no second payoff, flat neon materials.",
    "distinct_because": null
   }
  ]
