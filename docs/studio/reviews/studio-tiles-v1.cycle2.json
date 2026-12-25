@@ -1,0 +1,46 @@
+{
+ "production": "studio-tiles-v1",
+ "reviewer_session": "independent-reviewer-agent 2026-12-25T18:56:49Z",
+ "producer_session": "session_01GGU1R4GjqCjHRTm2hY14Mq",
+ "scores": {"hook": 8, "originality_value": 7, "math_integrity": 14, "artwork": 10, "animation_signature": 13, "narrative_clarity": 9, "typography_readability": 5, "efficiency_retention": 6, "payoff": 6, "share_replay": 4, "technical_audio": 3},
+ "total": 85,
+ "hard_failures": {"math_error": false, "wrong_conclusion": false, "misleading_graphic": false, "unsupported_claim": false, "unreadable_essential": false, "unlicensed_asset": false, "corrupted_animation": false, "placeholder": false, "inferior_artwork": false, "slideshow_aesthetic": false, "defective_transformation": false, "cropped_content": false, "missing_payoff": false, "regression_vs_v103": false, "platform_violation": false, "wrong_account_config": false},
+ "benchmark_comparison": "V10.3 builds one growing quantity to a crossing event and then jumps to a second representation with scale (disc to stack to Earth), so its payoff lands as surprise. The tiles film has a comparably honest single model: real tiles, real slabs, two seeded maximum matchings that each leave two white tiles bare, then the slabs lift and the 62 tiles regroup into 30 blue and white pairs with two white orphans, which is the colouring argument shown as counted objects. Its second reveal (Gomory: one blue plus one white cut always fits, shown by a loop splitting into pieces of 22 and 40) is a genuine twist in a new representation and goes beyond the famous puzzle. It falls short of V10.3 in three ways: the premise is the very well known mutilated chessboard, so the first act gives seasoned viewers no surprise; the finale's second cut snaps to a solved wooden floor with no loop, low contrast holes and glow blobs, so the last 3 s are a near static CTA rather than V10.3's moving finale; and the material (glazed tiles, pale wood) is attractive but less rich than the engraved copper and globe of the benchmark.",
+ "frames_inspected": [
+  {"t": 0.0, "note": "First frame: full uncut 8 x 8 board of glazed blue/white star tiles in a copper frame, HUD 'CUT TWO CORNERS / 62 tiles, 31 slabs: can they cover it?', caption 'Cut two corners off this floor.', handle at y~1590. Board is static on frame 0; corners not yet cut."},
+  {"t": 0.5, "note": "Both blue corners (0,0) and (7,7) removed, bare wood showing. Hook lands within the first second."},
+  {"t": 1.2, "note": "Wooden slabs dropping onto the board row by row; motion of counted objects."},
+  {"t": 2.4, "note": "Try 1 nearly complete; caption 'Can 31 slabs cover it?' with 31 highlighted, matches narration."},
+  {"t": 3.4, "note": "HUD 'TRY 1: 2 TILES BARE / 30 slabs laid, 1 slab left over'; two white tiles in row 0 ringed red, the 31st slab hovering above. Matches the verified bare tiles (0,1),(0,5)."},
+  {"t": 4.0, "note": "Slabs fade/lift away for try 2; uncovered floor visible. Brief."},
+  {"t": 5.0, "note": "HUD 'TRY 2 / a different layout', slabs refilling from top; caption 'Every try leaves 2 tiles bare.'"},
+  {"t": 6.2, "note": "HUD 'BLUE 0 WHITE 0 / each slab: 1 blue + 1 white'; try 2 shows two bare white tiles in row 4; slabs begin turning into blue+white tile pairs flying out."},
+  {"t": 7.4, "note": "Counter 'BLUE 22 WHITE 22' while pairs stack into a 5 x 6 grid; counter agrees with picture (22 pairs placed)."},
+  {"t": 8.6, "note": "Full resolution: 'BLUE 30 WHITE 32 / both cut corners were blue'; 30 gold-framed blue/white pairs, two white orphans flanking a spare slab, label '2 white tiles, no blue partner'; cut corners drawn as pink discs in navy frames, which reads more red than blue."},
+  {"t": 9.6, "note": "Caption 'so it can never work.'; same layout held about 1.5 s; cut corner ghosts dim."},
+  {"t": 10.5, "note": "HUD '31 SLABS: IMPOSSIBLE / 30 blue can pair with only 30 white' in coral. Correct conclusion."},
+  {"t": 11.4, "note": "Act change by motion: tiles fly back in tumbling from the scatter to rebuild the full board; HUD 'CUT 1 BLUE + 1 WHITE'. No cross-dissolve."},
+  {"t": 12.2, "note": "Blue tile at (2,4) lifting out; caption 'and 1 white, anywhere.'"},
+  {"t": 12.7, "note": "Two holes: blue (2,4) and white (5,2). Colours verified (r+c parity)."},
+  {"t": 14.0, "note": "Full resolution: 'ONE LOOP THROUGH ALL 64 / colours alternate along it'; loop drawn as two coloured pieces (orange and yellow) snaking around the holes. Clear, readable."},
+  {"t": 14.8, "note": "'SLABS LAID: 4 / 31 / pieces of 22 and 40 tiles: both even'; slabs drop along the loop path. Counter agrees with visible slabs."},
+  {"t": 15.8, "note": "'SLABS LAID: 25 / 31'; slabs following the loop; one slab mid-air at top right."},
+  {"t": 16.8, "note": "'31 SLABS FIT' with gold glowing frame, loop still visible over slabs; caption 'and both pieces pair up.' Main payoff."},
+  {"t": 17.5, "note": "'ANY BLUE + ANY WHITE: IT FITS / try another cut'; board flips back to tiles with new holes (5,5) and (1,6); CTA appears 'Send this to someone who would try to tile it.'"},
+  {"t": 19.9, "note": "Full resolution last frame: 'new cut: pieces of 28 and 34'; board fully slabbed, holes are dark wood on wood (low contrast), no loop drawn so the 28/34 pieces cannot be seen; bright yellow glow blobs on four slabs at right and bottom read as artifacts. CTA two lines y~1430-1520, handle @805scorelab y~1590, correct."}
+ ],
+ "technical": "Measured with ffprobe: duration 19.93 s, 1080x1920, 30 fps, H.264 yuv420p, ~3.6 Mbps overall, AAC stereo 48 kHz. ebur128: integrated -14.1 LUFS, LRA 1.2 LU, true peak -2.0 dBTP. silencedetect (-40 dB, 0.5 s): no gaps; freezedetect (1 s): no frozen intervals. Verification python block run with python3 -I: 'all checks pass' (colour count 30/32, max matching 30, transfer matrix 0 tilings for the cut floor, 12,988,816 control, Gomory loop for all 1,024 opposite-colour cuts, film cuts 22+40 and 28+34). qc.json: narration WER 0.0 on all six lines, no text collisions, sync offsets within about 70 ms. All essential text inside x 65-960 and y 250-1580; board spans about y 450-1370.",
+ "strengths": [
+  "The colouring proof is shown as motion of counted objects: slabs dissolve into 30 blue/white pairs with two white orphans, and the counter climbs with the picture.",
+  "A real second reveal in a new representation: Gomory's theorem via one loop through all 64 tiles split into two even pieces, slabs laid along it with a 'SLABS LAID n / 31' counter.",
+  "Every on-screen number checks out (62, 30/32, two white tiles bare in both tries, 22+40, 28+34), and narration matches captions word for word.",
+  "Act changes move objects (tiles tumble back, holes lift out); no cross-dissolves.",
+  "Clean audio: -14.1 LUFS, -2.0 dBTP, no silence gaps; handle correct on every frame."
+ ],
+ "weakest_points": [
+  "17.1-19.9 s: the second cut (28 and 34) snaps straight to a solved wooden floor with no loop drawn, dark-wood holes that barely read against the slabs, and bright yellow glow blobs on four slabs that look like artifacts; the HUD claim 'pieces of 28 and 34' is not visible. Ring the two new holes in blue and white, draw the loop split into its two pieces, lay the slabs quickly along it, and drop the glow blobs so the finale keeps moving into the CTA.",
+  "0.0-6.0 s: frame 0 is a static uncut board of a very famous puzzle, and the two tries (3.0-4.2 and 4.2-6.0) go by fast with only try 1's bare tiles ringed. Open on frame 0 with the corners already lifting or a slab landing, ring try 2's two bare white tiles too, and tease the twist ('but cut one of each...') early so viewers who know the chessboard puzzle stay.",
+  "8.4-10.8 s: the cut-corner ghosts are pink discs in navy frames, which reads as red markers rather than blue tiles exactly when the HUD says 'both cut corners were blue'. Show the two removed corners as faded blue tiles (same glaze as the pairs) placed next to the 30 blue column, so the 30 vs 32 imbalance is visible as 32 blue minus 2."
+ ],
+ "verdict": "A correct, well verified and genuinely explanatory film: the impossibility is shown by counted objects regrouping into pairs, and the Gomory loop gives a second, bigger reveal that most treatments of the mutilated chessboard skip. Typography is readable on a phone, text stays in the safe bands, act changes are motion, and the audio is clean. It stays below the benchmark because the premise is well known, the finale's second cut is asserted rather than shown and ends on a near static board with glow artifacts, and the material is pleasant but not as rich as V10.3. 85/100, no hard failures; above the 80 floor but short of the 90 aim, and the ending fix alone should add a few points."
+}

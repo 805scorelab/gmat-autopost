@@ -370,15 +370,16 @@
    "palette": "midnight velvet/spectrum enamel/ivory/gold",
    "cta": "Send this to a card player.",
    "duration_s": 18.04,
-   "status": "scheduled",
+   "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-shuffle-v1.md",
    "review": "docs/studio/reviews/studio-shuffle-v1.json (final 83 = cycle 2); cycle0 80, cycle1 80",
    "approval": "docs/studio/approvals/sl-shuffle-v1.json",
    "scheduled_utc": "2026-12-25T17:30:00Z",
-   "published_id": null,
+   "published_id": "18012239801791939",
    "performance": {},
    "lessons": "Cycles 80 / 80 / 83. Fixes that moved the score: halves kept inside the frame, the counter tied to completed shuffles with gold markers on cards at home, a visible lap count for the gold card, seat labels outside the ring. Remaining gaps: no single card followed from the deck into the ring, hops crowded (8 in 3.5 s), plain flat velvet.",
-   "distinct_because": null
+   "distinct_because": null,
+   "published_at_utc": "2026-12-25T17:30:55+00:00"
   },
   {
    "production": "studio-wheels-v1",
@@ -420,6 +421,27 @@
    "published_id": null,
    "performance": {},
    "lessons": "Independent reviews 84 / 84. Strongest: the counted objects are the paths (every one of the 1,024 sent once), Pascal's numbers grow on the actual pins, the 252 gold beads restack into the top quarter of a 32 x 32 square with 4 seats ringed; assumption on screen. Cycle 1 fixes (narration answers the why, quarter line as an event with a slam, orderly pour, CTA clear of the border, bigger tiles) did not move the score. Remaining gaps: ~5 s of near-still square at the end (narration plus CTA), the opening random pile never returns (no chance-vs-count overlay), generic lacquer material, counters at 28 px, narration says 252 about 1 s before the counter reaches it. Lesson: plan the last 5 s as a second payoff beat (e.g. a fresh random drop landing on the exact counts), not a hold.",
+   "distinct_because": null
+  },
+  {
+   "production": "studio-tiles-v1",
+   "post_id": "sl-tiles-v1",
+   "concept": "mutilated floor: an 8 x 8 floor with two opposite corners cut has 30 blue and 32 white tiles, so 31 two-tile slabs (each covering one blue and one white) can never cover it; but cutting one blue and one white anywhere always works (Gomory's theorem: one loop through all 64 tiles splits into two even pieces)",
+   "pillar": "D patterns and proofs without words",
+   "hook": "Cut two corners off this floor. Can 31 slabs cover it?",
+   "mechanism": "a tiler lays the slabs twice, each try leaves two white tiles bare and one slab spare; the slabs lift off carrying their tiles into a rack of 30 blue+white dominoes, counters 30 blue / 32 white, two whites unpaired, '31 SLABS: IMPOSSIBLE'; the floor rebuilds, one blue and one white pop out, a single loop threads every tile and splits into gold and coral strands of 22 and 40 tiles, slabs run along both strands until 31 fit; under the CTA a second cut (28 + 34) fills again",
+   "environment": "sunlit courtyard with a carved window-lattice shadow, cobalt and cream glazed star tiles on a combed terracotta mortar bed, honey onyx slabs with gold inlay, umber flagstones in shade",
+   "palette": "cobalt/cream/terracotta/honey onyx/gold/coral",
+   "cta": "Send this to someone who would try to tile it.",
+   "duration_s": 19.93,
+   "status": "scheduled",
+   "verification": "docs/studio/verification/studio-tiles-v1.md",
+   "review": "docs/studio/reviews/studio-tiles-v1.json (final master, 85 = cycle 2); cycle0 81, cycle1 83",
+   "approval": "docs/studio/approvals/sl-tiles-v1.json",
+   "scheduled_utc": "2026-12-26T17:30:00Z",
+   "published_id": null,
+   "performance": {},
+   "lessons": "Independent reviews 81 / 83 / 85, each cycle gained by fixing the named points: answer the hook explicitly ('31 SLABS: IMPOSSIBLE' with a slam), counters tied to visible events, HUD lines that change only when the picture does, a fainter environment overlay, a held payoff before the CTA. Remaining gaps: second cut under the CTA too fast, frame 0 of a famous puzzle needs an early twist, removed corners drawn as pink markers rather than ghost blue tiles. Lesson: an explicit answer line for the hook question and per-event counters are cheap points.",
    "distinct_because": null
   }
  ]

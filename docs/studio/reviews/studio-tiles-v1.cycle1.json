@@ -1,0 +1,162 @@
+{
+ "production": "studio-tiles-v1",
+ "reviewer_session": "independent-reviewer-agent 2026-12-25T18:52:25Z",
+ "producer_session": "session_01GGU1R4GjqCjHRTm2hY14Mq",
+ "scores": {
+  "hook": 8,
+  "originality_value": 8,
+  "math_integrity": 13,
+  "artwork": 10,
+  "animation_signature": 13,
+  "narrative_clarity": 9,
+  "typography_readability": 5,
+  "efficiency_retention": 5,
+  "payoff": 5,
+  "share_replay": 4,
+  "technical_audio": 3
+ },
+ "total": 83,
+ "hard_failures": {
+  "math_error": false,
+  "wrong_conclusion": false,
+  "misleading_graphic": false,
+  "unsupported_claim": false,
+  "unreadable_essential": false,
+  "unlicensed_asset": false,
+  "corrupted_animation": false,
+  "placeholder": false,
+  "inferior_artwork": false,
+  "slideshow_aesthetic": false,
+  "defective_transformation": false,
+  "cropped_content": false,
+  "missing_payoff": false,
+  "regression_vs_v103": false,
+  "platform_violation": false,
+  "wrong_account_config": false
+ },
+ "benchmark_comparison": "V10.3 builds one quantity to a crossing event and then lands a second, larger reveal in a new representation, with each beat held long enough to register. The tiles film has an equally honest single model: real slabs are laid on a real cut floor, every try ends in a maximum matching with two white tiles bare, and the slabs then dissolve into 30 blue and white pairs plus two orphan white tiles, which is a genuine new representation of the counting argument and the strongest moment in the film. The Gomory loop is a second idea most viewers will not know, so the value per second is high. It falls short of V10.3 in pacing and finish: the first Gomory tiling completes and is held only about 0.4 s (the '31 SLABS FIT' title lives about 0.2 s) before it is torn up, the 'anywhere' generalisation is crammed into 2.5 s under the CTA, the slab counter lags the picture badly during the loop tiling, and the window lattice shadow draws dark scribble lines across every tile and slab, muddying a surface that V10.3 keeps clean. The premise (mutilated chessboard) is a famous classic, so the hook is a known puzzle rather than a surprise of scale.",
+ "frames_inspected": [
+  {
+   "t": 0.0,
+   "note": "First frame: full 8x8 cobalt and cream board fills y~450-1360; HUD 'CUT TWO CORNERS / 62 tiles, 31 slabs: can they cover it?'; caption 'Cut two corners off this floor.'; handle @805scorelab at y~1590. Board static on frame 0 but corners are cut within 0.02 s."
+  },
+  {
+   "t": 0.5,
+   "note": "Two opposite (blue) corners gone, wood floor showing. HUD already says 62 tiles, which now matches."
+  },
+  {
+   "t": 1.0,
+   "note": "Slabs start dropping in from top-left, wooden domino texture, shadows. Motion of counted objects from the first second."
+  },
+  {
+   "t": 2.0,
+   "note": "About half the floor covered; caption 'Can 31 slabs cover it?' with karaoke highlight on '31 slabs'."
+  },
+  {
+   "t": 3.0,
+   "note": "Last slab hovering above (0,1)-(0,2) with two white tiles bare at (0,1) and (0,5); the hovering slab overlaps the HUD panel bottom edge slightly. Lattice shadow lines visible over every slab."
+  },
+  {
+   "t": 3.8,
+   "note": "'TRY 1: 2 TILES BARE / 30 slabs laid, 1 slab left over'; bare tiles (0,1),(0,5) outlined; top-right slabs already lifting for try 2. Correct per verification."
+  },
+  {
+   "t": 4.6,
+   "note": "'TRY 2 / a different layout': slabs re-laid from the top, lower floor bare. Clear move, no dissolve."
+  },
+  {
+   "t": 5.7,
+   "note": "'TRY 2: 2 TILES BARE / both bare tiles white, again'; bare at (4,3) and (4,7), both white, matches verification. A faint ghost slab hovers near (3,3)."
+  },
+  {
+   "t": 6.3,
+   "note": "Act change: slabs flip into blue+white tile pairs flying out; HUD 'BLUE 0 WHITE 0' while several pairs are already in flight (counter starts slightly late)."
+  },
+  {
+   "t": 7.3,
+   "note": "'BLUE 20 WHITE 20'; pairs filing into a 5 x 6 grid, rest still streaming in. Strong regroup of the counted objects."
+  },
+  {
+   "t": 8.6,
+   "note": "'BLUE 30 WHITE 32 / both cut corners were blue'; 30 pairs in grid, two white tiles and an orphan slab below, two red ghost corners, label '2 white tiles, no blue partner'. Counts verified (30 blue, 32 white)."
+  },
+  {
+   "t": 10.3,
+   "note": "'31 SLABS: IMPOSSIBLE / 30 blue can pair with only 30 white'; caption 'so it can never work.' Correct conclusion, held ~0.7 s."
+  },
+  {
+   "t": 11.0,
+   "note": "Pairs fly back as slabs toward the board; motion transition, no cross-dissolve."
+  },
+  {
+   "t": 12.1,
+   "note": "'CUT 1 BLUE + 1 WHITE / anywhere on the floor': full 64-tile board restored."
+  },
+  {
+   "t": 12.6,
+   "note": "Blue (2,4) already removed, white (5,2) lifting out. Colours correct."
+  },
+  {
+   "t": 13.9,
+   "note": "'ONE LOOP THROUGH ALL 64 / colours alternate along it': serpentine loop drawn in pink and yellow, passing the holes."
+  },
+  {
+   "t": 14.8,
+   "note": "'2 CUTS, 2 EVEN PIECES / opposite colours: 22 and 40 tiles'; two loop pieces coloured differently. 22 + 40 verified."
+  },
+  {
+   "t": 15.7,
+   "note": "'SLABS LAID: 0 / 31' while two slabs are already visibly landing."
+  },
+  {
+   "t": 15.9,
+   "note": "Full-res crop: HUD 'SLABS LAID: 2 / 31' but 11 slabs are on the board. HUD disagrees with picture."
+  },
+  {
+   "t": 16.2,
+   "note": "'SLABS LAID: 14 / 31' with roughly 25 slabs visible; counter lags by ~0.3-0.4 s throughout."
+  },
+  {
+   "t": 17.0,
+   "note": "'SLABS LAID: 31 / 31', board fully tiled with glowing frame, loop visible through slabs. Held only ~0.4 s."
+  },
+  {
+   "t": 17.2,
+   "note": "'31 SLABS FIT' title for ~0.2 s, CTA 'Send this to someone / who would try to tile it.' appears."
+  },
+  {
+   "t": 17.35,
+   "note": "'ANY BLUE + ANY WHITE: IT FITS / try another cut': slabs already being stripped off, holes refilling."
+  },
+  {
+   "t": 17.65,
+   "note": "HUD 'new cut: pieces of 28 and 34' while the board is still uncut (new holes only begin opening). Brief text-before-picture."
+  },
+  {
+   "t": 17.9,
+   "note": "New holes (1,6) blue and (5,5) white, new loop drawn, slabs start landing; all during CTA."
+  },
+  {
+   "t": 19.2,
+   "note": "Second tiling complete, 31 slabs around holes (1,6),(5,5)."
+  },
+  {
+   "t": 19.9,
+   "note": "Last frame: tiled board, HUD 'ANY BLUE + ANY WHITE: IT FITS / new cut: pieces of 28 and 34', CTA at y~1440-1500, handle at y~1590 correct. All text inside x 65-960, y 250-1580."
+  }
+ ],
+ "technical": "Measured with ffprobe: duration 19.93 s; 1080x1920 H.264 at 30 fps; AAC stereo 48 kHz; overall 4.26 Mbps. ebur128: integrated -14.1 LUFS, LRA 1.2 LU, true peak -2.1 dBTP. silencedetect (-40 dB, 0.5 s) and freezedetect (0.6 s) report nothing. Verification python block runs under python3 -I and prints 'all checks pass' (30/32 colour count, max matching 30, transfer-matrix 0 tilings for the cut floor, 12,988,816 control, all 1,024 opposite-colour cuts tile, 22+40 and 28+34). Narration (af_heart) matches captions word for word per qc.json and on screen. Board spans about x 80-1000, y 450-1360; text inside the safe box; handle @805scorelab correct on every inspected frame.",
+ "strengths": [
+  "One authoritative model: real slabs on a real cut floor; both failed tries are true maximum matchings with exactly two white tiles bare, matching the verification record.",
+  "The pairing regroup (6.0-9.0 s) turns the slabs themselves into 30 blue and white pairs plus two orphan white tiles: the proof shown as motion of counted objects, in a new representation.",
+  "Adds real value beyond the famous puzzle: Gomory's theorem with the Hamiltonian loop construction, with the piece lengths (22+40, 28+34) stated and correct.",
+  "All act changes move objects (slabs lift, pairs fly, tiles slide back); no cross-dissolves.",
+  "Rich materials (glazed cobalt tiles, wood slabs, copper frame), clean loudness, narration and captions in sync."
+ ],
+ "weakest_points": [
+  "16.9-17.3 s: the payoff of the 'cut one blue and one white' act, the completed 31-slab tiling, is held only about 0.4 s and the '31 SLABS FIT' title about 0.2 s before slabs are torn up for the second cut. Hold the completed tiling and the title for at least 0.8-1.0 s, and give the second example (17.3-19.9 s, crammed under the CTA) its own beat or trim it to a single quick cut-and-fill after the hold.",
+  "15.6-17.0 s: the 'SLABS LAID' counter lags the picture badly (0/31 with 2 slabs landing at 15.7, 2/31 with 11 slabs visible at 15.9, 14/31 with ~25 visible at 16.2); similarly 'new cut: pieces of 28 and 34' appears at 17.65 before the new holes exist and 'BLUE 0 WHITE 0' at 6.3 while pairs are in flight. Drive each counter from the slab landing events and switch HUD subtitles only when the cut is visible.",
+  "Whole film: the window lattice shadow draws dark curly lines across every tile and slab (most visible in full-res crops at 3.0, 3.8 and 15.9 s), competing with the wood grain and the loop lines and muddying the key frames. Lower its opacity substantially over the board (or keep it on the floor and walls only), especially during the loop and pairing acts."
+ ],
+ "verdict": "A correct, well-built proof film: every claim checks out, the slabs are the counted objects throughout, and the pairing regroup into 30 blue and white pairs with two orphan whites is a genuine signature moment, followed by a second, less familiar idea (Gomory's loop). It does not reach the benchmark because its final third is rushed: the first Gomory tiling barely holds before it is dismantled, the generalising second cut is squeezed under the CTA, the slab counter visibly lags the picture, and the lattice shadow clutters the surface. Fix the payoff hold, sync the counters and soften the shadow and this should move into the high 80s. Score 83/100, no hard failures."
+}

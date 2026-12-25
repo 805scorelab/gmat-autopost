@@ -1,0 +1,7 @@
+PASS overall 96
+line 1 (125): 'Mutilated chessboard puzzle: cut two opposite corners off an 8 x 8 floor. Can 31 two-tile slabs cover the 62 tiles left?'
+  slop: 100
+  characters: 100
+  specificity: 80
+  burstiness: 100
+  structure: 100

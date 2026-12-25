@@ -1,0 +1,19 @@
+Mutilated chessboard puzzle: cut two opposite corners off an 8 x 8 floor. Can 31 two-tile slabs cover the 62 tiles left?
+
+Every slab covers two neighbouring tiles, and neighbours always have different colours: one blue, one white. So 31 slabs would need 31 blue and 31 white tiles.
+
+But both cut corners are the same colour. The floor keeps 30 blue tiles and 32 white ones, so every layout leaves two white tiles bare. No arrangement can work.
+
+The twist: cut one blue and one white tile instead, anywhere you like, and 31 slabs always fit. One loop runs through all 64 tiles with the colours alternating. Two cuts of opposite colours split it into two pieces of even length (22 and 40 tiles in the film, then 28 and 34), and each piece pairs off into slabs along the loop. This is Gomory's theorem.
+
+Assumptions: a slab covers exactly two edge-touching tiles, no slab overlaps or hangs off the floor.
+
+Which cut would you have tried first? Send this to someone who would try to tile it.
+
+Sources: Max Black, Critical Thinking, 1946 (the puzzle); Ralph Gomory's proof, in R. Honsberger, Mathematical Gems, 1973.
+
+Original animation by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#mutilatedchessboard #dominotiling #puzzle #visualmath #logicpuzzle

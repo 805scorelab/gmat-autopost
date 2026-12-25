@@ -1,0 +1,5 @@
+# sl-tiles-v1 (Reel, studio film: The Floor That Can't Be Tiled, studio-tiles-v1)
+- Concept, script, animation and cover: original, made by Claude for 805 Score Lab on 25 Dec 2026 UTC (build/studio/tiles_v1.py, build/studio/tiles_model.py, build/studio/tiles_cover.py). All art procedural (courtyard flagstones, window-lattice light, glazed star tiles, onyx slabs drawn in code; no stock, no AI images, no third-party pattern).
+- Mathematics: the mutilated chessboard problem (Max Black, 1946) and Gomory's theorem (public domain mathematics), verified in docs/studio/verification/studio-tiles-v1.md; sources Wikipedia "Mutilated chessboard problem", Wolfram Demonstrations "Gomory's Theorem", OEIS A004003, checked 25 Dec 2026 UTC.
+- Narration: synthetic voice Kokoro v1.0 af_heart (Apache 2.0). Music class ORIGINAL_GENERATED; sound effects synthesized in code.
+- Gate: docs/studio/approvals/sl-tiles-v1.json (independent review 85/100 of the final master, cycle 2; cycles 81 / 83 / 85; no hard failure).
