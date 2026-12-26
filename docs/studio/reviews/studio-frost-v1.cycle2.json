@@ -1,0 +1,134 @@
+{
+ "production": "studio-frost-v1",
+ "reviewer_session": "independent-reviewer-agent 2026-12-26T07:59:53Z",
+ "producer_session": "session_01GGU1R4KYEv2kPHzdBRNhn8",
+ "scores": {
+  "hook": 8,
+  "originality_value": 7,
+  "math_integrity": 14,
+  "artwork": 11,
+  "animation_signature": 13,
+  "narrative_clarity": 8,
+  "typography_readability": 5,
+  "efficiency_retention": 6,
+  "payoff": 6,
+  "share_replay": 4,
+  "technical_audio": 3
+ },
+ "total": 85,
+ "hard_failures": {
+  "math_error": false,
+  "wrong_conclusion": false,
+  "misleading_graphic": false,
+  "unsupported_claim": false,
+  "unreadable_essential": false,
+  "unlicensed_asset": false,
+  "corrupted_animation": false,
+  "placeholder": false,
+  "inferior_artwork": false,
+  "slideshow_aesthetic": false,
+  "defective_transformation": false,
+  "cropped_content": false,
+  "missing_payoff": false,
+  "regression_vs_v103": false,
+  "platform_violation": false,
+  "wrong_account_config": false
+ },
+ "benchmark_comparison": "Against V10.3 (The Penny That Doubles, calibrated 90) this film matches the benchmark's discipline: one authoritative model, every counter exact (edges 3 to 3,072, 12.64 sides, 1.333 to 1.590, 1.599999 truncated, 946 sides), a crossing event fired on the model (bar meets 8/5), a second representation (unrolled serpentine with side-length ticks) and a single CTA. Its signature move, the edge physically unrolling into a measured line and rewinding, is as strong as the penny's disc-to-stack conversion, and the frost-window art is premium. It falls a few points short of V10.3 because the hook question ('fit on your window?') carries less tension than 'a million or a penny?', the area act rushes steps 3 to 5 into invisible specks, the payoff is a bar touching a tick rather than a visceral new-scale image like the Earth stack, and 'it fits: the area never reaches 1.6' blurs bounded with finite area. Not a regression, but not at the benchmark.",
+ "frames_inspected": [
+  {
+   "t": 0.05,
+   "note": "Hook frame: glowing frosted triangle in dashed gold circumcircle, header 'AN EDGE THAT NEVER ENDS / can it fit on your window?', karaoke caption 'This edge grows forever.', handle @805scorelab. Premium frost-window vignette, bokeh, snow."
+  },
+  {
+   "t": 0.6,
+   "note": "Step 1 spikes growing on the edges; HUD 'STEP 1, 9 edges, 3.67 sides long' counts mid-step (3 + 6 x 1/9 ... consistent with the per-edge rule)."
+  },
+  {
+   "t": 1.6,
+   "note": "'STEP 2, 12 edges, 4.00 sides long' while step-2 spikes grow edge by edge with sparkle markers; HUD shows completed step-1 values. Caption 'Can this snowflake fit on your window?' within safe area."
+  },
+  {
+   "t": 3.0,
+   "note": "Step 3 in progress: 48 edges, 5.33 sides; shimmer sweep across the fill; outline stays inside the dashed circle."
+  },
+  {
+   "t": 5.5,
+   "note": "STEP 5: 768 edges, 9.48 sides, snowflake fills the circle; caption 'Each step, every edge grows a spike,'. Ending at 3,072 edges, 12.64 sides (matches 3 x (4/3)^5)."
+  },
+  {
+   "t": 6.2,
+   "note": "Transition into 'UNROLL THE EDGE', counter 'unrolled: 0.00 triangle sides'; the outline starts peeling off at the top vertex."
+  },
+  {
+   "t": 6.9,
+   "note": "Unrolling: the curve straightens into a line off the snowflake (0.75 sides); peeled region turns into a dark ghost. Physical, continuous transformation."
+  },
+  {
+   "t": 8.0,
+   "note": "Serpentine line with gold numbered ticks; measured tick spacing ~762 px = one triangle side (triangle side ~760 px at 0.05 s)."
+  },
+  {
+   "t": 8.9,
+   "note": "Header 'ONE THIRD LONGER EVERY STEP / step 20: 946 sides. No end.' 12 ticks, final run after tick 12 = 489 px = 0.64 side: total 12.64 sides, exact. Header text spans x 100-980, slightly past x 960."
+  },
+  {
+   "t": 9.5,
+   "note": "'BUT THE AREA? / 1 triangle = the first triangle's area'; the line rewinds back into the snowflake outline (reversal, not a cut)."
+  },
+  {
+   "t": 10.5,
+   "note": "Snowflake shrinks to frame the original triangle (gold outline); AREA bar 1.000 and EDGE bar 12.64 appear under it."
+  },
+  {
+   "t": 10.9,
+   "note": "'MELT STEP 1'S SPIKES / 3 spikes, each 1/9 of a triangle': three white spikes lift off, cross the triangle while shrinking and fly to the bar; holes become dark ghosts. Spikes in flight overlap the triangle, briefly reads as clutter."
+  },
+  {
+   "t": 11.6,
+   "note": "AREA 1.333 triangles, bar label '+1/3' at landing; header switches to step 2's spikes (12, each 1/81)."
+  },
+  {
+   "t": 12.6,
+   "note": "'MELT STEP 3'S SPIKES / 48 spikes, each 1/729': a chain of tiny triangles snakes across the triangle; area 1.481 with label '+4/27' (previous step) still shown, slightly lagging the header."
+  },
+  {
+   "t": 13.4,
+   "note": "Step 4: 192 spikes each 1/6,561, area tween 1.563; spikes are now sub-pixel specks, the melt reads only as a shimmer."
+  },
+  {
+   "t": 14.1,
+   "note": "Threshold: AREA 1.590 reaches a gold '1.6 = 8/5' tick with a spark burst; header 'AREA NEVER PASSES 1.6 / the edge: no end. the area: under 8/5'. Snowflake still shows dark melted holes."
+  },
+  {
+   "t": 14.5,
+   "note": "Gold circumcircle draws, snowflake refills; 'AREA after step 6: 1.595375', 'EDGE after step 6: 17 sides', 'circle 2.42' tick at bar x=933 (scale 340 px/triangle: correct)."
+  },
+  {
+   "t": 15.3,
+   "note": "CTA 'Send this to someone / who thinks infinite means huge.' Header 'ENDLESS EDGE, FINITE ICE / it fits: the area never reaches 1.6'; 'it never leaves this circle'; area step 10 1.599819, edge 53 sides; edge bar runs off frame right."
+  },
+  {
+   "t": 16.5,
+   "note": "Counters roll: area after step 17 1.599999, edge 399 sides; snowflake slowly rotates inside the circle, triangle stays inscribed."
+  },
+  {
+   "t": 18.3,
+   "note": "Final hold: area after step 20 1.599999 (truncated, correct), edge after step 20 946 sides 'no end'; handle present; all text inside safe area."
+  }
+ ],
+ "technical": "1080x1920, 30 fps, H.264 ~3.9 Mbps, AAC 48 kHz stereo ~194 kbps, 18.37 s; full decode with no errors; ebur128 integrated -14.1 LUFS, LRA 1.3 LU, true peak -2.0 dBFS (matches qc.json). ASR transcript WER 0 on all 5 lines; SFX sync within ~0.1 s; qc reports 0 text collisions, 0 numeric mismatches. Handle @805scorelab on every inspected frame.",
+ "strengths": [
+  "Math is exact throughout and independently checks: edge counts, lengths 3 x (4/3)^n, running area, 8/5 limit, 6-decimal truncation, circle 4 pi/(3 sqrt 3) = 2.42, and bar scale (1 at x 450, 1.6 at 654, 2.42 at 933).",
+  "The unroll is a genuine signature: the outline peels off into a serpentine with gold ticks exactly one triangle side apart, ending at 12.64, then rewinds instead of cutting.",
+  "Premium, coherent art direction: frosted-glass fill with radial facets, frost-crystal vignette, bokeh, falling snow, gold accents; the subject is itself the motif.",
+  "Clean double contrast in the finale: edge counter racing to 946 'no end' while area freezes at 1.599999 under 8/5, both visible together under the CTA.",
+  "Tight narration (5 lines, WER 0), karaoke captions synced, CTA ties back to the idea ('infinite means huge')."
+ ],
+ "weakest_points": [
+  "10.5-14.0 s area act: steps 3-5 melt in under 0.7 s each and their 48/192/768 spikes are sub-pixel specks that read as shimmer, while the bar label lags ('+4/27' shown under the step-3 header at 12.6 s). Zoom the camera into one edge for steps 3-5 (or show each step's spikes pooled as one visible sliver in the bar), keep the per-step label in sync with the header, and hold the 1.590 vs 8/5 crossing about 0.4 s longer before the circle cuts in.",
+  "0-2.6 s hook and 15.3 s header logic: 'Can this snowflake fit on your window?' has little tension (any snowflake obviously fits) and the answer header 'it fits: the area never reaches 1.6' justifies fitting by finite area, which is not what makes it fit (boundedness, the circle, does). Reframe the hook around the paradox (e.g. 'An edge longer than any road, inside a circle you can draw') and make the finale header say 'it fits: it never leaves this circle; area under 8/5'.",
+  "14.5-18.3 s payoff: the final image is the same step-5 snowflake slowly rotating with bars, so the reveal is a bar touching a tick rather than a new-scale visual. Give the finale a second physical reveal, e.g. the 946-side edge shown as a line running far off frame (camera pull-back) while the snowflake stays inside its circle on the same scale; also pull the 8.9 s header ('ONE THIRD LONGER EVERY STEP', x 100-980) inside x 960 and clarify 'one third longer' as the whole edge, not the spike."
+ ],
+ "verdict": "A precise, beautifully art-directed Koch snowflake film with a real signature unroll and flawless numbers; it is professional and publishable at 85, held below the 90 benchmark by a low-tension hook, a rushed area act and a bar-and-tick payoff."
+}

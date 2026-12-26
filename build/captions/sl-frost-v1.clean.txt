@@ -1,0 +1,17 @@
+Koch snowflake: an edge that grows forever, an area that never passes 1.6 times the starting triangle.
+
+Infinite perimeter, finite area, explained step by step. Start with a triangle. Each step, every edge grows a spike out of its middle third, so 3 edges become 12, then 48, 192, 768 and 3,072.
+
+Each step makes the edge one third longer: 3, 4, 5.33, 7.11, 9.48 and 12.64 sides after five steps. After step 20 it is 946 sides, and it keeps growing without limit.
+
+The area cannot keep up. Step k adds 3 x 4^(k-1) spikes, each 1/9^k of the triangle: 1/3, then 4/27, then 16/243. Those add up to 3/5, so the area creeps toward 8/5 = 1.6 and never passes it. The whole snowflake stays inside the circle through the first triangle's corners.
+
+Assumption: the ideal mathematical snowflake, refined forever; a real ice crystal stops at some smallest scale.
+
+Send this to someone who thinks infinite means huge.
+
+#kochsnowflake #fractals #infinity #geometry #mathvideo
+
+Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.

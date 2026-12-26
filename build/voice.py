@@ -62,6 +62,7 @@ def norm(text):
     text = text.replace("%", " percent")
     text = text.replace("\u03c0", " pi ")                 # the recogniser writes "2π" for "two pi"
     text = re.sub(r"(\d+)\.5\b", r"\1 and a half", text)  # "12.5" == "twelve and a half"
+    text = re.sub(r"(\d+)\.(\d+)\b", lambda m: m.group(1) + " point " + " ".join(m.group(2)), text)  # "1.6" == "one point six" (26 Dec, frost)
     text = text.replace("per cent", "percent")
     text = re.sub(r"\bave[ y]?ridges\b", "averages", text)     # the recogniser's spellings ("ave ridges", "aveyridges") of the synthesiser's "ave-ridges"
     text = re.sub(r"\bthee\b", "the", text)                    # recogniser spelling of a stressed "the"

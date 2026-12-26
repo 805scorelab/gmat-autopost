@@ -1,0 +1,7 @@
+PASS overall 90
+line 1 (125): 'Koch snowflake: an edge that grows forever, an area that never passes 1.6 times the starting triangle.'
+  slop: 100
+  characters: 100
+  specificity: 61
+  burstiness: 89
+  structure: 100
