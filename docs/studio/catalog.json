@@ -478,15 +478,16 @@
    "palette": "aubergine/chrome/ice blue/gold/ivory",
    "cta": "Send this to someone who loves probability.",
    "duration_s": 19.93,
-   "status": "scheduled",
+   "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-galton-v1.md",
    "review": "docs/studio/reviews/studio-galton-v1.json (final master, 84 = cycle 1); cycle0 84",
    "approval": "docs/studio/approvals/sl-galton-v1.json",
    "scheduled_utc": "2026-12-26T02:00:00Z",
-   "published_id": null,
+   "published_id": "18185574859442380",
    "performance": {},
    "lessons": "Independent reviews 84 / 84. Strongest: the counted objects are the paths (every one of the 1,024 sent once), Pascal's numbers grow on the actual pins, the 252 gold beads restack into the top quarter of a 32 x 32 square with 4 seats ringed; assumption on screen. Cycle 1 fixes (narration answers the why, quarter line as an event with a slam, orderly pour, CTA clear of the border, bigger tiles) did not move the score. Remaining gaps: ~5 s of near-still square at the end (narration plus CTA), the opening random pile never returns (no chance-vs-count overlay), generic lacquer material, counters at 28 px, narration says 252 about 1 s before the counter reaches it. Lesson: plan the last 5 s as a second payoff beat (e.g. a fresh random drop landing on the exact counts), not a hold.",
-   "distinct_because": null
+   "distinct_because": null,
+   "published_at_utc": "2026-12-26T02:00:52+00:00"
   },
   {
    "production": "studio-tiles-v1",

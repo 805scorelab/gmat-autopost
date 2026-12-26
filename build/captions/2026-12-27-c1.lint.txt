@@ -1,0 +1,7 @@
+PASS overall 98
+line 1 (125): 'Divisible by 4 or 6: how many integers from 1 to 60? Do not count any number twice.'
+  slop: 100
+  characters: 100
+  specificity: 100
+  burstiness: 90
+  structure: 100

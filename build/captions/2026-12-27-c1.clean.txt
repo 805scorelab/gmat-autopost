@@ -1,0 +1,15 @@
+Divisible by 4 or 6: how many integers from 1 to 60? Do not count any number twice.
+
+This is an original GMAT Quant problem solving question from 805 Score Lab. Pick A to E on slide 2 before you swipe.
+
+Count each list: 60 / 4 = 15 multiples of 4, and 60 / 6 = 10 multiples of 6. That makes 25, but some numbers sit in both lists.
+
+The numbers divisible by both are the multiples of 12, the LCM of 4 and 6: 12, 24, 36, 48 and 60. That is 5. So the answer is B: 15 + 10 - 5 = 20.
+
+The trap answer is D, 25: adding the two lists counts the overlap twice.
+
+On either-or counting questions, add the lists and subtract the overlap once. Save this for your next Quant set.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+
+#GMATquant #GMAT #counting #GMATprep #MBA
