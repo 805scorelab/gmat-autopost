@@ -1,0 +1,134 @@
+{
+ "production": "studio-mirror-v1",
+ "reviewer_session": "independent-reviewer-agent 2026-12-26T00:57:55Z",
+ "producer_session": "session_01GGU1R5uFK6KaiNqHrq61bv",
+ "scores": {
+  "hook": 7,
+  "originality_value": 8,
+  "math_integrity": 14,
+  "artwork": 9,
+  "animation_signature": 13,
+  "narrative_clarity": 8,
+  "typography_readability": 4,
+  "efficiency_retention": 5,
+  "payoff": 5,
+  "share_replay": 4,
+  "technical_audio": 3
+ },
+ "total": 80,
+ "hard_failures": {
+  "math_error": false,
+  "wrong_conclusion": false,
+  "misleading_graphic": false,
+  "unsupported_claim": false,
+  "unreadable_essential": false,
+  "unlicensed_asset": false,
+  "corrupted_animation": false,
+  "placeholder": false,
+  "inferior_artwork": false,
+  "slideshow_aesthetic": false,
+  "defective_transformation": false,
+  "cropped_content": false,
+  "missing_payoff": false,
+  "regression_vs_v103": false,
+  "platform_violation": false,
+  "wrong_account_config": false
+ },
+ "benchmark_comparison": "V10.3 holds its answer back: one quantity grows against a persistent reference, the headline fires only on the crossing frame near the end, a second reveal moves into a new representation (disc to stack to planet), and the frame sits on engraved copper and security-paper material. The mirror film has an equally honest single model. The beam is traced at constant speed and its 6 bounce points match the verified hit list, and the unfolding is a real geometric transformation: each mirror copy flips out one at a time ('mirrors unfolded n of 6') until the zigzag is one straight 45 degree line through a 5 x 3 lattice of copies that meets corner B at 15. A rewind then folds the line back into the zigzag, and the closing 3 x 4 box gives a second, contrasting result (corner A). It falls short of the benchmark in three ways. First, the answer ('CORNER B, AFTER 6 BOUNCES') lands at 3.65 s while the narrator is still saying 'Which corner?', so the viewer gets no time to guess and the film's crossing event is spent before the explanation starts, which is the opposite of V10.3's held threshold. Second, the material is flat neon vectors on a perforated dark plate, clean but much thinner than V10.3's engraved copper and globe. Third, the CTA line runs out of the safe area into the Instagram action rail. Its math and the unfolding animation reach benchmark level. Its story timing and finish do not.",
+ "frames_inspected": [
+  {
+   "t": 0.0,
+   "note": "First frame: empty 3 x 5 mirror box (3 cells wide, 5 tall, verified from pixel grid), corners A (top-left), B (top-right), C (bottom-right) labelled, laser at bottom-left. HUD 'WHICH CORNER: A, B OR C? / laser at 45 degrees, mirror walls'. Caption 'A laser hits a mirror box', handle @805scorelab at y~1590. Frame is near static until the laser fires at 0.45 s (freezedetect n=0.003 flags 0-0.7 s)."
+  },
+  {
+   "t": 1.3,
+   "note": "'BOUNCES: 1 / squares crossed: 3 of 15'. Beam reflected at (3,3) on the right wall and heading up-left, head at (2,4). Counter shows 3 cells lit while the head has just finished the 4th, which is a frame-boundary effect at the p1 timing, not an error."
+  },
+  {
+   "t": 3.7,
+   "note": "Full resolution: 'CORNER B, AFTER 6 BOUNCES / all 15 squares crossed, each once', starburst on B. Path matches the verified hits (3,3),(1,5),(0,4),(3,1),(2,0),(0,2) then (3,5). Every cell holds one diagonal, and the crossings are at grid vertices, so 'each once' is right. Caption still reads 'Which corner?' (narration has not finished asking) while the answer is already shown. Gold title runs x 74-949, inside the margin."
+  },
+  {
+   "t": 4.0,
+   "note": "Hold on the solved zigzag. Squares pulse in turn; only a little motion between 3.65 and 7.05 s (mean frame difference 4.0 vs 6.9 s is about 3.7/255)."
+  },
+  {
+   "t": 5.5,
+   "note": "Caption '6 bounces, out the far corner.' word-highlighted in sync with narration. Same HUD."
+  },
+  {
+   "t": 7.15,
+   "note": "Act change by motion: zigzag retracts to the first leg, box shrinks and slides left, HUD 'UNFOLD THE MIRRORS / mirrors unfolded: 0 of 6'."
+  },
+  {
+   "t": 8.0,
+   "note": "'mirrors unfolded: 1 of 6': flipped copy to the right of the original, beam continues straight into it, and the next copy is mid-flip above, with perspective-shortened cells that read correctly as a rotation."
+  },
+  {
+   "t": 9.8,
+   "note": "'4 of 6': copies placed right, up, right, right as walls are met at s = 3 (V), 5 (H), 6 (V), 9 (V). The remaining path is still zigzag in the last folded copy. Geometry checked against the unfolding model."
+  },
+  {
+   "t": 10.6,
+   "note": "'ONE STRAIGHT LINE / 45 degrees through flipped copies': 7 copies, one straight beam from the laser to the top-right corner of the last copy."
+  },
+  {
+   "t": 11.1,
+   "note": "Full resolution crop: the rest of the 5 x 3 lattice of copies is filling in; two copies (far left middle, far right bottom) are still sliding and overlap the grid lines for a few frames. Transient, not a defect at rest."
+  },
+  {
+   "t": 11.3,
+   "note": "'WALLS CROSSED: 0 / each wall crossed is one bounce': full 15 x 15 lattice, a pulse starts along the line."
+  },
+  {
+   "t": 12.45,
+   "note": "Full resolution: 'FIRST CORNER AT 15 / 4 vertical + 2 horizontal = 6 bounces'. Axis ticks 3, 6, 9, 12, 15 (gold) and 5, 10, 15 (cyan), with the line ending on the lattice corner (15,15) under a starburst. The gold B label sits on the gold burst and is partly lost. The y-axis labels sit at x 42-105, left of the 65 px margin."
+  },
+  {
+   "t": 14.95,
+   "note": "Full resolution: '5 AND 3 ARE ODD / odd across, odd up: the far corner, B'. Copies counted 1-5 across (gold) and 1-3 up (cyan). Matches lcm(3,5)=15, 15/3=5, 15/5=3. The '15' tick label reaches x 988."
+  },
+  {
+   "t": 15.6,
+   "note": "CTA appears: 'Send this to someone / who would pick the wrong corner.' The gold second line measures x 76-1002, beyond the x 960 safe limit, under the Instagram right action rail, from 15.5 s to the end."
+  },
+  {
+   "t": 16.0,
+   "note": "Refold: the straight line rewinds through the copies back into the zigzag box, a nice inverse of the unfolding."
+  },
+  {
+   "t": 16.4,
+   "note": "Full resolution crop: the 3 x 5 box squashes into 3 x 4 and the old zigzag stays as thin black lines, stretched to non-45 degree angles, for about 0.3 s (16.2-16.5) before it fades. A brief morph artifact that reads like wrong geometry."
+  },
+  {
+   "t": 16.6,
+   "note": "'NOW A 3 x 4 BOX / 12 = 4 across, 3 up' (lcm(3,4)=12 correct). Box measured 3 cells wide, 4 tall. New beam fires."
+  },
+  {
+   "t": 17.0,
+   "note": "Beam after bounces at (3,3) and (2,4), heading for (0,2): matches the exact trace."
+  },
+  {
+   "t": 17.55,
+   "note": "Answer: '3 x 4 BOX: CORNER A / 4 across is even: back to the left', starburst on A after 5 bounces (hits (3,3),(2,4),(0,2),(2,0),(3,1) verified). The 'odd up: top' half of the rule is not stated."
+  },
+  {
+   "t": 18.47,
+   "note": "Last frame: completed 3 x 4 path exiting at A, HUD and CTA unchanged, handle @805scorelab. Final 0.8 s is a still hold (freezedetect from 17.7 s)."
+  }
+ ],
+ "technical": "ffprobe: 18.50 s, 1080x1920, 30/1 fps, H.264, bt709 primaries and transfer, video about 1.63 Mbps, AAC stereo 48 kHz about 195 kbps. Decodes with no errors. ebur128: integrated -14.0 LUFS, LRA 1.6 LU, true peak -2.1 dBTP. silencedetect (-40 dB, 0.5 s): no silences. freezedetect (default, 1 s): none. At the stricter n=0.003, d=0.5 it finds 0-0.7 s (opening before the laser fires), 5.23-5.73 s, 11.87-12.43 s and 17.7 s to the end. Verification block run with python3 -I: 'all checks pass' (two independent methods agree on every box up to 12 x 12; 3 x 5 gives 6 bounces, corner (3,5), 15 distinct cells; 3 x 4 gives 5 bounces, corner (0,4)). qc.json: WER 0.0 on all 5 narration lines (captions match narration), 0 text collisions, 0 numeric mismatches, 0 numeric integrity findings, sound sync offsets within about 110 ms. Beam timing checked against path length: constant speed (0.213 s per unit diagonal). Safe areas: HUD titles x 73-950 and the handle are inside. The CTA line runs to x 1002, the y-axis labels start at x 42, and the '15' tick reaches x 988 (outside 65-960).",
+ "strengths": [
+  "The unfolding is a genuine geometric transformation: mirror copies flip out one per wall hit, in the verified order, until the zigzag is one straight line, then the film rewinds it. It shows the proof as motion, not a slideshow.",
+  "Every number on screen checks out: 6 bounces, corner B, 15 squares each once, lcm 15 = 5 across x 3 up, 4 + 2 walls, and 3 x 4 gives corner A after 5 bounces. The beam's bounce points and timing match the exact trace.",
+  "Two contrasting cases (odd/odd to the far corner, even/odd back to A) turn one answer into a rule the viewer can reuse, and the CTA question has a natural wrong answer.",
+  "Clear counters tied to the picture (bounces, squares crossed, mirrors unfolded, walls crossed), with labelled lattice axes.",
+  "Clean audio at -14.0 LUFS / -2.1 dBTP, narration matching the captions word for word, handle visible throughout."
+ ],
+ "weakest_points": [
+  "0.0-7.05 s: the answer 'CORNER B, AFTER 6 BOUNCES' appears at 3.65 s while the caption and narration are still saying 'Which corner?', and the solved box is then held for 3.4 s. The viewer never gets to guess, and the crossing event is spent before the explanation. Fix: ask the question first and finish it by about 1.5 s, run the beam with the bounce counter but hide the exit (dim the last leg or pause the beam one bounce short with '3 corners, 1 exit'), and reveal B only after the unfolding, on the frame the straight line hits (15,15) at about 12.4 s. Cut the 3.65-7.05 hold to under 1 s.",
+  "15.5-18.5 s (also 12.4-15.5 s): the CTA line 'who would pick the wrong corner.' measures x 76-1002, under the Instagram action rail, and the y-axis labels (x 42-105) and '15' tick (to x 988) are outside the 65-960 margin. The gold B label is also lost on the gold starburst at 12.4 s. Fix: set the CTA second line at about 62 px or break it into three lines inside x 90-940, inset the lattice by about 40 px on both sides, and draw the B label in ivory with a dark stroke, offset from the burst.",
+  "16.2-18.5 s: the 3 x 5 to 3 x 4 morph leaves the old zigzag as stretched, non-45 degree black lines for about 0.3 s, and the film then solves the 3 x 4 itself in 1 s and freezes on it, with only half of the rule stated ('4 across is even'). Fix: fade the old path out before squashing the box. Let the 3 x 4 beam stop one bounce short with 'A, B or C?' held for about 1.5 s under the CTA. Then reveal 'corner A: 4 across even (left), 3 up odd (top)' with the beam still moving into the last frame."
+ ],
+ "verdict": "Mathematically clean and well verified, with a strong signature animation: unfolding the mirror box into a straight line through flipped copies is the real proof, executed as motion and tied to the lcm and parity rule, with a contrasting 3 x 4 case. It is held back by story timing (the answer arrives with the question and is then held), by sparse flat artwork next to V10.3, and by a CTA line and axis labels that break the safe margins. 80/100, no hard failures: exactly at the floor and well short of the 90 aim. Re-timing the reveal to the straight-line corner and fixing the CTA layout would add the most points."
+}

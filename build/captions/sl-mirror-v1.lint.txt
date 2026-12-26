@@ -1,0 +1,7 @@
+PASS overall 98
+line 1 (125): 'Laser in a mirror box puzzle: a laser enters a 3 x 5 box of mirrors at a 45 degree angle. Which corner does it escape from?'
+  slop: 100
+  characters: 100
+  specificity: 98
+  burstiness: 91
+  structure: 100

@@ -30,6 +30,18 @@
      "likes": 0,
      "comments": 0,
      "follows": "not reported for Reels"
+    },
+    "72h": {
+     "source": "docs/daily/performance.json updated 2026-12-25T19:31Z",
+     "hours_live": 68.5,
+     "reach": 108,
+     "views": 130,
+     "avg_watch_ms": 6774,
+     "shares": 0,
+     "saves": 0,
+     "likes": 0,
+     "comments": 0,
+     "follows": "not reported for Reels"
     }
    },
    "lessons": "docs/studio/benchmark-penny.md",
@@ -52,7 +64,20 @@
    "approval": "docs/studio/approvals/sl-gears-v1.json",
    "scheduled_utc": "2026-12-23T23:00:00Z",
    "published_id": "18460254415130153",
-   "performance": {},
+   "performance": {
+    "24h": {
+     "source": "docs/daily/performance.json updated 2026-12-25T19:31Z",
+     "hours_live": 44.5,
+     "reach": 6689,
+     "views": 8820,
+     "avg_watch_ms": 14290,
+     "shares": 2,
+     "saves": 2,
+     "likes": 46,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    }
+   },
    "lessons": "Rejected 22 Dec 2026 after 2 correction cycles: independent reviews 87, 85, 87, each with regression_vs_v103 (craft and retention below V10.3). Maths, audio, safe areas and handle passed every time. Recurring gaps: length 22-26 s vs 18.35 s, frame density (two gears on a plain plate, straight-track section shrinks the subject), holds after reveals. The unroll-and-curl mechanism was rated the strongest, original part; code build/studio/gears_v1.py, cover build/studio/gears_cover.py, caption build/captions/sl-gears-v1.clean.txt kept for reuse. 23 Dec: approved under the owner's new floor (80, aim 90) with its final independent review 87.",
    "distinct_because": null,
    "published_at_utc": "2026-12-23T23:01:33+00:00"
@@ -74,7 +99,20 @@
    "approval": null,
    "scheduled_utc": "2026-12-24T02:00:00Z",
    "published_id": "18596076169076893",
-   "performance": {},
+   "performance": {
+    "24h": {
+     "source": "docs/daily/performance.json updated 2026-12-25T19:31Z",
+     "hours_live": 41.5,
+     "reach": 1160,
+     "views": 1470,
+     "avg_watch_ms": 11670,
+     "shares": 0,
+     "saves": 1,
+     "likes": 13,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    }
+   },
    "lessons": "Rejected 23 Dec 2026 after 2 correction cycles: independent reviews 85, 83, 84, each with regression_vs_v103. Facts, audio (-14.0 LUFS, -2.0 dBTP), render QC and safe areas passed. Recurring gaps: the linearity step (why one match gives 2/pi) is told in text, not shown; the 100,000-match field reads as uniform grain and the act change is a cross-dissolve instead of moving the counted objects; no second, bigger reveal in the finale. Strongest parts: the honest seeded experiment with live counters, and the line-up and bend of pi match lengths into a ring that fits one board. Code build/studio/buffon_v1.py, cover build/studio/buffon_cover.py, caption build/captions/sl-buffon-v1.clean.txt kept for reuse. 23 Dec: approved under the owner's new floor (80, aim 90) with its final independent review 84.",
    "published_at_utc": "2026-12-24T02:00:49+00:00"
   },
@@ -313,7 +351,20 @@
    "approval": "docs/studio/approvals/sl-cubes-v1.json",
    "scheduled_utc": "2026-12-24T17:30:00Z",
    "published_id": "17956055163357024",
-   "performance": {},
+   "performance": {
+    "24h": {
+     "source": "docs/daily/performance.json updated 2026-12-25T19:31Z",
+     "hours_live": 26.0,
+     "reach": 1101,
+     "views": 1414,
+     "avg_watch_ms": 11222,
+     "shares": 0,
+     "saves": 1,
+     "likes": 11,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    }
+   },
    "lessons": "Cycle 0 (81): counter lagged overlapping flood cubes, static hook 1.0-2.3 s and uncaptioned question, second-reveal marks too small. Cycle 1 (build/studio/cubes_v1b.py: sequential flood, earlier split, captioned hook, bolder brackets, ten distinct colours) scored 80: flood too fast to follow, finale is the same square bigger rather than a new representation, plain pastel art on a generic backdrop. Lesson: the second reveal must change representation (not scale), and the material needs more richness than flat pastel faces.",
    "published_at_utc": "2026-12-24T17:31:10+00:00"
   },
@@ -334,7 +385,20 @@
    "approval": "docs/studio/approvals/sl-overhang-v1.json",
    "scheduled_utc": "2026-12-24T23:00:00Z",
    "published_id": "18362796946170950",
-   "performance": {},
+   "performance": {
+    "24h": {
+     "source": "docs/daily/performance.json updated 2026-12-25T19:31Z",
+     "hours_live": 20.5,
+     "reach": 1247,
+     "views": 1952,
+     "avg_watch_ms": 14210,
+     "shares": 0,
+     "saves": 0,
+     "likes": 10,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    }
+   },
    "lessons": "Cycle 0 (81): second act static and stack cropped, HUD 3.000 rounding at 226 blocks, counter lag, lifted stack, goal label covered. Cycle 1 (81, kept: safe-area and counter fixes): reframed reveal, truncated decimals, labels clear, steps keep landing to 450 under the CTA. Remaining gaps: plain flat art and empty upper area in act 1, top block runs off frame in the push-in (10.1-11.2 s), the finale is a bar on a line rather than a big scale moment. Lesson: a physical stack plus number line is clear and exact but reads as a diagram; the 90 needs a richer environment and a finale with spectacle.",
    "published_at_utc": "2026-12-24T23:01:21+00:00"
   },
@@ -392,15 +456,16 @@
    "palette": "teal pegboard/walnut/brass/spectrum enamel/ivory/gold",
    "cta": "Send this to an engineer.",
    "duration_s": 18.65,
-   "status": "scheduled",
+   "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-wheels-v1.md",
    "review": "docs/studio/reviews/studio-wheels-v1.json (final 87 = cycle 2); cycle0 81, cycle1 81",
    "approval": "docs/studio/approvals/sl-wheels-v1.json",
    "scheduled_utc": "2026-12-25T23:00:00Z",
-   "published_id": null,
+   "published_id": "17914180653605970",
    "performance": {},
    "lessons": "Cycles 81 / 81 / 87. Moved the score: a flat-road contrast lane (the axle visibly bounces), the arch lifting and straightening along the very side that rolled it, narration matched to the on-screen triangle caveat, and removing a 0.4 s layering defect at the lanes act (wood over arches, label crossing a wheel). Remaining gaps: panel-wipe act changes, predictable circle finale with no second payoff, flat neon materials.",
-   "distinct_because": null
+   "distinct_because": null,
+   "published_at_utc": "2026-12-25T23:00:50+00:00"
   },
   {
    "production": "studio-galton-v1",
@@ -443,6 +508,24 @@
    "performance": {},
    "lessons": "Independent reviews 81 / 83 / 85, each cycle gained by fixing the named points: answer the hook explicitly ('31 SLABS: IMPOSSIBLE' with a slam), counters tied to visible events, HUD lines that change only when the picture does, a fainter environment overlay, a held payoff before the CTA. Remaining gaps: second cut under the CTA too fast, frame 0 of a famous puzzle needs an early twist, removed corners drawn as pink markers rather than ghost blue tiles. Lesson: an explicit answer line for the hook question and per-event counters are cheap points.",
    "distinct_because": null
+  },
+  {
+   "production": "studio-mirror-v1",
+   "post_id": "sl-mirror-v1",
+   "concept": "a laser at 45 degrees in a 3 x 5 mirror box bounces 6 times, crosses all 15 squares once and leaves through the far corner; unfolding the reflections makes it one straight line that first meets a corner at lcm(3,5)=15 (5 across, 3 up, both odd); a 3 x 4 box exits top-left",
+   "pillar": "E mathematics of the physical world (law of reflection)",
+   "hook": "A laser hits a mirror box at a 45 degree angle. Which corner?",
+   "mechanism": "mirror copies flip out on their wall hinges one bounce at a time, carrying the rest of the beam, until the zigzag is one straight line through a 15 x 15 square of copies; a pulse crosses 4 + 2 walls while rulers tick multiples of 3 and 5",
+   "environment": "darkened optics lab: black anodised breadboard with tapped holes, smoked-glass floor tiles, chrome mirror walls, ruby laser head, haze",
+   "palette": "graphite/chrome/laser red/gold/cyan",
+   "cta": "Send this to someone who would pick the wrong corner.",
+   "status": "scheduled",
+   "verification": "docs/studio/verification/studio-mirror-v1.md",
+   "duration_s": 19.87,
+   "review": "docs/studio/reviews/studio-mirror-v1.json (final 83); cycle0 80, cycle1 81, cycle2 83",
+   "approval": "docs/studio/approvals/sl-mirror-v1.json",
+   "lessons": "cycle0 80: answer shown in act 1 and held 3.4 s, CTA past x 960, old path darkened into black strokes on the lid change; cycle1 81: exit hidden until the unfolded line reaches the corner, layer-blend fade; cycle2 83: the beam finishes its run in the real box out through B with 15 of 15 squares. Reviewers still want richer material (silvered glass, true mirror-image copies) and an unhurried ending.",
+   "scheduled_utc": "2026-12-26T23:00:00Z"
   }
  ]
 }

@@ -1,0 +1,19 @@
+Laser in a mirror box puzzle: a laser enters a 3 x 5 box of mirrors at a 45 degree angle. Which corner does it escape from?
+
+It bounces 6 times, crosses each of the 15 squares exactly once, and leaves through the far corner.
+
+Why: every mirror shows a flipped copy of the box. Unfold the copies one wall at a time and the zigzag becomes one straight 45 degree line. That line first reaches a corner at 15, the least common multiple of 3 and 5: 5 boxes across and 3 boxes up. It crosses 4 vertical walls and 2 horizontal walls on the way, which are the 6 bounces. Both 5 and 3 are odd, so it ends on the far side in both directions: the opposite corner.
+
+Change the box to 3 x 4 and the first corner is at 12: 4 boxes across (even, so back on the left) and 3 up (odd, so the top). The laser leaves through the top-left corner after 5 bounces.
+
+Assumptions: an ideal beam and perfect mirrors, a 45 degree start from a corner, and open corners, so the beam leaves when it reaches one.
+
+Try a 4 x 6 box before you scroll: which corner, and does it still cross every square? Send this to someone who would pick the wrong corner.
+
+Sources: law of reflection, OpenStax University Physics Volume 3, section 1.2; unfolding billiard paths, S. Tabachnikov, Geometry and Billiards, AMS, 2005.
+
+Original animation by 805 Score Lab. Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
+
+#mirrorbox #laserpuzzle #billiards #visualmath #leastcommonmultiple
