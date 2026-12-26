@@ -500,15 +500,16 @@
    "palette": "cobalt/cream/terracotta/honey onyx/gold/coral",
    "cta": "Send this to someone who would try to tile it.",
    "duration_s": 19.93,
-   "status": "scheduled",
+   "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-tiles-v1.md",
    "review": "docs/studio/reviews/studio-tiles-v1.json (final master, 85 = cycle 2); cycle0 81, cycle1 83",
    "approval": "docs/studio/approvals/sl-tiles-v1.json",
    "scheduled_utc": "2026-12-26T17:30:00Z",
-   "published_id": null,
+   "published_id": "18122764397000327",
    "performance": {},
    "lessons": "Independent reviews 81 / 83 / 85, each cycle gained by fixing the named points: answer the hook explicitly ('31 SLABS: IMPOSSIBLE' with a slam), counters tied to visible events, HUD lines that change only when the picture does, a fainter environment overlay, a held payoff before the CTA. Remaining gaps: second cut under the CTA too fast, frame 0 of a famous puzzle needs an early twist, removed corners drawn as pink markers rather than ghost blue tiles. Lesson: an explicit answer line for the hook question and per-event counters are cheap points.",
-   "distinct_because": null
+   "distinct_because": null,
+   "published_at_utc": "2026-12-26T17:31:24+00:00"
   },
   {
    "production": "studio-mirror-v1",
@@ -548,6 +549,27 @@
    "cover": "build/out/sl-frost-v1/sl-frost-v1-cover.jpg",
    "lessons": "Reviews 82, 83, 85 (fresh reviewer each time), no hard failure. cycle0: static last 4 s and the edge counter stopped short of the claimed step 20; 'melt' streams crossed the edge bar; '4/3 longer' wording wrong (4/3 as long = one third longer). cycle1: area act rushed, finale answered a question nobody doubted. cycle2 fixes (light sweep across the ice, landing fraction labels +1/3 +4/27 +16/243, area creeping 1.599984 to 1.599999 beside the edge's steps 6-20, circle fill 'it never leaves this circle') gave 85. Remaining: low-tension hook (any snowflake fits a window: frame the paradox instead), steps 3-5 spikes too small to read, payoff is a bar touching a tick; the finale header credits the area for the fit when it is the circle. Narrator dropped \"snowflake's\", \"makes\", \"triangles\" after a number; the voice word check now reads '1.6' as 'one point six'.",
    "scheduled_utc": "2026-12-27T02:00:00Z"
+  },
+  {
+   "production": "studio-glass-v1",
+   "post_id": "sl-glass-v1",
+   "concept": "64 = 65 paradox (Carroll's Fibonacci dissection): an 8 x 8 window's four pieces fill a 5 x 13 outline because the cut edges lean 3 in 8 and 2 in 5, leaving a slit of area exactly 1; sheared by the Euclidean algorithm the slit is one pane; 13 x 13 = 169 gives 8 x 21 = 168 with an overlap of 1 (Cassini's identity)",
+   "pillar": "A counterintuitive mathematics (Fibonacci, Cassini's identity)",
+   "hook": "64 panes of glass. Move 4 pieces: 65?",
+   "mechanism": "four cathedral-glass pieces lift out of an 8 x 8 iron frame and glide (quarter turns) into a 5 x 13 frame; rulers tick 5 across and 13 up; sunset light leaks through a diagonal slit; camera dives to the bend (3 in 8 vs 2 in 5); the slit of light shears five times into one square of light sitting exactly on one pane and flies into the count; the window regrows to 13 x 13 and rebuilds as 8 x 21 with a rose seam of doubled glass",
+   "environment": "chapel wall at sunset: cool ashlar stone, black iron window frame, ruby, emerald, cobalt and amber cathedral glass with lead cames, warm sky behind, dust motes in the light",
+   "palette": "slate stone/ruby/emerald/cobalt/amber/gold",
+   "cta": "Send this to someone who counted 65.",
+   "status": "scheduled",
+   "verification": "docs/studio/verification/studio-glass-v1.md",
+   "performance": {},
+   "distinct_because": null,
+   "duration_s": 19.1,
+   "review": "docs/studio/reviews/studio-glass-v1.json (final master, 86 = cycle 2); cycle0 80, cycle1 83",
+   "approval": "docs/studio/approvals/sl-glass-v1.json",
+   "cover": "build/out/sl-glass-v1/sl-glass-v1-cover.jpg",
+   "lessons": "Reviews 80, 83, 86 (fresh reviewer each time), no hard failure. cycle0: overlap act only a hairline, the light square vanished behind the title, near-holds after landing and before the zoom. cycle1 (light square lands as a '+1 pane of light' badge, overlap sheared into a '-1 pane of glass' badge, longer flights, slower leak) 83: overlap shear too small and fast, final window under the header. cycle2 (zoom to 125 px/pane for the overlap, 0.28 s shears, window fitted, sunlight sweep at the end, header padding) 86. Remaining: '+1 light' header readable only ~0.3 s before the 13 x 13 beat; the overlap is drawn as a glowing shape like the gap (show doubled, darker glass instead); five 0.25 s shears too fast to see area kept (first shear ~0.6 s with a ghost and an 'area 1' tag). Famous puzzle caps originality near 7. The recogniser hears 'pane' as 'pain'; build/voice.py now normalises it.",
+   "scheduled_utc": "2026-12-27T17:30:00Z"
   }
  ]
 }

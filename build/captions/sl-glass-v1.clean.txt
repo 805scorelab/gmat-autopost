@@ -1,0 +1,17 @@
+64 = 65 paradox: the same four pieces of an 8 x 8 window seem to fill a 5 x 13 window. Where does the extra pane come from?
+
+Cut an 8 x 8 window of 64 panes into two triangles (legs 8 and 3) and two trapezoids (sides 5 and 3). Slide and turn them, nothing stretched, and they fill the outline of a 5 x 13 window: 65 panes.
+
+The glass is still 64. The cut is not one straight line: the triangle edge leans 3 in 8 (0.375), the trapezoid edge 2 in 5 (0.400). Between them is a thin slit along the diagonal, and spread out by shears that keep its area, it is exactly 1 pane.
+
+Try 13 x 13 = 169 with pieces 5, 8, 13: the outline is 8 x 21 = 168, and the glass overlaps by exactly 1 pane. 5, 8, 13, 21 are Fibonacci numbers, and Cassini's identity says the outline is always off by exactly 1.
+
+Assumption: ideal flat pieces with perfect straight cuts; a real window's lead lines would hide a slit this thin.
+
+Send this to someone who counted 65.
+
+#missingsquare #fibonacci #geometry #mathpuzzle #mathvideo
+
+Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.

@@ -1,0 +1,7 @@
+PASS overall 98
+line 1 (125): '64 = 65 paradox: the same four pieces of an 8 x 8 window seem to fill a 5 x 13 window. Where does the extra pane come from?'
+  slop: 100
+  characters: 100
+  specificity: 93
+  burstiness: 96
+  structure: 100

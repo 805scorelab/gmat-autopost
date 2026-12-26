@@ -1,0 +1,114 @@
+{
+ "production": "studio-glass-v1",
+ "reviewer_session": "independent-reviewer-agent 2026-12-26T18:55:20Z",
+ "producer_session": "session_01GGU1R2CyYgHMQz8Gjd3y4H",
+ "scores": {
+  "hook": 8,
+  "originality_value": 6,
+  "math_integrity": 14,
+  "artwork": 9,
+  "animation_signature": 12,
+  "narrative_clarity": 8,
+  "typography_readability": 5,
+  "efficiency_retention": 6,
+  "payoff": 5,
+  "share_replay": 4,
+  "technical_audio": 3
+ },
+ "total": 80,
+ "hard_failures": {
+  "math_error": false,
+  "wrong_conclusion": false,
+  "misleading_graphic": false,
+  "unsupported_claim": false,
+  "unreadable_essential": false,
+  "unlicensed_asset": false,
+  "corrupted_animation": false,
+  "placeholder": false,
+  "inferior_artwork": false,
+  "slideshow_aesthetic": false,
+  "defective_transformation": false,
+  "cropped_content": false,
+  "missing_payoff": false,
+  "regression_vs_v103": false,
+  "platform_violation": false,
+  "wrong_account_config": false
+ },
+ "benchmark_comparison": "Structurally this film copies what made V10.3 work: one authoritative model (a stained-glass window that is the grid), a crossing event (light leaking through the false diagonal), and a second reveal in a new representation (the slit sheared into a single glowing pane). It falls short of V10.3 in three ways. The subject is the famous 64 = 65 Curry/Carroll paradox, which many viewers have already seen, while the penny-to-$1M crossing felt fresh in its framing. The art is clean flat tinted tiles on a brick texture, well lit but not at the level of V10.3's engraved, premium coin artwork. And the third act (13 x 13 into 8 x 21) claims an overlap of exactly one pane that the picture barely shows, so the final beat lacks the visible, area-true proof that V10.3's coin stack beside Earth gave. Craft is close, but the impact is a clear notch lower.",
+ "frames_inspected": [
+  {
+   "t": 0.0,
+   "note": "Hook frame: full 8x8 window in four colors, title '64 PANES OF GLASS / 8 x 8, cut into 4 pieces', cut points marked by glowing dots, handle visible. Static for 0.4 s before motion starts."
+  },
+  {
+   "t": 1.0,
+   "note": "Pieces flying with rotation and drop shadows, the blue triangle overhangs the frame below y 1330 but stays inside the canvas. Motion is clean and readable."
+  },
+  {
+   "t": 2.5,
+   "note": "Pieces land in the 5x13 outline; title changes to 'SAME 4 PIECES / nothing stretched, nothing added'. From 2.75 to 3.9 s almost nothing moves except corner sparkles (frame diff about 1)."
+  },
+  {
+   "t": 4.5,
+   "note": "Ruler count: x-axis 1-5 drawn, title counts '5 ACROSS, 0 UP', karaoke caption. Correct."
+  },
+  {
+   "t": 5.75,
+   "note": "'5 x 13 = 65 / but the glass was only 64', both axes complete (1-13 and 1-5). Numbers correct; subtitle sits tight against the bottom of the title card."
+  },
+  {
+   "t": 7.0,
+   "note": "Light leak: a thin bright slit along the diagonal, 'LIGHT LEAKS THROUGH / a slit along the diagonal'. Rulers go dark. Subtle; 7.25-7.75 s is almost a hold (diff 0.7)."
+  },
+  {
+   "t": 8.5,
+   "note": "Zoom into the bend: '3 in 8 = 0.375' on the red triangle edge, '2 in 5 = 0.400' on the yellow trapezoid edge, gold circle at the bend, dashed reference line in the slit. Slopes correct and correctly attached. Strong frame."
+  },
+  {
+   "t": 10.5,
+   "note": "Shear chain: the slit parallelogram glows and is sheared step by step, 'THE SLIT, SHEARED / its area stays 1 pane'. The window has slid down so its bottom passes under the caption card (clipped by the UI card, not by the frame)."
+  },
+  {
+   "t": 11.0,
+   "note": "The shear ends on a 1x1 glowing square the size of one pane. Clear and satisfying: the best moment of the film."
+  },
+  {
+   "t": 11.75,
+   "note": "The square flies up and disappears behind the translucent title card, leaving a brief dark smudge between 'SLIT,' and 'SHEARED'; the title then swaps to '64 GLASS + 1 LIGHT = 65 / nothing was created'. The square never visibly becomes the '+1'."
+  },
+  {
+   "t": 12.5,
+   "note": "Pieces fly back into the square, which re-grids as 13x13: 'NOW 13 x 13 = 169 / same cut, pieces 5, 8, 13'. 13 columns and 13 rows counted. Correct."
+  },
+  {
+   "t": 13.5,
+   "note": "13x13 window with the diagonal cut, caption '13 by 13 does it backwards.' Clean."
+  },
+  {
+   "t": 15.0,
+   "note": "8x21 outline, '8 x 21 = 168 / the glass overlaps by 1 pane', caption 'One pane goes missing.' 8 columns and 21 rows. The overlap is not visible at this scale."
+  },
+  {
+   "t": 16.0,
+   "note": "Dive into the overlap: a thin double red line marks the doubled glass. CTA 'Send this to someone who counted 65.' fades in across x about 95-928."
+  },
+  {
+   "t": 19.0,
+   "note": "End card: 'ALWAYS 1 PANE OFF / 5, 8, 13, 21: Fibonacci', label 'doubled glass / area: exactly 1 pane', CTA in two lines where the first line uses a thinner font that does not match. Slow drift, no freeze. Handle present."
+  }
+ ],
+ "technical": "Measured: H.264 1080x1920 at 30 fps, about 5.2 Mb/s; AAC 48 kHz stereo, about 196 kb/s; duration 19.10 s. EBU R128: integrated -14.1 LUFS, LRA 1.9 LU, true peak -2.1 dBFS, which suits Instagram. Narration, af_heart voice at 0.9 speed: all six qc.json lines heard with WER 0.0 (ASR writes 'pain' for 'pane', a homophone, so it is fine). On-screen numbers checked: 64, 5 x 13 = 65, 3/8 = 0.375, 2/5 = 0.400, slit area 1, 13 x 13 = 169, 8 x 21 = 168, overlap 1; all match the verification record. Title and caption text stays inside x 65-960 and y 250-1580; the handle sits at about y 1600 on every inspected frame. Diffs at 4 fps show near-holds at 2.75-3.9 s and 7.25-7.75 s (diff about 1 or less, only sparkles and caption fill move), but no full freeze over 0.5 s. Acts change by moving objects (flights, zooms, re-gridding); I saw no cross-dissolves.",
+ "strengths": [
+  "The shear chain that turns the slit into one glowing pane is a genuine, area-true second representation and the film's signature moment",
+  "Every number is correct and attached to the right object; the slope zoom (0.375 vs 0.400) makes the hidden bend concrete",
+  "The pieces move as rigid bodies with rotation and shadow, so 'nothing stretched' reads at a glance",
+  "Tight 19 s structure with an extension act (13x13 loses a pane) and a Fibonacci tag that rewards replay",
+  "Clean audio: -14.1 LUFS, perfect narration intelligibility, ticks synced to the ruler count"
+ ],
+ "weakest_points": [
+  "15.0-19.1 s: the 8x21 overlap is claimed ('area: exactly 1 pane') but never shown. It is a hairline at full view and only a double line when zoomed. Fix: tint the doubled sliver strongly, then repeat the shear trick in reverse (shear the overlap into one dark/doubled pane), or at least flash a 1x1 pane beside it for comparison.",
+  "11.5-12.0 s: the unit square flies up and vanishes behind the title card (dark smudge visible at 11.75 s) instead of landing as the '+1'. Fix: fly the square into the '+ 1 LIGHT' token, which ignites on contact, with the title in front of the motion path and not translucent over it.",
+  "2.75-3.9 s and 7.2-7.8 s: near-holds where only sparkles move, plus a classic, widely known puzzle with an un-dramatized hook. Fix: begin the ruler count right on landing (or let the camera push in slowly), add slow light growth through the slit during 7.2-7.8 s, and open on the pieces already in motion with '64 = 65?' to beat viewers who know the trick."
+ ],
+ "verdict": "A correct, well-voiced and cleanly animated take on the classic 64 = 65 paradox with a strong shear-to-one-pane reveal, held back by a familiar premise, flat tile artwork and an unproven, nearly invisible overlap in the final act. It lands exactly at the floor, below the studio's 90 aim."
+}

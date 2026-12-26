@@ -1,0 +1,72 @@
+{
+  "production": "studio-glass-v1",
+  "reviewer_session": "independent-reviewer-agent 2026-12-26T19:08:28Z",
+  "producer_session": "session_01GGU1R2CyYgHMQz8Gjd3y4H",
+  "scores": {
+    "hook": 9,
+    "originality_value": 7,
+    "math_integrity": 14,
+    "artwork": 9,
+    "animation_signature": 12,
+    "narrative_clarity": 8,
+    "typography_readability": 5,
+    "efficiency_retention": 6,
+    "payoff": 6,
+    "share_replay": 4,
+    "technical_audio": 3
+  },
+  "total": 83,
+  "hard_failures": {
+    "math_error": false,
+    "wrong_conclusion": false,
+    "misleading_graphic": false,
+    "unsupported_claim": false,
+    "unreadable_essential": false,
+    "unlicensed_asset": false,
+    "corrupted_animation": false,
+    "placeholder": false,
+    "inferior_artwork": false,
+    "slideshow_aesthetic": false,
+    "defective_transformation": false,
+    "cropped_content": false,
+    "missing_payoff": false,
+    "regression_vs_v103": false,
+    "platform_violation": false,
+    "wrong_account_config": false
+  },
+  "benchmark_comparison": "V10.3 earns its 90 with one authoritative model, a clear crossing event, a second reveal in a new representation and premium engraved art. Glass v1 matches the structure well: one model (a leaded window), a crossing event (light leaking through the 5 x 13 outline), and a second reveal in a new representation (the slit sheared into a single glowing pane, then the 13 x 13 case running backwards). The math is as rigorous as V10.3 and the shear-to-unit-square idea is a genuinely fresh explanation of a famous paradox. It falls short in three places: the paradox itself (Carroll's 64 = 65) is far better known than the penny premise, so the hook surprises fewer viewers; the second act's overlap is a hairline that is much harder to see than V10.3's coin stack beside Earth; and the stained glass on brick is clean and textured but flatter and less crafted than V10.3's engraved finish. A solid studio film, a few points under the benchmark.",
+  "frames_inspected": [
+    {"t": 0.0, "note": "Hook frame: 8 x 8 window, four coloured pieces with glowing cut nodes, header '64 = 65?' and '8 x 8 panes of glass, 4 pieces', handle at y 1600. Strong first frame. The header subtitle descenders sit on the bottom edge of the box."},
+    {"t": 1.5, "note": "Piece flight: blue and red triangles rotate out over the dark empty frame, real rigid motion with drop shadows, internal pane grids move with the pieces."},
+    {"t": 2.75, "note": "Pieces land in the 5 x 13 outline, frame resizes to match. 'Move 4 pieces: 65?' karaoke caption."},
+    {"t": 4.5, "note": "Ruler count: header ticks live '4 ACROSS, 0 UP', gold ruler ticks along the bottom edge, synced with ticks in audio."},
+    {"t": 5.75, "note": "'5 x 13 = 65 / but the glass was only 64', full rulers 1-5 and 1-13, labels inside the safe area. Numbers correct."},
+    {"t": 6.75, "note": "Light leak: a bright line sweeps along the diagonal, header 'LIGHT LEAKS THROUGH / a slit along the diagonal'."},
+    {"t": 8.5, "note": "Zoom on the bend: '3 in 8 = 0.375' and '2 in 5 = 0.400' tags either side of a gold ring at the bend, 'NOT ONE STRAIGHT LINE'. Slopes correct and the bend is readable."},
+    {"t": 9.5, "note": "Camera pulls back out of the zoom: a real camera move, not a cut or dissolve."},
+    {"t": 10.5, "note": "Shear in progress: the slit is now a glowing parallelogram with vertical sides, about 1 pane in area, 'its area stays 1 pane'. The window top sits under the header box and its bottom under the caption box."},
+    {"t": 11.25, "note": "The slit finishes as a 1 x 1 glowing square inside the window. Only near-hold (0.25 s), no problem."},
+    {"t": 12.0, "note": "The square flies out to a '+1 pane of light' badge, header '64 GLASS + 1 LIGHT = 65 / nothing was created'. The caption has already moved on to '13 by 13 does it backwards', so header and voice briefly disagree."},
+    {"t": 12.5, "note": "Act change done by morph: the 5 x 13 pieces fly back together into the 13 x 13 square, 'NOW 13 x 13 = 169 / same cut, pieces 5, 8, 13'."},
+    {"t": 14.0, "note": "13 x 13 pieces in flight toward the 8 x 21 outline. Motion is clean, the red triangle tip briefly leaves the frame plate (intended)."},
+    {"t": 15.25, "note": "Zoom into 8 x 21 = 168 in red, 'the doubled glass, sheared: 1 pane'. The overlap is only a thin pink hairline along the diagonal, hard to read as doubled glass."},
+    {"t": 16.0, "note": "A pink glowing unit square forms on the diagonal (the overlap sheared). CTA 'Send this to someone who counted 65.' appears, readable over the semi-transparent box."},
+    {"t": 17.25, "note": "Pull back: the pink pane flies to a '-1 pane of glass' badge, header 'ALWAYS 1 PANE OFF / 5, 8, 13, 21: Fibonacci'."},
+    {"t": 18.75, "note": "End hold: the 8 x 21 window top is tucked under the header box, the CTA's first line touches the window's bottom edge, only a gentle badge glow and drift for about 2 s. Handle present."}
+  ],
+  "technical": "H.264 1080x1920 at 30 fps, AAC 48 kHz stereo, 19.10 s. Integrated loudness -14.1 LUFS (LRA 2.0 LU), true peak -1.8 dBFS: on target for Reels with headroom. qc.json reports no static intervals, no text collisions and no numeric mismatches. My own frame-difference scan at 4 fps found no hold over 0.5 s without motion (the quietest stretch, 15.5-16.5 s, still has caption karaoke and glow). All six narration lines transcribe at WER 0 (af_heart, speed 0.9); 'pane' heard as 'pain' is a homophone and harmless because the caption spells it. SFX sync offsets are within about 115 ms. The handle @805scorelab shows on every frame I inspected at y about 1600.",
+  "strengths": [
+    "One authoritative physical model (a leaded window) carried through the whole film; every act change moves the actual pieces or camera, no cross-dissolves.",
+    "Fresh explanation of a famous paradox: the leaked slit is sheared, with its area kept, into exactly one glowing pane, so '64 glass + 1 light = 65' is shown, not just told.",
+    "Every number is correct and readable: 64, 5 x 13 = 65, 3/8 = 0.375 vs 2/5 = 0.400, slit 1, 13 x 13 = 169, 8 x 21 = 168, overlap 1, Fibonacci 5, 8, 13, 21.",
+    "The bend zoom at 8-9 s is the clearest single image of the film: two slope tags either side of a ringed bend.",
+    "Second reveal in a new direction (the 13 x 13 runs backwards, -1 pane) answers the natural follow-up and links to Fibonacci.",
+    "Clean audio at -14.1 LUFS / -1.8 dBTP, word-perfect narration, ruler ticks synced to the count."
+  ],
+  "weakest_points": [
+    {"time": "15.0-17.3 s", "issue": "The overlap act is the weak twin of the slit act: the doubled glass is a near-invisible pink hairline, the shear to a unit square happens without a visible chain, and 'the doubled glass, sheared: 1 pane' is cryptic.", "fix": "Render the overlap as a bright hatched or darker double-tinted sliver, zoom on it as at 8-9 s, show at least two shear steps, and change the subtitle to 'the pieces overlap: 1 pane'."},
+    {"time": "16.4-19.1 s", "issue": "End framing and hold: the 8 x 21 window's top row sits under the header box, the CTA's first line touches the window bottom, and the last ~2 s is a near-static hold with only a glow.", "fix": "Scale the final window to fit y 430-1430 clear of both boxes, and use the tail for a closing motion, for example a quick ripple 3x5 (+1), 5x8 (-1), 8x13 (+1) that shows the alternation, then hold no more than 0.5 s."},
+    {"time": "11.5-12.3 s and 0-6 s headers", "issue": "The '64 GLASS + 1 LIGHT = 65' header stays up while the caption and voice have already moved to '13 by 13 does it backwards'. Header subtitles ride on the bottom edge of their box, so descenders poke out.", "fix": "Give the badge beat 0.4 s before line 5 starts (or delay the caption) so header and voice agree, and add about 12 px of bottom padding to the header box."}
+  ],
+  "verdict": "A rigorous, well-animated take on Carroll's 64 = 65 with a genuinely fresh shear explanation, held below the 90 benchmark by a familiar premise, a hard-to-see overlap act and a crowded, slow ending; it passes the 80 floor at 83."
+}
