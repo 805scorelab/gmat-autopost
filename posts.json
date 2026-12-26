@@ -3472,9 +3472,10 @@
       "ground": "paper",
       "grid_position": 113,
       "ai_generated": false,
-      "published_id": null,
+      "published_id": "18112241857986947",
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "published_at_utc": "2026-12-26T13:02:22+00:00"
     },
     {
       "id": "sl-tiles-v1",
