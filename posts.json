@@ -3512,9 +3512,10 @@
       "ground": null,
       "grid_position": null,
       "ai_generated": true,
-      "published_id": null,
+      "published_id": "17923163775541117",
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "published_at_utc": "2026-12-26T23:00:52+00:00"
     },
     {
       "id": "sl-frost-v1",
