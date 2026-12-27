@@ -3572,9 +3572,10 @@
       "ground": "mint",
       "grid_position": 114,
       "ai_generated": false,
-      "published_id": null,
+      "published_id": "18021631895974622",
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "published_at_utc": "2026-12-27T13:02:27+00:00"
     },
     {
       "id": "sl-glass-v1",
