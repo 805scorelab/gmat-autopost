@@ -1,0 +1,7 @@
+PASS overall 100
+line 1 (125): 'Weighted average trick: 12 people average 6 hours, 8 average 1 hour. What is the average for all 20?'
+  slop: 100
+  characters: 100
+  specificity: 100
+  burstiness: 100
+  structure: 100

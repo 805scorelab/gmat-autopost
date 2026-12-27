@@ -1,0 +1,15 @@
+Weighted average trick: 12 people average 6 hours, 8 average 1 hour. What is the average for all 20?
+
+This is an original GMAT Quant problem solving question from 805 Score Lab. Pick A to E on slide 2 before you swipe.
+
+Total the hours first: 12 x 6 = 72 hours for the analysts and 8 x 1 = 8 hours for the new hires. That is 80 hours for 20 people.
+
+So the answer is C: 80 / 20 = 4 hours. The bigger group pulls the average toward its own value, so it lands nearer 6 than 1.
+
+The trap answer is B, 3.5: halfway between 6 and 1 only works when both groups are the same size.
+
+On weighted average questions, never average two averages. Use totals. Save this for your next Quant set.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+
+#weightedaverage #GMATquant #GMAT #GMATprep #MBA

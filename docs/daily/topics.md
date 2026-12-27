@@ -172,3 +172,5 @@
 | 2026-12-26 | 2026-12-26-c1 | DI | DS carousel | red and blue marbles, fraction red? (1) 12 more blue: 1/6 or 1/3, not sufficient; (2) blue to red 5 to 3 gives 3/8, sufficient; trap C | B |
 | 2026-12-27 | 2026-12-27-s1 | Quant | story | price up 20% then down 20%: 1.2 x 0.8 = 0.96, net -4%; trap 0% "they cancel" | C |
 | 2026-12-27 | 2026-12-27-c1 | Quant | PS carousel | integers 1 to 60 divisible by 4 or 6: 15 + 10 - 5 (multiples of lcm 12) = 20; trap 25 double counting | B |
+| 2026-12-28 | 2026-12-28-s1 | Quant | story | taps fill a tank in 3 h and 6 h, together 1/3 + 1/6 = 1/2 per hour, 2 h; trap 4.5 h averaging the times | B |
+| 2026-12-28 | 2026-12-28-c1 | Quant | PS carousel | 12 analysts average 6 h overtime, 8 new hires 1 h: (72 + 8) / 20 = 4; trap 3.5 plain average of the averages | C |
