@@ -1,0 +1,129 @@
+{
+  "production": "studio-arch-v1",
+  "reviewer_session": "independent-reviewer-agent 2026-12-27T00:55:45Z",
+  "producer_session": "session_01GGU1R4BaWy3T5Qh1sAeqqP",
+  "scores": {
+    "hook": 9,
+    "originality_value": 8,
+    "math_integrity": 14,
+    "artwork": 10,
+    "animation_signature": 12,
+    "narrative_clarity": 9,
+    "typography_readability": 5,
+    "efficiency_retention": 5,
+    "payoff": 6,
+    "share_replay": 4,
+    "technical_audio": 3
+  },
+  "total": 85,
+  "hard_failures": {
+    "math_error": false,
+    "wrong_conclusion": false,
+    "misleading_graphic": false,
+    "unsupported_claim": false,
+    "unreadable_essential": false,
+    "unlicensed_asset": false,
+    "corrupted_animation": false,
+    "placeholder": false,
+    "inferior_artwork": false,
+    "slideshow_aesthetic": false,
+    "defective_transformation": false,
+    "cropped_content": false,
+    "missing_payoff": false,
+    "regression_vs_v103": false,
+    "platform_violation": false,
+    "wrong_account_config": false
+  },
+  "benchmark_comparison": "Like V10.3, this film asks one concrete question in the first second and answers it with a measured comparison against a persistent reference: the bike's 3.14 rods under the light's 4 rods works like the penny's crossing of the million, and the area pour is a second reveal in a new representation, as the Earth stack was. The model is exact and the rods are drawn to scale. It falls short of V10.3 in craft and pacing. The art is a single wheel with a handlebar stub, flat gradient discs and neon lines over bokeh, much thinner than the engraved coins and banknote fan. The 27% reveal sits on a frozen diagram for about three seconds, where V10.3 never stops moving. The act 3 transition shows a black-bar fade bug and a light that leaves its own arch. The cycloid facts (Wren, Roberval) are classical, but the bike-versus-light framing is fresher than the doubling penny.",
+  "frames_inspected": [
+    {
+      "t": 0.1,
+      "note": "Hook frame: 'WHO GOES FARTHER? / one turn: the bike or the light', large wheel with fork and handlebar stub, glowing light at the bottom of the tire, rainy city bokeh, wet-road reflection; caption 'One turn of the wheel.' karaoke-highlighted; handle @805scorelab at y 1600. Question is on screen from frame 1 and spoken from 0.12 s."
+    },
+    {
+      "t": 1.0,
+      "note": "Camera pulls out while the wheel rolls; the light starts tracing the arch. Real motion, no cut."
+    },
+    {
+      "t": 2.6,
+      "note": "Light traces the cycloid; arch height measured about 2r (top y 715, road y 980, r about 130 px) and teal tire-print line on the road grows with the axle. Light sits at the end of the drawn arch."
+    },
+    {
+      "t": 3.9,
+      "note": "Act change: arch complete, the first gold rod (1 wheel height) is lifted out of the wheel and laid on the road. Low motion 3.73-4.17 s (about 0.44 s, under the limit)."
+    },
+    {
+      "t": 5.2,
+      "note": "'BIKE: 3 HEIGHTS / 1 rod = the wheel's height': three rods of about 264 px laid under the 3.14-diameter print (65 to 895 px = 3.14 x 264). Counter synced to rod clicks (ar_k0..k3 within 4 ms)."
+    },
+    {
+      "t": 6.0,
+      "note": "'BIKE: 3.14 HEIGHTS / one circumference = pi x height', fractional '0.14' rod, label 'BIKE: 3.14 wheel heights'. Correct: pi rounded to 3.14."
+    },
+    {
+      "t": 7.2,
+      "note": "'STRAIGHTEN THE LIGHT / its length never changes': the arch flattens and widens while the bike bar slides down. Length-preserving morph (model checked in the record)."
+    },
+    {
+      "t": 8.0,
+      "note": "Light path is now a straight bar spanning about 86-994 px; first light rod enters from top left."
+    },
+    {
+      "t": 9.6,
+      "note": "'LIGHT: 4 HEIGHTS / exactly, not 3.14': four rods (about 226 px each) match the 905 px light bar; bike bar 92-797 px = 3.12 rods (3.14 within a few px). Thud on the fourth rod at 9.357 s matches narration 'Exactly four'."
+    },
+    {
+      "t": 10.4,
+      "note": "'extra 0.86' bracket from the bike end to the light end: 4 - 3.14 = 0.86, correct. The teal dashed drop line runs straight through the 'x' of 'extra'. Diagram region is frozen from about 9.4 s; only the caption highlight changes."
+    },
+    {
+      "t": 11.4,
+      "note": "'THE LIGHT WINS BY 27% / 4 heights vs 3.14' and a big '+27% farther' pop at 11.1 s in sync with 'twenty-seven percent'. 4/pi = 1.2732, so 27% is correct."
+    },
+    {
+      "t": 12.4,
+      "note": "Same diagram unchanged since 11.1 s: measured 1.1 s (11.4-12.5) with no change in the diagram region beyond bokeh and rain; the whole 9.4-12.5 stretch moves only by text pops."
+    },
+    {
+      "t": 12.9,
+      "note": "Transition to act 3: the light bar re-curls into the arch, the rods drift below the road with doubled joint dots, and the teal bike bracket fades through solid BLACK (a dark bar with end ticks on the road from about 12.55 to 13.2 s): a fade-to-black colour bug. Wheel rolls in from the right edge."
+    },
+    {
+      "t": 13.2,
+      "note": "'AREA UNDER THE ARCH? / measured in wheels': the light dot on the tire sits about 50 px below the drawn arch (crop check), so the light is visibly off its own path during the roll-in; the rolling wheel also reads slightly smaller than the arch's generating circle."
+    },
+    {
+      "t": 13.8,
+      "note": "'AREA: 1 WHEEL / poured, nothing added': wheel parked at mid-roll touching the road and the arch top (correct inscribed circle, centre (pi r, r)); two gold '1 wheel' discs of the same radius (about 150 px) hover over the side regions."
+    },
+    {
+      "t": 14.5,
+      "note": "Pour in progress: left disc shrinks as its gold fills the left region (area conserved). The caption already says 'Exactly 3 wheels.' while the title still reads 'AREA: 1 WHEEL' and only one side is filling: narration leads the visual by about 0.6 s."
+    },
+    {
+      "t": 15.3,
+      "note": "'AREA = 3 WHEELS / exactly, for every wheel', regions numbered 1 (wheel), 2, 3. Correct: 3 pi r^2 minus pi r^2 split symmetrically = pi r^2 per side."
+    },
+    {
+      "t": 16.5,
+      "note": "CTA: 'Send this to someone / who bet on the bike.' two-line caption; wheel turns into a solid emerald disc; the next arch peeks in at the right edge."
+    },
+    {
+      "t": 18.4,
+      "note": "End card: same composition, title and CTA readable, handle present; final hold about 1.6 s with only shimmer (acceptable as the read hold)."
+    }
+  ],
+  "weakest_points": [
+    "9.4-12.5 s: the diagram is frozen for about 3 s (measured: no change in the bar region 9.9-11.0 s and 11.45-12.45 s beyond bokeh and rain; only the 'extra 0.86' label, the title swap and the '+27%' pop at 11.1 s happen). This breaks the 0.5 s hold rule and stalls retention at the climax. Fix: animate the 0.86 overhang. Slide the extra light segment off the end, let it pulse or count up 0.00 to 0.86, then grow a 100% to 127% gauge, and cut the stretch to about 1.5 s.",
+    "12.55-13.4 s, act 3 transition: the teal bike bracket fades through solid black (a dark bar with end ticks on the road), the rods slide below the road with doubled joint dots and then vanish, and during the roll-in the light dot sits about 50 px below the arch it is supposed to trace (13.2 s). Fix: fade with alpha, not toward black. Dock the rods into the wheel as a rigid move, as at 3.9 s. Roll the wheel in so the light traces or meets the arch exactly, using the same radius as the arch.",
+    "14.3-15.1 s and the art overall: narration says 'Exactly three wheels' while the title still reads 'AREA: 1 WHEEL' and only one side has filled (caption leads by about 0.6 s). The 'extra 0.86' label is struck through by the dashed drop line (10.0-12.5 s). The 'bike' is only a wheel with a handlebar stub, and the 'wheel' discs are plain gradients. Fix: fire the pours before the word 'three' and step the title 1, 2, 3 on each landing. Move the label clear of the dashed line. Give the bike a real frame and the discs tire and spoke texture to approach V10.3's material quality."
+  ],
+  "strengths": [
+    "Every on-screen number is correct and independently recomputed: 3.14 diameters (pi), 4 diameters (arc 8r), extra 0.86, 4/pi = 1.273 so 27% farther, area 3 pi r^2 = 3 wheels with pi r^2 in each side region; rods measured in the encoded frames match the scale (3.14 x 264 px, 4 x 226 px).",
+    "Hook in the first frame: a clear, bet-able question shown and spoken at 0.12 s, with the light already on the tire.",
+    "The film shows its proof rather than asserting it: rods taken from the wheel's own height, a length-preserving straightening, and an area-conserving pour of two wheel-sized discs into the side regions.",
+    "Strong sync: rod clicks and thud within 5 ms of the visual events; '+27%' and the 4th rod land on the spoken words; ASR of the encoded audio matches the script word for word.",
+    "Clean, large typography in the safe area with the handle on every frame; atmospheric rainy-city palette with wet-road reflections.",
+    "Technical audio on target: -14.1 LUFS integrated, -1.6 dBTP, LRA 1.2 LU, AAC 48 kHz stereo; 1080x1920 30 fps H.264."
+  ]
+}

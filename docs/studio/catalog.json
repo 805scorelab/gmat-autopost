@@ -521,13 +521,15 @@
    "environment": "darkened optics lab: black anodised breadboard with tapped holes, smoked-glass floor tiles, chrome mirror walls, ruby laser head, haze",
    "palette": "graphite/chrome/laser red/gold/cyan",
    "cta": "Send this to someone who would pick the wrong corner.",
-   "status": "scheduled",
+   "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-mirror-v1.md",
    "duration_s": 19.87,
    "review": "docs/studio/reviews/studio-mirror-v1.json (final 83); cycle0 80, cycle1 81, cycle2 83",
    "approval": "docs/studio/approvals/sl-mirror-v1.json",
    "lessons": "cycle0 80: answer shown in act 1 and held 3.4 s, CTA past x 960, old path darkened into black strokes on the lid change; cycle1 81: exit hidden until the unfolded line reaches the corner, layer-blend fade; cycle2 83: the beam finishes its run in the real box out through B with 15 of 15 squares. Reviewers still want richer material (silvered glass, true mirror-image copies) and an unhurried ending.",
-   "scheduled_utc": "2026-12-26T23:00:00Z"
+   "scheduled_utc": "2026-12-26T23:00:00Z",
+   "published_id": "17923163775541117",
+   "published_at_utc": "2026-12-26T23:00:52+00:00"
   },
   {
    "production": "studio-frost-v1",
@@ -570,6 +572,27 @@
    "cover": "build/out/sl-glass-v1/sl-glass-v1-cover.jpg",
    "lessons": "Reviews 80, 83, 86 (fresh reviewer each time), no hard failure. cycle0: overlap act only a hairline, the light square vanished behind the title, near-holds after landing and before the zoom. cycle1 (light square lands as a '+1 pane of light' badge, overlap sheared into a '-1 pane of glass' badge, longer flights, slower leak) 83: overlap shear too small and fast, final window under the header. cycle2 (zoom to 125 px/pane for the overlap, 0.28 s shears, window fitted, sunlight sweep at the end, header padding) 86. Remaining: '+1 light' header readable only ~0.3 s before the 13 x 13 beat; the overlap is drawn as a glowing shape like the gap (show doubled, darker glass instead); five 0.25 s shears too fast to see area kept (first shear ~0.6 s with a ghost and an 'area 1' tag). Famous puzzle caps originality near 7. The recogniser hears 'pane' as 'pain'; build/voice.py now normalises it.",
    "scheduled_utc": "2026-12-27T17:30:00Z"
+  },
+  {
+   "production": "studio-arch-v1",
+   "post_id": "sl-arch-v1",
+   "concept": "cycloid on a bike wheel: in one turn the bike moves pi wheel heights (diameters) but a light on the tire traces an arch of length exactly 4 wheel heights (27% farther); the area under that arch is exactly 3 wheels",
+   "pillar": "B geometry in motion (cycloid: arc length 8r, area 3 pi r^2)",
+   "hook": "One turn of the wheel. Who goes farther: the bike, or the light on its tire?",
+   "mechanism": "a long-exposure light trail draws the arch while the wet tire print marks the bike's travel; diameter rods drop onto the print (3 + 0.14); the arch peels off the road and is pulled straight with its length unchanged every frame; four rods fit it exactly; the bar curls back, the wheel rolls back to the middle (1 wheel) and two discs of light lift off it and pour into the side regions, area conserved (3 wheels)",
+   "environment": "rain-wet city street at night: indigo sky, blurred amber, teal and rose shop-light bokeh, falling rain, glossy asphalt mirroring the trail, steel bike wheel with a black tire",
+   "palette": "indigo/asphalt/warm gold light/mint/brass",
+   "cta": "Send this to someone who bet on the bike.",
+   "status": "scheduled",
+   "verification": "docs/studio/verification/studio-arch-v1.md",
+   "performance": {},
+   "distinct_because": null,
+   "duration_s": 18.6,
+   "review": "docs/studio/reviews/studio-arch-v1.json (final master, 86 = cycle 2); cycle0 84, cycle1 85",
+   "approval": "docs/studio/approvals/sl-arch-v1.json",
+   "lessons": "Reviews 84, 85, 86 (fresh reviewer each time), no hard failure; math_integrity 14-15 every time. cycle0: holds where only rain moved (the reviewer measured frame differences; qc.json static_intervals counts rain as motion), 27% told not shown (bars not left-aligned), area counter lagged the voice. cycle1 (bars share a start so the 0.86 overhang shows, arch pulse before straightening, wheel rolls on in the CTA, middle wheel left as a disc of light) 85: frozen diagram 9.4-12.5 s, rods and print fading toward black, labels clashing with a guide line. cycle2 (overhang grows with a +0% to +27% counter, rods leave as a rigid group, transparency fades, pours timed to land on 'three') 86. Remaining: payoff readable under 1 s; the bike only partly drawn; labels near 28 px; rods appear from nothing (lift them from the wheel's diameter). Narrator drops 'diameters' every time (four tries): 'wheel heights' and 'rods' work. A percent counter above 100 trips integrity.audit: count the excess (+0% to +27%).",
+   "cover": "build/out/sl-arch-v1/sl-arch-v1-cover.jpg",
+   "scheduled_utc": "2026-12-27T23:00:00Z"
   }
  ]
 }

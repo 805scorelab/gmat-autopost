@@ -1,0 +1,7 @@
+PASS overall 89
+line 1 (125): 'Cycloid puzzle: in 1 turn of the wheel a bike moves 3.14 wheel heights. How far does a light on the edge of its tire travel?'
+  slop: 100
+  characters: 100
+  specificity: 60
+  burstiness: 85
+  structure: 100

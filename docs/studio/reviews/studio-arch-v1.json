@@ -1,0 +1,125 @@
+{
+  "production": "studio-arch-v1",
+  "reviewer_session": "independent-reviewer-agent 2026-12-27T01:05:26Z",
+  "producer_session": "session_01GGU1R4BaWy3T5Qh1sAeqqP",
+  "scores": {
+    "hook": 9,
+    "originality_value": 8,
+    "math_integrity": 15,
+    "artwork": 10,
+    "animation_signature": 12,
+    "narrative_clarity": 8,
+    "typography_readability": 5,
+    "efficiency_retention": 6,
+    "payoff": 6,
+    "share_replay": 4,
+    "technical_audio": 3
+  },
+  "total": 86,
+  "hard_failures": {
+    "math_error": false,
+    "wrong_conclusion": false,
+    "misleading_graphic": false,
+    "unsupported_claim": false,
+    "unreadable_essential": false,
+    "unlicensed_asset": false,
+    "corrupted_animation": false,
+    "placeholder": false,
+    "inferior_artwork": false,
+    "slideshow_aesthetic": false,
+    "defective_transformation": false,
+    "cropped_content": false,
+    "missing_payoff": false,
+    "regression_vs_v103": false,
+    "platform_violation": false,
+    "wrong_account_config": false
+  },
+  "benchmark_comparison": "Like V10.3, this film runs on one model (a cycloid traced by a real rolling wheel) and lands its headline on a measured event: the straightened light path is counted in the same wheel-height rods as the bike's 3.14, and the reveal fires when the fourth rod docks, in sync with the narration. It also has a second reveal in a new representation (length, then area poured into wheels), which mirrors V10.3's disc-to-stack-to-Earth second act. It sits a few points below V10.3: the art is atmospheric (rainy bokeh city, wet road reflections, neon trail) but the bike is a fragment (one wheel and two tubes ending in mid-air) and the area fill is a flat gold wash, less crafted than V10.3's engraved coins and banknote fan; the first payoff headline is on screen under a second before its annotations dissolve; and the micro-labels (extra 0.86, 0.14, rod legend) are small. Premise freshness is comparable: the cycloid facts are classical but the bike versus light framing is new for this audience.",
+  "frames_inspected": [
+    {
+      "t": 0.0,
+      "note": "Hook frame: 'WHO GOES FARTHER?' / 'one turn: the bike or the light', wheel with glowing light at the contact point, caption 'One turn of the wheel.', handle @805scorelab at y 1600. Question legible in frame 0."
+    },
+    {
+      "t": 1.0,
+      "note": "Wheel rolls right and the camera pulls out; the light leaves a glowing cycloid trail with a mint ground trace for the bike. Real motion, reflections on the wet road."
+    },
+    {
+      "t": 2.5,
+      "note": "Arch nearly complete. Bike drawn as a front wheel plus top tube and down tube that end in mid-air; no rear wheel or saddle, reads as a fragment in the wide shot."
+    },
+    {
+      "t": 3.9,
+      "note": "Arch complete with cusps on the road. Measured static run 3.77 to 4.17 s (0.40 s) with only rain moving: within limits."
+    },
+    {
+      "t": 4.2,
+      "note": "First wheel-height rod appears near the top left out of nothing (not lifted from the wheel), then flies down to the road."
+    },
+    {
+      "t": 5.5,
+      "note": "'BIKE: 3.14 HEIGHTS' / 'one circumference = pi x height'; rods 1, 2, 3 and a 0.14 stub under the mint span. Measured: span 830 px, rod 265 px (3.13), arch height 267 px = tire diameter. Correct."
+    },
+    {
+      "t": 6.75,
+      "note": "Transition: title swaps to 'STRAIGHTEN THE LIGHT / its length never changes'; the bike rolls off right, the arch begins to flatten while the camera reframes. Moving objects, no dissolve."
+    },
+    {
+      "t": 7.75,
+      "note": "Arch fully straightened into a line spanning about x 90 to 995 (line ends past the x 960 safe margin, but it is not text)."
+    },
+    {
+      "t": 8.5,
+      "note": "Rods dock under the straight line: 'LIGHT: 1 HEIGHT / the same rods'. Rod 225 px at new scale; bike span 706 px = 3.14 rods."
+    },
+    {
+      "t": 9.4,
+      "note": "'LIGHT: 4 HEIGHTS / exactly, not 3.14'; four rods 90 to 990 px = 4.00 rods. ASR has '4' spoken at 9.44 s, the fourth rod docks at about 9.36 s: in sync."
+    },
+    {
+      "t": 10.25,
+      "note": "Bracket 'extra 0.86' (4 minus 3.14 = 0.86, correct) and counter '+16% beyond the bike' climbing; small labels (about 28 px)."
+    },
+    {
+      "t": 11.1,
+      "note": "Headline 'THE LIGHT WINS BY 27%' / '4 heights vs 3.14', '+27% farther'. 4/pi = 1.2732, 27% correct. ASR '27%' at 11.44 s."
+    },
+    {
+      "t": 11.8,
+      "note": "Act change: rods slide off left but labels, +27% and bike span fade out (partial dissolve) while the line re-bends into the arch; headline gone by 11.9 s, under a second after it fired and while 'farther' is still being said (12.24 s)."
+    },
+    {
+      "t": 13.25,
+      "note": "'AREA UNDER THE ARCH? / measured in wheels': the wheel sits at the arch top (touches road and apex, verified it fits under the arch); two gold disc copies lift out of it."
+    },
+    {
+      "t": 14.0,
+      "note": "Pour: the left 'AREA: 1 WHEEL' disc shrinks on a stream while the left side region fills with a level surface. Three objects each read '1' or '1 wheel' at once, slightly confusing."
+    },
+    {
+      "t": 15.0,
+      "note": "'AREA = 3 WHEELS / exactly, for every wheel', regions numbered 1, 2, 3; ASR '3' at 15.20 s. Area 3 pi r^2 recomputed: correct."
+    },
+    {
+      "t": 16.0,
+      "note": "Wheel rolls on and leaves its footprint as a teal disc '1'; CTA 'Send this to someone / who bet on the bike.' two-line block inside the safe area."
+    },
+    {
+      "t": 18.5,
+      "note": "End card: arch, disc 1, regions 2 and 3, CTA and handle. A bike fragment and the start of a second arch remain clipped at the right frame edge (x 930 to 1080). Near-static from about 17.2 s to 18.57 s (1.3 s, rain only)."
+    }
+  ],
+  "weakest_points": [
+    "First payoff is rushed (11.1 to 11.9 s): 'THE LIGHT WINS BY 27%' and the settled '+27%' stay readable for under a second before the labels fade out while the narration is still saying 'farther'. Hold the settled 27% frame about 1.2 s and move the annotations off rather than fading them.",
+    "Bike artwork is a fragment (0 to 7 s and the end card): one wheel with top and down tubes ending in mid-air, no rear wheel or saddle, and at 16.5 to 18.6 s a leftover bike piece plus the start of a second arch sit clipped at the right edge of the end card. Draw a complete, stylised bike and let it leave the frame cleanly.",
+    "Small and busy annotation layer: 'extra 0.86', '0.14', '1 rod = the wheel's height' and 'beyond the bike' are about 28 px (9.5 to 11 s, 4.5 to 6.5 s), the rods pop into existence at 4.2 s instead of being lifted from the wheel, and at 13.5 to 14.5 s three objects all read '1'/'1 wheel'. Also the end card is near-static for about 1.3 s (17.2 to 18.57 s). Enlarge key labels to 34 px or more, derive the rods from the wheel diameter, and add slow motion to the end hold."
+  ],
+  "strengths": [
+    "Every number checks: 2 pi r = 3.14 diameters, arch length 8r = 4 diameters, ratio 4/pi = 1.273 (27%), extra 0.86, area 3 pi r^2 = 3 wheels; on-screen geometry measures to within 1%.",
+    "Two reveals from one model, each a counted event: rods dock to 4 against the bike's 3.14, then area pours into the arch to 3 wheels; narration sync is tight (3.14 at 5.36 s, 4 at 9.44 s, 27% at 11.44 s, 3 at 15.20 s).",
+    "Strong hook in frame 0 with a clear binary question and immediate motion.",
+    "The constant-length straightening and the area pour are genuine conserving transformations, and the wheel leaving its teal footprint at 16 s is an elegant closing image.",
+    "Atmospheric original art: rainy night bokeh city, wet road reflections, neon light trail; handle on every frame; captions inside the safe area.",
+    "Clean audio: -14.1 LUFS, -1.6 dBTP, AAC 48 kHz stereo; ASR transcript matches the script word for word."
+  ]
+}

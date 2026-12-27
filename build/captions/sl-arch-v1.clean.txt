@@ -1,0 +1,15 @@
+Cycloid puzzle: in 1 turn of the wheel a bike moves 3.14 wheel heights. How far does a light on the edge of its tire travel?
+
+The bike moves one circumference: pi wheel heights, about 3.14. The light traces an arch called a cycloid, and pulled straight it is exactly 4 wheel heights (8 radii). So the light goes 4 / pi = 1.27 times as far: 27% farther than the bike, in every single turn.
+
+Bonus: the area under one arch is exactly 3 wheels. The wheel itself fits under the top, and each side region holds exactly one more wheel.
+
+Assumptions: the wheel rolls without slipping on a flat road, and the light sits on the outer edge of the tire.
+
+Did you bet on the bike? Tell us in the comments, then send this to a cyclist.
+
+#cycloid #geometry #mathvideo #mathfacts #cycling
+
+Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.

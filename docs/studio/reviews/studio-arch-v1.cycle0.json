@@ -1,0 +1,73 @@
+{
+ "production": "studio-arch-v1",
+ "reviewer_session": "independent-reviewer-agent 2026-12-27T00:44:11Z",
+ "producer_session": "session_01GGU1R4BaWy3T5Qh1sAeqqP",
+ "scores": {
+  "hook": 8,
+  "originality_value": 8,
+  "math_integrity": 14,
+  "artwork": 10,
+  "animation_signature": 12,
+  "narrative_clarity": 8,
+  "typography_readability": 5,
+  "efficiency_retention": 6,
+  "payoff": 6,
+  "share_replay": 4,
+  "technical_audio": 3
+ },
+ "total": 84,
+ "hard_failures": {
+  "math_error": false,
+  "wrong_conclusion": false,
+  "misleading_graphic": false,
+  "unsupported_claim": false,
+  "unreadable_essential": false,
+  "unlicensed_asset": false,
+  "corrupted_animation": false,
+  "placeholder": false,
+  "inferior_artwork": false,
+  "slideshow_aesthetic": false,
+  "defective_transformation": false,
+  "cropped_content": false,
+  "missing_payoff": false,
+  "regression_vs_v103": false,
+  "platform_violation": false,
+  "wrong_account_config": false
+ },
+ "benchmark_comparison": "V10.3 poses a dilemma with stakes, grows one quantity against a persistent reference and fires its headline on the crossing frame, then pays off a second time in a spectacular new representation (disc to stack to Earth). The Light on the Tire shares the structural discipline: a clear question at frame 0, a wheel that draws its own cycloid live, rods that peel off the wheel as units of measure, a length-conserving straightening of the path and a re-bend into the arch, and an area-conserving pour that counts three wheels. The mathematics is as tight as V10.3's (8r, 4/pi = 1.273, 3 pi r^2, all exact on screen). It falls short of the benchmark in four places: the material is thinner (a lone wheel with a stub of handlebar on a bokeh street, versus engraved coins, banknotes and a globe); several beats freeze for about a second with only rain moving (5.8-6.8 s, 11.4-12.6 s, and 2.4 s at the end); the 27% surplus is never shown as a physical sliver because the two bars are not aligned at a common start; and the area finale is a second, unrelated fact rather than an escalation of the first, so it lands as a nice coda, not a jaw-drop like the Earth stack.",
+ "frames_inspected": [
+  {"t": 0.1, "note": "Hook frame: 'WHO GOES FARTHER? / one turn: the bike or the light' at y~285-405, large spoked wheel with handlebar stub, glowing light at the contact point, wet-road reflection, caption 'One turn of the wheel.', handle @805scorelab at y~1600. Clear question, but the image itself is a wheel at rest, no visual tension yet."},
+  {"t": 0.5, "note": "Camera begins pulling out while the wheel starts to roll; light lifts off the road. Motion starts within the first second."},
+  {"t": 1.5, "note": "Light traces the cycloid live as a glowing gold trail; cyan road print grows under the wheel. Best moment of the opening."},
+  {"t": 2.5, "note": "Full-res: arch nearly complete, wheel centre at x~935 with tire and handlebar running off the right frame edge (x>1080). Geometry checks: arch height ~305 px = 2r, base 65-1005 ~ 2 pi r for r~150."},
+  {"t": 3.6, "note": "Slow ease-out creep 2.8-4.0 s: wheel barely moves, ~0.4 s effectively still, caption 'or the light on its tire?'. Subject cropped by about a third at the right edge."},
+  {"t": 4.2, "note": "Transition to measuring: first yellow rod (one wheel height, ~297 px = 2r) emerges and flies left; cyan base 68-1012 px."},
+  {"t": 5.2, "note": "Full-res: 'BIKE: 3 HEIGHTS / 1 rod = the wheel's height', three rods laid under the base, fourth piece leaving the wheel. Rigid units, no dissolve. Good."},
+  {"t": 6.5, "note": "'BIKE: 3.14 HEIGHTS / one circumference = pi x height', labels 1, 2, 3, 0.14 (the 0.14 label ~28 px). 5.8-6.8 s composition is static apart from rain and caption highlight (~1 s hold)."},
+  {"t": 7.5, "note": "Act change by motion: camera reframes, arch lifts off and flattens ('STRAIGHTEN THE LIGHT / its length never changes'); bike bar drops below. No cross-dissolve."},
+  {"t": 8.3, "note": "Straight light path 87-995 px (~908 px) vs bike bar 188-892 px (~704 px): ratio 1.29, consistent with 4/pi = 1.273 within cap width. The straight bar extends slightly past x 960 (graphic, not text)."},
+  {"t": 9.5, "note": "Full-res: 'LIGHT: 4 HEIGHTS / exactly, not 3.14', four rods of ~225 px under the light bar, 'LIGHT: 4 wheel heights' above, 'BIKE: 3.14 wheel heights' below. Clear, but the bars start at different x so the surplus is not visible as a sliver."},
+  {"t": 11.2, "note": "Reveal: 'THE LIGHT WINS BY 27% / 4 heights vs 3.14', big '+27%' 'farther' between the bars, shimmer SFX on 11.107. Correct (4/pi - 1 = 0.273). Followed by a ~1.2 s near-static hold 11.4-12.6 s."},
+  {"t": 12.7, "note": "Labels fade; light bar begins to re-bend while HUD switches to 'AREA UNDER THE ARCH? / measured in wheels'. Bike bar shortens and slides."},
+  {"t": 13.2, "note": "Re-bent arch with the wheel rolling in to mid-roll position, light on top touching the arch apex. Clean rigid transformation (tile 12.5-14.1 s inspected, no broken intermediate)."},
+  {"t": 14.0, "note": "'AREA: 1 WHEEL / poured, nothing added': wheel fills gold with '1', two equal discs (r ~148 px = wheel) lift to the sides."},
+  {"t": 14.6, "note": "Full-res: two '1 wheel' discs on stems pouring into the side regions; caption already says 'Exactly 3 wheels.' while the HUD still reads 'AREA: 1 WHEEL' (narration ahead of the count)."},
+  {"t": 15.2, "note": "Full-res: left side region fully filled and its disc gone, right region half filled, HUD still 'AREA: 1 WHEEL' (should already read 2). Counter lags the picture by ~0.2 s; 'AREA: 2 WHEELS' appears just after."},
+  {"t": 15.6, "note": "'AREA = 3 WHEELS / exactly, for every wheel' fires with thud on 15.57 as the right region completes; regions numbered 1, 2, 3. Correct: side regions each pi r^2."},
+  {"t": 16.5, "note": "CTA 'Send this to someone / who bet on the bike.' at y~1465-1540 inside the safe band, handle below. Finished composition legible."},
+  {"t": 18.4, "note": "End frame identical to 16.5 apart from rain: about 2.4 s of near-static hold (frame-diff under 0.4% per 0.2 s). Loops weakly back to the rolling wheel."}
+ ],
+ "weakest_points": [
+  "Static holds well beyond the 0.5 s rule: 5.8-6.8 s (3.14 bar finished, only rain moves), 11.4-12.6 s (+27% reveal frozen), and 16.2-18.6 s (CTA, nothing but rain), plus a slow ease-out creep 2.8-4.0 s where the wheel barely moves. Keep something alive in each: let the wheel keep rolling or idling in the finale, pulse or slide the 0.14 sliver, and start the re-bend earlier after the 27% reveal.",
+  "The 27% is told, not shown (8.3-12.6 s): the light bar (x 87-995) and the bike bar (x 188-892) start at different x, so the viewer never sees the extra 0.86 height as a glowing surplus segment. Align both bars at a common left start, then flash the overhang and dock '+27%' onto it; also keep the wheel fully in frame during the roll (2.5-7 s its tire and handlebar run off the right edge by about a third).",
+  "The area act (12.6-16 s) is a second, unrelated fact and its count lags: narration says 'Exactly three wheels' at ~14.5 s while the HUD reads 'AREA: 1 WHEEL', and at 15.2 s the left region is full but the HUD still says 1. Fire each count on the frame a region completes, let narration follow the visual, and tie the coda back to the question (e.g. the light's arch as a track the bike rides) so the CTA 'who bet on the bike' lands on a related image. The material is also thin for a premium channel: a lone wheel with a stub handlebar and a flat striped gold fill."
+ ],
+ "strengths": [
+  "Clear question on screen and in the voice at frame 0, and the wheel starts rolling within half a second.",
+  "The cycloid is drawn live by the light itself, a genuinely satisfying visual that makes the curve's origin obvious.",
+  "One honest model: rods are exactly one diameter, the straightening preserves length, the discs equal the wheel, and every on-screen number (3.14, 4, 27%, 3 wheels) recomputes exactly (L = 8r, 4/pi = 1.2732, area 3 pi r^2, side regions pi r^2 each).",
+  "Act changes are done by moving objects (rods peeling off the wheel, path straightening and re-bending, discs pouring), never by cross-dissolve.",
+  "Clean typography inside the safe area with karaoke caption highlighting and the handle on every frame.",
+  "Technically clean: 1080x1920, 30 fps, H.264 ~4.1 Mbps, AAC 48 kHz stereo, 18.6 s; -14.1 LUFS, -1.6 dBTP, LRA 1.6 LU; ASR on the final mix matches the script word for word."
+ ]
+}
