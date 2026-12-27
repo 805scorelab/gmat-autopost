@@ -675,7 +675,8 @@ def main():
 
     try:
         # only in a quiet window: no unpublished post due within the next 3 hours (keeps API calls away from publishes)
-        soon = [p for p in manifest["posts"] if not p.get("published_id")
+        # held posts never publish: they must not block the refresh (27 Dec: three held v3 Reels kept it stale 2 days)
+        soon = [p for p in manifest["posts"] if not p.get("published_id") and not p.get("held")
                 and (utc(p["scheduled_utc"]) - datetime.now(timezone.utc)).total_seconds() < 3 * 3600]
         if not soon:
             insights_if_stale(ig_user_id)

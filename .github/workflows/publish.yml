@@ -38,7 +38,9 @@ permissions:
   contents: write           # write published ids back into posts.json, delete used media branches
 
 concurrency:
-  group: instagram-publish  # never let two runs publish the same post
+  # never let two runs publish the same post; insights only read, so they get their own group (a pending insights
+  # dispatch was cancelled by every newer scheduled run while a long waiting run held the publish group)
+  group: ${{ (github.event_name == 'workflow_dispatch' && inputs.mode == 'insights') && 'instagram-insights' || 'instagram-publish' }}
   cancel-in-progress: false
 
 jobs:
