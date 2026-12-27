@@ -704,7 +704,7 @@
    "environment": "chapel wall at sunset: cool ashlar stone, black iron window frame, ruby, emerald, cobalt and amber cathedral glass with lead cames, warm sky behind, dust motes in the light",
    "palette": "slate stone/ruby/emerald/cobalt/amber/gold",
    "cta": "Send this to someone who counted 65.",
-   "status": "scheduled",
+   "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-glass-v1.md",
    "performance": {},
    "distinct_because": null,
@@ -713,7 +713,9 @@
    "approval": "docs/studio/approvals/sl-glass-v1.json",
    "cover": "build/out/sl-glass-v1/sl-glass-v1-cover.jpg",
    "lessons": "Reviews 80, 83, 86 (fresh reviewer each time), no hard failure. cycle0: overlap act only a hairline, the light square vanished behind the title, near-holds after landing and before the zoom. cycle1 (light square lands as a '+1 pane of light' badge, overlap sheared into a '-1 pane of glass' badge, longer flights, slower leak) 83: overlap shear too small and fast, final window under the header. cycle2 (zoom to 125 px/pane for the overlap, 0.28 s shears, window fitted, sunlight sweep at the end, header padding) 86. Remaining: '+1 light' header readable only ~0.3 s before the 13 x 13 beat; the overlap is drawn as a glowing shape like the gap (show doubled, darker glass instead); five 0.25 s shears too fast to see area kept (first shear ~0.6 s with a ghost and an 'area 1' tag). Famous puzzle caps originality near 7. The recogniser hears 'pane' as 'pain'; build/voice.py now normalises it.",
-   "scheduled_utc": "2026-12-27T17:30:00Z"
+   "scheduled_utc": "2026-12-27T17:30:00Z",
+   "published_id": "18508880479106765",
+   "published_at_utc": "2026-12-27T17:30:53+00:00"
   },
   {
    "production": "studio-arch-v1",
@@ -755,6 +757,26 @@
    "cover": "build/out/sl-snap-v1/sl-snap-v1-cover.jpg",
    "lessons": "Reviews 83, 87, 83 (fresh reviewer each time), no hard failure. cycle0: the Viviani step (pieces = distances to the sides) passed in 2 s of flying pieces and was told by a subtitle; a near-hold while the fold resolved; act 1 small and the header duplicated the narration. cycle1 fixes (the pieces first stack end to end along the paper's height with '3 pieces = the height', then swing to their perpendiculars; failed short pieces try again and fall back; translucent folded flaps with the middle's gold outline; '50/50?' header) gave 87. cycle2 (bridging narration line, 1/4 slam on the fold, bigger labels) scored 83: the reviewer docked a header that changed ahead of the voice, overlays fading through black (scaling colours by alpha again), a skipped counter state (2 of 4 to 3 of 8), and a fold completed too fast; the cycle-1 master is kept. Kokoro heard 'but' as 'put' and 'in' as 'and' but passed the word check.",
    "scheduled_utc": "2026-12-28T02:00:00Z"
+  },
+  {
+   "production": "studio-cake-v1",
+   "post_id": "sl-cake-v1",
+   "concept": "Moser's circle problem on a birthday cake: one straight cut between every pair of candles on the rim gives 1, 2, 4, 8, 16 pieces, then 31 (not 32) for 6 candles; pieces = 1 + cuts + crossings = 1 + C(n,2) + C(n,4); 10 candles: 256, not 512",
+   "pillar": "D patterns and proofs without words (a pattern that breaks, counting by cause)",
+   "hook": "Cut a cake between every pair of candles. 2, 4, 8, 16. Six candles: 32?",
+   "mechanism": "candles land one by one and a glowing knife cuts to every earlier candle; each time the knife reaches an earlier cut (amber spark, a crossing) or the far rim (teal spark) one piece splits off and flashes in that colour, and the counter is the number of splits; the sixth candle's five slow cuts stop at 31; then all 31 pieces lift out of the cake and fly to a parchment ledger sorted by cause (the whole cake 1, one per cut 15, one per crossing 15); the pieces fly home, four more candles land and 30 cuts storm across: 256",
+   "environment": "birthday table at night: deep teal linen with gold confetti, porcelain plate with a gold band, glossy chocolate ganache cake with gold leaf, striped pastel wax candles whose flames light the scene, parchment ledger tray",
+   "palette": "deep teal/chocolate/porcelain/candle gold/teal and amber cause colours/rose",
+   "cta": "Send this to someone who said 32.",
+   "status": "scheduled",
+   "verification": "docs/studio/verification/studio-cake-v1.md",
+   "performance": {},
+   "duration_s": 19.17,
+   "review": "docs/studio/reviews/studio-cake-v1.json (final master, 85 = cycle 0); cycle1 83 (studio-cake-v1-cycle1.json), cycle2 84 (studio-cake-v1-cycle2.json), neither kept",
+   "approval": "docs/studio/approvals/sl-cake-v1.json",
+   "cover": "build/out/sl-cake-v1/sl-cake-v1-cover.jpg",
+   "lessons": "Reviews 85, 83, 84 (fresh reviewer each time), no hard failure; cycle-0 master kept. Praised: the counter moves only on visible splits (crossing = amber, far rim = teal), the ledger that physically sorts all 31 pieces into 1 + 15 + 15, the share line. cycle0 gaps: 31 reveal held only 0.25 s at full size, finale 10-candle storm too fast and un-narrated under the CTA, a 2 s ledger hold. cycle1 (narrated '10 candles: 256', CTA after 256, 0.65 s reveal hold, crisp finale dots, a candlelight sweep under the CTA) scored 83: narration ran ahead of the visuals (voice said 256 a second early), the pieces' return looked loose, 2-4-8-16 flashed for 0.1 s each while the voice recapped them later. cycle2 (longer reveal hold, 'doubling says 512' ghost, 2 s finale) 84: same drift. Lesson: narrate the counts as they happen (one candle per spoken number) and keep the voice behind, never ahead of, the picture; a reveal needs ~1 s at full size; a dense final mesh reads as noise unless one structure is highlighted.",
+   "scheduled_utc": "2026-12-28T17:30:00Z"
   }
  ]
 }

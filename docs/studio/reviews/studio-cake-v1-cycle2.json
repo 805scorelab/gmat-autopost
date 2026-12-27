@@ -1,0 +1,47 @@
+{
+ "production": "studio-cake-v1",
+ "reviewer_session": "independent-reviewer-agent 2026-12-27T19:28:34Z",
+ "producer_session": "session_01GGU1R393h6dvQRF6ueNpMu",
+ "scores": {"hook": 8, "originality_value": 8, "math_integrity": 14, "artwork": 10, "animation_signature": 12, "narrative_clarity": 8, "typography_readability": 5, "efficiency_retention": 6, "payoff": 6, "share_replay": 4, "technical_audio": 3},
+ "total": 84,
+ "hard_failures": {"math_error": false, "wrong_conclusion": false, "misleading_graphic": false, "unsupported_claim": false, "unreadable_essential": false, "unlicensed_asset": false, "corrupted_animation": false, "placeholder": false, "inferior_artwork": false, "slideshow_aesthetic": false, "defective_transformation": false, "cropped_content": false, "missing_payoff": false, "regression_vs_v103": false, "platform_violation": false, "wrong_account_config": false},
+ "benchmark_comparison": "Against The Penny That Doubles V10.3 (90), this film picks a less familiar and better trap: Moser's circle breaks a pattern the viewer has just been shown, so the 31-not-32 reveal is a real surprise rather than a scale-up of a known fact. Its strongest original idea, the ledger that physically sorts all 31 pieces into 1 cake / 15 per cut / 15 per crossing, is a better explanation device than anything in V10.3 and makes the formula visible. It falls short of V10.3 on finish and pacing: V10.3's narration and on-screen numbers stayed locked together, while here the 2-4-8-16 run is spoken over counters reading 8, 12, 15, the doubling totals are each on screen for about a tenth of a second, there is a roughly 1 s static hold after '31.', the reassembly at 13.5-13.8 s shows gappy, scattered pieces, and the 10-candle finale becomes a dense mesh with no new insight beyond the number. The artwork is comparable in craft (glossy cake, plate, candles, gold flakes) but V10.3 offered more varied scenes. Overall: professional and correct, a few points below the benchmark.",
+ "frames_inspected": [
+  "0.00: hook, 'HOW MANY PIECES? one cut between every pair of candles', glossy chocolate cake on plate, one candle plus knife marker, caption 'Cut a cake between', handle @805scorelab",
+  "0.50: first knife stroke drawing a chord, second candle highlighted",
+  "0.75: '2 PIECES' subtitle '3 candles', new half highlighted teal",
+  "1.50: '4 PIECES 4 candles', new piece glow",
+  "1.90-2.15: '5 PIECES' then '7 PIECES' (4 candles); narration still on 'candles' at 1.76 s",
+  "2.50: '8 PIECES 5 candles' while narration says '2' (2.4 s): spoken doubling run and screen counter out of step",
+  "3.00-3.08: '15 PIECES' then '16 PIECES 5 candles' for about 0.1 s",
+  "3.25: '32 PIECES?' subtitle '6 candles: 1, 2, 4, 8, 16, ...', sixth candle appears, caption 'Six candles: 32?'",
+  "4.50: header resets to '16 PIECES', subtitle 'no three cuts meet at one point', sixth-candle cuts begin",
+  "5.50-7.75: counter 21 to 30, each increment matched by a glowing new piece where knife crosses a chord or reaches rim; caption 'Count the pieces.'",
+  "8.00: '31 PIECES' then '31, NOT 32' in red, '6 candles, 31 pieces', caption '31.'",
+  "8.25-9.00: near-static hold (frame diff 0.4 then 0.07), about 1 s",
+  "9.50-9.75: cake shrinks up, ledger card slides in: THE WHOLE CAKE / ONE PER CUT / ONE PER CROSSING, all at 0",
+  "10.75-12.25: pieces lift off the cake and fly into ledger rows; counts 1, 0->15, 0->9 track arriving pieces",
+  "12.90 (full-res crop): ledger complete 1 / 15 / 15 with '1 + 15 + 15 = 31', readable",
+  "13.25-13.75: '31 PIECES back together', pieces fly back; at 13.8 s visible white gaps and offset pieces (transitional), while caption already says '10 candles: not 512.'",
+  "14.00: '10 CANDLES doubling says 512', six-candle mesh plus four new candles",
+  "15.00-16.25: counter 92, 130, 158, 200, 229, 255 as knife sweeps; caption '256.' from 15.25",
+  "16.50: '256, NOT 512', subtitle '10 candles: 1 + 45 + 210'",
+  "17.00-19.60: CTA 'Send this to someone who said 32.', pieces shimmer in amber; last frame same, handle present"
+ ],
+ "strengths": [
+  "Correct and well-chosen mathematics: 1,2,4,8,16 then 31, and 256 vs 512 for 10 candles; recomputed C(n,4)+C(n,2)+1 = 1,2,4,8,16,31,57,99,163,256; 1+15+15 and 1+45+210 check.",
+  "Counter is causal: every increment coincides with a glowing new piece where the knife meets a chord or the rim.",
+  "The sorting ledger (9.5-13 s) is an original, memorable visual proof of where the 31 comes from.",
+  "Premium procedural art: glossy cake, ribbed plate, coloured candles, gold flakes, soft glows; consistent palette.",
+  "Clean audio: -14.2 LUFS integrated, -2.1 dBTP; ASR narration matches burned captions word for word.",
+  "Strong share line tied to the trap ('who said 32')."
+ ],
+ "weakest_points": [
+  "0.5-3.3 s: the doubling setup is too fast and out of sync: the spoken '2, 4, 8, 16' (2.4-3.3 s) plays over counters reading 8, 12, 15, and the stage totals 2/4/8/16 are each visible only about 0.1 s, so the pattern the twist depends on is told, not seen.",
+  "8.25-9.0 s: about 1 s near-static hold after the '31.' reveal (frame diff 0.07), and narration 'Each cut adds a piece' (8.8-9.7 s) plays before the ledger shows anything; later '10 candles, not 512' (12.9-14.2 s) is spoken over the '31 PIECES back together' reassembly: narration and picture drift by about 1 s in act 2-3.",
+  "13.5-13.8 s: reassembly transition looks loose, scattered pieces and wide white gaps between misaligned shards before the cake snaps back.",
+  "14-19.7 s: the 10-candle finale is a dense 45-chord mesh where individual pieces cannot be read; the counter races 38 to 255 in about 2 s and the last 3 s are a shimmer under the CTA, a weaker visual payoff than the 31 reveal.",
+  "Ledger labels (~25 px caps) and the '1 + 15 + 15 = 31' line are small and on screen only briefly; handle sits at y about 1600, just below the 1580 safe line (non-essential)."
+ ],
+ "notes": "Specs: 1080x1920, 30 fps, H.264 + AAC, 19.73 s. Loudness -14.2 LUFS, LRA 2.5 LU, true peak -2.1 dBTP. Narration (ASR): 'Cut a cake between every pair of candles. 2, 4, 8, 16. 6 candles, 32. Count the pieces. 31. Each cut adds a piece. Plus 1 for every crossing. 10 candles, not 512. 256. Send this to someone who said 32.' Captions match. Math record checked; the no-three-concurrent assumption is stated on screen ('no three cuts meet at one point') and candles are visibly irregular. Note the narration line 'Each cut adds a piece' slightly simplifies (each cut adds one piece plus one per crossing), but the next line completes it, so no unsupported claim. Header subtitles during the intro name the candle count being added (e.g. '2 PIECES 3 candles' while only two candles are joined), mildly confusing but not wrong. Handle @805scorelab visible on every frame inspected. Motion sampled every 0.25 s: dense throughout except 8.25-9.0 s."
+}

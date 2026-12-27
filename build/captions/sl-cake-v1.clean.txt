@@ -1,0 +1,15 @@
+Circle division puzzle: cut a cake between every pair of candles. 1, 2, 4, 8, 16 pieces. Six candles: 32?
+
+Count every split as the knife goes. A cut adds one piece each time it reaches an earlier cut (a crossing) and one more when it reaches the far rim. So pieces = 1 + cuts + crossings.
+
+Six candles make 15 cuts and 15 crossings (every 4 candles give exactly one crossing): 1 + 15 + 15 = 31, not 32. Ten candles: 1 + 45 + 210 = 256, not 512. The doubling was a coincidence that ends at 16.
+
+Assumptions: straight cuts, candles on the rim, no three cuts meeting at one point (evenly spaced candles would give only 30).
+
+Did you say 32? Tell us in the comments, then send this to a friend who did.
+
+#mathpuzzle #geometry #combinatorics #mathvideo #mosercircle
+
+Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.

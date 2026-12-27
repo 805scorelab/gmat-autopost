@@ -1,0 +1,7 @@
+PASS overall 96
+line 1 (125): 'Circle division puzzle: cut a cake between every pair of candles. 1, 2, 4, 8, 16 pieces. Six candles: 32?'
+  slop: 100
+  characters: 100
+  specificity: 79
+  burstiness: 100
+  structure: 100
