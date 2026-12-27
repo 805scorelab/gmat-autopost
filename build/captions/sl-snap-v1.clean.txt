@@ -1,0 +1,15 @@
+Broken stick probability puzzle: snap a stick at 2 random points. What are the odds the 3 pieces make a triangle?
+
+The pieces make a triangle only when every piece is shorter than half the stick. Draw a triangle exactly as tall as the stick: by Viviani's theorem the three distances from any point inside to the sides add up to that height, so every snap is one dot.
+
+We ran 10,000 snaps. Every triangle landed in the middle triangle, and the three corners (one piece over half) fold onto the middle exactly. Four equal triangles, so the answer is exactly 1 in 4. Our run: 2,504 of 10,000.
+
+Assumptions: both break points are random and independent, anywhere along the stick.
+
+Did you guess 50/50? Tell us your guess in the comments, then send this to a friend who did.
+
+#probability #geometry #brokenstick #mathvideo #mathpuzzle
+
+Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.

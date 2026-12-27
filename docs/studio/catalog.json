@@ -32,11 +32,11 @@
      "follows": "not reported for Reels"
     },
     "72h": {
-     "source": "docs/daily/performance.json updated 2026-12-25T19:31Z",
-     "hours_live": 68.5,
-     "reach": 108,
-     "views": 130,
-     "avg_watch_ms": 6774,
+     "source": "docs/daily/performance.json updated 2026-12-27T07:23Z",
+     "hours_live": 104.4,
+     "reach": 109,
+     "views": 131,
+     "avg_watch_ms": 6728,
      "shares": 0,
      "saves": 0,
      "likes": 0,
@@ -76,6 +76,18 @@
      "likes": 46,
      "comments": 0,
      "follows": "not reported for Reels"
+    },
+    "72h": {
+     "source": "docs/daily/performance.json updated 2026-12-27T07:23Z",
+     "hours_live": 80.4,
+     "reach": 6694,
+     "views": 8825,
+     "avg_watch_ms": 14286,
+     "shares": 2,
+     "saves": 2,
+     "likes": 46,
+     "comments": 0,
+     "follows": "not reported for Reels"
     }
    },
    "lessons": "Rejected 22 Dec 2026 after 2 correction cycles: independent reviews 87, 85, 87, each with regression_vs_v103 (craft and retention below V10.3). Maths, audio, safe areas and handle passed every time. Recurring gaps: length 22-26 s vs 18.35 s, frame density (two gears on a plain plate, straight-track section shrinks the subject), holds after reveals. The unroll-and-curl mechanism was rated the strongest, original part; code build/studio/gears_v1.py, cover build/studio/gears_cover.py, caption build/captions/sl-gears-v1.clean.txt kept for reuse. 23 Dec: approved under the owner's new floor (80, aim 90) with its final independent review 87.",
@@ -106,6 +118,18 @@
      "reach": 1160,
      "views": 1470,
      "avg_watch_ms": 11670,
+     "shares": 0,
+     "saves": 1,
+     "likes": 13,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    },
+    "72h": {
+     "source": "docs/daily/performance.json updated 2026-12-27T07:23Z",
+     "hours_live": 77.4,
+     "reach": 1163,
+     "views": 1474,
+     "avg_watch_ms": 11669,
      "shares": 0,
      "saves": 1,
      "likes": 13,
@@ -363,6 +387,18 @@
      "likes": 11,
      "comments": 0,
      "follows": "not reported for Reels"
+    },
+    "72h": {
+     "source": "docs/daily/performance.json updated 2026-12-27T07:23Z",
+     "hours_live": 61.9,
+     "reach": 1107,
+     "views": 1419,
+     "avg_watch_ms": 11220,
+     "shares": 0,
+     "saves": 1,
+     "likes": 11,
+     "comments": 0,
+     "follows": "not reported for Reels"
     }
    },
    "lessons": "Cycle 0 (81): counter lagged overlapping flood cubes, static hook 1.0-2.3 s and uncaptioned question, second-reveal marks too small. Cycle 1 (build/studio/cubes_v1b.py: sequential flood, earlier split, captioned hook, bolder brackets, ten distinct colours) scored 80: flood too fast to follow, finale is the same square bigger rather than a new representation, plain pastel art on a generic backdrop. Lesson: the second reveal must change representation (not scale), and the material needs more richness than flat pastel faces.",
@@ -397,6 +433,18 @@
      "likes": 10,
      "comments": 0,
      "follows": "not reported for Reels"
+    },
+    "72h": {
+     "source": "docs/daily/performance.json updated 2026-12-27T07:23Z",
+     "hours_live": 56.4,
+     "reach": 1251,
+     "views": 1958,
+     "avg_watch_ms": 14198,
+     "shares": 0,
+     "saves": 0,
+     "likes": 10,
+     "comments": 0,
+     "follows": "not reported for Reels"
     }
    },
    "lessons": "Cycle 0 (81): second act static and stack cropped, HUD 3.000 rounding at 226 blocks, counter lag, lifted stack, goal label covered. Cycle 1 (81, kept: safe-area and counter fixes): reframed reveal, truncated decimals, labels clear, steps keep landing to 450 under the CTA. Remaining gaps: plain flat art and empty upper area in act 1, top block runs off frame in the push-in (10.1-11.2 s), the finale is a bar on a line rather than a big scale moment. Lesson: a physical stack plus number line is clear and exact but reads as a diagram; the 90 needs a richer environment and a finale with spectacle.",
@@ -419,7 +467,20 @@
    "approval": "docs/studio/approvals/sl-hotel-v1.json",
    "scheduled_utc": "2026-12-25T02:00:00Z",
    "published_id": "18213390412373673",
-   "performance": {},
+   "performance": {
+    "72h": {
+     "source": "docs/daily/performance.json updated 2026-12-27T07:23Z",
+     "hours_live": 53.4,
+     "reach": 349,
+     "views": 480,
+     "avg_watch_ms": 9775,
+     "shares": 0,
+     "saves": 0,
+     "likes": 1,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    }
+   },
    "lessons": "Independent reviews 82/82/80/81. Strongest: the Art Deco corridor (best art of the studio so far per reviewers), odd/even walls making the doubling visible as the left wall going dark. Gaps: the hops that carry the argument happen in deep perspective (only rooms 1-4 readable), the glow washes door numbers, familiar premise and a modest finale (one line of lamps) next to V10.3's Earth-scale surprise. Lesson: a famous puzzle caps originality at about 6/10; the 90 needs a less familiar concept or a finale with a scale surprise, plus flat readable counted objects during the key move.",
    "published_at_utc": "2026-12-25T02:00:53+00:00"
   },
@@ -440,7 +501,20 @@
    "approval": "docs/studio/approvals/sl-shuffle-v1.json",
    "scheduled_utc": "2026-12-25T17:30:00Z",
    "published_id": "18012239801791939",
-   "performance": {},
+   "performance": {
+    "24h": {
+     "source": "docs/daily/performance.json updated 2026-12-27T07:23Z",
+     "hours_live": 37.9,
+     "reach": 1138,
+     "views": 1472,
+     "avg_watch_ms": 10492,
+     "shares": 0,
+     "saves": 0,
+     "likes": 10,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    }
+   },
    "lessons": "Cycles 80 / 80 / 83. Fixes that moved the score: halves kept inside the frame, the counter tied to completed shuffles with gold markers on cards at home, a visible lap count for the gold card, seat labels outside the ring. Remaining gaps: no single card followed from the deck into the ring, hops crowded (8 in 3.5 s), plain flat velvet.",
    "distinct_because": null,
    "published_at_utc": "2026-12-25T17:30:55+00:00"
@@ -462,7 +536,20 @@
    "approval": "docs/studio/approvals/sl-wheels-v1.json",
    "scheduled_utc": "2026-12-25T23:00:00Z",
    "published_id": "17914180653605970",
-   "performance": {},
+   "performance": {
+    "24h": {
+     "source": "docs/daily/performance.json updated 2026-12-27T07:23Z",
+     "hours_live": 32.4,
+     "reach": 1330,
+     "views": 1793,
+     "avg_watch_ms": 11792,
+     "shares": 1,
+     "saves": 0,
+     "likes": 11,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    }
+   },
    "lessons": "Cycles 81 / 81 / 87. Moved the score: a flat-road contrast lane (the axle visibly bounces), the arch lifting and straightening along the very side that rolled it, narration matched to the on-screen triangle caveat, and removing a 0.4 s layering defect at the lanes act (wood over arches, label crossing a wheel). Remaining gaps: panel-wipe act changes, predictable circle finale with no second payoff, flat neon materials.",
    "distinct_because": null,
    "published_at_utc": "2026-12-25T23:00:50+00:00"
@@ -484,7 +571,20 @@
    "approval": "docs/studio/approvals/sl-galton-v1.json",
    "scheduled_utc": "2026-12-26T02:00:00Z",
    "published_id": "18185574859442380",
-   "performance": {},
+   "performance": {
+    "24h": {
+     "source": "docs/daily/performance.json updated 2026-12-27T07:23Z",
+     "hours_live": 29.4,
+     "reach": 1191,
+     "views": 1409,
+     "avg_watch_ms": 10184,
+     "shares": 0,
+     "saves": 1,
+     "likes": 4,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    }
+   },
    "lessons": "Independent reviews 84 / 84. Strongest: the counted objects are the paths (every one of the 1,024 sent once), Pascal's numbers grow on the actual pins, the 252 gold beads restack into the top quarter of a 32 x 32 square with 4 seats ringed; assumption on screen. Cycle 1 fixes (narration answers the why, quarter line as an event with a slam, orderly pour, CTA clear of the border, bigger tiles) did not move the score. Remaining gaps: ~5 s of near-still square at the end (narration plus CTA), the opening random pile never returns (no chance-vs-count overlay), generic lacquer material, counters at 28 px, narration says 252 about 1 s before the counter reaches it. Lesson: plan the last 5 s as a second payoff beat (e.g. a fresh random drop landing on the exact counts), not a hold.",
    "distinct_because": null,
    "published_at_utc": "2026-12-26T02:00:52+00:00"
@@ -506,7 +606,20 @@
    "approval": "docs/studio/approvals/sl-tiles-v1.json",
    "scheduled_utc": "2026-12-26T17:30:00Z",
    "published_id": "18122764397000327",
-   "performance": {},
+   "performance": {
+    "early": {
+     "source": "docs/daily/performance.json updated 2026-12-27T07:23Z",
+     "hours_live": 13.9,
+     "reach": 1129,
+     "views": 1535,
+     "avg_watch_ms": 11786,
+     "shares": 0,
+     "saves": 0,
+     "likes": 2,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    }
+   },
    "lessons": "Independent reviews 81 / 83 / 85, each cycle gained by fixing the named points: answer the hook explicitly ('31 SLABS: IMPOSSIBLE' with a slam), counters tied to visible events, HUD lines that change only when the picture does, a fainter environment overlay, a held payoff before the CTA. Remaining gaps: second cut under the CTA too fast, frame 0 of a famous puzzle needs an early twist, removed corners drawn as pink markers rather than ghost blue tiles. Lesson: an explicit answer line for the hook question and per-event counters are cheap points.",
    "distinct_because": null,
    "published_at_utc": "2026-12-26T17:31:24+00:00"
@@ -529,7 +642,21 @@
    "lessons": "cycle0 80: answer shown in act 1 and held 3.4 s, CTA past x 960, old path darkened into black strokes on the lid change; cycle1 81: exit hidden until the unfolded line reaches the corner, layer-blend fade; cycle2 83: the beam finishes its run in the real box out through B with 15 of 15 squares. Reviewers still want richer material (silvered glass, true mirror-image copies) and an unhurried ending.",
    "scheduled_utc": "2026-12-26T23:00:00Z",
    "published_id": "17923163775541117",
-   "published_at_utc": "2026-12-26T23:00:52+00:00"
+   "published_at_utc": "2026-12-26T23:00:52+00:00",
+   "performance": {
+    "early": {
+     "source": "docs/daily/performance.json updated 2026-12-27T07:23Z",
+     "hours_live": 8.4,
+     "reach": 30129,
+     "views": 45973,
+     "avg_watch_ms": 16082,
+     "shares": 0,
+     "saves": 9,
+     "likes": 80,
+     "comments": 2,
+     "follows": "not reported for Reels"
+    }
+   }
   },
   {
    "production": "studio-frost-v1",
@@ -544,7 +671,20 @@
    "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-frost-v1.md",
    "duration_s": 18.37,
-   "performance": {},
+   "performance": {
+    "early": {
+     "source": "docs/daily/performance.json updated 2026-12-27T07:23Z",
+     "hours_live": 5.4,
+     "reach": 1218,
+     "views": 1704,
+     "avg_watch_ms": 10603,
+     "shares": 0,
+     "saves": 1,
+     "likes": 13,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    }
+   },
    "distinct_because": null,
    "review": "docs/studio/reviews/studio-frost-v1.json (final master, 85 = cycle 2); cycle0 82, cycle1 83",
    "approval": "docs/studio/approvals/sl-frost-v1.json",
@@ -595,6 +735,26 @@
    "lessons": "Reviews 84, 85, 86 (fresh reviewer each time), no hard failure; math_integrity 14-15 every time. cycle0: holds where only rain moved (the reviewer measured frame differences; qc.json static_intervals counts rain as motion), 27% told not shown (bars not left-aligned), area counter lagged the voice. cycle1 (bars share a start so the 0.86 overhang shows, arch pulse before straightening, wheel rolls on in the CTA, middle wheel left as a disc of light) 85: frozen diagram 9.4-12.5 s, rods and print fading toward black, labels clashing with a guide line. cycle2 (overhang grows with a +0% to +27% counter, rods leave as a rigid group, transparency fades, pours timed to land on 'three') 86. Remaining: payoff readable under 1 s; the bike only partly drawn; labels near 28 px; rods appear from nothing (lift them from the wheel's diameter). Narrator drops 'diameters' every time (four tries): 'wheel heights' and 'rods' work. A percent counter above 100 trips integrity.audit: count the excess (+0% to +27%).",
    "cover": "build/out/sl-arch-v1/sl-arch-v1-cover.jpg",
    "scheduled_utc": "2026-12-27T23:00:00Z"
+  },
+  {
+   "production": "studio-snap-v1",
+   "post_id": "sl-snap-v1",
+   "concept": "broken stick: break a stick at two random points; the pieces make a triangle with probability exactly 1/4 (Viviani map onto an equilateral triangle, medial triangle)",
+   "pillar": "C probability and chance (geometric probability, broken stick, Viviani's theorem)",
+   "hook": "Snap a breadstick twice at random. Can the pieces make a triangle?",
+   "mechanism": "real trials on the board (longest piece as base, the others swing up: they meet or leave a gap, a half-stick ruler shows the excess); each snap's three pieces fly onto a triangular sheet of baking paper one stick high and stand as the three perpendiculars from one point, then retract into a dot; 10,000 seeded snaps flood in (gold triangles only in the middle); the three corners fold in along the half lines and cover the middle exactly: 1 in 4",
+   "environment": "walnut breadboard at night under a warm pendant, flour dust and crumbs, golden grissini with coloured paper bands, a triangular sheet of crinkled baking paper",
+   "palette": "walnut brown/parchment/saffron gold/rose, teal, amber bands/ivory",
+   "cta": "Send this to someone who guessed fifty-fifty.",
+   "status": "scheduled",
+   "verification": "docs/studio/verification/studio-snap-v1.md",
+   "performance": {},
+   "duration_s": 19.93,
+   "review": "docs/studio/reviews/studio-snap-v1.json (final master, 87 = cycle 1); cycle0 83 (docs/studio/reviews/studio-snap-v1-cycle0.json), cycle2 83 (studio-snap-v1-cycle2.json, not kept)",
+   "approval": "docs/studio/approvals/sl-snap-v1.json",
+   "cover": "build/out/sl-snap-v1/sl-snap-v1-cover.jpg",
+   "lessons": "Reviews 83, 87, 83 (fresh reviewer each time), no hard failure. cycle0: the Viviani step (pieces = distances to the sides) passed in 2 s of flying pieces and was told by a subtitle; a near-hold while the fold resolved; act 1 small and the header duplicated the narration. cycle1 fixes (the pieces first stack end to end along the paper's height with '3 pieces = the height', then swing to their perpendiculars; failed short pieces try again and fall back; translucent folded flaps with the middle's gold outline; '50/50?' header) gave 87. cycle2 (bridging narration line, 1/4 slam on the fold, bigger labels) scored 83: the reviewer docked a header that changed ahead of the voice, overlays fading through black (scaling colours by alpha again), a skipped counter state (2 of 4 to 3 of 8), and a fold completed too fast; the cycle-1 master is kept. Kokoro heard 'but' as 'put' and 'in' as 'and' but passed the word check.",
+   "scheduled_utc": "2026-12-28T02:00:00Z"
   }
  ]
 }

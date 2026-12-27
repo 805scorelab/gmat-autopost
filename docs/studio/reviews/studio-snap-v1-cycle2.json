@@ -1,0 +1,69 @@
+{
+  "production": "studio-snap-v1",
+  "reviewer_session": "independent-reviewer-agent 2026-12-27T08:11:36Z",
+  "producer_session": "session_01GGU1R1HpEC1vXRwcXi3nWH",
+  "scores": {
+    "hook": 8,
+    "originality_value": 8,
+    "math_integrity": 14,
+    "artwork": 10,
+    "animation_signature": 12,
+    "narrative_clarity": 7,
+    "typography_readability": 5,
+    "efficiency_retention": 6,
+    "payoff": 6,
+    "share_replay": 4,
+    "technical_audio": 3
+  },
+  "total": 83,
+  "hard_failures": {
+    "math_error": false,
+    "wrong_conclusion": false,
+    "misleading_graphic": false,
+    "unsupported_claim": false,
+    "unreadable_essential": false,
+    "unlicensed_asset": false,
+    "corrupted_animation": false,
+    "placeholder": false,
+    "inferior_artwork": false,
+    "slideshow_aesthetic": false,
+    "defective_transformation": false,
+    "cropped_content": false,
+    "missing_payoff": false,
+    "regression_vs_v103": false,
+    "platform_violation": false,
+    "wrong_account_config": false
+  },
+  "benchmark_comparison": "Like V10.3, the film runs on one physical object (a breadstick, as the penny there) and turns it into a second representation: the three pieces swing into perpendiculars from one point inside a stick-tall triangle, which becomes a dot, and 10,000 dots then paint the medial triangle gold. The corner fold that lands the exact 1/4 is a genuine motion proof, arguably a cleaner mechanism than V10.3's disc-to-stack conversion. It falls short of V10.3 in three places: the Viviani step (6.3-10.2 s) is compressed into about four seconds with an opaque line ('fits a triangle as tall as the stick') and two unexplained lingering gold dots, so a first-time viewer gets the picture but not the why; the artwork is clean flat vector (wood plank, simple stick, paper triangle) without the textured richness of V10.3's coins, banknotes and globe, and the act-1-to-2 transition shows a fade artifact where red overlays turn black; and the payoff, while exact, is a static fraction badge plus a seeded count rather than V10.3's escalating scale reveal. Typography is on par: large headers and captions, all inside the safe area, readable at phone size.",
+  "frames_inspected": [
+    "0.05 s: hook card 'A TRIANGLE: 50/50?' / '2 random snaps, 3 pieces', whole breadstick with three coloured knots, caption 'Snap a breadstick twice at random', handle @805scorelab; clear but visually sparse first frame",
+    "1.60 s: first three pieces close into a glowing triangle, tally 'TRIANGLES: 1 OF 1'",
+    "3.00 s: second success, 'TRIANGLES: 2 OF 2', two tally icons bottom left",
+    "4.60 s: third trial fails, 'TRIANGLES: 2 OF 3', 'GAP: NO TRIANGLE' with gap bracket; correct (1 piece over half)",
+    "5.80 s: 'half the stick' green bar vs 'over half' red bar on the long piece; the short pieces' ends overlap the 'GAP: NO TRIANGLE' label (G and E partly covered)",
+    "6.33-6.60 s: act transition; header switches to '1 SNAP = 1 DOT' while narration still says 'It fails'; the red gap bracket, the red 'over half' bar and the tally icons fade through BLACK instead of transparency, and black bars sit on the stick inside the incoming triangle until ~7.0 s",
+    "6.50 s: paper triangle flies in rotating from the top; two gold dots (earlier successes) pop in without explanation",
+    "7.60 s: whole stick stands as the altitude, '3 pieces = the height' plate; near-static for ~0.47 s (measured), acceptable",
+    "8.50 s: pieces swing to perpendiculars meeting at one interior point, coloured feet on the three sides; Viviani shown as motion, correct",
+    "9.30 s: fourth trial: long yellow piece, junction lands in the lower-right corner region (fail), consistent with region rule",
+    "9.90-10.10 s: header reads 'TRIANGLES: 2 OF 4' although five trials have been snapped; jumps to '3 OF 8' at 10.2 s, so trial 5 is never counted on its own (counter lag, not an error in the final figure)",
+    "11.50 s: flood 'TRIANGLES: 283 OF 1,206', gold points filling the inverted middle triangle, grey in corners; legend 'gold = triangle, grey = no'",
+    "14.10 s: 'TRIANGLES: 2,267 OF 8,889' (25.5%), dense stipple, middle triangle sharply bounded; consistent with 1/4",
+    "15.10 s: '4 EQUAL TRIANGLES / the corners cover the middle', top corner folded down onto the gold middle, left and right corners already folded; motion proof of congruence",
+    "16.00 s: all three corners folded in, '1/4' badge appears; near-static ~0.4 s",
+    "16.60 s: corners unfold back, header 'EXACTLY 1 IN 4 / this run: 2,504 of 10,000' (matches verification: 2,504 of 10,000)",
+    "18.50 s: end card, '1 piece over half' labels in each corner, '1/4' centre, CTA 'Send this to a fifty-fifty guesser.', handle at y~1600 (just below 1580, non-essential); slight rotation drift of the whole triangle"
+  ],
+  "weakest_points": [
+    "6.3-10.2 s, the Viviani step is rushed and under-explained: in about four seconds the triangle flies in, two earlier-success gold dots pop in with no explanation, the stick stands as the height, and three more trials snap into perpendiculars, while the narration line 'Each snap fits a triangle as tall as the stick: one dot' does not say what the dot is. A first-time viewer sees pretty motion but not why pieces = distances to the sides. Fix: give the first mapping a full 1.5 s beat (one stick, slow swing of each piece to its side, the junction lighting up as 'the dot'), introduce the earlier dots only after that, and reword to 'Stand the pieces up as distances to the sides: they meet at one dot'.",
+    "6.33-7.0 s, transition defect: the red gap bracket, red 'over half' bar and tally icons fade through black rather than to transparency (visible black bars and black triangle icons for ~0.4-0.6 s), and the header flips to '1 SNAP = 1 DOT' while the voice still says 'It fails'. Fix: fade overlay alpha (premultiplied), not colour toward black, and delay the header change to the start of the 'Each snap' line (~6.9 s). Also at 5.5-6.2 s the short pieces overlap the 'GAP: NO TRIANGLE' label; raise the label ~40 px.",
+    "9.9-10.2 s and 14.7-16.3 s, counter and payoff pacing: the header shows 'TRIANGLES: 2 OF 4' after five trials and skips to '3 OF 8', so trial 5 is never counted; and the fold proof (the film's best idea) completes in ~1.2 s and unfolds 0.3 s after '1/4' lands, with the header '4 EQUAL TRIANGLES' announcing the result before the fold shows it. Fix: show '3 OF 5' for a beat before the flood, slow the three folds (stagger ~0.4 s each, fold completing on 'exactly'), hold the folded state 0.6 s with '1/4', and change the header only once the fold has landed."
+  ],
+  "strengths": [
+    "Correct, well-chosen problem with a counter-intuitive answer against a stated 50/50 guess; every number on screen (2,504 of 10,000, running counts near 25%, 1/4) checks against the verification file",
+    "Real motion proofs: pieces become perpendiculars from one point (Viviani), 10,000 dots paint the medial triangle, corners physically fold onto the middle to show exactly 1/4",
+    "Consistent object continuity: the same breadstick, colours and triangle carry through all acts",
+    "Large, clean typography inside the safe area; handle on every frame; CTA tied to the hook",
+    "Audio on spec: -14.1 LUFS, -2.1 dBTP, ASR transcript matches all six lines, SFX synced within ~0.1 s"
+  ]
+}

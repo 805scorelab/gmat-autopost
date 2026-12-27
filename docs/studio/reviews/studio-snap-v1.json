@@ -1,0 +1,69 @@
+{
+  "production": "studio-snap-v1",
+  "reviewer_session": "independent-reviewer-agent 2026-12-27T08:02:16Z",
+  "producer_session": "session_01GGU1R1HpEC1vXRwcXi3nWH",
+  "scores": {
+    "hook": 9,
+    "originality_value": 8,
+    "math_integrity": 15,
+    "artwork": 10,
+    "animation_signature": 13,
+    "narrative_clarity": 8,
+    "typography_readability": 5,
+    "efficiency_retention": 6,
+    "payoff": 6,
+    "share_replay": 4,
+    "technical_audio": 3
+  },
+  "total": 87,
+  "hard_failures": {
+    "math_error": false,
+    "wrong_conclusion": false,
+    "misleading_graphic": false,
+    "unsupported_claim": false,
+    "unreadable_essential": false,
+    "unlicensed_asset": false,
+    "corrupted_animation": false,
+    "placeholder": false,
+    "inferior_artwork": false,
+    "slideshow_aesthetic": false,
+    "defective_transformation": false,
+    "cropped_content": false,
+    "missing_payoff": false,
+    "regression_vs_v103": false,
+    "platform_violation": false,
+    "wrong_account_config": false
+  },
+  "benchmark_comparison": "Like V10.3, the film runs on one physical model whose motion carries the proof: real stick snaps that either close into a triangle or leave a gap, then the same three pieces swinging into the three perpendiculars of a paper triangle (Viviani shown, not told), then a 10,000-snap flood whose gold dots draw the medial triangle by themselves, then the corners folding onto the middle. That chain is arguably a tighter mechanism than V10.3's disc-to-stack conversion, and the flood is a genuine signature moment. It sits a few points below V10.3 because the stick-to-dot step is the least explained beat (the narration jumps from 'It fails' to 'Its pieces add up to the height' with no antecedent and the paper triangle simply flies in), the art is clean but plainer than V10.3's engraved coins, banknote fan and globe (a wood table, flat paper triangle and stylised sticks), the fold briefly leaves blank outlines and a ~0.5 s near-hold before the unfold, and the 1/4 badge is on screen alone barely 0.8 s before the CTA caption arrives. Typography is cleaner than V10.3's dense header stack, with one small side label touching the safe-area edge. Premise freshness is similar: the broken-stick problem is classical, the Viviani visual is the fresh angle.",
+  "frames_inspected": [
+    "0.05 s: hook frame, header 'A TRIANGLE: 50/50?' / '2 random snaps, 3 pieces', whole breadstick with three coloured marks, caption 'Snap a breadstick twice at random.', handle @805scorelab. Question legible in frame 0.",
+    "0.50 s: stick snaps into three pieces with crumbs; real break motion, not a cut.",
+    "1.50-1.75 s: pieces swing up into a closed triangle, glowing 'TRIANGLE' tag, counter 'TRIANGLES: 1 OF 1', tally icon drops bottom-left.",
+    "3.00 s: second trial closes, counter '2 OF 2'.",
+    "4.00-4.50 s: third trial fails; 'GAP: NO TRIANGLE' with red gap bracket, mint 'half the stick' bracket and glowing 'over half' piece; counter '2 OF 3'; caption 'One piece over half?' then 'It fails.' Correct triangle-inequality picture.",
+    "4.83-5.17 s: low-motion stretch (frame diff 0.07-0.5) while the fail annotations fade; under 0.5 s, not a hold.",
+    "6.33-6.83 s: act transition, paper equilateral triangle flies and spins in (largest frame difference of the film), header '1 SNAP = 1 DOT' / 'pieces = distances to the 3 sides'.",
+    "7.60 s: the three pieces stacked end to end along the altitude with '3 pieces = the height' label; label pill ends at x ~965, about 5 px past the 960 safe line, still fully legible.",
+    "8.0-9.0 s: pieces rotate down into a Y of perpendiculars from a dot to the three sides; dot glows. Viviani shown by motion.",
+    "9.25-9.75 s: two more quick snaps from a stick above the triangle map to dots; counter '2 OF 4'; caption 'One snap, one dot.'",
+    "10.25-13.75 s: flood, counter climbs 4 of 13, 20 of 80, ... 2,172 of 8,509, 2,504 of 9,992; gold dots fill an inverted middle triangle, grey dots the corners; legend 'gold = triangle, grey = no'. Counter ratios stay near 1/4 throughout.",
+    "13.75-14.0 s: 'TRIANGLES: 2,504 OF 10,000' / 'all of them in the middle', corner tags '1 piece over half'. Matches verification (5 trials with 3 triangles + 9,995 seeded snaps, 2,501 triangles).",
+    "14.25-15.25 s: act transition, header '4 EQUAL TRIANGLES' / 'the corners cover the middle'; each corner folds like paper onto the middle triangle. Folded corners land exactly on the middle outline.",
+    "15.33-15.83 s: near-static (frame diff 0.01-0.6) with empty corner outlines and a beige middle; dots vanish from the folded flaps; caption 'Exactly 1 in 4.' starts here.",
+    "16.0-16.6 s: unfold, dotted triangle returns, '1/4' badge slams onto the gold middle, header 'EXACTLY 1 IN 4' / 'this run: 2,504 of 10,000'.",
+    "17.2 s: CTA caption 'Send this to someone / who guessed fifty-fifty.' appears, callback to the hook's 50/50.",
+    "19.80 s: end card, same composition with a slow drift/tilt; triangle slightly skewed; all text within y 286-1614 (handle at ~1600, header and captions inside 250-1580)."
+  ],
+  "weakest_points": [
+    "6.3-7.6 s: the stick-to-point step (the whole proof hinges on it) is under-motivated. The narration jumps from 'It fails.' to 'Its pieces add up to the height.' with no antecedent for 'Its', and the paper triangle just flies in, so a first-time viewer does not learn why a snap becomes a dot. Fix: one bridging line ('Draw a triangle as tall as the stick: any dot inside splits that height into three pieces') and let the three pieces visibly stack to the altitude before the triangle is named.",
+    "15.3-17.2 s: the payoff is soft. The fold leaves blank corner outlines and a ~0.5 s near-hold (15.33-15.83 s, frame diff 0.01-0.6) before unfolding, and the 1/4 badge has only ~0.8 s alone before the CTA caption covers the caption band; then 17.2-19.9 s is a 2.7 s near-still end card. Fix: keep the corner dots on the folding flaps, cut the hold, slam 1/4 at the moment the corners land, give the badge 1.5 s, and trim the end card to ~1.8 s.",
+    "Throughout: artwork is clean but plainer than V10.3 (flat paper triangle, uniform wood table, sticks read more like pretzel rods than breadsticks), and the secondary labels ('3 pieces = the height' at 7.6 s touching x 965, the '1 piece over half' corner tags, 'half the stick'/'over half' at 4.3 s) are small at phone size. Fix: add craft detail (crumb texture, shadowed paper with fold creases, lighting), enlarge the micro-labels about 25% and pull the height label inside x 960."
+  ],
+  "strengths": [
+    "The mathematics is carried by object motion end to end: snaps close or gap, pieces become Viviani perpendiculars, 10,000 dots draw the medial triangle, corners fold onto the middle.",
+    "All numbers check against the verification file (2,504 of 10,000; exactly 1/4); counter stays consistent throughout the flood.",
+    "Strong hook ('A TRIANGLE: 50/50?') with a CTA that calls back to it.",
+    "Clean single-headline typography, safe-area compliant, handle on every frame.",
+    "Audio on target: -14.2 LUFS, -1.9 dBTP, ASR WER 0 on all six lines, snap/ding sounds in sync."
+  ]
+}

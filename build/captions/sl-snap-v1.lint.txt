@@ -1,0 +1,7 @@
+PASS overall 95
+line 1 (125): 'Broken stick probability puzzle: snap a stick at 2 random points. What are the odds the 3 pieces make a triangle?'
+  slop: 100
+  characters: 100
+  specificity: 75
+  burstiness: 100
+  structure: 100
