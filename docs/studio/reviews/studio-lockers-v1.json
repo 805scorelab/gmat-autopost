@@ -1,0 +1,73 @@
+{
+  "production": "studio-lockers-v1",
+  "reviewer_session": "independent-reviewer-agent 2026-12-28T19:05:06Z",
+  "producer_session": "session_01GGU1R5E2tNYxM2PXXCEBfX",
+  "scores": {
+    "hook": 9,
+    "originality_value": 7,
+    "math_integrity": 15,
+    "artwork": 10,
+    "animation_signature": 13,
+    "narrative_clarity": 8,
+    "typography_readability": 5,
+    "efficiency_retention": 6,
+    "payoff": 6,
+    "share_replay": 4,
+    "technical_audio": 3
+  },
+  "total": 86,
+  "hard_failures": {
+    "math_error": false,
+    "wrong_conclusion": false,
+    "misleading_graphic": false,
+    "unsupported_claim": false,
+    "unreadable_essential": false,
+    "unlicensed_asset": false,
+    "corrupted_animation": false,
+    "placeholder": false,
+    "inferior_artwork": false,
+    "slideshow_aesthetic": false,
+    "defective_transformation": false,
+    "cropped_content": false,
+    "missing_payoff": false,
+    "regression_vs_v103": false,
+    "platform_violation": false,
+    "wrong_account_config": false
+  },
+  "benchmark_comparison": "Like V10.3, the film poses one question in the first second, shows a counted quantity changing on screen (100 doors flipped by a live simulation, HUD open count matching the model every kid), and fires a headline (10 OPEN) only when the process ends. It falls short of the benchmark in three ways: the topic is a well known textbook puzzle rather than a fresh scenario; the second reveal (a line of tiles folding into divisor rectangles in two side panels) is clearer but smaller and less spectacular than V10.3's disc-to-stack-to-planet escalation; and the act changes and final composition are less polished (grid sinking through the floor with ghost glows, duplicated lifted lockers, a cramped CTA line). Math, sync and audio are at benchmark level. Net: a solid 86, not a 90.",
+  "frames_inspected": [
+    "0.1 s: HUD 'WHICH STAY OPEN? / half? none? guess before kid 1 / kid k flips lockers k, 2k, 3k, ...'; 10x10 teal numbered grid rising row by row from darkness (rows 3 and 4 briefly overlap during the rise); caption '100 lockers.'; handle present at y 1575",
+    "0.6 s: grid complete, a highlight scan sweeps rows; caption 'Which ones end up open?'",
+    "2.8-3.2 s: transition to KID 1, HUD 'open lockers: 2' then counting up as doors open in a ripple; counts consistent with doors shown",
+    "4.6 s: KID 1 done, all 100 open (HUD 100); KID 2 begins at locker 2",
+    "5.5 s: KID 2, 'open lockers: 67', even doors 2-50 shut, 52-66 mid-flip with highlight frames; caption 'Kid 1 flips every door, kid 2 every second door,' karaoke highlight in sync",
+    "6.3-7.0 s: KID 2 ends at 50 open; KID 3 flips multiples of 3, HUD 49 at end of pass",
+    "7.5 s: fast passes KID 9 / 28 / 57 flash by (open 48, 53, 47); caption 'and so on up to kid 100.'; individual passes are too fast to read",
+    "8.1-8.8 s: KID 97 (11 open), KID 98 (10), KID 99 (9), KID 100 (10) each flip a single door, locker 100 reopens last",
+    "9.3 s: threshold: HUD '10 OPEN / 1, 4, 9, 16, 25, 36, 49, 64, 81, 100'; exactly those ten doors lit, others shut; caption 'Only 10 stay open: the perfect squares.'",
+    "9.7-11.4 s: square lockers get large number badges one by one (1, 4, 9 ... 100) in sync with tick sounds",
+    "12.1-12.3 s: HUD switches to 'WHY? COUNT THE FLIPS / lockers 12 and 16: one flip per divisor'; copies of lockers 12 and 16 lift out while the originals remain in the grid; grid starts to sink",
+    "12.45 s: grid sinks through the floor line, orange ghost glows visible in the floor area; two dark panels rising",
+    "12.7 s: panels LOCKER 12 / LOCKER 16; locker 16 slams shut with red label 'reset: shut'; lower 60% of both panels empty",
+    "13.6 s: both doors open, 'flips: 2'; a row of 12 / 16 tiles with chips 1x12 and 1x16",
+    "14.5 s: tiles fold into 2x6 and 2x8 rectangles, 'flips: 4', door number plates render blank while shut",
+    "15.3 s: 3x4 rectangle and 4x4 square; chip '4' alone for locker 16",
+    "16.3 s: verdict 'EVEN: SHUT' (flips: 6, locker 12 shut) and 'ODD: OPEN' (flips: 5, locker 16 open, lone 4 chip ringed in gold); caption 'but a square has one with no partner.'",
+    "17.2 s: HUD 'ONLY SQUARES STAY OPEN / divisors pair up, except a square's middle one'; light sweep across locker 16; caption 'Send this to someone who says half.'",
+    "17.45-17.6 s: panels shrink upward and the grid rises back from below (object move, no dissolve); brief clutter of a stray flips label near EVEN: SHUT",
+    "19.3 s: CTA: full grid with ten lit square badges; caption 'Send this to someone / who says half.' whose first line sits against the top edge of the caption box just below the grid; '100' badge spills left over locker 99"
+  ],
+  "weakest_points": [
+    "Final CTA composition is cramped and adds nothing new: the line 'Send this to someone' touches the top edge of the caption box only ~20 px below the grid, the '100' badge overflows onto locker 99, and the last 2 s simply replay the 10-OPEN grid. Give the CTA its own clear band and end on a payoff image that links the squares to their roots (1x1 ... 10x10).",
+    "Act 2 to act 3 transition is the least clean moment: lockers 12 and 16 are lifted as copies while the originals stay in the grid, the grid sinks through the floor leaving orange ghost glows in the floor texture, and locker 16 visibly slams 'reset: shut', then the panels sit two thirds empty for ~0.7 s. Extract the actual lockers, keep the floor opaque, and fill the panels from the first frame.",
+    "The second reveal is smaller than the first: divisor rectangles in two narrow panels (tiles about 50 px) are clear but not a bigger spectacle than 100 doors flipping, and kids 4-97 pass in about one second as an unreadable blur. Spend a beat more on one mid pass (e.g. kid 4 shutting 16 then kid 16 reopening it) and stage the rectangle fold larger and closer to frame centre; also fix the blank number plates on the re-shut panel doors."
+  ],
+  "strengths": [
+    "Strong one-second hook with an explicit guess prompt ('half? none?') that the CTA pays back",
+    "Signature animation is a genuine simulation: every door state and HUD count matches the model (100, 50, 49, ..., 9, 10)",
+    "Threshold headline '10 OPEN' with the list of squares fires exactly at the end of kid 100",
+    "Divisor pairs shown as rectangles with a lone unpaired 4 make the proof visual and correct",
+    "Narration tightly synced with karaoke captions and sound events; loudness -14.1 LUFS, true peak -2.1 dBFS",
+    "Handle on every frame, essential text inside safe area, no em dashes, no invented statistics"
+  ]
+}

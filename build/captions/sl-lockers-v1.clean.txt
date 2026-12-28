@@ -1,0 +1,15 @@
+100 lockers puzzle: 100 kids flip 100 lockers. Which ones end up open?
+
+All 100 lockers start shut. Kid 1 flips every locker, kid 2 every 2nd, kid 3 every 3rd, and so on up to kid 100. A flip opens a shut door and shuts an open one.
+
+Only 10 stay open: 1, 4, 9, 16, 25, 36, 49, 64, 81 and 100, the perfect squares. Locker n is flipped once by every kid whose number divides n. Divisors come in pairs: 12 = 1 x 12 = 2 x 6 = 3 x 4, so locker 12 gets 6 flips and ends shut. 16 = 1 x 16 = 2 x 8 = 4 x 4, and the 4 has no partner, so locker 16 gets 5 flips and ends open. Only squares have an odd number of divisors.
+
+Assumptions: every kid flips exactly the lockers that are multiples of their number, once each.
+
+Pick a locker number and count its flips in the comments, then send this to someone who says half.
+
+#numbertheory #perfectsquares #mathpuzzle #mathvideo #lockerpuzzle
+
+Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.

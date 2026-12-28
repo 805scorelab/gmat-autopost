@@ -1,0 +1,70 @@
+{
+  "production": "studio-lockers-v1",
+  "reviewer_session": "independent-reviewer-agent 2026-12-28T18:58:38Z",
+  "producer_session": "session_01GGU1R5E2tNYxM2PXXCEBfX",
+  "scores": {
+    "hook": 8,
+    "originality_value": 7,
+    "math_integrity": 14,
+    "artwork": 9,
+    "animation_signature": 12,
+    "narrative_clarity": 8,
+    "typography_readability": 5,
+    "efficiency_retention": 6,
+    "payoff": 6,
+    "share_replay": 4,
+    "technical_audio": 3
+  },
+  "total": 82,
+  "hard_failures": {
+    "math_error": false,
+    "wrong_conclusion": false,
+    "misleading_graphic": false,
+    "unsupported_claim": false,
+    "unreadable_essential": false,
+    "unlicensed_asset": false,
+    "corrupted_animation": false,
+    "placeholder": false,
+    "inferior_artwork": false,
+    "slideshow_aesthetic": false,
+    "defective_transformation": false,
+    "cropped_content": false,
+    "missing_payoff": false,
+    "regression_vs_v103": false,
+    "platform_violation": false,
+    "wrong_account_config": false
+  },
+  "benchmark_comparison": "V10.3 builds one quantity toward a crossing against a persistent reference, and its second reveal (disc to stack to planet) is physically bigger than the first. Lockers has a correct, model-driven signature (every door flip comes from the toggle schedule, HUD counts verified) and a genuinely explanatory second representation (divisor pairs as 1x12, 2x6, 3x4 rectangles versus a 4x4 square with an unpaired 4). But the second reveal is smaller and quieter than the first, not bigger: two half-empty panels instead of an escalation. The 97 fast passes collapse into a strobing wash of glowing doors where the viewer cannot read structure, while V10.3 keeps every intermediate state legible. Act changes are object moves, but the act 2 to 3 lift leaves a black hole and empty panels for about half a second, and the 17.5 s return lets panel labels ghost through the header, below V10.3's finish. Craft is solid and clean; it reads as a well-made explainer rather than a benchmark-level film. Roughly 8 points under V10.3.",
+  "frames_inspected": [
+    "0.00-0.30 s: hook; header 'WHICH STAY OPEN?' / 'half? none? guess before kid 1' / 'kid k flips lockers k, 2k, 3k, ...', grid assembling row by row from the top (row 1 still flying in at 0.3 s), caption '100 lockers.', handle @805scorelab at y 1575. Question legible from the first frame.",
+    "1.0 s: scan highlight sweeping row 3 of the shut grid; caption 'Which ones end up open?'. Motion, but no door moves yet.",
+    "2.8-3.0 s: kid 1 pass begins, HUD 'KID 1 / open lockers: 2', doors open in a ripple; open count increments as doors open.",
+    "4.6 s: kid 2 pass, HUD 'open lockers: 99' falling to 50, every second door shutting, columns of shut doors form; caption 'Kid 1 flips every door, kid 2 every second door,'.",
+    "6.3-6.9 s: kid 3 pass, 'open lockers: 50 -> 49', checkerboard-like pattern.",
+    "7.4 s (full res): kid 31, 'open lockers: 54'; entire grid glowing with outline flashes, door numbers mostly washed out; the fast-forward reads as strobe, not structure.",
+    "8.0-8.8 s: kids 97, 98, 99, 100 slowed: counts 11, 10, 9, 10, single highlighted locker at bottom right each time; matches model.",
+    "9.1 s (full res, threshold): header switches to '10 OPEN' / '1, 4, 9, 16, 25, 36, 49, 64, 81, 100'; ten amber open doors exactly at the squares.",
+    "9.65-11.3 s: labels 1, 4, 9 ... 100 pop onto the open doors one by one in sync with ticks; caption 'Only 10 stay open: the perfect squares.'",
+    "12.0-12.25 s (full res, act 2->3): header becomes 'WHY? COUNT THE FLIPS'; lockers 12 and 16 lift out of the grid, leaving a black hole at 12 and a dark open cavity at 16; the lifted 16 is drawn shut although it is open in the grid (reset for the replay, unexplained).",
+    "12.5 s (full res): grid drops away, two tall panels almost empty except the two lockers at the top; a stray glyph fragment next to locker 16; about 0.5 s of mostly empty frame.",
+    "13.0 s (full res): 'LOCKER 12' / 'LOCKER 16' labels; 12 and 16 unit tiles arranged in a row (1 x n).",
+    "14.5 s: tiles fold into 2 x 6 and 2 x 8; divisor chips '1x12 2x6' / '1x16 2x8'; flips 4 / 4; caption 'They pair up,'.",
+    "15.5 s (full res): 3 x 4 cyan rectangle versus 4 x 4 yellow square; chips '1x12 2x6 3x4' and '1x16 2x8 [4]' with the lone 4 ringed in gold; flips 6 / 5; door 16 open, 12 shut. Consistent with model.",
+    "16.3 s: verdict 'ONLY SQUARES STAY OPEN' / 'divisors pair up, except a square's middle one'; badges 'EVEN: SHUT' (red) and 'ODD: OPEN' (gold); light sweep across panel 16.",
+    "17.25 s: caption box empty for a beat between lines; panels static.",
+    "17.5 s (full res, act 3->CTA): panels slide up behind the header, 'LOCKER 12' and 'LOCKER 16' labels ghost through the header band over the third header line; grid rises from below the panels; caption 'Send this to someone / who says half.'",
+    "19.3 s (full res, CTA end): full grid again with the ten labelled open squares glowing, header 'ONLY SQUARES STAY OPEN', CTA 'Send this to someone who says half.', handle visible. Bottom grid row sits flush on the caption box; locker 100 slightly overhangs the frame edge."
+  ],
+  "weakest_points": [
+    "7.0-8.0 s: the 97 fast passes (one kid per frame) turn the grid into a uniformly glowing strobe of outline flashes; the viewer sees no structure and door numbers wash out. Fix: during the fast-forward suppress per-door outline flashes, keep door states crisp, and let the squares visibly settle (e.g. dim non-squares progressively or show a small 'flips so far' tally on 3-4 tracked lockers) so the montage builds toward the answer instead of hiding it.",
+    "12.0-12.6 s act 2->3 transition: lifting 12 and 16 leaves a black hole and an open cavity in the grid, the lifted 16 is drawn shut while it is open in the grid (state discontinuity), and the two panels then sit nearly empty with a stray glyph for about half a second. Fix: lift 16 in its open state and visibly close/reset it with a 'replay from shut' cue, fill the slots, and have the tile row appear as the panels land so no frame is empty.",
+    "Second reveal is smaller than the first, and the 17.5 s return is rough: act 3 lives in two small panels (tiles about 55 px, divisor chips about 40 px) instead of escalating, and on the way back the panel labels ghost through the header. Fix: give the 3x4 vs 4x4 comparison a larger, single-focus staging (e.g. the 16 tiles snap into a big square with the unpaired 4 as the hero, then that square drops onto locker 16 in the grid, tying all squares back), and clip panels below the header during the exit."
+  ],
+  "strengths": [
+    "Mathematics correct and model-driven: every door state and HUD count (100, 50, 49, ..., 11, 10, 9, 10) matches the simulation; final ten doors are exactly the squares.",
+    "Strong hook: question, guess prompt and rule readable from frame 0, plus a share-bait CTA ('who says half') that ties back to the hook.",
+    "Divisor-pair rectangles (1x12, 2x6, 3x4 vs 4x4 with lone 4) are a clear, visual reason, not just an assertion.",
+    "Clean consistent lighting and palette, essential text large and inside the safe area, handle on every frame.",
+    "Audio on target: -14.1 LUFS integrated, -2.1 dBTP, narration word-checked, SFX synced within about 0.1 s."
+  ]
+}

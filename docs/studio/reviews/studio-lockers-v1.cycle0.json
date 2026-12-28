@@ -1,0 +1,73 @@
+{
+  "production": "studio-lockers-v1",
+  "reviewer_session": "independent-reviewer-agent 2026-12-28T18:51:20Z",
+  "producer_session": "session_01GGU1R5E2tNYxM2PXXCEBfX",
+  "scores": {
+    "hook": 8,
+    "originality_value": 6,
+    "math_integrity": 14,
+    "artwork": 10,
+    "animation_signature": 13,
+    "narrative_clarity": 8,
+    "typography_readability": 5,
+    "efficiency_retention": 6,
+    "payoff": 5,
+    "share_replay": 4,
+    "technical_audio": 3
+  },
+  "total": 82,
+  "hard_failures": {
+    "math_error": false,
+    "wrong_conclusion": false,
+    "misleading_graphic": false,
+    "unsupported_claim": false,
+    "unreadable_essential": false,
+    "unlicensed_asset": false,
+    "corrupted_animation": false,
+    "placeholder": false,
+    "inferior_artwork": false,
+    "slideshow_aesthetic": false,
+    "defective_transformation": false,
+    "cropped_content": false,
+    "missing_payoff": false,
+    "regression_vs_v103": false,
+    "platform_violation": false,
+    "wrong_account_config": false
+  },
+  "benchmark_comparison": "V10.3 builds tension around one growing quantity and fires its headline on a visible crossing event, then escalates to a bigger, physically different representation (disc to stack to planet). Lockers matches the craft floor: a model-driven 100-door grid whose door states and HUD counts come from the simulation, clean original audio at -14 LUFS, object-moving act changes. It falls short of the benchmark in three ways. The puzzle is a well-known chestnut, so the question lands with less surprise than the penny's. The climax (10 squares lit at 8.9 s) arrives after kids 4 to 100 blur past at 0.034 s each, so there is no felt threshold moment comparable to Day 27 crossing the million. And the second representation (divisor rectangles for 12 and 16) is smaller and quieter than the first act, where the benchmark's second reveal is bigger. A solid 80s film, not a 90.",
+  "frames_inspected": [
+    "0.00 s: full 10x10 teal locker grid, rows 31-50 still settling as the grid rises; HUD 'WHICH STAY OPEN? / 100 lockers, all shut / kid k flips lockers k, 2k, 3k, ...'; caption '100 lockers.'; handle at y 1575. Hook is present on frame 0.",
+    "0.50 s: grid settled y 600-1430, a highlight ripple runs across rows, caption 'Which ones end up open?' karaoke.",
+    "2.90 s: kid 1 pass starts, HUD 'KID 1, open lockers: 2', first doors swing to warm interiors.",
+    "4.00 s: kid 1 ripple about two-thirds down the grid, count climbing (74), whole rows lit amber.",
+    "5.20 s: kid 2 pass, even doors re-shut down columns, HUD 'open lockers: 78' consistent with the doors shown (lockers 2-30 even and 32 shut, 34-44 mid-swing); two-line caption sits tight above the handle.",
+    "6.60 s: kid 3 pass, checkerboard pattern begins, count 49 range, caption 'and so on up to kid 100.'",
+    "7.60 s: KID 18, open lockers 52, mid-pass; dense mixed pattern with glowing mid-swing doors; open doors lose their number plates so individual lockers cannot be read.",
+    "8.60-8.80 s: KID 79 (27), KID 86 (22), KID 93 (15): checked against my own simulation, all match; passes are a fast row sweep.",
+    "8.90 s: headline switches to '10 OPEN / 1, 4, 9, 16, 25, 36, 49, 64, 81, 100' while the last row's sweep glow is still fading.",
+    "10.20 s: square lockers get large numbered badges one by one (1,4,9,16,25 so far), caption 'Only 10 stay open: the perfect squares.' Badges pop sequentially, so the act is not static.",
+    "11.80 s: all 10 badges shown, HUD changes to 'REPLAY: LOCKERS 12 AND 16 / one flip per divisor', locker 12 highlighted, 16 mid-swing.",
+    "11.90-12.30 s: transition: lockers 12 and 16 lift out of the grid, the grid drops away below frame, two dark panels form; object motion, no cross-dissolve.",
+    "12.40 s: two panels 'LOCKER 12' / 'LOCKER 16' with shut doors; panel lower halves empty (y 840-1290).",
+    "13.30 s: both doors open, 'flips: 2', a 1x12 and 1x16 bar of tiles with chips '1 x 12', '1 x 16'.",
+    "14.00 s: bars refold into 2x6 and 2x8 rectangles (tiles move rigidly), flips 4.",
+    "14.70 s: 3x4 for 12, 4x4 square for 16 turns gold, chip '4' alone and ringed; flips counter increments at the start of each swing (counter reads 5 while door is mid-close).",
+    "15.00-15.30 s: locker 12 reaches 6 flips and stays shut, locker 16 at 5 flips stays open; checked against tau(12)=6 and tau(16)=5.",
+    "15.95 s: verdict tags 'EVEN: SHUT' (red) and 'ODD: OPEN' (gold), HUD 'ONLY SQUARES STAY OPEN / divisors pair up, except a square's middle one'.",
+    "16.40 s: light beam sweeps across locker 16; CTA caption 'Send this to someone who says half.' karaoke.",
+    "17.30 s: CTA restyled to two lines, 'who says half.' in gold 54 px.",
+    "18.90 s: final frame, slight push-in and drifting beam only; composition unchanged since 17.1 s. Ends without a loop beat."
+  ],
+  "weakest_points": [
+    "The climax has no felt threshold: kids 4 to 100 flash by at 0.034 s each (about 2 s for 97 passes) and the '10 OPEN' headline switches on while the last sweep is still fading. Slow down a few late passes (for example kids 50, 99, 100 with the HUD count landing 11 -> 9 -> 10) and fire the headline on a visible final door event so the reveal lands as a moment.",
+    "The second representation is smaller than the first, not bigger: the divisor rectangles are about 170 px wide inside panels whose lower third (y 1180-1290) and the band y 1290-1420 are empty, and the 'replay' flips divisors in pair order (1,12,2,6,3,4), not the kid order the word replay implies. Enlarge the rectangles to fill the panels, show the pairing as a fold (the 4x4 square has no partner to fold onto), and either call it 'pairs' or replay in kid order then regroup into pairs.",
+    "Payoff and CTA are weak: 'someone who says half' answers a guess the film never set up, and the final 2 s are a near-identical hold with only a beam drift. Plant the wrong guess early (for example 'most people say half' as an on-screen tag in act 1) and end on a beat that returns to the lit grid of squares so the loop and the share line connect."
+  ],
+  "strengths": [
+    "Every door state and HUD count is driven by the simulation; spot checks (78 mid-pass, 52, 27, 22, 15, final 10) agree with an independent simulation.",
+    "Strong frame-0 hook: question, setup rule and a full 100-locker grid all on screen.",
+    "Act change moves objects (lockers 12 and 16 lift out, grid drops), no dissolves.",
+    "The rectangle refold 1x12 -> 2x6 -> 3x4 vs 4x4 with the unpaired '4' chip is a clear, correct visual proof.",
+    "Clean audio: -14 LUFS, -1.9 dBTP, narration word-perfect and in sync."
+  ]
+}
