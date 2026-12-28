@@ -1,0 +1,43 @@
+{"production": "studio-bounce-v1",
+ "reviewer_session": "independent-reviewer-agent 2026-12-28T07:50:43Z",
+ "producer_session": "session_01GGU1R2tExLmeivf3QiTboj",
+ "scores": {"hook": 8, "originality_value": 7, "math_integrity": 13, "artwork": 10, "animation_signature": 12, "narrative_clarity": 8, "typography_readability": 5, "efficiency_retention": 6, "payoff": 6, "share_replay": 4, "technical_audio": 3},
+ "total": 82,
+ "hard_failures": {"math_error": false, "wrong_conclusion": false, "misleading_graphic": false, "unsupported_claim": false, "unreadable_essential": false, "unlicensed_asset": false, "corrupted_animation": false, "placeholder": false, "inferior_artwork": false, "slideshow_aesthetic": false, "defective_transformation": false, "cropped_content": false, "missing_payoff": false, "regression_vs_v103": false, "platform_violation": false, "wrong_account_config": false},
+ "benchmark_comparison": "Like V10.3, the question is on screen at 0.0 s (WHEN DOES IT STOP? plus spoken 'This ball bounces forever. When does it stop?' inside about 2 s), a quantity (the clock, 2.823, 2.957 ... 2.999999998) grows against a persistent reference (the dashed yellow 3 s line and the 3 s ruler mark), there is a clear threshold event (the ball comes to rest and 3.000 s lands at 11.5 s with a thud), and a second reveal in a new representation (three 1-second tiles, the third filled by 1/2, 1/4, 1/8 ...). Where it falls short of V10.3: there is no silent hold on the payoff, the CTA voice starts 0.9 s after '= 3 seconds' and the narration runs almost wall to wall until 18.0 s, leaving under 1 s of quiet; the first 5 s are low in motion because the ball is a small 50 px object in the top-left corner; and the arc-to-area morph is a looser idea than V10.3's single clean transformation because the area under a height-time arc is not its duration. Craft of art (squash court, lamp, neon arcs), motion (the self-similar zoom) and typography is close to benchmark level, and the self-similar zoom is a genuinely strong signature, but the overall film is denser and less restful than V10.3.",
+ "frames_inspected": [
+  "0.0: squash court, lamp, header 'WHEN DOES IT STOP? / it bounces forever / ideal ball: first fall 1 s, each bounce 1/4 as high', ball resting on a ledge at the extreme left edge (x about 0-50 px, inside the unsafe margin), 4.9 m height bar, ruler 0/1 s/2 s, subtitle 'This ball bounces forever.', handle visible",
+  "0.5: ball has just rolled off the ledge, red trail starting, subtitle 'forever' highlighted",
+  "1.0: ball mid-fall, red parabola, subtitle 'When does it stop?'",
+  "1.5: same act, ball near floor; motion small (ball is the only moving object)",
+  "3.0: 'BOUNCE 1, clock 1.358 s', yellow bounce arc rising, ruler 'fall 1 s'; clock 1.358 lies inside bounce 1 (1 to 2 s), correct",
+  "4.0: 'BOUNCE 1, clock 1.871 s', dashed '1/4 as high' line at 1/4 of the ledge height (measured on screen about 51 of 203 px, correct)",
+  "5.0: 'BOUNCE 2, clock 2.383 s', cyan bounce 2, ruler 'fall 1 s | 1 s'; 2.383 inside [2, 2.5], correct",
+  "6.0: zoom begins, pill 'zoom: time x2, height x4 each bounce', 'BOUNCE 4, clock 2.823 s' (inside [2.75, 2.875]), ruler label 1/4 s under bounce 3",
+  "7.0: 'BOUNCE 6, clock 2.957 s' (inside [2.9375, 2.96875]), dashed yellow 3 s line fixed on the right, ruler 1/16 s (bounce 5 flight), correct",
+  "8.0-10.0: bounces 8, 10, 12 with clocks 2.989, 2.997, 2.99940, ruler 1/64, 1/256, 1/1024 s: each consistent with impact n at 3 - 2^(2-n); picture is self-similar as claimed",
+  "10.6 (full res): 'BOUNCE 13, clock 2.99972 s', ruler 1/2048 s (bounce 12 flight 2^-11), correct; narration already says 'yet it stops at three seconds' while the clock is below 3",
+  "11.0: pull-back starting, 'BOUNCE 20, clock 2.9999978 s' (inside [3-2^-18, 3-2^-19]), ruler 1/8, 1/16, 1/32 s labels",
+  "11.2 (full res): pulled back to full graph, 'BOUNCE 31, clock 2.999999998 s', ruler 2 s, 1 s, 1/2 s, 1/4 s, ball piling into the 3 s line",
+  "11.5: 'STOPPED AT 3 SECONDS / after infinitely many bounces', gold '3.000 s' label beside the resting ball, full arc history visible",
+  "12.0: same with headline fully lit; deliberate hold of about 0.4 s",
+  "13.0: 'ADD UP THE FLIGHTS / each flight becomes an area': the region under the fall arc lifts and squeezes into tile 1, three dashed '1 second' tiles labelled fall, bounce 1, all the rest",
+  "14.0: tile 1 docked '1', region under bounce 1 arc travelling to tile 2",
+  "15.0: tiles 1 and 1 filled, cyan pieces docking into tile 3, label 'all the rest' briefly overlapped by a docking piece",
+  "16.0: third tile shows 1/2, 1/4, 1/8 and finer pieces; subtitle 'one for all the rest.'",
+  "16.5 (full res bottom crop): handle '@805scorelab' at y about 1604-1628, below the 1580 safe line; subtitle 'Send this to someone who said never.'",
+  "17.0-18.9: end card '1 + 1 + 1 = 3 SECONDS / infinitely many bounces, finite time', big '= 3 seconds', tile shimmer sweeps, CTA 'Send this to someone who said never.'; no loop seam problem"
+ ],
+ "strengths": [
+  "All on-screen numbers check out: fall sqrt(2*4.9/9.8) = 1 s; a bounce to h/4^n lasts 2^(1-n) s; every clock reading sampled (1.358, 1.871, 2.383, 2.823, 2.957, 2.989, 2.997, 2.99940, 2.99972, 2.9999978, 2.999999998) falls inside the flight of the bounce named in the header; ruler labels match the previous bounce's flight; 1 + 1 + (1/2 + 1/4 + ...) = 3 and the tile pieces halve correctly",
+  "The self-similar zoom (time x2, height x4, stated on screen) is a real visual idea: every bounce looks like the last while the clock creeps toward a fixed 3 s line, which makes the paradox felt rather than told",
+  "Strong threshold event: pull-back to bounce 31 then a hard stop at '3.000 s' with a sound hit, and a second representation (three unit tiles) that explains why",
+  "Handsome, coherent art direction (squash court, real front-wall lines, warm lamp, neon arcs colour-coded red/yellow/cyan carried into the tiles and the ruler)",
+  "Clean audio: -14.0 LUFS integrated, true peak -2.1 dBFS, LRA 2.1 LU; narration transcribed with WER 0 on every line; bounce sounds synced within about 0.1 s"
+ ],
+ "weakest_points": [
+  "No silent hold on the payoff: '= 3 seconds' lands at 16.06 s and the CTA voice starts at 16.96 s, narration runs until about 18.0 s, leaving only 0.7 s of quiet; give the tiles plus '= 3 seconds' 1.5-2 s of silence (music only) before or instead of a spoken CTA, and trim narration elsewhere (for example drop 'Zoom in:'), as V10.3 does",
+  "The arc-to-area morph is conceptually loose: the shaded region lifted from each arc is the area under a height-time curve, which is not the flight's duration (bounce areas shrink by 1/8, not 1/2), so 'each flight becomes an area' can teach the wrong picture; morph the ruler segments (durations) into the tiles instead, or turn each arc's time span (its base width) into a strip, so the transformation carries the quantity actually being summed",
+  "Weak opening seconds and layout edges: for 0-5 s the only moving thing is a roughly 50 px ball starting at the extreme left (x about 0-50, outside the 65 px safe margin), mean frame difference 0.12-0.25, and the handle sits at y about 1604-1628, below the 1580 safe line where the Instagram caption overlay covers it; start the ledge and ball inside the safe area and larger (or open closer), and lift the handle above 1580. Also remove the near-static 0.5 s at 15.53-16.03 between tile docking and the equation"
+ ],
+ "notes": "Loudness (ffmpeg ebur128 on the encoded MP4): integrated -14.0 LUFS, true peak -2.1 dBFS, LRA 2.1 LU; momentary loudness falls below -30 LUFS only after 18.3 s. Motion (135x240 gray mean absolute frame difference): no full freeze; near-static stretch 15.53-16.03 s (mean 0.05, about 0.5 s) before '= 3 seconds'; deliberate post-stop hold 11.7-12.07 s (below 0.3); act 1 (0-5 s) low motion 0.12-0.25 because only a small ball moves; zoom act 5.5-11.5 s high and steady (3.2-5.0). Narration (qc.json, af_heart, speed 0.9): six lines, all WER 0. Text: header box top about y 258, subtitle text y 1516-1546 and ruler labels inside the safe band; handle at y 1604-1628 outside the 1580 bottom limit (visible but at risk of the caption overlay); zoom pill text is low-contrast cyan on translucent grey but legible. Physics independently checked: fall 1 s, bounce n flight 2^(1-n) s, impacts at 1, 2, 2.5, 2.75, ..., total 3 s exactly; tile 3 pieces 1/2, 1/4, 1/8 halve the remaining rectangle. The setup 'bounces forever, when does it stop?' is the classic Zeno bouncing-ball series, so originality rests on the zoom and staging rather than the question."}

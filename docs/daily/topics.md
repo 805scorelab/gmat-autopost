@@ -174,3 +174,5 @@
 | 2026-12-27 | 2026-12-27-c1 | Quant | PS carousel | integers 1 to 60 divisible by 4 or 6: 15 + 10 - 5 (multiples of lcm 12) = 20; trap 25 double counting | B |
 | 2026-12-28 | 2026-12-28-s1 | Quant | story | taps fill a tank in 3 h and 6 h, together 1/3 + 1/6 = 1/2 per hour, 2 h; trap 4.5 h averaging the times | B |
 | 2026-12-28 | 2026-12-28-c1 | Quant | PS carousel | 12 analysts average 6 h overtime, 8 new hires 1 h: (72 + 8) / 20 = 4; trap 3.5 plain average of the averages | C |
+| 2026-12-29 | 2026-12-29-s1 | Quant | story | remainder of 2^50 by 7: powers of 2 cycle 2, 4, 1; 50 = 3 x 16 + 2, so 4; trap 2 | C |
+| 2026-12-29 | 2026-12-29-c1 | Verbal | CR inference carousel | Calder Woodworks: course -> pass, fail -> not promoted, Mara promoted, so she passed; trap A she took the course (rule run backwards) | B |

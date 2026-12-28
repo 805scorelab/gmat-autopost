@@ -1,0 +1,15 @@
+Infinite bouncing ball paradox: it bounces forever, so when does it stop?
+
+A geometric series you can watch. The ball rolls off a 4.9 m ledge, so its first fall takes 1 second. Each bounce reaches 1/4 of the height before, and a quarter of the height means half the time in the air: bounce 1 lasts 1 second, then 1/2, 1/4, 1/8 of a second and so on.
+
+Infinitely many bounces, but the flights add up: 1 + 1 + (1/2 + 1/4 + 1/8 + ...) = 1 + 1 + 1 = 3 seconds. Zoom in on the last bounces and it is still bouncing, yet the clock never passes 3.
+
+Assumptions: an ideal ball (each bounce 1/4 as high), no air drag, instant impacts, g = 9.8 m/s^2.
+
+Save this for the next time someone says infinity never ends, and send it to a friend who said never.
+
+#geometricseries #infiniteseries #zenoparadox #mathvideo #physicspuzzle
+
+Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.

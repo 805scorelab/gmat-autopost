@@ -1,0 +1,7 @@
+PASS overall 94
+line 1 (125): 'Infinite bouncing ball paradox: it bounces forever, so when does it stop?'
+  slop: 100
+  characters: 100
+  specificity: 70
+  burstiness: 100
+  structure: 100

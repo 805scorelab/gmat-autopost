@@ -1,0 +1,7 @@
+PASS overall 88
+line 1 (125): 'Promoted, so what must be true? A GMAT Critical Reasoning inference question about one rule read backwards.'
+  slop: 100
+  characters: 100
+  specificity: 65
+  burstiness: 75
+  structure: 100
