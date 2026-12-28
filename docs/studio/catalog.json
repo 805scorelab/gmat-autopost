@@ -727,7 +727,7 @@
    "environment": "rain-wet city street at night: indigo sky, blurred amber, teal and rose shop-light bokeh, falling rain, glossy asphalt mirroring the trail, steel bike wheel with a black tire",
    "palette": "indigo/asphalt/warm gold light/mint/brass",
    "cta": "Send this to someone who bet on the bike.",
-   "status": "scheduled",
+   "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-arch-v1.md",
    "performance": {},
    "distinct_because": null,
@@ -736,7 +736,9 @@
    "approval": "docs/studio/approvals/sl-arch-v1.json",
    "lessons": "Reviews 84, 85, 86 (fresh reviewer each time), no hard failure; math_integrity 14-15 every time. cycle0: holds where only rain moved (the reviewer measured frame differences; qc.json static_intervals counts rain as motion), 27% told not shown (bars not left-aligned), area counter lagged the voice. cycle1 (bars share a start so the 0.86 overhang shows, arch pulse before straightening, wheel rolls on in the CTA, middle wheel left as a disc of light) 85: frozen diagram 9.4-12.5 s, rods and print fading toward black, labels clashing with a guide line. cycle2 (overhang grows with a +0% to +27% counter, rods leave as a rigid group, transparency fades, pours timed to land on 'three') 86. Remaining: payoff readable under 1 s; the bike only partly drawn; labels near 28 px; rods appear from nothing (lift them from the wheel's diameter). Narrator drops 'diameters' every time (four tries): 'wheel heights' and 'rods' work. A percent counter above 100 trips integrity.audit: count the excess (+0% to +27%).",
    "cover": "build/out/sl-arch-v1/sl-arch-v1-cover.jpg",
-   "scheduled_utc": "2026-12-27T23:00:00Z"
+   "scheduled_utc": "2026-12-27T23:00:00Z",
+   "published_id": "18124244111101183",
+   "published_at_utc": "2026-12-27T23:00:55+00:00"
   },
   {
    "production": "studio-snap-v1",
@@ -777,6 +779,26 @@
    "cover": "build/out/sl-cake-v1/sl-cake-v1-cover.jpg",
    "lessons": "Reviews 85, 83, 84 (fresh reviewer each time), no hard failure; cycle-0 master kept. Praised: the counter moves only on visible splits (crossing = amber, far rim = teal), the ledger that physically sorts all 31 pieces into 1 + 15 + 15, the share line. cycle0 gaps: 31 reveal held only 0.25 s at full size, finale 10-candle storm too fast and un-narrated under the CTA, a 2 s ledger hold. cycle1 (narrated '10 candles: 256', CTA after 256, 0.65 s reveal hold, crisp finale dots, a candlelight sweep under the CTA) scored 83: narration ran ahead of the visuals (voice said 256 a second early), the pieces' return looked loose, 2-4-8-16 flashed for 0.1 s each while the voice recapped them later. cycle2 (longer reveal hold, 'doubling says 512' ghost, 2 s finale) 84: same drift. Lesson: narrate the counts as they happen (one candle per spoken number) and keep the voice behind, never ahead of, the picture; a reveal needs ~1 s at full size; a dense final mesh reads as noise unless one structure is highlighted.",
    "scheduled_utc": "2026-12-28T17:30:00Z"
+  },
+  {
+   "production": "studio-jets-v1",
+   "post_id": "sl-jets-v1",
+   "concept": "Torricelli's tank: five holes in a water tank held at a steady level; the middle jet lands farthest (exactly one water depth), the top and bottom jets land on the same spot; half of each reach, stood at its hole, lies on a semicircle whose diameter is the water column (x = 2 sqrt(y(1-y)))",
+   "pillar": "E mathematics of the physical world (Torricelli efflux, projectile, geometric mean theorem)",
+   "hook": "Five holes in a tank. Which jet lands farthest? (most pressure says the bottom one)",
+   "mechanism": "corks pop bottom to top in slow motion with speed arrows; landing badges stack where jets share a spot and a gold gap bar marks the middle jet's +0.06 win; each reach folds in half and rises to its hole as a glowing rod; a sliding hole sweeps the wall while its half reach traces the semicircle; the water column's depth gauge tips over onto the floor and lands on the middle jet's splash, and the radius doubles onto it",
+   "environment": "Victorian conservatory at blue hour: wrought-iron glazing bars against deep blue dusk, hanging ferns, a brass lantern, a tall glass water column with brass bands, cork stoppers and a brass tap, wet terracotta floor tiles mirroring the jets",
+   "palette": "dusk navy/aqua water/brass/coral, aqua and gold jet markers/terracotta",
+   "cta": "Send this to someone who picked the bottom hole.",
+   "status": "scheduled",
+   "verification": "docs/studio/verification/studio-jets-v1.md",
+   "performance": {},
+   "duration_s": 18.64,
+   "review": "docs/studio/reviews/studio-jets-v1.json (final master = cycle 2, 84); cycle0 84 (studio-jets-v1-cycle0.json), cycle1 84 (studio-jets-v1-cycle1.json)",
+   "lessons": "Three fresh reviews all 84, no hard failure. Praised: correct physics drawn to scale (landing points measured in pixels match the model), the tipping depth gauge, the semicircle sweep. Cycle fixes (earlier first jet, gold +0.06 gap bar, speed arrows, doubled radius on the floor, cleaner finale) each traded one gap for another and never moved the total: a sequential list of five similar events (jets one by one) reads as a list; the first reveal's margin (0.06) is too small to feel like a win. Next time: release all jets together for a single decisive picture, keep labels off busy streams, and make diameter-type labels exactly match the drawn geometry (the depth bar ran through the base plate).",
+   "approval": "docs/studio/approvals/sl-jets-v1.json",
+   "cover": "build/out/sl-jets-v1/sl-jets-v1-cover.jpg",
+   "scheduled_utc": "2026-12-28T23:00:00Z"
   }
  ]
 }

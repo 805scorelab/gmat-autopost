@@ -3692,6 +3692,25 @@
       "published_id": null,
       "attempts": 0,
       "last_error": null
+    },
+    {
+      "id": "sl-jets-v1",
+      "type": "reel",
+      "series": "805 Score Lab",
+      "scheduled_utc": "2026-12-28T23:00:00Z",
+      "studio": "studio-jets-v1",
+      "approval": "docs/studio/approvals/sl-jets-v1.json",
+      "media_branch": "media/sl-jets-v1",
+      "video": "sl-jets-v1.mp4",
+      "cover": "sl-jets-v1-cover.jpg",
+      "audio": "voiced",
+      "caption_file": "build/captions/sl-jets-v1.clean.txt",
+      "ground": null,
+      "grid_position": null,
+      "ai_generated": true,
+      "published_id": null,
+      "attempts": 0,
+      "last_error": null
     }
   ]
 }

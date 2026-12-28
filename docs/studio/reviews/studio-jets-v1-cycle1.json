@@ -1,0 +1,82 @@
+{
+ "production": "studio-jets-v1",
+ "reviewer_session": "independent-reviewer-agent 2026-12-28T00:58:55Z",
+ "producer_session": "session_01GGU1R1zFL2CEJJfJx6opdL",
+ "scores": {
+  "hook": 8,
+  "originality_value": 8,
+  "math_integrity": 14,
+  "artwork": 10,
+  "animation_signature": 12,
+  "narrative_clarity": 8,
+  "typography_readability": 5,
+  "efficiency_retention": 6,
+  "payoff": 6,
+  "share_replay": 4,
+  "technical_audio": 3
+ },
+ "total": 84,
+ "hard_failures": {
+  "math_error": false,
+  "wrong_conclusion": false,
+  "misleading_graphic": false,
+  "unsupported_claim": false,
+  "unreadable_essential": false,
+  "unlicensed_asset": false,
+  "corrupted_animation": false,
+  "placeholder": false,
+  "inferior_artwork": false,
+  "slideshow_aesthetic": false,
+  "defective_transformation": false,
+  "cropped_content": false,
+  "missing_payoff": false,
+  "regression_vs_v103": false,
+  "platform_violation": false,
+  "wrong_account_config": false
+ },
+ "benchmark_comparison": "Like V10.3, the film asks one question in the first frame (said and shown), builds the answer from events the viewer watches (each plug pops, each jet flies its true parabola and lands, the header reports that jet's reach), and then gives a second representation of the same quantity: the reaches are halved, folded and lifted to their holes, a sweeping hole traces a semicircle, and the diameter rod tips onto the floor to show best reach = water depth. That second act is a genuine geometric insight and arguably more surprising than the penny's disc-to-stack step. Where it falls short of V10.3: there is no crossing event against a persistent reference (the middle jet simply lands a little farther, 1.00 vs 0.94, a small visual gap), so the first reveal lacks the penny's slam; the artwork (flat glass tank, greenhouse grille, lantern, tiled floor) is tidy but less rich and tactile than the penny's engraved coins and textured field, and the tank sits in the left quarter with empty space on the right for the first 3 s; the finale stacks a floating doubled bar, a dotted drop, bokeh blobs along jet 3 and a label overlapping the jet strokes, so the last composition is busier and less clean than the penny's final hold. Net: solid, correct, publishable work a few points below the benchmark.",
+ "frames_inspected": [
+  "0.0 (full res): header 'WHICH JET LANDS FARTHEST? / 5 holes, one tank of water / ideal jets: level held steady, no air drag' inside safe area; glass tank on left half-filled with tap pouring, holes 1-5 with brass plugs; caption 'Five holes in a tank.'; handle @805scorelab at y~1613.",
+  "0.6 (full res crop): tank filling to the top, red teaser '<- most pressure?' pointing near hole 1/2 (slightly ambiguous, sits between them); no jets yet. Motion low 1.0-1.4 s (diff ~0.1).",
+  "1.45-1.9: plug 1 pops (lands on floor beside tank), jet 1 flies a shallow parabola; header turns red 'JET 1: 0.75 DEPTHS / fastest, but it lands first'; landing marker '1' at x~760.",
+  "3.0 (full res): jet 1 stream steady, lands x~760 (reach ~480 px vs depth ~651 px = 0.74, consistent with 0.75); caption 'The bottom one is fastest,'.",
+  "3.9: jet 2 pops, header teal 'JET 2: 0.94 DEPTHS / slower, but it falls longer'; lands beyond jet 1 at x~910.",
+  "6.0-6.5: jet 3 pops, header gold 'JET 3: 1.00 DEPTH / the middle hole: farthest'; lands at x~935 (reach ~635 px, ~0.98 of measured depth, visually correct); caption 'The middle one wins.'",
+  "7.1-7.8: jet 4 'JET 4: 0.94 DEPTHS / lands on jet 2's spot'; marker 4 stacks under 2 at the same x. Correct symmetry y and 1-y.",
+  "8.7-8.8 (full res): jet 5 'JET 5: 0.75 DEPTHS / lands on jet 1's spot', marker 5 under 1; all five parabolas cross cleanly; caption 'on the same spot.' Markers 2/3 reach x~970, just past the 960 safe line.",
+  "9.6 (full res crop): header 'HALVE EACH REACH / and lift it to its hole'; jet 1's floor reach drawn as a red rod that folds at its midpoint; jets dimmed.",
+  "10.6: rods 1-3 lifted to their holes, rod 4 folding; each rod's colour matches its jet.",
+  "11.3: all five half-reach rods horizontal at their holes, ends at x~545, 610, 630, 610, 545 (half reaches 0.375/0.47/0.5 of depth).",
+  "12.2 (full res): 'ANY HOLE, HALF ITS REACH / the tip traces a curve'; a moving gold hole sweeps up the wall with its own half-reach rod, its tip drawing the gold arc through all five rod ends.",
+  "13.0-13.6 (full res): 'A PERFECT SEMICIRCLE / its diameter: the water depth'; teal diameter rod along the wall from water surface to floor, labels 'radius = 1/2 depth' and 'water depth'; arc rightmost at hole 3. Geometry checks: centre ~x 305, radius ~325 px = half depth.",
+  "13.6-14.4: same composition, low motion (diff ~0.2) for ~0.8 s while narration 'So the best jet lands as...' plays; only water shimmer.",
+  "14.6 (full res): diameter rod rotating about its foot down towards the floor (smooth rigid move, ruler ticks keep spacing).",
+  "15.3 (full res): rod lies on the floor as a ticked ruler, ends at jet 3's landing point with a gold flash; header 'BEST REACH = WATER DEPTH / the middle hole, in any tank'; label '1 depth' at y~1438 (inside safe area, just above caption box); caption 'far as the water is deep.'",
+  "16.25 (crop): '2 x radius = 1 depth' label appears above a second gold bar (radius doubled) floating ~45 px above the floor ruler; '1 depth' label fading.",
+  "16.5-18.0: CTA 'Send this to someone / who picked the bottom hole.' in gold; bokeh glow beads travel along jet 3; motion moderate (diff ~0.7-1.2), no static hold.",
+  "18.55 (last frame, full res): final composition: semicircle, five rods, doubled gold bar, ruler, markers 1/5 and 2/3/4; '2 x radius = 1 depth' label overlapped by jet strokes ('depth' partly crossed); handle present."
+ ],
+ "strengths": [
+  "Mathematics correct throughout: reaches 0.75, 0.94, 1.00, 0.94, 0.75 recomputed (2 sqrt(y(1-y)) at y = k/6), symmetry y and 1-y, semicircle identity (x/2)^2 + (y-1/2)^2 = 1/4, max reach = depth; landing points measured on the full-res frames match the model to within a few pixels.",
+  "Assumptions ('ideal jets: level held steady, no air drag') are on screen the whole time, so no claim is unsupported.",
+  "Event-driven build: every header value appears when its plug pops and its jet lands; landing markers stack 1/5 and 2/4 to make 'same spot' visible.",
+  "Strong second representation: halve, fold, lift, sweep to trace the semicircle, then the diameter rod tips onto the floor to become a ruler measuring the best reach. A real geometric insight, not decoration.",
+  "Clean narration (all six lines word-perfect in qc), sync of pops/landings to sound within a few ms, -14.1 LUFS, -2.1 dBTP; no static intervals per qc.",
+  "Pointed, shareable CTA tied to the intuitive wrong answer ('who picked the bottom hole')."
+ ],
+ "weakest_points": [
+  "First reveal has no punch: the middle jet beats jets 2/4 by only 0.06 depth, so 'the middle one wins' is a small visual gap among crowded landing points; no threshold slam or persistent reference like the benchmark's million line.",
+  "Final composition is cluttered: a doubled gold bar floats ~45 px above the floor ruler with a dotted drop line, glow beads run along jet 3, and the '2 x radius = 1 depth' label sits on top of the jet strokes (partly crossed). The 15.3 s frame ('1 depth' ruler) is cleaner than the end frame.",
+  "Opening 0-1.45 s is a tank filling with no jet; motion diff ~0.1 at 1.0-1.4 s. The '<- most pressure?' teaser points between holes 1 and 2 and is never paid off explicitly.",
+  "'Fastest' is asserted in text but not shown (no speed cue on the exit stream); the slow-motion scaling makes jet 1 not look obviously faster.",
+  "The semicircle act is dense: 'Halve each reach, lift it to its hole' runs in ~1.7 s across five folding rods, then the sweeping hole and diameter labels; a first-time viewer may not follow why halving matters.",
+  "Artwork is clean but flat; the tank occupies the left quarter and the right half of the frame is empty background for the first ~3 s. Landing markers 2/3 sit at x~970, a few px past the 960 safe line (non-blocking)."
+ ],
+ "notes": "Specs: 1080x1920, 30 fps H.264, bt709, AAC 48 kHz stereo, 18.63 s. Loudness measured with ebur128: -14.1 LUFS integrated, LRA 1.1 LU, true peak -2.1 dBTP (in spec). Narration (qc ASR): 'Five holes in a tank. Which jet lands farthest? The bottom one is fastest, but it lands first. The middle one wins, top and bottom land on the same spot. Have [halve] each reach, lift it to its hole. A semicircle. So the best jet lands as far as the water is deep. Send this to someone who picked the bottom hole.' Matches burned captions. Math recomputed independently: 4y(1-y) for y = 1/6..5/6 = 5/9, 8/9, 1, 8/9, 5/9, sqrt = 0.745, 0.943, 1, 0.943, 0.745; the verification record's exact, simulation and screen-model checks are sound. Pixel check on the 8.8 s frame: water surface y~679, floor y~1330 (depth ~651 px), holes every ~108.5 px; jet 1 lands ~480 px from the wall (0.74), jet 3 ~635 px (0.98). Frame-difference motion sampled every frame at 270x480: lowest stretches 1.0-1.4 s (~0.1), 13.6-14.4 s (~0.2), otherwise 0.25-2 with spikes at each pop/landing. No cropping of essential text; captions and header inside y 250-1580, x 65-960. Total 84: publishable above the 80 floor, below the 90 aim mainly because the first reveal lacks a decisive visual moment and the finale is cluttered."
+,
+ "top_fixes": [
+  "Give the first reveal a decisive moment: when jet 3 lands, drop a persistent reference (e.g. a floor tick at jet 2/4's spot, or the ghost of the bottom jet's landing) and flash the gap so 'the middle one wins' reads as a crossing event, with a hit on that frame.",
+  "Clean the finale: lay the doubled radius bar exactly on the floor ruler (or replace it with the ruler itself flashing '1 depth'), move '2 x radius = 1 depth' off the jet strokes (e.g. below the ruler or into the header), and drop the bokeh beads on jet 3; hold that clean frame under the CTA.",
+  "Tighten and fill the opening: start with the tank already full and plug 1 popping by ~0.5 s, show speed on the exit (e.g. a short speed arrow at each hole whose length is sqrt(1-y)) so 'fastest but lands first' is seen, and either pay off or remove the '<- most pressure?' teaser."
+ ]
+}

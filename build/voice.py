@@ -68,6 +68,9 @@ def norm(text):
     text = re.sub(r"\bthee\b", "the", text)                    # recogniser spelling of a stressed "the"
     text = re.sub(r"\bpies?\b", "pi", text)                   # recogniser spelling of "pi" (23 Dec, studio-buffon-v1)
     text = re.sub(r"\bpains?\b", lambda m: m.group(0).replace("ai", "a").replace("pan", "pane"), text)  # homophone "pane" (26 Dec, glass)
+    text = re.sub(r"\bsemi circle", "semicircle", text)          # recogniser hyphenates (27 Dec, jets)
+    text = re.sub(r"\bhalve\b", "have", text)                    # homophones, equated on both sides (27 Dec, jets)
+    text = re.sub(r"\bwhole\b", "hole", text)
     ords = {"1st": "first", "2nd": "second", "3rd": "third", "4th": "fourth", "5th": "fifth", "6th": "sixth",
             "7th": "seventh", "8th": "eighth", "9th": "ninth", "10th": "tenth", "12th": "twelfth"}
     text = re.sub(r"\b(\d+(?:st|nd|rd|th))\b", lambda m: ords.get(m.group(1), m.group(1)), text)  # "1 8th" (23 Dec, overhang)

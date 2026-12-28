@@ -1,0 +1,15 @@
+Torricelli's tank puzzle: 5 holes in a water tank. Which of the 5 jets lands farthest?
+
+Not hole 1 at the bottom. It leaves fastest, but with the least time to fall it lands first. Measured in water depths (the height of the water surface above the floor), the reaches are 0.75, 0.94, 1.00, 0.94, 0.75. Hole 3 in the middle wins, and holes 1 and 5 land on the same spot.
+
+Why: a hole at height y gives a reach of 2 times the square root of y(1 - y). Halve each reach and stand it at its hole: the 5 ends sit on 1 semicircle with the water column as its diameter. Its widest point is the radius, 1/2 the depth, so the best jet lands exactly 1 water depth from the tank.
+
+Assumptions (Torricelli's law): small holes, the level held steady, no air drag, jets landing on the floor the tank stands on.
+
+Did you pick hole 1? Tell us in the comments, then send this to a friend who would have too.
+
+#physicspuzzle #torricelli #fluidmechanics #mathvideo #geometry
+
+Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.

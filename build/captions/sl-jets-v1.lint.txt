@@ -1,0 +1,7 @@
+PASS overall 98
+line 1 (125): "Torricelli's tank puzzle: 5 holes in a water tank. Which of the 5 jets lands farthest?"
+  slop: 100
+  characters: 100
+  specificity: 96
+  burstiness: 93
+  structure: 100

@@ -1,0 +1,80 @@
+{
+ "production": "studio-jets-v1",
+ "reviewer_session": "independent-reviewer-agent 2026-12-28T00:43:04Z",
+ "producer_session": "session_01GGU1R1zFL2CEJJfJx6opdL",
+ "scores": {
+  "hook": 8,
+  "originality_value": 8,
+  "math_integrity": 14,
+  "artwork": 9,
+  "animation_signature": 13,
+  "narrative_clarity": 8,
+  "typography_readability": 5,
+  "efficiency_retention": 6,
+  "payoff": 6,
+  "share_replay": 4,
+  "technical_audio": 3
+ },
+ "total": 84,
+ "hard_failures": {
+  "math_error": false,
+  "wrong_conclusion": false,
+  "misleading_graphic": false,
+  "unsupported_claim": false,
+  "unreadable_essential": false,
+  "unlicensed_asset": false,
+  "corrupted_animation": false,
+  "placeholder": false,
+  "inferior_artwork": false,
+  "slideshow_aesthetic": false,
+  "defective_transformation": false,
+  "cropped_content": false,
+  "missing_payoff": false,
+  "regression_vs_v103": false,
+  "platform_violation": false,
+  "wrong_account_config": false
+ },
+ "benchmark_comparison": "Structurally this follows V10.3 well: one question said and shown in the first second ('WHICH JET LANDS FARTHEST?') with a planted wrong intuition ('most pressure?' pointing at hole 1), a sequence of model-driven events (each jet pops, flies in true-proportion slow motion and its header value 0.75 / 0.94 / 1.00 appears only when it lands), a reveal that contradicts the intuition, then a second reveal in a new representation (halved reaches folded up to their holes, a sweeping sixth hole tracing the semicircle, and the depth gauge tipping over to land exactly on the middle splash), then one pointed CTA. Its signature is arguably more mathematical than the penny's: the semicircle is a genuine geometric explanation, not just a scale-up. Where it falls short of V10.3: the material quality is lower (the jets are thin neon strokes rather than water, the corks on the floor read as tan blobs, the tank sits at the left frame edge with its tap cut off), the opening 3.3 s before the first jet pops is slow compared with the penny's immediate growth, and the second half becomes a dense web of arcs, rods and a semicircle in which the final 'best reach = water depth' moment lands quickly and competes with the CTA. Net: solid, correct, distinctive work a few points below the benchmark.",
+ "frames_inspected": [
+  "0.0: header 'WHICH JET LANDS FARTHEST? / 5 holes, one tank of water / ideal jets: level held steady, no air drag'; tank filling from the brass tap (water at hole 2), holes 1-5 labelled; conservatory glazing, lantern, terracotta floor; caption 'Five holes in a tank.'; handle @805scorelab. Tank glass at x~36 px and tap cut at the left frame edge.",
+  "1.5: tank full, red arrow '<- most pressure?' at hole 1; caption 'Which jet lands farthest?'. Motion low (diff 0.5-0.8) 2.0-3.0 s.",
+  "3.6: first jet in flight then landing at 0.75 depths; header 'JET 1: 0.75 DEPTHS / fastest, but it lands first' in coral; landing marker 1.",
+  "4.6: jet 1 landed, jet 2 mid-flight; caption 'but it lands first.'; popped corks lying at the tank foot (tan blobs that briefly read like 'olo').",
+  "6.0: header 'JET 2: 0.94 DEPTHS / slower, but it falls longer'; jet 2 lands beyond jet 1.",
+  "7.5 (approx 8.0 in sheet): header 'JET 3: 1.00 DEPTH / the middle hole: farthest' gold, fading in; markers 1, 2, 3; caption 'The middle one wins.' Measured on screen: reach 3 = water depth (245 vs 247 px in a half-size frame), reach 1 = 0.74 depth.",
+  "8.6: 'JET 4: 0.94 DEPTHS / lands on jet 2's spot'; marker 4 stacked under 2; caption 'Top and bottom land'.",
+  "9.5: 'JET 5: 0.75 DEPTHS / lands on jet 1's spot'; marker 5 under 1; all five parabolas visible, crossings clean; caption 'on the same spot.'",
+  "10.6: 'HALVE EACH REACH / and lift it to its hole'; reach of jet 1 lifted off the floor as a glowing coral rod.",
+  "11.8: rods folding in half and rising: rods at holes 1, 2, 3 at half length; caption 'lift it to its hole: a semicircle.'",
+  "12.6: 'ANY HOLE, HALF ITS REACH / the tip traces a curve'; five half-reach rods; a sixth hole near the bottom sweeping upward.",
+  "13.5: sixth hole near the top, its jet and half rod drawn; gold semicircle traced from floor to surface (highest motion stretch, diff 3-4).",
+  "14.3: 'A PERFECT SEMICIRCLE / its diameter: the water depth'; labels 'radius = 1/2 depth' (touches the yellow rod and semicircle at its right end) and 'water depth' along the column; caption 'So the best jet lands as'.",
+  "14.7 (crop): depth gauge, a ticked aqua rod of length one depth, standing at the wall foot begins tipping; geometry consistent.",
+  "14.95-15.1 (crop): gauge rotating about the wall foot through 45 deg and 20 deg, passing over the semicircle; clean intermediate frames, no distortion.",
+  "15.2: 'BEST REACH = WATER DEPTH / the middle hole, in any tank'; gauge flat on the floor, its end exactly on marker 3; '1 depth' label; caption 'far as the water is deep.'",
+  "16.2-16.6: CTA 'Send this to someone / who picked the bottom hole.' (gold); sixth hole restarts its sweep near the top, jet arc re-drawn over the semicircle.",
+  "17.0: sweep continuing during CTA; final picture is dense (5 arcs, 5 rods, semicircle, gauge, sweeping jet).",
+  "18.6 (last frame): same composition, sweep near hole 2; header, '1 depth', CTA and handle all inside y 250-1600 and legible; no static end hold (diff ~2)."
+ ],
+ "strengths": [
+  "Mathematics exact and honestly framed: reaches 0.75 / 0.94 / 1.00 / 0.94 / 0.75 recomputed (2 sqrt(y(1-y)) for y = k/6), symmetric pairs 1-5 and 2-4, half reaches on the semicircle (x/2)^2 + (y-1/2)^2 = 1/4, best reach = depth; on-screen geometry measured to match; assumptions ('ideal jets: level held steady, no air drag') on screen throughout.",
+  "Strong counter-intuitive premise with the wrong answer planted visually ('most pressure?' arrow at hole 1) and refuted by the model, the headline for each jet appearing on its landing event.",
+  "Genuine signature: reaches become rods that fold and climb to their holes, a sweeping sixth hole traces the semicircle, and the depth gauge tips over onto the middle splash; transformations are clean in every intermediate frame checked.",
+  "Distinctive procedural environment (Victorian conservatory at blue hour, lantern, wet tiles with reflections) unlike anything else in the catalogue.",
+  "Audio in spec: -14.1 LUFS integrated, -2.1 dBTP, LRA 1.0 LU; narration matches captions (ASR heard 'Have each reach' for 'Halve', a voice-model artefact; caption is correct)."
+ ],
+ "weakest_points": [
+  "Slow start: the first jet only pops at ~3.3 s; 0-3.3 s is a tank filling and a static question (frame diff 0.5-0.8 between 2.0 and 3.0 s). The penny shows growth almost immediately.",
+  "Material: the jets are uniform neon strokes, not water (no thickness, droplet break-up or splash beyond small sparkles); popped corks read as tan blobs; the tank's left glass sits at x~36 and the tap is cut by the frame edge (decor, but the main object is jammed against the left margin while the right third of the frame is mostly empty glazing).",
+  "Clutter in the final act: by 15-18.7 s the frame holds 5 faint arcs, 5 rods, the semicircle, the gauge and a re-running sweep jet; the decisive 'gauge lands on marker 3' moment is short (~0.9 s) before the CTA arrives at 16.1 s and competes with it.",
+  "Logical leap: 'radius = 1/2 depth, so the best jet lands one depth away' is stated in one quick beat; the halving step (rod = half reach, so full reach = diameter) could be made explicit by doubling the middle rod back out to the floor.",
+  "Typography: the assumptions line under the header is about 28 px, below the benchmark's 34 px minimum for text that stays to the end; 'radius = 1/2 depth' touches the yellow rod and the semicircle; '1 depth' sits tight above the CTA box.",
+  "Share/replay: the CTA is apt but the landing markers stacked vertically ('1 over 5') are small (about 30 px), so 'same spot' is easier to hear than to see on a phone."
+ ],
+ "top_fixes": [
+  "Pop the first jet within 1.2-1.5 s (fill the tank faster or start full) and keep the 'most pressure?' bait as the jet leaves; this tightens the hook and removes the 2.0-3.0 s low-motion stretch.",
+  "Give the climax room and clarity: after the half rods trace the semicircle, double the middle rod back out to the floor (half reach x 2 = diameter) as the gauge tips, fade the other arcs and rods to 25 percent, hold 'BEST REACH = WATER DEPTH' with the gauge on marker 3 for ~1.2 s, then bring in the CTA (and freeze the sweep instead of re-running it under the CTA).",
+  "Upgrade the material and framing: render jets as tapered water streams with highlights, droplet break-up near the floor and a visible splash at each marker; move the tank 60-80 px right so the glass and tap clear the x 65 margin; raise the assumptions line to 34 px and nudge 'radius = 1/2 depth' clear of the rod."
+ ],
+ "notes": "Specs: 1080x1920, 30 fps H.264, AAC 48 kHz stereo, 18.73 s. Loudness -14.1 LUFS integrated, LRA 1.0 LU, true peak -2.1 dBTP. Narration (qc ASR): 'Five holes in a tank. Which jet lands farthest? The bottom one is fastest, but it lands first. The middle one wins. Top and bottom land on the same spot. Have [Halve] each reach, lift it to its hole, a semicircle. So the best jet lands as far as the water is deep. Send this to someone who picked the bottom hole.' Matches burned captions. Math independently recomputed: 4y(1-y) for y = 1/6..5/6 = 5/9, 8/9, 1, 8/9, 5/9 -> 0.745, 0.943, 1, 0.943, 0.745 (labels 0.75, 0.94, 1.00 correct); half-reach semicircle identity exact; speed^2 ~ 1-y, fall time^2 ~ y, so bottom fastest and lands first. On-screen measurement in half-size frames: depth 247 px, reach 3 = 245 px, reach 1 = 182 px (0.74), semicircle radius ~124 px, gauge end on marker 3. Motion sampled every 0.25 s: minimum 0.51 at 4.0 s, low stretch 2.0-3.0 s, otherwise continuous; no static end hold. No essential text outside y 250-1580 / x 65-960; tank glass and tap (decor/object edge) extend left of x 65. Total 84: publishable above the 80 floor, below the 90 aim mainly for the slow open, neon-line jets and the crowded, quick climax."
+}
