@@ -3712,9 +3712,10 @@
       "ground": null,
       "grid_position": null,
       "ai_generated": true,
-      "published_id": null,
+      "published_id": "17943183756413820",
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "published_at_utc": "2026-12-28T23:01:00+00:00"
     },
     {
       "id": "sl-bounce-v1",
