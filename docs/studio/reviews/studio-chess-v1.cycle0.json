@@ -1,0 +1,72 @@
+{
+  "production": "studio-chess-v1",
+  "reviewer_session": "independent-reviewer-agent 2026-12-29T18:49:35Z",
+  "producer_session": "session_01GGU1R1dqjtRrytb4rEArcG",
+  "scores": {
+    "hook": 8,
+    "originality_value": 7,
+    "math_integrity": 14,
+    "artwork": 10,
+    "animation_signature": 13,
+    "narrative_clarity": 8,
+    "typography_readability": 5,
+    "efficiency_retention": 6,
+    "payoff": 6,
+    "share_replay": 4,
+    "technical_audio": 3
+  },
+  "total": 84,
+  "hard_failures": {
+    "math_error": false,
+    "wrong_conclusion": false,
+    "misleading_graphic": false,
+    "unsupported_claim": false,
+    "unreadable_essential": false,
+    "unlicensed_asset": false,
+    "corrupted_animation": false,
+    "placeholder": false,
+    "inferior_artwork": false,
+    "slideshow_aesthetic": false,
+    "defective_transformation": false,
+    "cropped_content": false,
+    "missing_payoff": false,
+    "regression_vs_v103": false,
+    "platform_violation": false,
+    "wrong_account_config": false
+  },
+  "benchmark_comparison": "Like V10.3, the film asks one question in the first second, runs a live counter that matches the model (64, 113, 149, ... 204, each k x k square highlighted as it is found) and then escalates into a second, bigger image: the found squares' centres literally rise into a stepped 8-level pyramid of 204 blocks via a real camera swing, which is a cleverer and more original second reveal than most studio films. It falls short of the 90 benchmark because the premise is a famous textbook puzzle, the hook frame prints the solving formula before the viewer can guess, the board's cells render about 94 x 79 px (visibly rectangular 'squares' in a film about squares), the middle counting act turns into a dense, hard-to-parse field of overlapping brown markers while the caption is stuck on '3 by 3, 36.' for over 3 s, and the last 4 s idle on a slowly orbiting pyramid with a CTA crammed against its box edge. Math, sync and audio are at benchmark level. Net 84.",
+  "frames_inspected": [
+    "0.0 s: board tilted in perspective on dark felt, HUD 'HOW MANY SQUARES? / an 8 x 8 chessboard: guess first / a k x k square fits (9 - k) x (9 - k) ways' (formula shown before the guess); caption 'How many squares are on a chessboard?' karaoke; handle @805scorelab at y 1575",
+    "0.8 s: board settled flat; playing area about 755 x 630 px, so each cell is about 94 x 79 px, visibly not square",
+    "1.7 s: 'SQUARES FOUND: 1 / 1 x 1: 1 of 8 x 8 = 64', first cell lit; caption 'Not 64.'",
+    "3.0 s: 'SQUARES FOUND: 64 / 1 x 1: 64 of 8 x 8 = 64', an orange marker on every cell centre; caption 'Count every size.'",
+    "4.0 s: 'SQUARES FOUND: 65 / 2 x 2: 1 of 7 x 7 = 49', first 2 x 2 outline glowing at top left; caption '2 by 2 fits 49 ways,'",
+    "5.5 s (sheet): 2 x 2 complete at 113, markers at grid intersections; counter consistent with 64 + 49",
+    "6.3 s: 'SQUARES FOUND: 116 / 3 x 3: 3 of 6 x 6 = 36', 3 x 3 outline (a rectangle on screen) sweeping; markers start stacking and overlapping; caption '3 by 3, 36.'",
+    "7.4 s: 'SQUARES FOUND: 153 / 4 x 4: 4 of 5 x 5 = 25' (149 + 4 correct); 4 x 4 highlight about 390 x 320 px; caption still '3 by 3, 36.'",
+    "8.6 s: 'SQUARES FOUND: 191 / 6 x 6: 1 of 3 x 3 = 9' (190 + 1 correct); board a dense lattice of brown markers, hard to read at phone size; caption still '3 by 3, 36.'",
+    "9.2 s: 'SQUARES FOUND: 200 / 7 x 7: 1 of 2 x 2 = 4' (199 + 1 correct), 7 x 7 outline plus glow at its centre",
+    "9.8 s: threshold slam: '204 SQUARES / 64 + 49 + 36 + 25 + 16 + 9 + 4 + 1', all markers turn gold with centre-weighted brightness; caption '204 squares.'; frame-difference spike (flash) at 9.7 s",
+    "10.8-11.3 s: gold ring pulse around the board; HUD becomes 'ONE BLOCK PER SQUARE / level k: every k x k square / 1 + 4 + 9 + ... + 64 = 8 x 9 x 17 / 6' (= 204, correct)",
+    "11.8 s: camera swing: board rotates into isometric view, markers become raised blocks in rows; momentarily reads as a messy striped mat; bokeh night background appears",
+    "12.2 s (strip): isometric slab of 64 blocks labelled 64, floating column of smaller blocks above the centre",
+    "12.8 s: level 2 (49) laid as a 7 x 7 slab, remaining blocks hovering as a sparse lattice above",
+    "14.0 s: five levels labelled 64, 49, 36, 25, 16, top level 4 x 4, small blocks still settling; brief near-still beats of about 0.4 s between level drops",
+    "16.1 s: complete stepped pyramid with labels 1, 4, 9, 16, 25, 36, 49, 64 (edge counts checked: base 8 blocks per side, top 1); HUD '204 BLOCKS = 204 SQUARES / 1 + 4 + ... + 64 / a square pyramid: 8 levels, 204 blocks'; caption 'A pyramid of 204.'",
+    "18.5 s: slow orbit of the same pyramid; CTA 'Send this to someone / who said 64.' with the first line touching the top edge of the caption box",
+    "19.8 s: end frame, glow pulse over the pyramid, same CTA; nothing new since 16 s; handle present"
+  ],
+  "weakest_points": [
+    "The board's cells are rendered about 94 x 79 px (playing area about 755 x 630), so every highlighted 'square' (e.g. the 4 x 4 outline at 7.4 s, about 390 x 320 px) is visibly a rectangle in a film whose whole subject is squares. Render the flat board with square cells (or keep a clear perspective tilt with converging edges) so the outlines read as squares.",
+    "The middle act (6-9.5 s) is hard to follow: sizes 4 x 4 to 8 x 8 are counted only by the small HUD while the caption sits on '3 by 3, 36.' for about 3.4 s, and the centre markers of all sizes pile into a dense, overlapping brown field with no visible structure. Narrate or caption the remaining sizes ('4 by 4, 25 ... the whole board, 1'), fade or dim earlier markers, and colour each size's markers by level so the future pyramid layers are legible before the swing.",
+    "Hook and ending leave value on the table: the very first frame prints 'a k x k square fits (9 - k) x (9 - k) ways', giving away the method before the 'guess first' prompt; and 16-19.9 s is about 4 s of the same pyramid orbiting with glow pulses while the CTA's first line is jammed against the top of its box. Hide the formula until the 2 x 2 count, and end sooner or on a fresh image (e.g. a top-down view of the pyramid showing it is the board) with the CTA given its own clear band."
+  ],
+  "strengths": [
+    "Genuinely clever second reveal: one block on the centre of every found square, one level per size, becomes a stepped 8-level pyramid, a visual proof that 204 = 1 + 4 + ... + 64",
+    "Live, model-driven count: every square is highlighted as it is found and the HUD running totals (64, 113, 149, 153, 191, 200, 204) are all correct",
+    "Real camera move (flat board to isometric) linking the two acts without a cut or dissolve",
+    "All on-screen math verified: (9 - k)^2 per size, 204 total, 8 x 9 x 17 / 6 = 204, pyramid level counts and edge lengths",
+    "Premium textured board, warm gold pyramid on felt with bokeh; handle on every frame, essential text inside the safe area",
+    "Narration synced with karaoke captions and sound hits; -14.2 LUFS integrated, -2.1 dBTP, LRA 1.9 LU"
+  ]
+}

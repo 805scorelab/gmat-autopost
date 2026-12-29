@@ -1068,6 +1068,25 @@
    "review": "docs/studio/reviews/studio-wait-v1.json (final master = cycle 1, 81); cycle0 78 (studio-wait-v1.cycle0.json), cycle2 79 (studio-wait-v1.cycle2.json; its MP4 not kept, build/studio/wait_v1.py is at the cycle-1 state)",
    "lessons": "Reviewers fault an act that explains after the biggest reveal: the state board (one hopping token per lane) read as a quieter second act; keep the counted objects on screen and explain through them, or end on the leveled result. One colour must mean one thing (chips gold H / teal T; lane tints on blocks and tokens confused it). Kokoro hears 'tie' as 'Thai', 'takes' as 'take', 'one in four' as 'one and four'. Sub-pixel columns read as barcode noise: cap the column count or group games. Narrow hold windows appear between scripted events: add a continuous idle motion (slow coin turn, token hover).",
    "scheduled_utc": "2026-12-30T02:00:00Z"
+  },
+  {
+   "production": "studio-chess-v1",
+   "post_id": "sl-chess-v1",
+   "concept": "How many squares are on a chessboard? Not 64: a k x k square fits (9 - k)^2 ways, 64 + 49 + 36 + 25 + 16 + 9 + 4 + 1 = 204; a block on the centre of every square, one level per size, stacks into a square pyramid of 204 blocks",
+   "pillar": "D patterns and proofs without words (square pyramidal numbers, counting by size)",
+   "hook": "How many squares are on a chessboard? (the obvious answer, 64, is wrong: 204)",
+   "mechanism": "the 64 cells light in a ripple, an outline grows from one cell to the whole board, then a gold k x k frame glides over every place a k x k square fits; each stop drops a token on that square's centre, one level up per size, earlier sizes step back, so each size leaves a (9 - k) x (9 - k) lattice; a running sum builds under the board and lands on 204 with the whole-board frame; the camera swings from above to a three-quarter view and every token grows into a block: the eight lattices are a stepped pyramid of 204 blocks with level counts 64 to 1, a gold glint climbs the levels under the CTA",
+   "environment": "stone chess table in a city park at night: inlaid cream and forest-green marble, brass-lined walnut border, speckled wet granite with lamp sheen, warm and cool lamp bokeh behind dark foliage",
+   "palette": "green and cream marble/walnut/brass/granite/copper-red to pale-gold level colours/ivory",
+   "cta": "Send this to someone who said 64.",
+   "status": "scheduled",
+   "verification": "docs/studio/verification/studio-chess-v1.md",
+   "performance": {},
+   "duration_s": 19.99,
+   "review": "docs/studio/reviews/studio-chess-v1.json (final master = cycle 2, 85); cycle0 84 (studio-chess-v1.cycle0.json), cycle1 85 (studio-chess-v1.cycle1.json)",
+   "distinct_because": "sum of squares counted on a board and stacked into a pyramid; studio-cubes-v1 is the sum of cubes split into layers",
+   "lessons": "A slight oblique view made the cells read as rectangles in a film about squares: keep a true top view when shape is the claim. word_t prefix '4' matches '49' first (use nth). Kokoro drops the word after 'square' ('Give every square a block', 'Each square gets'); the recogniser glued 'sixteen, nine' into 169 and collapsed the word times (put a word between them). A running-sum ribbon under the board gave the fast sizes (4 x 4 to 8 x 8) a readable home, but reviewers still found stacked tokens of different sizes noisy by 3 x 3 and wanted the lattice idea shown with one solid frame; the pyramid growth should be one smooth motion with a sound per level.",
+   "scheduled_utc": "2026-12-30T17:30:00Z"
   }
  ]
 }

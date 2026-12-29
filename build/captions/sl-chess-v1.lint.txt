@@ -1,0 +1,7 @@
+PASS overall 99
+line 1 (125): 'How many squares on a chessboard? Not 64. Count every size and you get 204.'
+  slop: 100
+  characters: 100
+  specificity: 93
+  burstiness: 100
+  structure: 100

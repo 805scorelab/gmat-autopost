@@ -1,0 +1,17 @@
+How many squares on a chessboard? Not 64. Count every size and you get 204.
+
+An 8 x 8 board has 64 small squares, but bigger squares made of whole cells count too. A 2 x 2 square fits in 7 x 7 = 49 places, a 3 x 3 in 6 x 6 = 36, and a k x k square in (9 - k) x (9 - k) places, down to the 1 whole board.
+
+64 + 49 + 36 + 25 + 16 + 9 + 4 + 1 = 204 squares.
+
+Put one block on the centre of every square, one level per size, and the eight layers stack into a square pyramid of 204 blocks: 1 + 4 + 9 + ... + 64 = 8 x 9 x 17 / 6.
+
+Assumptions: squares are made of the board's own cells and sides follow the grid lines (no tilted squares).
+
+How many squares hide on a 10 x 10 board? Answer in the comments, then send this to someone who said 64.
+
+#chessboardpuzzle #countingsquares #mathpuzzle #mathvideo #sumofsquares
+
+Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.

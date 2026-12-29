@@ -1,0 +1,71 @@
+{
+  "production": "studio-chess-v1",
+  "reviewer_session": "independent-reviewer-agent 2026-12-29T19:13:23Z",
+  "producer_session": "session_01GGU1R1dqjtRrytb4rEArcG",
+  "scores": {
+    "hook": 9,
+    "originality_value": 7,
+    "math_integrity": 15,
+    "artwork": 10,
+    "animation_signature": 12,
+    "narrative_clarity": 8,
+    "typography_readability": 5,
+    "efficiency_retention": 6,
+    "payoff": 6,
+    "share_replay": 4,
+    "technical_audio": 3
+  },
+  "total": 85,
+  "hard_failures": {
+    "math_error": false,
+    "wrong_conclusion": false,
+    "misleading_graphic": false,
+    "unsupported_claim": false,
+    "unreadable_essential": false,
+    "unlicensed_asset": false,
+    "corrupted_animation": false,
+    "placeholder": false,
+    "inferior_artwork": false,
+    "slideshow_aesthetic": false,
+    "defective_transformation": false,
+    "cropped_content": false,
+    "missing_payoff": false,
+    "regression_vs_v103": false,
+    "platform_violation": false,
+    "wrong_account_config": false
+  },
+  "benchmark_comparison": "The film follows the V10.3 template closely: one question said and shown in the first second ('HOW MANY SQUARES? ... guess first'), a live counter driven by a model (SQUARES FOUND ticks 31, 79, 113, 149 ... 204, every HUD value I checked equals the running total), a headline that fires only when the count completes (204 SQUARES at about 10.2 s), then a second reveal in a new representation (markers rising into an 8-level square pyramid) and a share CTA that pays back the wrong guess ('who said 64'). Math, captions sync and loudness are at benchmark level. It falls short of the 90 benchmark because the middle act is visually weaker than V10.3's growing disc: from 2 x 2 upward the found squares are only faint glowing outlines over a board that fills with overlapping offset markers, so a viewer cannot see why a k x k square fits (9 - k)^2 ways; the sizes 3 x 3 to 8 x 8 pass in about five seconds; the board-to-pyramid cut also swaps the whole world (grey paper to dark bokeh) rather than transforming one object; and the pyramid, while clean and correct, is a known image (square pyramidal numbers) rather than an escalation of V10.3's scale. Net: a solid 85, not a 90.",
+  "frames_inspected": [
+    "0.0 s: first frame: HUD 'HOW MANY SQUARES? / an 8 x 8 chessboard: guess first / squares made of whole cells, any size'; marbled green/ivory board in walnut frame, slightly rotated and settling; karaoke caption 'How many squares are on a chessboard?'; handle @805scorelab at y 1575",
+    "1.3-1.7 s: board settles flat, about 0.4 s nearly static (only hold near the hook), still no count",
+    "2.2 s: 'SQUARES FOUND: 31 / 1 x 1: 31 of 8 x 8 = 64'; I counted 24 + 7 = 31 orange markers, sweep row by row with gold cell outlines; caption 'Not 64.'",
+    "3.2 s: '2 x 2: 15 of 7 x 7 = 49', total 79 = 64 + 15; 1 x 1 markers dim to brown, 2 x 2 markers sit on grid corners, one 2 x 2 outline glows at rows 3-4; strip shows '64'",
+    "4.4 s: 113 = 64 + 49, 49 orange corner markers (7 x 7) counted; strip '64 + 49'; caption '2 by 2 fits 49 ways, 3 by 3,'",
+    "6.0 s: 'SQUARES FOUND: 149 / 3 x 3: 36 of 6 x 6 = 36' but strip still reads '64 + 49' (the + 36 term appends only when 4 x 4 starts, about 0.5 s late); a 3 x 3 outline glows bottom right",
+    "8.0 s: 193 = 190 + 3, '6 x 6: 3 of 3 x 3 = 9', strip '64 + 49 + 36 + 25 + 16'; board dense with offset marker pairs, 6 x 6 outline barely legible",
+    "9.8 s: 203 = 199 + 4, '7 x 7: 4 of 2 x 2 = 4', strip through '+ 4'; four gold centre markers",
+    "10.2 s: threshold: 'SQUARES FOUND: 204 / 8 x 8: 1 of 1 x 1 = 1', board flashes ivory, '+ 1' lands with a glint; caption '204 squares.'",
+    "11.0 s: headline '204 SQUARES / every size, 1 x 1 up to 8 x 8'; strip '64 + 49 + 36 + 25 + 16 + 9 + 4 + 1 = 204' (sum verified); gold ring pulse",
+    "11.7 s: HUD 'ONE BLOCK PER SQUARE / level k: every k x k square / 1 + 4 + 9 + ... + 64 = 8 x 9 x 17 / 6' (= 204, verified); large gold ring expands past frame edges",
+    "11.6-12.3 s (10 fps sheet): camera tilts the board into isometric, 1 x 1 markers fuse into a solid 8 x 8 slab, the checker vanishes; background switches from grey paper to dark bokeh in about 0.3 s",
+    "12.6 s: 8 x 8 slab labelled 64, upper-level markers float as small cubes stacked above their centres (reads as sprinkles for about 1 s)",
+    "13.5 s: layers 64, 49, 36 formed (8, 7, 6 blocks per edge counted), remaining levels still small floating cubes; layer growth is stepped with 0.2-0.3 s freezes between layers",
+    "15.7 s: layers labelled 64 / 49 / 36 / 25 / 16 / 9 / 4 in order, 1 x 1 top block still small and inset; caption 'A pyramid of 204.'",
+    "16.4 s: complete 8-level pyramid with label 1, light sweep; HUD '204 BLOCKS = 204 SQUARES / 1 + 4 + 9 + 16 + 25 + 36 + 49 + 64 / a square pyramid: 8 levels, 204 blocks'",
+    "17.0-17.6 s: CTA caption fades in 'Send this to someone who said 64.' (first as one grey line, then two lines with gold second line); camera begins slow orbit",
+    "19.9 s: end: orbit about 25 degrees, pyramid lit warm, labels 64-1 inside safe area (64 at x about 150), handle present; slow settle, no dead hold at the end"
+  ],
+  "weakest_points": [
+    "The counting act from 2 x 2 to 8 x 8 does not show the idea it narrates: each found square is only a faint glowing outline that flashes for a few frames, while the board fills with overlapping, offset marker pairs that read as noise by 3 x 3. A viewer cannot see why a k x k square fits (9 - k) x (9 - k) ways. Slide one bright, solid k x k frame across the board for 2 x 2 and 3 x 3 (one row of slides, then the rest fast) and keep only the current size's markers visible, dimming or hiding earlier sizes.",
+    "Pacing is uneven: sizes 3 x 3 to 8 x 8 (about 130 squares) pass in about 5 s, faster than the narration can be followed, and then the pyramid grows in stepped bursts with short freezes between layers (13-16 s). Give 3 x 3 a beat longer, let 4 x 4 to 8 x 8 run fast, and make the layer growth one smooth continuous build with a docking sound per layer.",
+    "The board-to-pyramid transition swaps the world rather than transforming one object: the background cuts from grey paper to dark bokeh in about 0.3 s, the checkerboard disappears under the slab, and the upper-level markers hover as small floating cubes for about 1 s before growing, with the single top block inset and undersized until 16 s. Keep one environment (or crossfade the background slowly), let the board stay visible under the first layer, and lift each level's markers as full-size blocks that dock. Also make the running-sum strip append each term the moment its size completes (at 149 it still reads 64 + 49)."
+  ],
+  "strengths": [
+    "Instant, familiar hook with an explicit 'guess first' and a CTA that pays back the wrong answer ('who said 64')",
+    "Every number on screen checks: per-size counts 64, 49, 36, 25, 16, 9, 4, 1; partial HUD totals (31, 79, 113, 149, 193, 203) match the running sums; 8 x 9 x 17 / 6 = 204; pyramid layers carry 8, 7, ..., 1 blocks per edge",
+    "Threshold headline '204 SQUARES' fires exactly when the 8 x 8 square is counted, with a flash and sound",
+    "The second reveal is a genuine new representation of the same count (one block per square centre, one level per size), mathematically exact and a satisfying final image",
+    "Clean art direction: textured marble board, walnut frame, warm-graded isometric blocks with layer labels, gentle final orbit",
+    "Narration in sync with karaoke captions; -14.1 LUFS integrated, -2.1 dBFS true peak; handle on every frame; essential text inside the safe area; no em dashes"
+  ]
+}

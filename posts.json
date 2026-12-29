@@ -3872,6 +3872,25 @@
       "published_id": null,
       "attempts": 0,
       "last_error": null
+    },
+    {
+      "id": "sl-chess-v1",
+      "type": "reel",
+      "series": "805 Score Lab",
+      "scheduled_utc": "2026-12-30T17:30:00Z",
+      "studio": "studio-chess-v1",
+      "approval": "docs/studio/approvals/sl-chess-v1.json",
+      "media_branch": "media/sl-chess-v1",
+      "video": "sl-chess-v1.mp4",
+      "cover": "sl-chess-v1-cover.jpg",
+      "audio": "voiced",
+      "caption_file": "build/captions/sl-chess-v1.clean.txt",
+      "ground": null,
+      "grid_position": null,
+      "ai_generated": true,
+      "published_id": null,
+      "attempts": 0,
+      "last_error": null
     }
   ]
 }
