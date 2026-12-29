@@ -513,6 +513,18 @@
      "likes": 10,
      "comments": 0,
      "follows": "not reported for Reels"
+    },
+    "72h": {
+     "source": "docs/daily/performance.json updated 2026-12-29T08:17Z",
+     "hours_live": 86.8,
+     "reach": 1138,
+     "views": 1472,
+     "avg_watch_ms": 10492,
+     "shares": 0,
+     "saves": 0,
+     "likes": 10,
+     "comments": 0,
+     "follows": "not reported for Reels"
     }
    },
    "lessons": "Cycles 80 / 80 / 83. Fixes that moved the score: halves kept inside the frame, the counter tied to completed shuffles with gold markers on cards at home, a visible lap count for the gold card, seat labels outside the ring. Remaining gaps: no single card followed from the deck into the ring, hops crowded (8 in 3.5 s), plain flat velvet.",
@@ -540,6 +552,18 @@
     "24h": {
      "source": "docs/daily/performance.json updated 2026-12-27T07:23Z",
      "hours_live": 32.4,
+     "reach": 1330,
+     "views": 1793,
+     "avg_watch_ms": 11792,
+     "shares": 1,
+     "saves": 0,
+     "likes": 11,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    },
+    "72h": {
+     "source": "docs/daily/performance.json updated 2026-12-29T08:17Z",
+     "hours_live": 81.3,
      "reach": 1330,
      "views": 1793,
      "avg_watch_ms": 11792,
@@ -578,6 +602,18 @@
      "reach": 1191,
      "views": 1409,
      "avg_watch_ms": 10184,
+     "shares": 0,
+     "saves": 1,
+     "likes": 4,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    },
+    "72h": {
+     "source": "docs/daily/performance.json updated 2026-12-29T08:17Z",
+     "hours_live": 78.3,
+     "reach": 1193,
+     "views": 1411,
+     "avg_watch_ms": 10185,
      "shares": 0,
      "saves": 1,
      "likes": 4,
@@ -754,6 +790,18 @@
      "likes": 8,
      "comments": 0,
      "follows": "not reported for Reels"
+    },
+    "24h": {
+     "source": "docs/daily/performance.json updated 2026-12-29T08:17Z",
+     "hours_live": 38.8,
+     "reach": 1171,
+     "views": 1516,
+     "avg_watch_ms": 10482,
+     "shares": 0,
+     "saves": 0,
+     "likes": 8,
+     "comments": 0,
+     "follows": "not reported for Reels"
     }
    },
    "distinct_because": null,
@@ -785,6 +833,18 @@
      "reach": 1196,
      "views": 1620,
      "avg_watch_ms": 11768,
+     "shares": 0,
+     "saves": 0,
+     "likes": 7,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    },
+    "24h": {
+     "source": "docs/daily/performance.json updated 2026-12-29T08:17Z",
+     "hours_live": 33.3,
+     "reach": 1203,
+     "views": 1630,
+     "avg_watch_ms": 11697,
      "shares": 0,
      "saves": 0,
      "likes": 7,
@@ -826,6 +886,18 @@
      "likes": 12,
      "comments": 0,
      "follows": "not reported for Reels"
+    },
+    "24h": {
+     "source": "docs/daily/performance.json updated 2026-12-29T08:17Z",
+     "hours_live": 30.3,
+     "reach": 1522,
+     "views": 2036,
+     "avg_watch_ms": 13095,
+     "shares": 0,
+     "saves": 2,
+     "likes": 12,
+     "comments": 0,
+     "follows": "not reported for Reels"
     }
    },
    "duration_s": 19.93,
@@ -849,7 +921,20 @@
    "cta": "Send this to someone who said 32.",
    "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-cake-v1.md",
-   "performance": {},
+   "performance": {
+    "early": {
+     "source": "docs/daily/performance.json updated 2026-12-29T08:17Z",
+     "hours_live": 14.8,
+     "reach": 1102,
+     "views": 1476,
+     "avg_watch_ms": 12094,
+     "shares": 0,
+     "saves": 0,
+     "likes": 4,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    }
+   },
    "duration_s": 19.17,
    "review": "docs/studio/reviews/studio-cake-v1.json (final master, 85 = cycle 0); cycle1 83 (studio-cake-v1-cycle1.json), cycle2 84 (studio-cake-v1-cycle2.json), neither kept",
    "approval": "docs/studio/approvals/sl-cake-v1.json",
@@ -871,7 +956,20 @@
    "cta": "Send this to someone who picked the bottom hole.",
    "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-jets-v1.md",
-   "performance": {},
+   "performance": {
+    "early": {
+     "source": "docs/daily/performance.json updated 2026-12-29T08:17Z",
+     "hours_live": 9.3,
+     "reach": 1318,
+     "views": 1769,
+     "avg_watch_ms": 12183,
+     "shares": 0,
+     "saves": 0,
+     "likes": 1,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    }
+   },
    "duration_s": 18.64,
    "review": "docs/studio/reviews/studio-jets-v1.json (final master = cycle 2, 84); cycle0 84 (studio-jets-v1-cycle0.json), cycle1 84 (studio-jets-v1-cycle1.json)",
    "lessons": "Three fresh reviews all 84, no hard failure. Praised: correct physics drawn to scale (landing points measured in pixels match the model), the tipping depth gauge, the semicircle sweep. Cycle fixes (earlier first jet, gold +0.06 gap bar, speed arrows, doubled radius on the floor, cleaner finale) each traded one gap for another and never moved the total: a sequential list of five similar events (jets one by one) reads as a list; the first reveal's margin (0.06) is too small to feel like a win. Next time: release all jets together for a single decisive picture, keep labels off busy streams, and make diameter-type labels exactly match the drawn geometry (the depth bar ran through the base plate).",
@@ -893,7 +991,20 @@
    "cta": "Send this to someone who said never.",
    "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-bounce-v1.md",
-   "performance": {},
+   "performance": {
+    "early": {
+     "source": "docs/daily/performance.json updated 2026-12-29T08:17Z",
+     "hours_live": 6.3,
+     "reach": 1491,
+     "views": 2045,
+     "avg_watch_ms": 13441,
+     "shares": 0,
+     "saves": 0,
+     "likes": 13,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    }
+   },
    "duration_s": 19.41,
    "review": "docs/studio/reviews/studio-bounce-v1.json (final master = cycle 2, 83); cycle0 82 (studio-bounce-v1-cycle0.json), cycle1 81 (studio-bounce-v1-cycle1.json)",
    "lessons": "Three fresh reviews 82, 81, 83, no hard failure; math_integrity 13-14. Praised: the self-similar graph zoom (every bounce looks like the last while the clock creeps toward 3), exact on-screen numbers, real court markings. cycle0 gaps: no silent hold on the payoff, morph from the area under each arc (wrong quantity: arc area shrinks by 1/8, durations by 1/2), handle below 1580. cycle1 (durations from the ruler morph into tiles, 1.15 s pause before the CTA, handle at 1576) 81: slow 2x opening, ghost arcs over the tiles, three-line hook card. cycle2 (1.3x slow motion so the zoom starts by 3.5 s, arcs fade out before the tiles, one-line hook, labels drawn over flying pieces) 83. Remaining: the payoff act loses the ball and pauses between tile fills; no silence at the stop; a ruler label names the previous flight while the header names the current bounce. Next: keep the counted object in the payoff act, give the threshold a silent beat, and label the current event, not the last one.",
