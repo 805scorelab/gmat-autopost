@@ -1,0 +1,7 @@
+PASS overall 92
+line 1 (125): 'Reuleaux triangle: a roller that is not round carries a slab perfectly level, then drills a square hole.'
+  slop: 100
+  characters: 100
+  specificity: 60
+  burstiness: 99
+  structure: 100

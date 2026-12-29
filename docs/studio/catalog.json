@@ -869,7 +869,7 @@
    "environment": "Victorian conservatory at blue hour: wrought-iron glazing bars against deep blue dusk, hanging ferns, a brass lantern, a tall glass water column with brass bands, cork stoppers and a brass tap, wet terracotta floor tiles mirroring the jets",
    "palette": "dusk navy/aqua water/brass/coral, aqua and gold jet markers/terracotta",
    "cta": "Send this to someone who picked the bottom hole.",
-   "status": "scheduled",
+   "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-jets-v1.md",
    "performance": {},
    "duration_s": 18.64,
@@ -877,7 +877,9 @@
    "lessons": "Three fresh reviews all 84, no hard failure. Praised: correct physics drawn to scale (landing points measured in pixels match the model), the tipping depth gauge, the semicircle sweep. Cycle fixes (earlier first jet, gold +0.06 gap bar, speed arrows, doubled radius on the floor, cleaner finale) each traded one gap for another and never moved the total: a sequential list of five similar events (jets one by one) reads as a list; the first reveal's margin (0.06) is too small to feel like a win. Next time: release all jets together for a single decisive picture, keep labels off busy streams, and make diameter-type labels exactly match the drawn geometry (the depth bar ran through the base plate).",
    "approval": "docs/studio/approvals/sl-jets-v1.json",
    "cover": "build/out/sl-jets-v1/sl-jets-v1-cover.jpg",
-   "scheduled_utc": "2026-12-28T23:00:00Z"
+   "scheduled_utc": "2026-12-28T23:00:00Z",
+   "published_id": "17943183756413820",
+   "published_at_utc": "2026-12-28T23:01:00+00:00"
   },
   {
    "production": "studio-bounce-v1",
@@ -916,6 +918,25 @@
    "review": "docs/studio/reviews/studio-lockers-v1.json (final master = cycle 2, 86); cycle0 82 (studio-lockers-v1.cycle0.json), cycle1 82 (studio-lockers-v1.cycle1.json)",
    "lessons": "Kokoro drops 'students', 'opens' and \"square's\" in every take: say 'kids', 'flips', 'a square has'. A threshold needs slow final events (the last four kids at 0.26-0.45 s each, count 11, 10, 9, 10) and the headline on the final door's event; per-object flash outlines during a fast-forward turn the grid into a blur, keep states crisp; lift-out transitions should not leave holes, and the receiving panels should fill as they land (tiles burst on landing). Cycle 2 gained 4 by fixing exactly the named transition and readability points; the leaving card must be clipped below the header band.",
    "scheduled_utc": "2026-12-29T17:30:00Z"
+  },
+  {
+   "production": "studio-drill-v1",
+   "post_id": "sl-drill-v1",
+   "concept": "The Reuleaux triangle: a roller that is not round carries a slab perfectly level (constant width: the slab stays exactly 1 width high while the roller's centre bobs between 0.42 and 0.58 widths), and turning inside a square it drills a nearly square hole, cutting 2 sqrt 3 + pi/6 - 3 = 98.8% of the square (a round drill of the same width cuts 78.5%)",
+   "pillar": "B geometry in motion (curves of constant width, Reuleaux triangle, Watts square drill)",
+   "hook": "Not round. Can it roll a slab perfectly flat? (the obvious answer, no, is wrong)",
+   "mechanism": "a granite slab with a spirit level rides on two brass Reuleaux rollers; a dashed true circle shows the corners poking out; light trails: the roller centre draws a coral wave, the slab a dead-straight gold line; the hero roller lifts out, grows, and steel jaws clamp it top and bottom while it turns a full 360 degrees (counter) with the gap fixed; side jaws close the square, an anodized plate rises, the bit plunges (its own footprint, 70.5%) and turning 120 degrees sweeps the cut live to 98.8%; the bit lifts out to show the square hole, the camera pushes into a corner and four tiny uncut corners glow gold; a dashed round drill shows 78.5%; the bit drops back and keeps turning under the CTA",
+   "environment": "precision workshop at night: deep green tool-chest drawers with chrome pulls under a warm task lamp, a hand-scraped cast-iron surface plate, turned brass rollers with lightening holes, a black granite slab, ground steel jaws, a blue anodized aluminium plate that machines to bright metal",
+   "palette": "brass/deep green/cast iron/steel/anodized blue to bright aluminium/gold and coral light trails/ivory",
+   "cta": "Send this to someone who thinks only circles roll.",
+   "status": "scheduled",
+   "verification": "docs/studio/verification/studio-drill-v1.md",
+   "performance": {},
+   "duration_s": 19.39,
+   "approval": "docs/studio/approvals/sl-drill-v1.json",
+   "review": "docs/studio/reviews/studio-drill-v1.json (final master = cycle 1, 84); cycle0 80 (studio-drill-v1.cycle0.json), cycle2 83 (studio-drill-v1.cycle2.json; its MP4 not kept, build/studio/drill_v1.py is at the cycle-2 state)",
+   "lessons": "A dashed overlay faded by drawing on the frame and mixing toward the clean copy vanished entirely (cycle 0 hook circle was invisible): draw on the layer, then mix. A comparison told only in the HUD (78.5%) earned nothing; drawn as a gold region (cut by this bit, outside the round drill's disc) it was read, but a round bit drawn in the hero's brass with its holes confused the legend (cycle 2 used plain steel). A new object that lands and sits under the CTA reads as a 0.85 s hold even though qc static_intervals misses it: start its next motion on landing. Reviewers call the Watts drill a familiar topic (originality 6-7) and the drawer wall generic: the environment should belong to the story (a real workshop with chuck and swarf).",
+   "scheduled_utc": "2026-12-29T23:00:00Z"
   }
  ]
 }

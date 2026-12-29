@@ -1,0 +1,15 @@
+Reuleaux triangle: a roller that is not round carries a slab perfectly level, then drills a square hole.
+
+Each roller is three circular arcs centred on the corners of an equilateral triangle. Its center bobs between 0.42 and 0.58 widths as it rolls, yet the slab on top stays exactly 1 width high, because the roller has the same width in every direction.
+
+Turned inside a square of the same width, it touches all 4 sides at every angle. The plunge cuts its own shape, 70.5% of the square, and 120 degrees of turning sweeps 2 x sqrt(3) + pi/6 - 3 = 98.8% of it. Only 4 tiny corners stay uncut. A round drill of the same width cuts only pi/4 = 78.5%.
+
+Assumptions: rigid shapes, rolling without slipping on a flat plate, a square exactly one width across.
+
+Guess first: which other shape could roll a slab flat? Tell us in the comments, then send this to someone who thinks only circles roll.
+
+#reuleauxtriangle #constantwidth #geometry #mathvideo #mathpuzzle
+
+Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.
