@@ -1,0 +1,13 @@
+Is n divisible by 6? A GMAT Data Sufficiency question where two weak statements make one strong answer.
+
+This is an original GMAT Data Insights data sufficiency question from 805 Score Lab. Pick your letter on slide 2 before you swipe.
+
+Choice C: both statements together. Statement (1) gives a factor 3 but n could be 3 or 6. Statement (2) says n squared is divisible by 4, so n is even, but n could be 2 or 6. Together n has a 2 and a 3, so 6 divides n.
+
+The trap answer is E: testing 3 and 2 separately and never combining the facts.
+
+For divisibility in DS, split the divisor into primes and ask which statement supplies each one. Save this for your next DS set.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+
+#DataSufficiency #GMATfocus #DataInsights #GMATprep #GMAT

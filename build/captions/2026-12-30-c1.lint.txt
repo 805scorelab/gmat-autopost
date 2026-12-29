@@ -1,0 +1,7 @@
+PASS overall 95
+line 1 (125): 'Is n divisible by 6? A GMAT Data Sufficiency question where two weak statements make one strong answer.'
+  slop: 100
+  characters: 100
+  specificity: 90
+  burstiness: 85
+  structure: 100

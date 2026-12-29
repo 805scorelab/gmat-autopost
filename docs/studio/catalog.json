@@ -891,7 +891,7 @@
    "environment": "squash court at night under one overhead spotlight with drifting dust: slate-blue plaster front wall with ball marks, red out line, service line and tin at their real heights (4.57, 1.78, 0.48 m), dark side walls, glossy maple floor boards mirroring the ball, a dark gallery ledge, a black two-yellow-dot ball",
    "palette": "slate night/coral fall/gold first bounce/aqua the rest/ivory",
    "cta": "Send this to someone who said never.",
-   "status": "scheduled",
+   "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-bounce-v1.md",
    "performance": {},
    "duration_s": 19.41,
@@ -899,7 +899,9 @@
    "lessons": "Three fresh reviews 82, 81, 83, no hard failure; math_integrity 13-14. Praised: the self-similar graph zoom (every bounce looks like the last while the clock creeps toward 3), exact on-screen numbers, real court markings. cycle0 gaps: no silent hold on the payoff, morph from the area under each arc (wrong quantity: arc area shrinks by 1/8, durations by 1/2), handle below 1580. cycle1 (durations from the ruler morph into tiles, 1.15 s pause before the CTA, handle at 1576) 81: slow 2x opening, ghost arcs over the tiles, three-line hook card. cycle2 (1.3x slow motion so the zoom starts by 3.5 s, arcs fade out before the tiles, one-line hook, labels drawn over flying pieces) 83. Remaining: the payoff act loses the ball and pauses between tile fills; no silence at the stop; a ruler label names the previous flight while the header names the current bounce. Next: keep the counted object in the payoff act, give the threshold a silent beat, and label the current event, not the last one.",
    "approval": "docs/studio/approvals/sl-bounce-v1.json",
    "cover": "build/out/sl-bounce-v1/sl-bounce-v1-cover.jpg",
-   "scheduled_utc": "2026-12-29T02:00:00Z"
+   "scheduled_utc": "2026-12-29T02:00:00Z",
+   "published_id": "18026816435985880",
+   "published_at_utc": "2026-12-29T02:01:23+00:00"
   },
   {
    "production": "studio-lockers-v1",

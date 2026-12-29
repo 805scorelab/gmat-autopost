@@ -176,3 +176,5 @@
 | 2026-12-28 | 2026-12-28-c1 | Quant | PS carousel | 12 analysts average 6 h overtime, 8 new hires 1 h: (72 + 8) / 20 = 4; trap 3.5 plain average of the averages | C |
 | 2026-12-29 | 2026-12-29-s1 | Quant | story | remainder of 2^50 by 7: powers of 2 cycle 2, 4, 1; 50 = 3 x 16 + 2, so 4; trap 2 | C |
 | 2026-12-29 | 2026-12-29-c1 | Verbal | CR inference carousel | Calder Woodworks: course -> pass, fail -> not promoted, Mara promoted, so she passed; trap A she took the course (rule run backwards) | B |
+| 2026-12-30 | 2026-12-30-s1 | Quant | story | positive x, y with xy = 24 and x - y = 5: factor pairs of 24, only 8 and 3 differ by 5, x + y = 11 (check (x + y)^2 = 25 + 96 = 121); trap 10 | C |
+| 2026-12-30 | 2026-12-30-c1 | DI | DS carousel | is positive n divisible by 6? (1) divisible by 3: 3 or 6; (2) n^2 divisible by 4 means n even: 2 or 6; together 2 x 3; trap E never combining | C |
