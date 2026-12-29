@@ -1,0 +1,17 @@
+Coin flip probability puzzle: heads, heads takes 6 flips on average, heads, tails only 4. Same odds, different wait.
+
+At any two flips, HH and HT each have a 1 in 4 chance. But the average number of flips until each first appears is different: 6 for heads, heads and 4 for heads, tails.
+
+Why: chasing HH, 1 head followed by a tail sends you back to 0. Chasing HT, after your 1st head another head keeps you at 1, and the next tail finishes. Your 1st head is never lost.
+
+We flipped 500 games for each pattern: HH took 3,007 flips (average 6.01), HT took 1,985 (average 3.97).
+
+Assumptions: a fair coin, independent flips, each of the 1,000 games flipped separately until its pattern appears.
+
+Guess how many flips HHH takes, then send this to someone who thinks the 2 are equal.
+
+#probability #coinflip #expectedvalue #mathvideo #mathpuzzle
+
+Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.

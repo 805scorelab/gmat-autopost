@@ -1,0 +1,7 @@
+PASS overall 97
+line 1 (125): 'Coin flip probability puzzle: heads, heads takes 6 flips on average, heads, tails only 4. Same odds, different wait.'
+  slop: 100
+  characters: 100
+  specificity: 100
+  burstiness: 86
+  structure: 100

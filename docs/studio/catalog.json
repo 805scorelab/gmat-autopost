@@ -939,6 +939,24 @@
    "review": "docs/studio/reviews/studio-drill-v1.json (final master = cycle 1, 84); cycle0 80 (studio-drill-v1.cycle0.json), cycle2 83 (studio-drill-v1.cycle2.json; its MP4 not kept, build/studio/drill_v1.py is at the cycle-2 state)",
    "lessons": "A dashed overlay faded by drawing on the frame and mixing toward the clean copy vanished entirely (cycle 0 hook circle was invisible): draw on the layer, then mix. A comparison told only in the HUD (78.5%) earned nothing; drawn as a gold region (cut by this bit, outside the round drill's disc) it was read, but a round bit drawn in the hero's brass with its holes confused the legend (cycle 2 used plain steel). A new object that lands and sits under the CTA reads as a 0.85 s hold even though qc static_intervals misses it: start its next motion on landing. Reviewers call the Watts drill a familiar topic (originality 6-7) and the drawer wall generic: the environment should belong to the story (a real workshop with chuck and swarf).",
    "scheduled_utc": "2026-12-29T23:00:00Z"
+  },
+  {
+   "production": "studio-wait-v1",
+   "post_id": "sl-wait-v1",
+   "concept": "Waiting for a coin pattern: heads, heads needs 6 flips on average, heads, tails needs 4, although each pair has probability 1/4 at any two flips; after one head a tail resets HH, while HT never loses its first head",
+   "pillar": "C probability and chance (pattern waiting times, first-step analysis, Markov chain)",
+   "hook": "Flip until heads, heads. Or heads, tails. Which takes longer? (the obvious answer, a tie, is wrong)",
+   "mechanism": "two silver coins flip together over two smoked-glass coin cases; each flip drops in as an enamel chip (gold H, teal T), one column per game, the pattern chips ring when a game ends; 500 seeded games per lane accelerate into a skyline and the HT case finishes first while the HH coin keeps flipping; each skyline levels out (chips spread evenly: the level is the average) and zooms: 6.01 chips against 3.97, big 6 and 4 land on the narration; the cases sink into the counter and a START / ONE H / DONE state board rises: game 1 of each lane is acted out, a tail sends the HH token down a coral chute to START, a second head only loops the HT token in place ('kept'); the averages return under the CTA",
+   "environment": "retro diner at night: glossy teal subway tiles, pink neon coffee-cup sign and cyan star, warm pendant lamp, chrome counter edge over a cherry-red ribbed front, smoked-glass coin cases in chrome frames, cream enamel state tiles",
+   "palette": "teal tile/cherry red/chrome/silver coins/gold and teal enamel chips/coral chute/ivory",
+   "cta": "Send this to someone who thinks they're equal.",
+   "status": "scheduled",
+   "verification": "docs/studio/verification/studio-wait-v1.md",
+   "performance": {},
+   "duration_s": 19.57,
+   "review": "docs/studio/reviews/studio-wait-v1.json (final master = cycle 1, 81); cycle0 78 (studio-wait-v1.cycle0.json), cycle2 79 (studio-wait-v1.cycle2.json; its MP4 not kept, build/studio/wait_v1.py is at the cycle-1 state)",
+   "lessons": "Reviewers fault an act that explains after the biggest reveal: the state board (one hopping token per lane) read as a quieter second act; keep the counted objects on screen and explain through them, or end on the leveled result. One colour must mean one thing (chips gold H / teal T; lane tints on blocks and tokens confused it). Kokoro hears 'tie' as 'Thai', 'takes' as 'take', 'one in four' as 'one and four'. Sub-pixel columns read as barcode noise: cap the column count or group games. Narrow hold windows appear between scripted events: add a continuous idle motion (slow coin turn, token hover).",
+   "scheduled_utc": "2026-12-30T02:00:00Z"
   }
  ]
 }
