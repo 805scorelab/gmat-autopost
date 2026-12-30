@@ -1,0 +1,2 @@
+# the loudness meter used by trending_audio.py on GitHub Actions (static ffmpeg, pinned by hash)
+imageio-ffmpeg==0.6.0 --hash=sha256:c7e46fcec401dd990405049d2e2f475e2b397779df2519b544b8aab515195282

@@ -73,7 +73,8 @@ jobs:
         if: github.event_name != 'workflow_dispatch' || inputs.mode == 'publish' || inputs.mode == 'audio-test'
         continue-on-error: true
         timeout-minutes: 3
-        run: pip install -q imageio-ffmpeg==0.6.0
+        run: |
+          pip install -q --no-deps --only-binary=:all: --require-hashes -r .github/scripts/meter.txt
 
       - name: Self-test (creates a container, posts nothing)
         if: github.event_name == 'workflow_dispatch' && inputs.mode == 'selftest'
