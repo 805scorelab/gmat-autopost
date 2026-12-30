@@ -125,6 +125,11 @@ class Selection(Base):
         plans, _ = self.choose(fake, measure=lambda t, s: dict(lufs=-60.0 if t["audio_id"] == "3" else -14.0, pace=1, brightness=1))
         self.assertNotIn("3", [p["audio_id"] for p in plans])
 
+    def test_a_track_too_quiet_to_be_heard_is_skipped(self):
+        self.assertTrue(T.too_quiet("voiceover", -22.8, self.cfg))
+        self.assertFalse(T.too_quiet("voiceover", -17.5, self.cfg))
+        self.assertFalse(T.too_quiet("cinematic", -17.0, self.cfg))
+
     def test_no_repeat_within_two_weeks(self):
         fake = Fake([track(3)], {"clever": [track(3)]})
         recent, old = ((NOW - timedelta(days=d)).isoformat() for d in (3, 40))
