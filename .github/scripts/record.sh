@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Commit published ids and performance files to main (after every publish round and at the end of a run).
-files=$(ls posts.json docs/daily/performance.json docs/daily/performance.md docs/daily/followers.csv 2>/dev/null)
+files=$(ls posts.json docs/daily/performance.json docs/daily/performance.md docs/daily/followers.csv docs/daily/music-performance.json 2>/dev/null)
 if [ -n "$(git status --porcelain -- $files)" ]; then
   git config user.name "github-actions[bot]"
   git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

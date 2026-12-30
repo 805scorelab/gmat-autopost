@@ -48,10 +48,24 @@ def finish(out, name, silent, parts, timeline, events, end_t, seed=7101, dips=()
         return mus * (g[:, None] if mus.ndim == 2 else g), info
     R.score_mod.compose = compose
     try:
+        if music:
+            # The same film without our score bed (narration + effects). publish.py uses it when Instagram library music
+            # is attached, so two tracks never compete. A failure here never costs the film itself.
+            try:
+                R.build_audio(out, parts, timeline, events, end_t, seed=seed, music_on=False)
+                master(out, silent, out / f"{name}-clean.mp4")
+            except Exception as error:
+                (out / f"{name}-clean.mp4").unlink(missing_ok=True)
+                print(f"no bed-free version ({error}); this film will keep its own score", file=sys.stderr)
         R.build_audio(out, parts, timeline, events, end_t, seed=seed, music_on=music)
     finally:
         R.score_mod.compose = orig
     mp4 = out / f"{name}.mp4"
+    return mp4, master(out, silent, mp4)
+
+
+def master(out, silent, mp4):
+    """limit v3master.wav and mux it onto the finished picture (stream copy); returns the loudness report"""
     for limit_db in (-2.0, -3.0, -4.0, -5.5, -7.0):
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(out / "v3master.wav"), "-af",
                         "lowpass=f=16000:poles=2,lowpass=f=16000:poles=2,"
@@ -59,7 +73,8 @@ def finish(out, name, silent, parts, timeline, events, end_t, seed=7101, dips=()
                         "-ar", "48000", str(out / "v3final.wav")], check=True)
         vdur = float(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=duration",
                                      "-of", "csv=p=0", str(silent)], capture_output=True, text=True).stdout.strip())
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(silent), "-i", str(out / "v3final.wav"), "-c:v", "copy",
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(silent), "-i", str(out / "v3final.wav"),
+                        "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy",
                         "-af", f"apad,atrim=0:{vdur:.4f}",              # audio exactly as long as the video
                         "-c:a", "aac", "-b:a", "192k", "-cutoff", "18000", "-ar", "48000", "-ac", "2", "-t", f"{vdur:.4f}",
                         "-movflags", "+faststart", str(mp4)], check=True)
@@ -67,7 +82,7 @@ def finish(out, name, silent, parts, timeline, events, end_t, seed=7101, dips=()
         if rep["true_peak"] <= -1.2:
             break
     assert rep["true_peak"] <= -1.0, f"true peak {rep['true_peak']} dBTP above -1 after limiting"
-    return mp4, rep
+    return rep
 
 
 def loudness(path):

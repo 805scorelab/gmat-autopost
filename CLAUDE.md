@@ -13,6 +13,7 @@ with GMAC. Ported from the sister page pietrocappellaro31-art/ib-autopost; nothi
 - `publish.py` runs on GitHub Actions; `posts.json` is the manifest. A post with a `published_id` is never touched again.
 - The publisher holds any Reel without a passed approval in docs/studio/approvals/. The v3 quiz Reel engine
   (build/reel3.py) is retired for publication; queued v3 Reels are marked `held` and never posted.
+- Reels carry a track from Instagram's library (trending_audio.py, docs/music.md); a music problem never stops a Reel.
 - The token never enters a conversation, a file or a log. Never queue anything while `posts.json` records `api_block`.
 - Never commit MP4s or WAVs to main: a queued Reel's video lives on a temporary `media/<id>` branch, deleted once posted.
 - Every question is original. Every Quant/DI answer is verified in code (`build/verify_math.py`). Never invent a number,

@@ -157,6 +157,19 @@ def main():
     dest = OUT / a.post_id
     dest.mkdir(parents=True, exist_ok=True)
     shutil.copy(mp4, dest / f"{a.post_id}.mp4")
+    # the same film without our score, for Instagram library music (publish.py); offered only when it passes the same
+    # technical checks and shows exactly the same picture
+    clean, spare = mp4.with_name(f"{a.production}-clean.mp4"), dest / f"{a.post_id}-clean.mp4"
+    spare.unlink(missing_ok=True)
+    if clean.exists():
+        picture = [sh("ffmpeg", "-v", "error", "-i", str(f), "-map", "0:v:0", "-c", "copy", "-f", "md5", "-").stdout
+                   for f in (mp4, clean)]
+        tc, tn, _ = technical(clean)
+        if all(tc.values()) and picture[0] and picture[0] == picture[1]:
+            shutil.copy(clean, spare)
+            print(f"bed-free version PASS; {'; '.join(tn)}")
+        else:
+            print(f"bed-free version NOT used: {[k for k, v in tc.items() if not v]}, same picture {picture[0] == picture[1]}")
     ct = a.cover_t if a.cover_t is not None else max(0.0, meas["duration_s"] - 0.5)
     sh("ffmpeg", "-y", "-loglevel", "error", "-ss", f"{ct}", "-i", str(mp4), "-frames:v", "1", "-q:v", "2",
        str(dest / f"{a.post_id}-cover.jpg"))

@@ -1,0 +1,39 @@
+{
+ "doc": "Trending Audio Engine settings. enabled=false on main (or the repository variable TRENDING_AUDIO=off) turns the music off and leaves publishing exactly as it was. See docs/music.md.",
+ "enabled": true,
+ "weights": {"trend": 0.35, "relevance": 0.30, "emotion": 0.20, "performance": 0.10, "variety": 0.05},
+ "learning": {"min_reels": 8, "full_reels": 30, "max_performance_weight": 0.20, "min_hours_live": 24},
+ "limits": {"trending_size": 150, "tier1_top": 120, "queries_per_axis": 4, "listen_top": 14, "max_attempts": 2, "cache_hours": 3, "budget_seconds": 150},
+ "variety": {"no_repeat_days": 14, "repeat_ok_performance": 0.7, "artist_days": 7},
+ "volumes": {
+  "voiceover": {"music": [8, 15], "video": 100, "gap_lu": 20},
+  "dialogue": {"music": [8, 15], "video": 100, "gap_lu": 20},
+  "tutorial": {"music": [5, 12], "video": 100, "gap_lu": 23},
+  "text_only": {"music": [30, 60], "video": 100, "gap_lu": 6},
+  "cinematic": {"music": [40, 80], "video": 100, "gap_lu": 3}
+ },
+ "blocked_words": ["explicit", "horror", "sexy", "bitch", "fuck", "shit", "drunk", "weed", "gun", "prayer", "prayers", "worship"],
+ "seasonal_words": {"halloween": [10], "christmas": [12], "xmas": [12], "santa": [12], "valentine": [2]},
+ "channels": {
+  "805scorelab": {
+   "category": "mathematics",
+   "original_sounds": false,
+   "default_topic": "puzzle",
+   "topics": [
+    {"name": "infinity", "match": ["infinity", "infinite", "forever", "harmonic", "series", "koch", "fractal", "never ends"], "topic_queries": ["atmospheric", "ambient cinematic", "space", "drone"], "mood_queries": ["wonder", "hypnotic", "ethereal", "dreamy"], "energy": 0.3},
+    {"name": "chance", "match": ["probability", "odds", "coin", "random", "chance", "dice", "shuffle"], "topic_queries": ["curious", "clever", "quirky", "electronic"], "mood_queries": ["playful", "suspense", "mystery", "groovy"], "energy": 0.6},
+    {"name": "physics", "match": ["galileo", "gravity", "laser", "bounce", "bouncing", "wheel", "torricelli", "jet", "physics", "slide", "light"], "topic_queries": ["electronic", "technology", "ambient electronic", "futuristic"], "mood_queries": ["momentum", "curious", "cinematic", "driving"], "energy": 0.7},
+    {"name": "geometry", "match": ["circle", "square", "triangle", "angle", "geometry", "area", "drill", "tiles", "chessboard"], "topic_queries": ["electronic", "technology", "clever", "minimal"], "mood_queries": ["curious", "hypnotic", "cinematic", "focus"], "energy": 0.5},
+    {"name": "puzzle", "match": ["puzzle", "paradox", "trick", "how many"], "topic_queries": ["mystery suspense", "clever", "atmospheric", "electronic"], "mood_queries": ["curious", "suspense", "cinematic", "playful"], "energy": 0.5}
+   ]
+  }
+ },
+ "category_presets": {
+  "doc": "Starting points to copy into a channel's own configuration, in that channel's own repository.",
+  "ai_automation": {"topic_queries": ["futuristic", "electronic technology", "cyber"], "mood_queries": ["energetic", "cinematic", "momentum"]},
+  "psychology": {"topic_queries": ["mystery suspense", "atmospheric", "deep"], "mood_queries": ["mysterious", "emotional", "suspense"]},
+  "self_improvement": {"topic_queries": ["motivational", "inspiring", "rise"], "mood_queries": ["cinematic", "powerful", "emotional"]},
+  "cybersecurity": {"topic_queries": ["hacking", "investigation", "dark electronic"], "mood_queries": ["suspense", "dark", "dramatic"]},
+  "ai_income": {"topic_queries": ["upbeat electronic", "hustle", "modern"], "mood_queries": ["energetic", "motivational", "upbeat"]}
+ }
+}

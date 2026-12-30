@@ -13,6 +13,8 @@ Modes:
     python publish.py                  publish anything due (cron default)
     python publish.py --selftest       create one image container, publish nothing, print PASS
     python publish.py --reel-selftest <branch> <file>   upload a Reel container, publish nothing
+    python publish.py --audio-test     choose library music for the queued Reels and let Meta process one container with it,
+                                       publish nothing
     python publish.py --insights       record recent post performance into docs/daily/performance.*, plus the
                                        follower count into docs/daily/followers.csv
 
@@ -34,6 +36,12 @@ import urllib.request
 from datetime import datetime, time as clock, timedelta, timezone
 from zoneinfo import ZoneInfo
 
+try:
+    import trending_audio
+except Exception as _error:           # the music engine is optional: a fault in it never stops publishing
+    trending_audio = None
+    print(f"music engine not loaded: {_error}", file=sys.stderr)
+
 EASTERN = ZoneInfo("America/New_York")
 ROOT = os.path.dirname(os.path.abspath(__file__))
 MANIFEST = os.path.join(ROOT, "posts.json")
@@ -51,6 +59,8 @@ GRAPH_ROOT = f"https://graph.facebook.com/{GRAPH_VERSION}"
 POLL_SECONDS = 10
 POLL_ATTEMPTS = 30            # images: 5 minutes
 VIDEO_POLL_ATTEMPTS = 60      # video transcoding: 10 minutes
+COPYRIGHT_POLL_ATTEMPTS = 9    # Meta's copyright check is waited for up to 90 seconds
+MUSIC_POLL_ATTEMPTS = 30      # with library music: 5 minutes, then the Reel goes out without it
 
 
 # --------------------------------------------------------------------------------------------------- Graph API
@@ -187,11 +197,15 @@ def publish_carousel(ig_user_id, post, manifest):
         raise
 
 
-def reel_container(ig_user_id, post, manifest):
+def reel_container(ig_user_id, post, manifest, music=None):
     """Meta fetches video_url itself. On the sister page the resumable binary upload refused every Reel of 40 s or
     more (ProcessingFailedError) while video_url from the branch worked, so video_url is the default."""
     params = {"media_type": "REELS", "video_url": video_location(manifest, post, "video"),
               "caption": caption_of(post), "share_to_feed": "true"}
+    if music:                                      # Instagram library track; the film without our own score, if it has one
+        params["video_url"] = video_location(manifest, post, "video_clean" if post.get("video_clean") else "video")
+        params["caption"] = trending_audio.credit(caption_of(post), music)
+        params["audio_configuration"] = trending_audio.audio_configuration(music)
     if post.get("ai_generated"):
         params["is_ai_generated"] = "true"        # only accepted at container creation
     if post.get("trial"):                          # trial Reel: shown to non-followers first (Meta changelog, Dec 2025)
@@ -204,9 +218,10 @@ def reel_container(ig_user_id, post, manifest):
     return call_graph(f"{ig_user_id}/media", params, method="POST")["id"]
 
 
-def publish_reel(ig_user_id, post, manifest, publish=True):
+def prepare_reel(ig_user_id, post, manifest, music=None, attempts=VIDEO_POLL_ATTEMPTS):
+    """Create the container and wait until Meta has processed it. Nothing is public at this point."""
     try:
-        container = reel_container(ig_user_id, post, manifest)
+        container = reel_container(ig_user_id, post, manifest, music)
     except RuntimeError as error:
         text = str(error).lower()
         # Meta localises error_user_msg (Italian on this account), so match the subcode too: 2207081 = account not
@@ -217,12 +232,115 @@ def publish_reel(ig_user_id, post, manifest, publish=True):
         print(f"  trial Reel refused ({str(error)[:160]}); publishing as a normal Reel")
         post["note"] = "trial refused by Meta; published as a normal Reel"
         post["trial_refused"] = post.pop("trial")
-        container = reel_container(ig_user_id, post, manifest)
+        container = reel_container(ig_user_id, post, manifest, music)
     print(f"  reel container {container}")
-    wait_until_ready(container, attempts=VIDEO_POLL_ATTEMPTS)
-    if not publish:
-        return container
-    media_id = publish_container(ig_user_id, container)
+    wait_until_ready(container, attempts=attempts)
+    return container
+
+
+def reel_seconds(post):
+    """Length of the film, as measured by the quality gate."""
+    try:
+        with open(os.path.join(APPROVALS, f"{post['id']}.json"), encoding="utf-8") as handle:
+            return float(json.load(handle)["measured"]["duration_s"])
+    except Exception:
+        return None
+
+
+def music_plans(ig_user_id, post, manifest):
+    """Library tracks to try for this Reel, best first (trending_audio.py). An empty list = publish as always."""
+    if trending_audio is None:
+        return [], "music engine not loaded"
+    try:
+        used = [(p["music"]["audio_id"], p["music"].get("artist"), p["published_at_utc"]) for p in manifest["posts"]
+                if (p.get("music") or {}).get("attached") and p.get("published_id") and p.get("published_at_utc")]
+        text = caption_of(post)
+        try:
+            with open(os.path.join(ROOT, "docs", "studio", "catalog.json"), encoding="utf-8") as handle:
+                film = next((e for e in json.load(handle)["entries"] if e.get("post_id") == post["id"]), {})
+            text += " " + " ".join(str(film.get(k) or "") for k in ("pillar", "hook"))
+        except Exception:
+            pass
+        return trending_audio.choose(post, text, reel_seconds(post) or 60, manifest["account"], call_graph, ig_user_id,
+                                     used=used, repo=REPO)
+    except Exception as error:
+        return [], f"music step failed: {_scrub(str(error))[:160]}"
+
+
+def copyright_matches(container_id):
+    """Meta's own copyright check on the container: True = a match was found, None = no answer."""
+    try:
+        for _ in range(COPYRIGHT_POLL_ATTEMPTS):
+            status = call_graph(container_id, {"fields": "copyright_check_status"}).get("copyright_check_status") or {}
+            if status.get("status") != "in_progress":
+                break
+            time.sleep(POLL_SECONDS)
+        print(f"  copyright check: {json.dumps(status)[:200]}")
+        return bool(status.get("matches_found")) if "matches_found" in status else None
+    except Exception as error:
+        print(f"  copyright check not available: {_scrub(str(error))[:160]}")
+        return None
+
+
+def music_container(ig_user_id, post, manifest):
+    """(container, plan) with a library track attached and processed, or (None, None). Never raises: any music problem
+    ends in the normal Reel. post["music"] records what happened."""
+    plans, reason = music_plans(ig_user_id, post, manifest)
+    for plan in plans:
+        print(f"  music: {plan['title']} by {plan['artist']} (tier {plan['tier']}, score {plan['score']}, "
+              f"volume {plan['audio_volume']})")
+        try:
+            container = prepare_reel(ig_user_id, post, manifest, plan, attempts=MUSIC_POLL_ATTEMPTS)
+            if copyright_matches(container):
+                reason = "Meta's copyright check found a match"
+                continue
+            post["music"] = dict(plan, attached=True)
+            return container, plan
+        except Exception as error:
+            reason = _scrub(str(error))[:200]
+            print(f"  music attempt failed: {reason}", file=sys.stderr)
+            if is_block_error(error):
+                break                              # do not add requests to a rate limit
+    post["music"] = dict(attached=False, reason=reason)
+    print(f"  no library music: {reason}")
+    return None, None
+
+
+class NotPublished(RuntimeError):
+    """media_publish failed and Meta still shows the container as unpublished."""
+
+
+def publish_reel_container(ig_user_id, container, post, manifest):
+    """media_publish, once. After an error, look before anyone may try again: a lost answer is not a failed post."""
+    try:
+        return publish_container(ig_user_id, container)
+    except RuntimeError as error:
+        print(f"  unclear answer on media_publish ({_scrub(str(error))[:160]}); checking the profile")
+        time.sleep(60)
+        live = already_on_instagram(ig_user_id, post, manifest)
+        if live:
+            post["note"] = "media_publish answered with an error but the Reel is live; recorded"
+            return live
+        if call_graph(container, {"fields": "status_code"}).get("status_code") == "FINISHED" and not is_block_error(error):
+            raise NotPublished(str(error)) from None
+        raise
+
+
+def publish_reel(ig_user_id, post, manifest, publish=True):
+    media_id = None
+    if publish:
+        container, plan = music_container(ig_user_id, post, manifest)
+        if container:
+            try:
+                media_id = publish_reel_container(ig_user_id, container, post, manifest)
+            except NotPublished as error:
+                post["music"] = dict(attached=False, reason=f"not accepted at publishing: {str(error)[:160]}")
+                print("  Meta did not publish the Reel with music; publishing it without")
+    if media_id is None:
+        container = prepare_reel(ig_user_id, post, manifest)
+        if not publish:
+            return container
+        media_id = publish_reel_container(ig_user_id, container, post, manifest)
     if post.get("media_branch"):
         delete_branch(post["media_branch"])
     return media_id
@@ -243,6 +361,12 @@ def publish_story(ig_user_id, post, manifest):
     return publish_container(ig_user_id, container)
 
 
+def caption_head(caption):
+    """How a caption starts, for the duplicate guard. The audio line differs when library music is attached, so the
+    comparison stops before it."""
+    return (caption or "").split("\nOriginal audio by")[0].split("\nMusic: ")[0].strip()[:90]
+
+
 def already_on_instagram(ig_user_id, post, manifest):
     """Last guard against a double publish (21 Nov: a queued run started from a stale checkout and posted the same
     carousel twice). Before publishing, look at the account's recent media: a feed post or Reel whose caption starts
@@ -250,11 +374,11 @@ def already_on_instagram(ig_user_id, post, manifest):
     so they are matched by the time window only through the manifest."""
     if post["type"] == "story":
         return None
-    head = caption_of(post).strip()[:90]
+    head = caption_head(caption_of(post))
     res = call_graph(f"{ig_user_id}/media", {"fields": "id,caption,timestamp", "limit": "25"})
     for m in res.get("data", []):
         age_h = (datetime.now(timezone.utc) - utc(m["timestamp"].replace("+0000", "+00:00"))).total_seconds() / 3600
-        if age_h <= 48 and (m.get("caption") or "").strip()[:90] == head:
+        if age_h <= 48 and caption_head(m.get("caption")) == head:
             return m["id"]
     return None
 
@@ -402,6 +526,39 @@ def reel_selftest(ig_user_id, manifest, branch, name):
     return 0
 
 
+def audio_test(ig_user_id, manifest):
+    """Trending Audio Engine against the real API, publishing nothing: choose for every queued Reel, let Meta process
+    one container with the chosen track, then prove that a bad track falls back to the normal Reel."""
+    queued = [p for p in manifest["posts"] if p["type"] == "reel" and not p.get("published_id") and not p.get("held")]
+    if not queued:
+        print("No queued Reel to test with.")
+        return 0
+    chosen = []
+    for post in queued:
+        plans, reason = music_plans(ig_user_id, post, manifest)
+        print(f"{post['id']}: " + (json.dumps(plans, ensure_ascii=False, indent=1) if plans else f"no music ({reason})"))
+        chosen += [(post, plans)] if plans else []
+    if not chosen:
+        print("FAIL - no queued Reel got a track.", file=sys.stderr)
+        return 1
+    post = dict(chosen[0][0])
+    container, plan = music_container(ig_user_id, post, manifest)
+    if not container:
+        print("FAIL - Meta did not process a container with music.", file=sys.stderr)
+        return 1
+    print(f"  container {container} FINISHED with '{plan['title']}' (nothing published)")
+    print("  " + trending_audio.credit(caption_of(post), plan).splitlines()[-2])
+    try:
+        prepare_reel(ig_user_id, dict(post), manifest, dict(plan, audio_id="1"), attempts=MUSIC_POLL_ATTEMPTS)
+        print("  note: Meta accepted a made-up audio id at container creation")
+    except RuntimeError as error:
+        print(f"  a made-up audio id is refused, as expected: {str(error)[:260]}")
+    container = prepare_reel(ig_user_id, dict(post), manifest)
+    print(f"  fallback container {container} without music FINISHED (nothing published)")
+    print("PASS - discovery, selection, container with music and fallback all work. Nothing was posted.")
+    return 0
+
+
 PERF_JSON = os.path.join(ROOT, "docs", "daily", "performance.json")
 PERF_MD = os.path.join(ROOT, "docs", "daily", "performance.md")
 METRICS = {"reel": ("reach", "views", "saved", "shares", "total_interactions", "likes", "comments",
@@ -520,18 +677,30 @@ def with_account(ig_user_id, perf):
     return perf
 
 
-def insights_if_stale(ig_user_id, max_age_hours=20):
+def record_music_results(manifest, perf):
+    """docs/daily/music-performance.json: which track each Reel carried and how it did. Never raises."""
+    try:
+        seconds = {p["id"]: reel_seconds(p) for p in manifest["posts"] if p["type"] == "reel" and p.get("published_id")}
+        rows = trending_audio.update_history(manifest["posts"], perf, seconds, account=manifest["account"])
+        print(f"  music results: {len(rows)} Reels, {sum(bool(r.get('attached')) for r in rows.values())} with library music")
+    except Exception as error:
+        print(f"  music results not recorded: {_scrub(str(error))[:200]}", file=sys.stderr)
+
+
+def insights_if_stale(ig_user_id, manifest, max_age_hours=20):
     try:
         with open(PERF_JSON, encoding="utf-8") as handle:
             age = (datetime.now(timezone.utc) - utc(json.load(handle)["updated_utc"])).total_seconds() / 3600
     except Exception:
         age = 1e9
     if age >= max_age_hours:
-        write_performance(with_account(ig_user_id, collect_insights(ig_user_id)))
+        perf = with_account(ig_user_id, collect_insights(ig_user_id))
+        write_performance(perf)
+        record_music_results(manifest, perf)
         print("  performance recorded")
 
 
-RECORD_KEYS = ("published_id", "published_at_utc", "attempts", "last_error", "note", "moved_log", "scheduled_utc")
+RECORD_KEYS = ("published_id", "published_at_utc", "attempts", "last_error", "note", "moved_log", "scheduled_utc", "music")
 
 
 def export_records(path):
@@ -578,12 +747,16 @@ def main():
 
     if "--selftest" in sys.argv:
         return selftest(resolve_ig_user_id(), manifest)
+    if "--audio-test" in sys.argv:
+        return audio_test(resolve_ig_user_id(), manifest)
     if "--reel-selftest" in sys.argv:
         i = sys.argv.index("--reel-selftest")
         return reel_selftest(resolve_ig_user_id(), manifest, sys.argv[i + 1], sys.argv[i + 2])
     if "--insights" in sys.argv:
         ig_user_id = resolve_ig_user_id()
-        write_performance(with_account(ig_user_id, collect_insights(ig_user_id)))
+        perf = with_account(ig_user_id, collect_insights(ig_user_id))
+        write_performance(perf)
+        record_music_results(manifest, perf)
         print("performance recorded")
         return 0
 
@@ -679,7 +852,7 @@ def main():
         soon = [p for p in manifest["posts"] if not p.get("published_id") and not p.get("held")
                 and (utc(p["scheduled_utc"]) - datetime.now(timezone.utc)).total_seconds() < 3 * 3600]
         if not soon:
-            insights_if_stale(ig_user_id)
+            insights_if_stale(ig_user_id, manifest)
     except Exception as error:
         print(f"  insights not refreshed: {_scrub(str(error))[:200]}", file=sys.stderr)
     return 1 if failures else 0
