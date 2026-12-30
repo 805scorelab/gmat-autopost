@@ -678,6 +678,37 @@ def with_account(ig_user_id, perf):
     return perf
 
 
+def collect_weekly_views(ig_user_id):
+    """Account-wide views and reach for the last 7 complete Eastern days and the 7 before (owner's weekly email,
+    30 Dec 2026). Four read-only calls. Meta says these numbers can lag by up to 48 hours."""
+    today = datetime.now(timezone.utc).astimezone(EASTERN).replace(hour=0, minute=0, second=0, microsecond=0)
+    out = {}
+    for name, back in (("last_7_days", 0), ("previous_7_days", 7)):
+        # timedelta on an aware local time keeps midnight across a clock change
+        end, start = today - timedelta(days=back), today - timedelta(days=back + 7)
+        week = dict(first_day_et=start.strftime("%Y-%m-%d"), last_day_et=(end - timedelta(days=1)).strftime("%Y-%m-%d"))
+        for metric in ("views", "reach"):
+            data = call_graph(f"{ig_user_id}/insights", {
+                "metric": metric, "period": "day", "metric_type": "total_value",
+                "since": int(start.timestamp()), "until": int(end.timestamp()) - 1}).get("data", [])
+            # an empty answer means "not available", which is not the same as zero
+            week[metric] = data[0].get("total_value", {}).get("value") if data else None
+        out[name] = week
+    out["updated_utc"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    return out
+
+
+def with_weekly_views(ig_user_id, perf):
+    """Add perf["account_week"]. Never raises: on failure the key holds only an error, never an old number."""
+    try:
+        perf["account_week"] = collect_weekly_views(ig_user_id)
+        print(f"  account views, last 7 days: {perf['account_week']['last_7_days']['views']}")
+    except Exception as error:
+        perf["account_week"] = {"error": _scrub(str(error))[:300]}
+        print(f"  weekly views not recorded: {_scrub(str(error))[:200]}", file=sys.stderr)
+    return perf
+
+
 def record_music_results(manifest, perf):
     """docs/daily/music-performance.json: which track each Reel carried and how it did. Never raises."""
     try:
@@ -695,7 +726,7 @@ def insights_if_stale(ig_user_id, manifest, max_age_hours=20):
     except Exception:
         age = 1e9
     if age >= max_age_hours:
-        perf = with_account(ig_user_id, collect_insights(ig_user_id))
+        perf = with_weekly_views(ig_user_id, with_account(ig_user_id, collect_insights(ig_user_id)))
         write_performance(perf)
         record_music_results(manifest, perf)
         print("  performance recorded")
@@ -755,7 +786,7 @@ def main():
         return reel_selftest(resolve_ig_user_id(), manifest, sys.argv[i + 1], sys.argv[i + 2])
     if "--insights" in sys.argv:
         ig_user_id = resolve_ig_user_id()
-        perf = with_account(ig_user_id, collect_insights(ig_user_id))
+        perf = with_weekly_views(ig_user_id, with_account(ig_user_id, collect_insights(ig_user_id)))
         write_performance(perf)
         record_music_results(manifest, perf)
         print("performance recorded")
