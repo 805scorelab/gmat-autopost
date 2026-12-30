@@ -37,6 +37,7 @@ from datetime import datetime, time as clock, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 try:
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))      # also found under python3 -I
     import trending_audio
 except Exception as _error:           # the music engine is optional: a fault in it never stops publishing
     trending_audio = None
