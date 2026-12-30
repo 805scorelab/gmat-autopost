@@ -3,7 +3,7 @@
  "enabled": true,
  "weights": {"trend": 0.35, "relevance": 0.30, "emotion": 0.20, "performance": 0.10, "variety": 0.05},
  "learning": {"min_reels": 8, "full_reels": 30, "max_performance_weight": 0.20, "min_hours_live": 24},
- "limits": {"trending_size": 100, "tier1_top": 100, "queries_per_axis": 3, "analyse_top": 4, "max_attempts": 2, "cache_hours": 3, "budget_seconds": 150},
+ "limits": {"trending_size": 150, "tier1_top": 120, "queries_per_axis": 3, "analyse_top": 4, "max_attempts": 2, "cache_hours": 3, "budget_seconds": 150},
  "variety": {"no_repeat_days": 14, "repeat_ok_performance": 0.7, "artist_days": 7},
  "volumes": {
   "voiceover": {"music": [8, 15], "video": 100, "gap_lu": 20},
@@ -20,11 +20,11 @@
    "original_sounds": false,
    "default_topic": "puzzle",
    "topics": [
-    {"name": "infinity", "match": ["infinity", "infinite", "forever", "harmonic", "series", "koch", "fractal", "never ends"], "topic_queries": ["atmospheric space", "ambient cinematic", "endless"], "mood_queries": ["wonder", "hypnotic", "ethereal"]},
-    {"name": "chance", "match": ["probability", "odds", "coin", "random", "chance", "dice", "shuffle"], "topic_queries": ["curious", "game", "clever"], "mood_queries": ["playful", "suspense", "mystery"]},
-    {"name": "physics", "match": ["galileo", "gravity", "laser", "bounce", "bouncing", "wheel", "torricelli", "jet", "physics", "slide", "light"], "topic_queries": ["science", "electronic technology", "motion"], "mood_queries": ["momentum", "curious", "cinematic"]},
-    {"name": "geometry", "match": ["circle", "square", "triangle", "angle", "geometry", "area", "drill", "tiles", "chessboard"], "topic_queries": ["minimal electronic", "building", "clever"], "mood_queries": ["curious", "hypnotic", "cinematic"]},
-    {"name": "puzzle", "match": ["puzzle", "paradox", "trick", "how many"], "topic_queries": ["mystery suspense", "clever", "investigating"], "mood_queries": ["curious", "suspense", "cinematic"]}
+    {"name": "infinity", "match": ["infinity", "infinite", "forever", "harmonic", "series", "koch", "fractal", "never ends"], "topic_queries": ["atmospheric", "ambient cinematic", "space"], "mood_queries": ["wonder", "hypnotic", "ethereal"]},
+    {"name": "chance", "match": ["probability", "odds", "coin", "random", "chance", "dice", "shuffle"], "topic_queries": ["curious", "clever", "quirky"], "mood_queries": ["playful", "suspense", "mystery"]},
+    {"name": "physics", "match": ["galileo", "gravity", "laser", "bounce", "bouncing", "wheel", "torricelli", "jet", "physics", "slide", "light"], "topic_queries": ["electronic", "technology", "ambient electronic"], "mood_queries": ["momentum", "curious", "cinematic"]},
+    {"name": "geometry", "match": ["circle", "square", "triangle", "angle", "geometry", "area", "drill", "tiles", "chessboard"], "topic_queries": ["electronic", "technology", "clever"], "mood_queries": ["curious", "hypnotic", "cinematic"]},
+    {"name": "puzzle", "match": ["puzzle", "paradox", "trick", "how many"], "topic_queries": ["mystery suspense", "clever", "atmospheric"], "mood_queries": ["curious", "suspense", "cinematic"]}
    ]
   }
  },

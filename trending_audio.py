@@ -90,7 +90,8 @@ class Library:
         self.calls, self.errors = 0, []
 
     def fetch(self, audio_type="music", query=None, limit=None):
-        """The tracks in Meta's order, or None when the request failed."""
+        """The tracks in Meta's order, or None when the request failed. limit also sets how many pages are read: Meta
+        returns fewer tracks a page than asked for (60 for 100, 30 Dec 2026)."""
         params = {"audio_type": audio_type, "user_id": self.user_id}
         if query:
             params["search_query"] = query
@@ -103,16 +104,17 @@ class Library:
                     return json.load(handle)
         except (OSError, ValueError):
             pass
-        for attempt in range(2):
-            try:
-                self.calls += 1
-                rows = [t for t in self.graph("ig_audio", params).get("audio", []) if t.get("audio_id")]
+        rows, after = [], None
+        while True:
+            page = self.request(dict(params, after=after) if after else params)
+            if page is None and not rows:
+                return None
+            have = {t["audio_id"] for t in rows}
+            fresh = [t for t in (page or {}).get("audio", []) if t.get("audio_id") and t["audio_id"] not in have]
+            rows += fresh
+            after = (((page or {}).get("paging") or {}).get("cursors") or {}).get("after")
+            if not limit or not fresh or not after or len(rows) >= limit:
                 break
-            except Exception as error:
-                self.errors.append(str(error)[:200])
-                if attempt or not re.search(r"Graph API 5\d\d|Network error", str(error)):
-                    return None                     # a refusal or a rate limit is not repeated
-                time.sleep(3)
         try:
             os.makedirs(self.folder, exist_ok=True)
             with open(path, "w", encoding="utf-8") as handle:
@@ -120,6 +122,17 @@ class Library:
         except OSError:
             pass
         return rows
+
+    def request(self, params):
+        for attempt in range(2):
+            try:
+                self.calls += 1
+                return self.graph("ig_audio", params)
+            except Exception as error:
+                self.errors.append(str(error)[:200])
+                if attempt or not re.search(r"Graph API 5\d\d|Network error", str(error)):
+                    return None                     # a refusal or a rate limit is not repeated
+                time.sleep(3)
 
 
 def same_track(track):
@@ -314,12 +327,13 @@ def music_volume(kind, loudness, config):
 
 # ------------------------------------------------------------------------------------------------ the decision
 def choose(post, text, seconds, account, graph, user_id, used=(), history=None, config=None, now=None, repo=None,
-           library=None, measure=opening_loudness):
+           library=None, measure=None):
     """(plans, reason). plans: up to limits.max_attempts dicts, best first, each with what publish.py needs and what the
     log records. Never raises."""
     try:
         config = config or load_config()
         now = now or datetime.now(timezone.utc)
+        measure = measure or opening_loudness
         started = time.monotonic()
         off = switched_off(config, repo)
         if off:

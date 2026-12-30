@@ -59,6 +59,7 @@ GRAPH_ROOT = f"https://graph.facebook.com/{GRAPH_VERSION}"
 POLL_SECONDS = 10
 POLL_ATTEMPTS = 30            # images: 5 minutes
 VIDEO_POLL_ATTEMPTS = 60      # video transcoding: 10 minutes
+COPYRIGHT_POLL_ATTEMPTS = 9    # Meta's copyright check is waited for up to 90 seconds
 MUSIC_POLL_ATTEMPTS = 30      # with library music: 5 minutes, then the Reel goes out without it
 
 
@@ -269,7 +270,11 @@ def music_plans(ig_user_id, post, manifest):
 def copyright_matches(container_id):
     """Meta's own copyright check on the container: True = a match was found, None = no answer."""
     try:
-        status = call_graph(container_id, {"fields": "copyright_check_status"}).get("copyright_check_status") or {}
+        for _ in range(COPYRIGHT_POLL_ATTEMPTS):
+            status = call_graph(container_id, {"fields": "copyright_check_status"}).get("copyright_check_status") or {}
+            if status.get("status") != "in_progress":
+                break
+            time.sleep(POLL_SECONDS)
         print(f"  copyright check: {json.dumps(status)[:200]}")
         return bool(status.get("matches_found")) if "matches_found" in status else None
     except Exception as error:
@@ -356,6 +361,12 @@ def publish_story(ig_user_id, post, manifest):
     return publish_container(ig_user_id, container)
 
 
+def caption_head(caption):
+    """How a caption starts, for the duplicate guard. The audio line differs when library music is attached, so the
+    comparison stops before it."""
+    return (caption or "").split("\nOriginal audio by")[0].split("\nMusic: ")[0].strip()[:90]
+
+
 def already_on_instagram(ig_user_id, post, manifest):
     """Last guard against a double publish (21 Nov: a queued run started from a stale checkout and posted the same
     carousel twice). Before publishing, look at the account's recent media: a feed post or Reel whose caption starts
@@ -363,11 +374,11 @@ def already_on_instagram(ig_user_id, post, manifest):
     so they are matched by the time window only through the manifest."""
     if post["type"] == "story":
         return None
-    head = caption_of(post).strip()[:90]
+    head = caption_head(caption_of(post))
     res = call_graph(f"{ig_user_id}/media", {"fields": "id,caption,timestamp", "limit": "25"})
     for m in res.get("data", []):
         age_h = (datetime.now(timezone.utc) - utc(m["timestamp"].replace("+0000", "+00:00"))).total_seconds() / 3600
-        if age_h <= 48 and (m.get("caption") or "").strip()[:90] == head:
+        if age_h <= 48 and caption_head(m.get("caption")) == head:
             return m["id"]
     return None
 
