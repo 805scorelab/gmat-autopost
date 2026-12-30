@@ -7,6 +7,8 @@
 - Films are now rendered twice: with our score, and `-clean` without it. gate.py and schedule.py handle the second file by
   themselves; the production task changes nothing. Keep writing "Original audio by 805 Score Lab." in captions: publish.py
   replaces that line with the music credit when a track is attached.
+- **Louder (owner, 16:57 Rome):** "The music needs to be louder, it is impossible to hear". Narrated Reels: volume 20 to 45,
+  11 LU under the voice (was 8 to 15, 20 LU). Never go back to the old range.
 - A music problem never stops a Reel. Original sounds of other accounts are off (licence unknown).
 
 ## 7 Dec 2026 (weekly review, owner-approved process of 4 Dec)

@@ -21,7 +21,8 @@ Audio API and GitHub Actions on this public repo are free. No song is downloaded
 4. The opening of up to 14 leading tracks is measured from Meta's own preview (temporary copy, deleted at once): loudness,
    attacks per second, brightness. The last two place each track between calm and lively among today's candidates, and the
    topic's `energy` (0 to 1) says what the film wants; that feeds the emotion part. An opening that would be
-   inaudible under the voice, even at the top of the volume range, is skipped. Volume: 8 to 15 for narrated films, aimed 20 LU under the voice.
+   inaudible under the voice, even at the top of the volume range, is skipped. Volume: 20 to 45 for narrated films, aimed 11 LU under the voice (owner,
+   30 Dec 2026: the first setting, 8 to 15 and 20 LU, was "impossible to hear").
 5. `POST /{ig-user-id}/media` with `audio_configuration` = {audio_id, audio_volume, video_volume}, wait for FINISHED,
    read `copyright_check_status`, `media_publish`.
 6. posts.json `music` records the track, scores and volume, or the reason there is none. The caption line "Original audio
