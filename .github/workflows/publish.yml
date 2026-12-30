@@ -25,6 +25,7 @@ on:
           - publish         # publish anything due
           - reel-selftest   # upload a Reel from a media/<slug> branch, publish nothing
           - insights        # record how recent posts did
+          - audio-test      # Trending Audio Engine against Meta, publishes nothing
       reel_branch:
         description: "reel-selftest: the media branch, e.g. media/2026-12-01-r1"
         required: false
@@ -40,7 +41,7 @@ permissions:
 concurrency:
   # never let two runs publish the same post; insights only read, so they get their own group (a pending insights
   # dispatch was cancelled by every newer scheduled run while a long waiting run held the publish group)
-  group: ${{ (github.event_name == 'workflow_dispatch' && inputs.mode == 'insights') && 'instagram-insights' || 'instagram-publish' }}
+  group: ${{ (github.event_name == 'workflow_dispatch' && inputs.mode == 'insights') && 'instagram-insights' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'audio-test') && 'instagram-audio-test' || 'instagram-publish' }}
   cancel-in-progress: false
 
 jobs:
@@ -54,11 +55,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          # the audio test never publishes, so it may run a branch's own code; everything else runs main
+          ref: ${{ (github.event_name == 'workflow_dispatch' && inputs.mode == 'audio-test') && github.ref || 'main' }}
 
       - name: Use the newest manifest
         # A run that waited in the concurrency queue was checked out at the commit that triggered it, which can be
         # older than the run that just published (21 Nov duplicate). Always publish from the tip of main.
+        if: github.event_name != 'workflow_dispatch' || inputs.mode != 'audio-test'
         run: git pull --ff-only origin main && git log -1 --format='manifest at %h %s'
 
       - uses: actions/setup-python@v5
@@ -75,6 +78,10 @@ jobs:
           REEL_BRANCH: ${{ inputs.reel_branch }}
           REEL_FILE: ${{ inputs.reel_file }}
         run: python publish.py --reel-selftest "$REEL_BRANCH" "$REEL_FILE"
+
+      - name: Trending audio test (posts nothing)
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'audio-test'
+        run: python audio_probe.py
 
       - name: Record performance
         if: github.event_name == 'workflow_dispatch' && inputs.mode == 'insights'
