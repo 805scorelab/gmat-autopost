@@ -1,0 +1,7 @@
+PASS overall 89
+line 1 (125): "Which bead hits the ring first? Galileo's equal-time chords: steep or shallow, they all land together."
+  slop: 100
+  characters: 100
+  specificity: 59
+  burstiness: 85
+  structure: 100

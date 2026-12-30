@@ -1,0 +1,52 @@
+{
+  "production": "studio-chords-v1",
+  "reviewer_session": "independent-reviewer-agent 2026-12-30T00:47:25Z",
+  "producer_session": "session_01GGU1R2r6EFiaGHFKfa4eiJ",
+  "scores": {
+    "hook": 9,
+    "originality_value": 8,
+    "math_integrity": 15,
+    "artwork": 10,
+    "animation_signature": 12,
+    "narrative_clarity": 8,
+    "typography_readability": 5,
+    "efficiency_retention": 6,
+    "payoff": 6,
+    "share_replay": 4,
+    "technical_audio": 3
+  },
+  "total": 86,
+  "hard_failures": {
+    "math_error": false,
+    "wrong_conclusion": false,
+    "misleading_graphic": false,
+    "unsupported_claim": false,
+    "unreadable_essential": false,
+    "unlicensed_asset": false,
+    "corrupted_animation": false,
+    "placeholder": false,
+    "inferior_artwork": false,
+    "slideshow_aesthetic": false,
+    "defective_transformation": false,
+    "cropped_content": false,
+    "missing_payoff": false,
+    "regression_vs_v103": false,
+    "platform_violation": false,
+    "wrong_account_config": false
+  },
+  "benchmark_comparison": "The film follows the V10.3 grammar: one question said and shown on frame 0 ('WHICH BEAD HITS THE RING FIRST?'), a model-driven HUD clock (t = 0.00 to 0.45 s, labelled slow motion), an event headline that fires on the landing frame ('ALL 9 AT 0.45 s' at 3.92 s, with flash and thud), a second reveal in a new representation (2-D ring to a 3-D sphere of 49 wires, 'ALL 49 LAND AT 0.45 s' at 14.01 s) and a CTA that pays back the wrong guess. Math, assumptions on screen, caption sync and loudness are at benchmark level, and the premise (Galileo's equal-time chords) is fresher than the penny. It stays below V10.3's 90 for three reasons. First, the core event repeats: the same 0.45 s fall in the same 2-D ring is shown three times (release, steep-vs-shallow duel, growing circle), each preceded by an unmarked rewind of the beads back up the wires, whereas V10.3 escalates one continuous quantity. Second, the art is thinner: a gold ring, white wires and teal beads on a generic dark wood wall with bokeh, against V10.3's engraved security-paper field, textured coins and globe. Third, the 3-D act, though the strongest idea, is visually dense (two gold rings plus a lattice sphere and 49 beads, wire stubs projecting past the ring at 11.3-12.6 s) so the sphere landing reads less cleanly than V10.3's crossing of the million. A solid 86, not a 90.",
+  "frames_inspected": [0.0, 0.1, 0.2, 0.3, 0.5, 1.0, 1.6, 2.0, 2.1, 2.2, 2.5, 3.0, 3.5, 3.8, 3.9, 3.92, 4.0, 4.3, 4.8, 5.3, 5.4, 5.5, 6.0, 6.8, 7.5, 7.8, 7.84, 7.9, 8.0, 8.1, 8.2, 8.3, 8.4, 9.0, 9.6, 10.34, 10.4, 10.5, 10.6, 10.7, 10.8, 10.9, 11.0, 11.3, 11.7, 11.9, 12.0, 12.1, 12.6, 13.3, 13.9, 14.0, 14.01, 14.1, 14.5, 14.9, 15.6, 16.5, 17.4],
+  "weakest_points": [
+    "Two unmarked rewinds and header lag: after each landing the beads slide back up the wires (about 4.4-5.3 s and 10.8-11.2 s) with no clock or cue, and during the second rewind the HUD still reads 'THE CIRCLE BECOMES THE RING / at t = 0.45 s, for every wire' (10.9-11.0 s) while the beads are visibly off the ring; at 5.3 s the header still says 'ALL 9 AT 0.45 s' with the beads back at the top. Cut or crossfade instead of reversing, or show the clock running back to 0.00.",
+    "The same 2-D fall is replayed three times (2.1-3.9 s, 7.0-7.8 s duel, 8.3-10.3 s circle) in an unchanged composition, which flattens the middle act; the LENGTH/PULL panels also cover the +-60 degree landing points during the duel (6.0-7.8 s) and fade out leaving unlabelled orphan bars inside the ring (8.1-8.3 s). Merge the duel and the growing circle into one fall and move the panels below the ring.",
+    "The 3-D payoff is cluttered: from 11.3 s the projected wires poke past the tilted ring as loose stubs, and at 13.9-14.5 s the original ring, a second gold meridian and a lattice sphere overlap with 49 beads, so the 'one perfect sphere' landing (14.01 s) reads as a busy globe rather than a single clean event; the background stays a generic wood wall throughout. Fade the original ring, show only the sphere outline growing, and give the landing a cleaner silhouette."
+  ],
+  "strengths": [
+    "Strong intuition-trap hook on frame 0, said and shown, with assumptions on screen (ring 1 m across, no friction, g = 9.81 m/s2, slow motion)",
+    "Every number checks: verification block passes (all 9 and 49 wires land at 0.4515 s by closed form and 3-D simulation); 80 degree wire 0.17 m at 1.70 m/s2 vs vertical 1.00 m at 9.81 m/s2 is correct; HUD clock runs 0.00 to 0.45 s in step with the landing",
+    "The growing circle overlay that becomes the ring (8.3-10.3 s) is a genuine visual proof of why all land together, and the 2-D to 3-D escalation to 49 wires on one sphere is a real second reveal",
+    "Headlines fire on the landing frames (3.92 s, 14.01 s) with flash and impact sound; sync offsets in qc.json are within about 0.1 s",
+    "Clean typography inside the safe area (text rows from y 281 to 1533 in measured frames, x within 86-950), handle on every frame, captions karaoke-synced, transcript WER 0 on all 8 lines",
+    "Audio at spec: -14.1 LUFS integrated, -2.1 dBTP, LRA 1.6 LU; 1080x1920, 30 fps, 17.47 s"
+  ]
+}

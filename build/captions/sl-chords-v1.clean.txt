@@ -1,0 +1,17 @@
+Which bead hits the ring first? Galileo's equal-time chords: steep or shallow, they all land together.
+
+Nine straight wires run from the top of a vertical ring 1 m across. A steep wire is longer, but its bead is pulled harder; a shallow wire is shorter, but its bead is pulled more gently. Both shrink by the same factor, cos of the angle, so every bead takes t = √(2D/g) = 0.45 s.
+
+The vertical wire is 1.00 m long with a pull of 9.81 m/s². The 80 degree wire is only 0.17 m long, with a pull of 1.70 m/s². Same landing time.
+
+At every moment the beads sit on one growing circle hanging from the top point. With 49 wires in every direction, they sit on one growing sphere. Galileo proved the circle version in Two New Sciences (1638).
+
+Assumptions: no friction, beads start together at the top, g = 9.81 m/s², shown in slow motion.
+
+Now flip it: wires from anywhere on the ring down to its lowest point. Same time for all? Answer in the comments, then send this to someone who picked the steep one.
+
+#galileo #physicspuzzle #mathvideo #inclinedplane #mathpuzzle
+
+Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.

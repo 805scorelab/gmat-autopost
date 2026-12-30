@@ -3892,6 +3892,25 @@
       "published_id": null,
       "attempts": 0,
       "last_error": null
+    },
+    {
+      "id": "sl-chords-v1",
+      "type": "reel",
+      "series": "805 Score Lab",
+      "scheduled_utc": "2026-12-30T23:00:00Z",
+      "studio": "studio-chords-v1",
+      "approval": "docs/studio/approvals/sl-chords-v1.json",
+      "media_branch": "media/sl-chords-v1",
+      "video": "sl-chords-v1.mp4",
+      "cover": "sl-chords-v1-cover.jpg",
+      "audio": "voiced",
+      "caption_file": "build/captions/sl-chords-v1.clean.txt",
+      "ground": null,
+      "grid_position": null,
+      "ai_generated": true,
+      "published_id": null,
+      "attempts": 0,
+      "last_error": null
     }
   ]
 }

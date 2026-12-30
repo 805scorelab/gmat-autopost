@@ -1,0 +1,51 @@
+{
+  "production": "studio-chords-v1",
+  "reviewer_session": "independent-reviewer-agent 2026-12-30T00:38:37Z",
+  "producer_session": "session_01GGU1R2r6EFiaGHFKfa4eiJ",
+  "scores": {
+    "hook": 8,
+    "originality_value": 7,
+    "math_integrity": 14,
+    "artwork": 10,
+    "animation_signature": 12,
+    "narrative_clarity": 8,
+    "typography_readability": 5,
+    "efficiency_retention": 6,
+    "payoff": 6,
+    "share_replay": 4,
+    "technical_audio": 3
+  },
+  "total": 83,
+  "hard_failures": {
+    "math_error": false,
+    "wrong_conclusion": false,
+    "misleading_graphic": false,
+    "unsupported_claim": false,
+    "unreadable_essential": false,
+    "unlicensed_asset": false,
+    "corrupted_animation": false,
+    "placeholder": false,
+    "inferior_artwork": false,
+    "slideshow_aesthetic": false,
+    "defective_transformation": false,
+    "cropped_content": false,
+    "missing_payoff": false,
+    "regression_vs_v103": false,
+    "platform_violation": false,
+    "wrong_account_config": false
+  },
+  "benchmark_comparison": "Structurally the film follows the V10.3 template: one question said and shown in the first second ('WHICH BEAD HITS THE RING FIRST?' plus caption), a model-driven HUD clock (t = 0.05, 0.22, 0.37, 0.40, 0.42, 0.45 s, every value consistent with the slow-motion model), a headline that fires on the landing frame ('ALL 9 AT 0.45 s' at 3.92 s with the thud in sync), a second reveal in a new representation (the 2-D growing circle becomes a 3-D growing sphere of 49 beads) and a CTA that pays back the wrong guess. Math is exact (verification block passes; 0.17 m and 1.70 m/s^2 for the 80 degree wire check out) and audio is at benchmark level (-14.1 LUFS, -1.4 dBTP, WER 0 on all 8 lines). It falls short of V10.3's 90 for three reasons. First, the artwork is much sparser: a thin brass ring, hairline wires and small teal beads on a dark wood backdrop, against V10.3's engraved coins, banknote fan and globe; most of the frame is empty brown. Second, the main reveal lands at 3.9 s, so the remaining 13 s are explanation and escalation rather than a build to a threshold, and the 'why' act (5.4-7.9 s) is a small three-bead race under headers that flip STEEP / SHALLOW / STEEP = SHALLOW every ~0.8 s, which explains less than V10.3's area-true discs. Third, the 3-D landing is blown out by bloom (13.65-13.85 s the beads merge into white blobs) where V10.3's finale stays crisp. The 3-D sphere is a genuine escalation and the topic is fresher than doubling pennies, but overall this is a solid 83, not a 90.",
+  "frames_inspected": [0.0, 0.5, 1.0, 1.6, 2.0, 2.3, 3.0, 3.6, 3.7, 3.8, 3.9, 4.0, 4.1, 4.2, 4.3, 4.4, 5.0, 5.2, 5.4, 5.5, 5.6, 6.3, 6.6, 6.8, 7.0, 7.4, 7.5, 7.6, 7.9, 8.0, 8.7, 9.5, 9.8, 10.0, 10.3, 10.4, 10.5, 10.6, 10.7, 10.8, 10.9, 11.0, 11.1, 11.6, 12.4, 13.2, 13.4, 13.5, 13.6, 13.65, 13.7, 13.75, 13.85, 14.0, 14.3, 14.5, 14.6, 15.5, 16.5, 16.8, 17.05],
+  "weakest_points": [
+    "The 'why' act (5.4-7.9 s) is the weakest explanation in the film: only the vertical bead and the two 80 degree beads race, the beads are about 20 px on hairline wires, and the HUD headline flips STEEP: 1.00 m LONG -> SHALLOW: 0.17 m LONG -> STEEP = SHALLOW: 0.45 s in about 2.5 s while the shallow beads barely move. Fix: give the duel 1 s more, draw the two lengths and two accelerations as persistent side-by-side bars (1.00 vs 0.17 m, 9.81 vs 1.70 m/s^2, both shrinking by the same factor cos a), and enlarge the racing beads.",
+    "Bloom blow-out at the 3-D landing (13.65-13.85 s): the 49 beads swell into overlapping white blobs and the top-pole cluster becomes a white smear, so the 'one perfect sphere' moment is momentarily unreadable; the 3-D growth itself (11.6-13.2 s) also reads as a cluster of dots more than a sphere until the outline appears at 14.3 s. Fix: cap bloom radius at about 1.5x bead size and draw the growing sphere's translucent shell/outline from 11.6 s, as the 2-D act does with the growing circle.",
+    "Sparse artwork and an early reveal: most of the frame (the ring interior and the area below y 1300) is empty brown wood with a bare pole, and the answer ('ALL 9 AT 0.45 s') arrives at 3.9 s, so there is no threshold build. Also at 10.4-10.9 s the header already reads '49 WIRES, EVERY DIRECTION' while the screen still shows the 9-wire 2-D rewind. Fix: richer bead/wire material (lit metal beads, visible wire thickness, contact glints), a subtle engraved angle scale on the ring, hold the headline swap until the 3-D wires appear, and consider letting viewers guess for a beat longer before release."
+  ],
+  "strengths": [
+    "Math is exact and model-driven: the verification block passes by two independent methods, every HUD clock value and both duel figures (0.17 m, 1.70 m/s^2) are correct, and assumptions (ring 1 m across, no friction, g = 9.81 m/s^2, slow motion) are on screen.",
+    "Elegant visual idea: the growing circle with faint trail rings that becomes the ring itself, then the rotation into 3-D where 49 beads ride one growing sphere, is a genuine, memorable escalation of a 1638 theorem, credited on screen.",
+    "Clean, consistent design language: one brass/teal/ivory palette, HUD and caption boxes inside the safe area (HUD from y ~260, handle at y ~1575, x margins > 65), karaoke captions match the narration word for word, handle on every frame.",
+    "Sound is tight: SFX hits land within a few ms of events (snap 2.09, thud 3.92, land 13.66), -14.1 LUFS / -1.4 dBTP, ASR WER 0 on all lines, no static intervals.",
+    "Strong share CTA that targets the intuitive wrong answer ('Send this to someone who picked the steep one.')."
+  ]
+}

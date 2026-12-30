@@ -1024,13 +1024,15 @@
    "environment": "school corridor at night: painted cinder-block, one fluorescent strip, a 10 x 10 bank of deep-teal enamel box lockers with louvred doors, brass number plates and chrome handles, polished terrazzo floor with reflections, open lockers lit warm from inside",
    "palette": "teal lockers/warm amber interiors/gold squares/aqua tiles/coral shut/ivory",
    "cta": "Send this to someone who says half.",
-   "status": "scheduled",
+   "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-lockers-v1.md",
    "performance": {},
    "duration_s": 19.39,
    "review": "docs/studio/reviews/studio-lockers-v1.json (final master = cycle 2, 86); cycle0 82 (studio-lockers-v1.cycle0.json), cycle1 82 (studio-lockers-v1.cycle1.json)",
    "lessons": "Kokoro drops 'students', 'opens' and \"square's\" in every take: say 'kids', 'flips', 'a square has'. A threshold needs slow final events (the last four kids at 0.26-0.45 s each, count 11, 10, 9, 10) and the headline on the final door's event; per-object flash outlines during a fast-forward turn the grid into a blur, keep states crisp; lift-out transitions should not leave holes, and the receiving panels should fill as they land (tiles burst on landing). Cycle 2 gained 4 by fixing exactly the named transition and readability points; the leaving card must be clipped below the header band.",
-   "scheduled_utc": "2026-12-29T17:30:00Z"
+   "scheduled_utc": "2026-12-29T17:30:00Z",
+   "published_id": "18126870938470209",
+   "published_at_utc": "2026-12-29T18:25:27+00:00"
   },
   {
    "production": "studio-drill-v1",
@@ -1042,14 +1044,16 @@
    "environment": "precision workshop at night: deep green tool-chest drawers with chrome pulls under a warm task lamp, a hand-scraped cast-iron surface plate, turned brass rollers with lightening holes, a black granite slab, ground steel jaws, a blue anodized aluminium plate that machines to bright metal",
    "palette": "brass/deep green/cast iron/steel/anodized blue to bright aluminium/gold and coral light trails/ivory",
    "cta": "Send this to someone who thinks only circles roll.",
-   "status": "scheduled",
+   "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-drill-v1.md",
    "performance": {},
    "duration_s": 19.39,
    "approval": "docs/studio/approvals/sl-drill-v1.json",
    "review": "docs/studio/reviews/studio-drill-v1.json (final master = cycle 1, 84); cycle0 80 (studio-drill-v1.cycle0.json), cycle2 83 (studio-drill-v1.cycle2.json; its MP4 not kept, build/studio/drill_v1.py is at the cycle-2 state)",
    "lessons": "A dashed overlay faded by drawing on the frame and mixing toward the clean copy vanished entirely (cycle 0 hook circle was invisible): draw on the layer, then mix. A comparison told only in the HUD (78.5%) earned nothing; drawn as a gold region (cut by this bit, outside the round drill's disc) it was read, but a round bit drawn in the hero's brass with its holes confused the legend (cycle 2 used plain steel). A new object that lands and sits under the CTA reads as a 0.85 s hold even though qc static_intervals misses it: start its next motion on landing. Reviewers call the Watts drill a familiar topic (originality 6-7) and the drawer wall generic: the environment should belong to the story (a real workshop with chuck and swarf).",
-   "scheduled_utc": "2026-12-29T23:00:00Z"
+   "scheduled_utc": "2026-12-29T23:00:00Z",
+   "published_id": "18119572001065539",
+   "published_at_utc": "2026-12-29T23:01:35+00:00"
   },
   {
    "production": "studio-wait-v1",
@@ -1087,6 +1091,26 @@
    "distinct_because": "sum of squares counted on a board and stacked into a pyramid; studio-cubes-v1 is the sum of cubes split into layers",
    "lessons": "A slight oblique view made the cells read as rectangles in a film about squares: keep a true top view when shape is the claim. word_t prefix '4' matches '49' first (use nth). Kokoro drops the word after 'square' ('Give every square a block', 'Each square gets'); the recogniser glued 'sixteen, nine' into 169 and collapsed the word times (put a word between them). A running-sum ribbon under the board gave the fast sizes (4 x 4 to 8 x 8) a readable home, but reviewers still found stacked tokens of different sizes noisy by 3 x 3 and wanted the lattice idea shown with one solid frame; the pyramid growth should be one smooth motion with a sound per level.",
    "scheduled_utc": "2026-12-30T17:30:00Z"
+  },
+  {
+   "production": "studio-chords-v1",
+   "post_id": "sl-chords-v1",
+   "concept": "Galileo's equal-time chords: beads released together at the top of a vertical ring slide down straight frictionless wires (0, +-20, +-40, +-60, +-80 degrees) and all land on the ring at t = sqrt(2D/g) = 0.45 s; at every moment they sit on one growing circle hanging from the top point; with 49 wires in every direction, one growing sphere",
+   "pillar": "E mathematics of the physical world (inclined planes, Galileo's law of chords, kinematics)",
+   "hook": "Which bead hits the ring first? (the obvious answer, the steep one, is wrong: all at once)",
+   "mechanism": "nine wires string themselves from the top of a brass ring with pitched twangs, beads held in a clamp are let go in slow motion against a model clock, all nine land on one frame (0.45 s); a steep-vs-shallow race with length and pull bars (1.00 m vs 0.17 m, 9.81 vs 1.70 m/s^2); a replay where a gold circle through the beads grows and stamps its earlier sizes until it becomes the ring; the camera orbits into 3-D, 40 more wires sprout and 49 beads blow one growing sphere that lands together",
+   "environment": "natural philosopher's instrument workshop at night: dark walnut panelling with a dado rail, warm lamp glow behind the apparatus, brass ring on a turned stand, steel piano-wire spokes, aqua glass beads, warm bokeh",
+   "palette": "walnut brown/brass/steel/aqua glass/gold/ivory",
+   "cta": "Send this to someone who picked the steep one.",
+   "status": "scheduled",
+   "verification": "docs/studio/verification/studio-chords-v1.md",
+   "performance": {},
+   "duration_s": 17.47,
+   "review": "docs/studio/reviews/studio-chords-v1.json (final master = cycle 1, 86); cycle0 83 (studio-chords-v1.cycle0.json), cycle2 84 (studio-chords-v1.cycle2.json)",
+   "distinct_because": "first film on inclined planes and Galileo's chords; studio-arch-v1 was cycloid arc length, studio-jets-v1 projectile range",
+   "lessons": "Reviewers wanted more than one repeated 2-D drop: three drops plus two rewinds under a locked camera read as repetition even with a new overlay each time; a rewind needs an on-screen cue; comparison bars that cover landing points cost points; a 3-D payoff with 49 beads, wires, ring and latitude lines reads busy, draw the target surface before the landing; fading a gold overlay by scaling its colour turns it black on a dark background (mix layers instead); a credit line under a generalisation (sphere) implies the source stated it.",
+   "approval": "docs/studio/approvals/sl-chords-v1.json",
+   "scheduled_utc": "2026-12-30T23:00:00Z"
   }
  ]
 }
