@@ -415,7 +415,7 @@ def choose(post, text, seconds, account, graph, user_id, used=(), history=None, 
                 heard[key] = measure(cand["track"], seconds)
             sound = heard.get(key) or {}
             loudness = sound.get("lufs")
-            if loudness is not None and loudness < SILENT_LUFS:
+            if loudness is not None and too_quiet(kind, loudness, config):
                 continue
             t = cand["track"]
             plans.append(dict(
@@ -428,9 +428,17 @@ def choose(post, text, seconds, account, graph, user_id, used=(), history=None, 
                 pace=sound.get("pace"), brightness=sound.get("brightness"),
                 audio_volume=music_volume(kind, loudness, config), video_volume=config["volumes"][kind]["video"],
                 chosen_utc=now.isoformat(timespec="seconds")))
-        return plans, "" if plans else "every candidate opens in silence"
+        return plans, "" if plans else "every candidate opens too quietly"
     except Exception as error:
         return [], f"music engine error: {type(error).__name__}: {str(error)[:160]}"
+
+
+def too_quiet(kind, loudness, config):
+    """True when even the top of the allowed volume leaves the track more than 4 LU under its target: the viewer would
+    hear no music (30 Dec 2026: "Plays" opened at -22.8 LUFS and sat 25 LU under the narrator)."""
+    rule = config["volumes"][kind]
+    reached = loudness + 20 * math.log10(rule["music"][1] / 100)
+    return loudness < SILENT_LUFS or reached < VOICE_LUFS - rule["gap_lu"] - 4
 
 
 def audio_configuration(plan):
