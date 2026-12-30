@@ -12,6 +12,7 @@ Rules this file keeps:
     score is the position in that list. A part with no data has its weight shared among the others.
   - Meta has no parameter for the start of a track: it always plays from 0:00, so the opening is what gets measured.
 """
+import array
 import hashlib
 import json
 import math
@@ -237,7 +238,8 @@ def instrumental(track):
     return "instrumental" in str(track.get("title", "")).lower()
 
 
-def rank(trending, by_topic, by_mood, originals, topic, seconds, kind, config, results, used, now, spoken=True):
+def rank(trending, by_topic, by_mood, originals, topic, seconds, kind, config, results, used, now, spoken=True,
+         fit=None):
     """Every usable track, best first, as dicts with tier, score and parts.
     Tiers (the owner's fallback order): 1 trending and matching, 2 trending, 3 original sounds, 4 other library music."""
     top = config["limits"]["tier1_top"]
@@ -257,6 +259,10 @@ def rank(trending, by_topic, by_mood, originals, topic, seconds, kind, config, r
         trend = None if trending is None or original else 0.0 if place is None else 1 - place / len(trending)
         relevance = None if topic_match is None else topic_match.get(key, 0.0)
         mood = None if mood_match is None else mood_match.get(key, 0.0)
+        matching = bool(relevance or mood)
+        measured = (fit or {}).get(track["audio_id"])
+        if measured is not None:                     # what the track sounds like, when Meta's search does not list it
+            mood = max(mood or 0.0, measured)
         emotion = mood
         if spoken and mood is not None:              # sung words compete with a narrator; only the title can tell us
             emotion = 0.7 * mood + 0.3 * (1.0 if instrumental(track) else 0.0 if "feat." in track.get("title", "") else 0.4)
@@ -267,7 +273,6 @@ def rank(trending, by_topic, by_mood, originals, topic, seconds, kind, config, r
             continue
         parts = dict(trend=trend, relevance=relevance, emotion=emotion, performance=performance,
                      variety=variety_score(track, used, now, config["variety"]))
-        matching = bool(relevance or mood)
         listed = place is not None and place < top
         tier = 3 if original else 1 if listed and matching else 2 if listed else 4
         if tier == 2 and spoken and not instrumental(track):
@@ -290,9 +295,9 @@ def find_ffmpeg():
         return None
 
 
-def opening_loudness(track, seconds):
-    """LUFS of the part that will play, from the preview Meta supplies for this purpose. The copy is deleted at once.
-    None when it cannot be measured (no preview, no ffmpeg)."""
+def listen(track, seconds):
+    """Measure the part that will play, from the preview Meta supplies for this purpose; the copy is deleted at once.
+    dict(lufs, pace = attacks per second, brightness = zero crossings per second); None when it cannot be measured."""
     ffmpeg, url = find_ffmpeg(), track.get("download_url")
     if not ffmpeg or not url or not url.startswith("https://"):
         return None
@@ -302,14 +307,44 @@ def opening_loudness(track, seconds):
             path = handle.name
             with urllib.request.urlopen(url, timeout=20) as response:
                 handle.write(response.read(20_000_000))
-        text = subprocess.run([ffmpeg, "-hide_banner", "-nostats", "-t", f"{seconds:.2f}", "-i", path, "-vn", "-af",
-                               "ebur128", "-f", "null", "-"], capture_output=True, text=True, timeout=40).stderr
-        return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", text)[-1])
+        done = subprocess.run([ffmpeg, "-hide_banner", "-nostats", "-t", f"{seconds:.2f}", "-i", path, "-vn", "-af",
+                               "ebur128", "-ac", "1", "-ar", "8000", "-f", "s16le", "-"], capture_output=True, timeout=40)
+        lufs = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", done.stderr.decode(errors="replace"))[-1])
+        return dict(lufs=lufs, **pace_and_brightness(done.stdout))
     except Exception:
         return None
     finally:
         if path:
             os.unlink(path)
+
+
+def pace_and_brightness(pcm, rate=8000):
+    x = array.array("h", pcm[:len(pcm) // 2 * 2])
+    hop = rate // 40                                                    # 25 ms steps
+    level = [math.log(1 + sum(v * v for v in x[i:i + hop]) / hop) for i in range(0, len(x) - hop, hop)]
+    rise = [max(0.0, b - a) for a, b in zip(level, level[1:])]
+    floor = max(0.35, 2 * sum(rise) / max(len(rise), 1))                # an attack stands out from the usual movement
+    attacks, last = 0, -9
+    for i, value in enumerate(rise):
+        if value > floor and i - last >= 4:
+            attacks, last = attacks + 1, i
+    seconds = max(len(x) / rate, 0.1)
+    return dict(pace=round(attacks / seconds, 2),
+                brightness=round(sum((a < 0) != (b < 0) for a, b in zip(x, x[1:])) / seconds))
+
+
+def energy_fit(heard, wanted):
+    """audio_id -> 0..1: how close each measured track is to the energy this topic wants. Energy is the track's place
+    among today's candidates in pace and brightness, so no outside scale is invented. Needs 4 measured tracks."""
+    known = {k: v for k, v in heard.items() if v and v["lufs"] > SILENT_LUFS}
+    if len(known) < 4:
+        return {}
+    def place(field):
+        order = sorted(v[field] for v in known.values())
+        return {k: (order.index(v[field]) + len(order) - 1 - order[::-1].index(v[field])) / 2 / (len(order) - 1)
+                for k, v in known.items()}
+    pace, bright = place("pace"), place("brightness")
+    return {k: 1 - abs((pace[k] + bright[k]) / 2 - wanted) for k in known}
 
 
 def music_volume(kind, loudness, config):
@@ -333,7 +368,7 @@ def choose(post, text, seconds, account, graph, user_id, used=(), history=None, 
     try:
         config = config or load_config()
         now = now or datetime.now(timezone.utc)
-        measure = measure or opening_loudness
+        measure = measure or listen
         started = time.monotonic()
         off = switched_off(config, repo)
         if off:
@@ -358,15 +393,28 @@ def choose(post, text, seconds, account, graph, user_id, used=(), history=None, 
         originals = library.fetch("original_sound") if channel.get("original_sounds") else None
         results = outcomes(load_history() if history is None else history, config["learning"])
         spoken = kind in ("voiceover", "dialogue", "tutorial")
-        ranked = rank(trending, by_topic, by_mood, originals, topic, seconds + 0.5, kind, config, results, list(used),
-                      now, spoken)
+
+        def ranking(fit=None):
+            return rank(trending, by_topic, by_mood, originals, topic, seconds + 0.5, kind, config, results, list(used),
+                        now, spoken, fit)
+
+        ranked, heard = ranking(), {}
+        best = ranked[0]["tier"] if ranked else None
+        for cand in [c for c in ranked if c["tier"] == best][:limits["listen_top"]]:
+            if time.monotonic() - started < limits["budget_seconds"]:
+                heard[cand["track"]["audio_id"]] = measure(cand["track"], seconds)
+        ranked = ranking(energy_fit(heard, topic.get("energy", 0.5)))
         if not ranked:
             return [], "no eligible track" + (f" ({library.errors[-1]})" if library.errors else "")
         plans = []
-        for cand in ranked[:limits["analyse_top"]]:
+        for cand in ranked:
             if len(plans) >= limits["max_attempts"]:
                 break
-            loudness = measure(cand["track"], seconds) if time.monotonic() - started < limits["budget_seconds"] else None
+            key = cand["track"]["audio_id"]
+            if key not in heard and time.monotonic() - started < limits["budget_seconds"]:
+                heard[key] = measure(cand["track"], seconds)
+            sound = heard.get(key) or {}
+            loudness = sound.get("lufs")
             if loudness is not None and loudness < SILENT_LUFS:
                 continue
             t = cand["track"]
@@ -377,6 +425,7 @@ def choose(post, text, seconds, account, graph, user_id, used=(), history=None, 
                 parts={a: None if b is None else round(b, 3) for a, b in cand["parts"].items()},
                 trend_rank=cand["trend_rank"], trend_list=None if trending is None else len(trending),
                 topic=topic["name"], category=channel["category"], kind=kind, opening_lufs=loudness,
+                pace=sound.get("pace"), brightness=sound.get("brightness"),
                 audio_volume=music_volume(kind, loudness, config), video_volume=config["volumes"][kind]["video"],
                 chosen_utc=now.isoformat(timespec="seconds")))
         return plans, "" if plans else "every candidate opens in silence"

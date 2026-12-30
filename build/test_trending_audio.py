@@ -79,20 +79,20 @@ class Base(unittest.TestCase):
         self.cfg["enabled"] = True
         self.post = dict(POST)
         self.manifest = dict(account="805scorelab", media_base="https://x/", posts=[self.post])
-        self.saved = (P.call_graph, T.load_config, T.opening_loudness, T.HISTORY, T.Library)
+        self.saved = (P.call_graph, T.load_config, T.listen, T.HISTORY, T.Library)
         T.load_config = lambda: self.cfg
-        T.opening_loudness = lambda track, seconds: -14.0
+        T.listen = lambda track, seconds: dict(lufs=-14.0, pace=2, brightness=900)
         self.tmp = tempfile.TemporaryDirectory()
         T.HISTORY = os.path.join(self.tmp.name, "h.json")
         os.environ["RUNNER_TEMP"] = self.tmp.name
 
     def tearDown(self):
-        P.call_graph, T.load_config, T.opening_loudness, T.HISTORY, T.Library = self.saved
+        P.call_graph, T.load_config, T.listen, T.HISTORY, T.Library = self.saved
         os.environ.pop("TRENDING_AUDIO", None)
         self.tmp.cleanup()
 
     def choose(self, fake, post=None, **kw):
-        kw = dict(dict(config=self.cfg, now=NOW, history={}, measure=lambda t, s: -14.0), **kw)
+        kw = dict(dict(config=self.cfg, now=NOW, history={}, measure=lambda t, s: dict(lufs=-14.0, pace=2, brightness=900)), **kw)
         post = post or self.post
         return T.choose(post, post["caption"], 20, "805scorelab", fake, "ig", **kw)
 
@@ -122,7 +122,7 @@ class Selection(Base):
 
     def test_silent_opening_is_skipped(self):
         fake = Fake([track(3), track(50)], SEARCH)
-        plans, _ = self.choose(fake, measure=lambda t, s: -60.0 if t["audio_id"] == "3" else -14.0)
+        plans, _ = self.choose(fake, measure=lambda t, s: dict(lufs=-60.0 if t["audio_id"] == "3" else -14.0, pace=1, brightness=1))
         self.assertNotIn("3", [p["audio_id"] for p in plans])
 
     def test_no_repeat_within_two_weeks(self):
@@ -168,7 +168,28 @@ class Selection(Base):
         self.choose(fake)
         n = fake.audio_calls
         self.choose(fake)
-        self.assertEqual((n, fake.audio_calls), (7, 7))
+        self.assertEqual((n, fake.audio_calls), (9, 9))
+
+    def test_energy_decides_between_trending_instrumentals(self):
+        fake = Fake([track(i, f"T{i} (Instrumental)") for i in range(5)])
+        sound = lambda t, s: dict(lufs=-14.0, pace=int(t["audio_id"]), brightness=100 * int(t["audio_id"]))
+        for wanted, expected in ((0.0, "0"), (1.0, "4")):
+            for topic in self.cfg["channels"]["805scorelab"]["topics"]:
+                topic["energy"] = wanted
+            self.cfg["weights"] = dict(trend=.05, relevance=.3, emotion=.5, performance=.1, variety=.05)
+            self.assertEqual(self.choose(fake, measure=sound)[0][0]["audio_id"], expected)
+
+    def test_pace_and_brightness(self):
+        import array
+        import math
+        def clicks(per_second, hz):
+            return array.array("h", [int(12000 * math.sin(2 * math.pi * hz * i / 8000) * math.exp(-((i % (8000 // per_second)) / 400)))
+                                     for i in range(8000 * 4)]).tobytes()
+        slow, fast = T.pace_and_brightness(clicks(1, 200)), T.pace_and_brightness(clicks(4, 1500))
+        self.assertAlmostEqual(slow["pace"], 1, delta=.3)
+        self.assertAlmostEqual(fast["pace"], 4, delta=.5)
+        self.assertGreater(fast["brightness"], slow["brightness"])
+        self.assertEqual(T.pace_and_brightness(b"")["pace"], 0)
 
     def test_trending_pages_are_followed(self):
         def graph(path, params):

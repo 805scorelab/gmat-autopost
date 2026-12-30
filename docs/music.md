@@ -12,14 +12,15 @@ Audio API and GitHub Actions on this public repo are free. No song is downloaded
 
 ## What happens for each Reel (publish.py -> trending_audio.py)
 1. Topic and tone from the caption and the catalog entry (`topics` in config/music.json).
-2. `GET /ig_audio`: up to 150 trending tracks (no search_query), 3 topic searches, 3 mood searches. About 9 requests,
-   cached 3 h.
+2. `GET /ig_audio`: up to 150 trending tracks (no search_query), 4 topic searches, 4 mood searches. About 10 requests,
+   cached 3 h. (On 30 Dec 2026 the trending list ended at 60 tracks.)
 3. Rank. Order of preference: 1 trending and matching; 2 trending (under a narrator only if marked instrumental);
    3 original sounds (off for this channel); 4 other library music that matches.
    Score inside each group: trend 35, relevance 30, emotion 20, past results 10, variety 5. A part with no data shares its
    weight among the others.
-4. The opening of the best tracks is measured from Meta's own preview (temporary copy, deleted at once); a silent opening
-   is skipped. Volume: 8 to 15 for narrated films, aimed 20 LU under the voice.
+4. The opening of up to 14 leading tracks is measured from Meta's own preview (temporary copy, deleted at once): loudness,
+   attacks per second, brightness. The last two place each track between calm and lively among today's candidates, and the
+   topic's `energy` (0 to 1) says what the film wants; that feeds the emotion part. A silent opening is skipped. Volume: 8 to 15 for narrated films, aimed 20 LU under the voice.
 5. `POST /{ig-user-id}/media` with `audio_configuration` = {audio_id, audio_volume, video_volume}, wait for FINISHED,
    read `copyright_check_status`, `media_publish`.
 6. posts.json `music` records the track, scores and volume, or the reason there is none. The caption line "Original audio
