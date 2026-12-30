@@ -30,7 +30,10 @@ def git(*args, **kw):
 def push_reel_branch(post_id):
     out = BUILD / "out" / post_id
     blobs = []
-    for name in (f"{post_id}.mp4", f"{post_id}-cover.jpg"):
+    names = [f"{post_id}.mp4", f"{post_id}-cover.jpg"]
+    if (out / f"{post_id}-clean.mp4").exists():          # without our score: used when Instagram library music is attached
+        names.append(f"{post_id}-clean.mp4")
+    for name in sorted(names):                            # git mktree wants its entries in order
         blobs.append((git("hash-object", "-w", str(out / name)), name))
     tree = git("mktree", input="".join(f"100644 blob {b}\t{n}\n" for b, n in blobs))
     commit = git("-c", "user.name=805scorelab", "-c", "user.email=805scorelab@users.noreply.github.com",
@@ -86,6 +89,8 @@ def main():
         push_reel_branch(a.id)
         entry.update(media_branch=f"media/{a.id}", video=f"{a.id}.mp4", cover=f"{a.id}-cover.jpg",
                      audio="silent" if a.silent else "voiced")
+        if (out / f"{a.id}-clean.mp4").exists():
+            entry["video_clean"] = f"{a.id}-clean.mp4"
     if a.type != "story":
         cap = BUILD / "captions" / f"{a.id}.clean.txt"
         lint = BUILD / "captions" / f"{a.id}.lint.txt"

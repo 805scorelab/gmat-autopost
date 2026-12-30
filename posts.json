@@ -3892,7 +3892,8 @@
       "ai_generated": true,
       "published_id": null,
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "video_clean": "sl-chess-v1-clean.mp4"
     },
     {
       "id": "sl-chords-v1",
@@ -3911,7 +3912,8 @@
       "ai_generated": true,
       "published_id": null,
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "video_clean": "sl-chords-v1-clean.mp4"
     },
     {
       "id": "sl-band-v1",
@@ -3930,7 +3932,8 @@
       "ai_generated": true,
       "published_id": null,
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "video_clean": "sl-band-v1-clean.mp4"
     },
     {
       "id": "2026-12-31-s1",

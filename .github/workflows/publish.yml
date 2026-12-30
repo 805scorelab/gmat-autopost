@@ -52,6 +52,7 @@ jobs:
       IG_USER_ID: ${{ vars.IG_USER_ID }}
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      TRENDING_AUDIO: ${{ vars.TRENDING_AUDIO }}          # "off" turns library music off; unset = config/music.json decides
     steps:
       - uses: actions/checkout@v4
         with:
@@ -68,6 +69,12 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Loudness meter for the music engine (free; without it the volume is the middle of the allowed range)
+        if: github.event_name != 'workflow_dispatch' || inputs.mode == 'publish' || inputs.mode == 'audio-test'
+        continue-on-error: true
+        timeout-minutes: 3
+        run: pip install -q imageio-ffmpeg==0.6.0
+
       - name: Self-test (creates a container, posts nothing)
         if: github.event_name == 'workflow_dispatch' && inputs.mode == 'selftest'
         run: python publish.py --selftest
@@ -81,7 +88,7 @@ jobs:
 
       - name: Trending audio test (posts nothing)
         if: github.event_name == 'workflow_dispatch' && inputs.mode == 'audio-test'
-        run: python audio_probe.py
+        run: python publish.py --audio-test
 
       - name: Record performance
         if: github.event_name == 'workflow_dispatch' && inputs.mode == 'insights'
