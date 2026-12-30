@@ -3892,10 +3892,40 @@
       "ground": null,
       "grid_position": null,
       "ai_generated": true,
-      "published_id": null,
+      "published_id": "18166917553512754",
       "attempts": 0,
       "last_error": null,
-      "video_clean": "sl-chess-v1-clean.mp4"
+      "video_clean": "sl-chess-v1-clean.mp4",
+      "music": {
+        "audio_id": "272114135386704",
+        "audio_type": "music",
+        "title": "Guilty Rhythm",
+        "artist": "Cold Comfort",
+        "duration_ms": 216973,
+        "ads_eligible": null,
+        "tier": 1,
+        "score": 0.586,
+        "parts": {
+          "trend": 0.75,
+          "relevance": 0.636,
+          "emotion": 0.12,
+          "performance": null,
+          "variety": 1.0
+        },
+        "trend_rank": 16,
+        "trend_list": 60,
+        "topic": "geometry",
+        "category": "mathematics",
+        "kind": "voiceover",
+        "opening_lufs": -18.0,
+        "pace": 2.2,
+        "brightness": 509,
+        "audio_volume": 79,
+        "video_volume": 100,
+        "chosen_utc": "2026-12-30T17:30:07+00:00",
+        "attached": true
+      },
+      "published_at_utc": "2026-12-30T17:31:28+00:00"
     },
     {
       "id": "sl-chords-v1",
