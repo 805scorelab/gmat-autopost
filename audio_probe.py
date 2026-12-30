@@ -1,25 +1,24 @@
-"""Read-only probe of Meta's Audio API with the publisher's own token. Publishes nothing. Prints titles and ids only."""
-import json
+"""Read-only probe 2: does Meta's search understand mood phrases, how long is the preview, is ffmpeg there, paging."""
+import json, shutil, urllib.request, urllib.parse, os
 import publish as P
-
-uid = P.resolve_ig_user_id()
-for v in ("v21.0", "v22.0", "v24.0"):
-    P.GRAPH_ROOT = f"https://graph.facebook.com/{v}"
-    for params in ({"audio_type": "music"}, {"audio_type": "original_sound"},
-                   {"audio_type": "music", "search_query": "cinematic"},
-                   {"audio_type": "music", "search_query": "Billie Eilish"}):
-        try:
-            r = P.call_graph("ig_audio", dict(params, user_id=uid))
-            rows = r.get("audio") or r.get("data") or []
-            print(f"{v} {params}: top-level {sorted(r)} n={len(rows)} fields={sorted({k for x in rows for k in x})}")
-            for x in rows[:40 if v == "v22.0" else 3]:
-                print("   ", json.dumps({k: w for k, w in x.items() if "ur" not in k.split("_")[-1][:2]
-                                         and "link" not in k}, ensure_ascii=False))
-        except Exception as e:
-            print(f"{v} {params}: {P._scrub(str(e))[:600]}")
-P.GRAPH_ROOT = "https://graph.facebook.com/v22.0"
-try:
-    d = P.call_graph("debug_token", {"input_token": P._token()}).get("data", {})
-    print("token:", {k: d.get(k) for k in ("type", "is_valid", "expires_at", "data_access_expires_at", "scopes")})
-except Exception as e:
-    print("debug_token:", P._scrub(str(e))[:300])
+print("ffmpeg", shutil.which("ffmpeg"))
+uid = P.resolve_ig_user_id(); P.GRAPH_ROOT = "https://graph.facebook.com/v22.0"
+r = P.call_graph("ig_audio", {"audio_type": "music", "user_id": uid})
+print("paging keys", {k: (sorted(v) if isinstance(v, dict) else "url") for k, v in r["paging"].items()})
+seen = [x["audio_id"] for x in r["audio"]]
+cur = (r["paging"].get("cursors") or {}).get("after")
+if cur:
+    for extra in ({"after": cur}, {"limit": 50}):
+        q = P.call_graph("ig_audio", dict({"audio_type": "music", "user_id": uid}, **extra))
+        print(list(extra), len(q["audio"]), "new:", sum(x["audio_id"] not in seen for x in q["audio"]), [x["title"] for x in q["audio"]][:50])
+x = r["audio"][0]
+u = x["download_url"]; print("host", urllib.parse.urlparse(u).netloc.split(".")[-2:])
+with urllib.request.urlopen(u, timeout=30) as h: d = h.read()
+print("bytes", len(d), h.headers.get("content-type"), x["duration_in_ms"], d[:12])
+open("/tmp/a.bin", "wb").write(d); os.system("ffprobe -hide_banner /tmp/a.bin 2>&1 | grep -i 'duration\\|audio'")
+for q in ("ambient cinematic", "atmospheric space", "electronic technology", "mystery suspense", "playful quirky", "curious", "futuristic electronic instrumental", "minimal piano", "asdkjhqwe", "Taylor Swift", "Blinding Lights"):
+    try:
+        z = P.call_graph("ig_audio", {"audio_type": "music", "user_id": uid, "search_query": q}).get("audio", [])
+        print(q, "->", len(z), [f"{a['title']} / {a.get('display_artist')} {a['duration_in_ms']//1000}s" for a in z[:8]])
+    except Exception as e: print(q, P._scrub(str(e))[:300])
+print("cdn", x.get("is_ads_eligible"), P.call_graph(x["audio_id"], {"user_id": uid}).keys())
