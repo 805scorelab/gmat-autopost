@@ -6,9 +6,9 @@
  "limits": {"trending_size": 150, "tier1_top": 120, "queries_per_axis": 4, "listen_top": 14, "max_attempts": 2, "cache_hours": 3, "budget_seconds": 150},
  "variety": {"no_repeat_days": 14, "repeat_ok_performance": 0.7, "artist_days": 7},
  "volumes": {
-  "voiceover": {"music": [20, 45], "video": 100, "gap_lu": 11},
-  "dialogue": {"music": [20, 45], "video": 100, "gap_lu": 11},
-  "tutorial": {"music": [15, 35], "video": 100, "gap_lu": 13},
+  "voiceover": {"music": [35, 85], "video": 100, "gap_lu": 6},
+  "dialogue": {"music": [35, 85], "video": 100, "gap_lu": 6},
+  "tutorial": {"music": [25, 60], "video": 100, "gap_lu": 9},
   "text_only": {"music": [30, 60], "video": 100, "gap_lu": 6},
   "cinematic": {"music": [40, 80], "video": 100, "gap_lu": 3}
  },

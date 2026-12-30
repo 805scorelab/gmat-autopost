@@ -159,8 +159,8 @@ class Selection(Base):
 
     def test_volume_stays_in_the_band_and_under_the_voice(self):
         for loud in (-40, -20, -14, -5, None):
-            self.assertTrue(20 <= T.music_volume("voiceover", loud, self.cfg) <= 45)
-            self.assertTrue(15 <= T.music_volume("tutorial", loud, self.cfg) <= 35)
+            self.assertTrue(35 <= T.music_volume("voiceover", loud, self.cfg) <= 85)
+            self.assertTrue(25 <= T.music_volume("tutorial", loud, self.cfg) <= 60)
             self.assertTrue(30 <= T.music_volume("text_only", loud, self.cfg) <= 60)
         self.assertLess(T.music_volume("voiceover", -9, self.cfg), T.music_volume("voiceover", -18, self.cfg))
 
