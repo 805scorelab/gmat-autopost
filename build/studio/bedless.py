@@ -1,6 +1,8 @@
 """Make the bed-free version of a film that is already rendered: same picture, narration and effects, no score bed.
 
-    python3 build/studio/bedless.py chess_v1 /path/to/sl-chess-v1.mp4 /path/to/sl-chess-v1-clean.mp4
+    python3 build/studio/bedless.py chess_v1 /path/to/sl-chess-v1.mp4 /path/to/sl-chess-v1-clean.mp4 [new-film.mp4]
+
+With a fourth path it also writes the film WITH our score again, using today's mix levels (e.g. quieter effects).
 
 New films get this file from kit/av.py finish(); this tool is for films queued before 30 Dec 2026. It re-voices the
 script, rebuilds the ORIGINAL mix too and compares its timing with the film's own audio in half-second windows: if the
@@ -51,7 +53,7 @@ def picture_md5(path):
 
 def main():
     script, film, dest = sys.argv[1], pathlib.Path(sys.argv[2]).resolve(), pathlib.Path(sys.argv[3]).resolve()
-    done = {}
+    done, paths = {}, sys.argv[1:]
 
     def audio_only(ID, beats, times, frame, events, dips=lambda T: (), lead=0.0, gap=0.25, tail=0.6, end_at=None,
                    seed=7101, **_):
@@ -73,6 +75,9 @@ def main():
         if measured >= MIN_MEASURED and shift <= FRAME_MS and done["same_picture"]:
             dest.write_bytes(clean.read_bytes())
             done["written"] = str(dest)
+            if len(paths) > 3 and picture_md5(mp4) == picture_md5(film):
+                pathlib.Path(paths[3]).write_bytes(mp4.read_bytes())
+                done["film"] = rep
         return mp4, rep, tl, T
 
     production.produce = audio_only

@@ -9,6 +9,9 @@
   replaces that line with the music credit when a track is attached.
 - **Louder (owner, 16:57 Rome):** "The music needs to be louder, it is impossible to hear". Then, 17:05, on
   the version 11 LU under the voice: "Louder". Narrated Reels: volume 35 to 85, 6 LU under the voice. Do not lower it.
+- **Sound effects halved (owner, 17:11 Rome):** "annoying and too loud". Effects sit 10 dB lower in every mix (reel3.py
+  build_audio: -6 to -16 dB), which sounds about half as loud. Do not raise them in a film script. The three films queued
+  for 30 Dec were remixed (same picture, narration and timing).
 - A music problem never stops a Reel. Original sounds of other accounts are off (licence unknown).
 
 ## 7 Dec 2026 (weekly review, owner-approved process of 4 Dec)

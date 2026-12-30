@@ -1088,9 +1088,10 @@ def build_audio(out, parts, timeline, events, total, seed, music_on=True):
         w.setsampwidth(2)
         w.setframerate(MSR)
         w.writeframes((np.clip(music, -1, 1) * 32767).astype(np.int16).tobytes())
+    # effects: -6 dB until 30 Dec 2026; the owner found them "annoying and too loud" and asked for half: 10 dB less
     fc = ("[1:a]volume=-12dB,aformat=channel_layouts=stereo[m];[0:a]aformat=channel_layouts=stereo,asplit=2[v1][v2];"
           "[m][v2]sidechaincompress=threshold=0.06:ratio=2.5:attack=30:release=400[md];"
-          "[2:a]volume=-6dB,aformat=channel_layouts=stereo[s];[v1][md][s]amix=inputs=3:normalize=0[mix]")
+          "[2:a]volume=-16dB,aformat=channel_layouts=stereo[s];[v1][md][s]amix=inputs=3:normalize=0[mix]")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(out / "v3voice.wav"), "-i", str(out / "v3music.wav"),
                     "-i", str(out / "v3sfx.wav"), "-filter_complex", fc, "-map", "[mix]", "-ar", "48000",
                     str(out / "v3mix.wav")], check=True)
