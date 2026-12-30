@@ -14,6 +14,7 @@ Rules this file keeps:
 """
 import array
 import hashlib
+import importlib
 import json
 import math
 import os
@@ -21,6 +22,7 @@ import re
 import shutil
 import statistics
 import subprocess
+import sys
 import tempfile
 import time
 import urllib.request
@@ -288,11 +290,21 @@ def rank(trending, by_topic, by_mood, originals, topic, seconds, kind, config, r
 def find_ffmpeg():
     if shutil.which("ffmpeg"):
         return shutil.which("ffmpeg")
-    try:
-        import imageio_ffmpeg
-        return imageio_ffmpeg.get_ffmpeg_exe()
-    except Exception:
-        return None
+    for attempt in (1, 2):
+        try:
+            importlib.invalidate_caches()
+            import imageio_ffmpeg
+            return imageio_ffmpeg.get_ffmpeg_exe()
+        except Exception:
+            # a run that started before the workflow installed the meter fetches it here (free, pinned by hash)
+            if attempt == 2 or os.environ.get("GITHUB_ACTIONS") != "true":
+                return None
+            try:
+                subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--no-deps", "--only-binary=:all:",
+                                "--require-hashes", "-r", os.path.join(ROOT, ".github", "scripts", "meter.txt")],
+                               check=True, capture_output=True, timeout=90)
+            except Exception:
+                return None
 
 
 def listen(track, seconds):
