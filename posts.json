@@ -3942,10 +3942,40 @@
       "ground": null,
       "grid_position": null,
       "ai_generated": true,
-      "published_id": null,
+      "published_id": "18192945076421453",
       "attempts": 0,
       "last_error": null,
-      "video_clean": "sl-chords-v1-clean.mp4"
+      "video_clean": "sl-chords-v1-clean.mp4",
+      "music": {
+        "audio_id": "1049729590817436",
+        "audio_type": "music",
+        "title": "Lo-fi Smoke",
+        "artist": "Afterlight",
+        "duration_ms": 62531,
+        "ads_eligible": null,
+        "tier": 1,
+        "score": 0.4088,
+        "parts": {
+          "trend": 0.517,
+          "relevance": 0.0,
+          "emotion": 0.685,
+          "performance": null,
+          "variety": 1.0
+        },
+        "trend_rank": 30,
+        "trend_list": 60,
+        "topic": "physics",
+        "category": "mathematics",
+        "kind": "voiceover",
+        "opening_lufs": -16.2,
+        "pace": 2.4,
+        "brightness": 1006,
+        "audio_volume": 65,
+        "video_volume": 100,
+        "chosen_utc": "2026-12-30T23:00:06+00:00",
+        "attached": true
+      },
+      "published_at_utc": "2026-12-30T23:01:38+00:00"
     },
     {
       "id": "sl-band-v1",
