@@ -1,0 +1,7 @@
+PASS overall 94
+line 1 (125): 'Can an ant ever reach the end of a stretching rubber band? The ant on a rubber rope puzzle says yes, in second 11.'
+  slop: 100
+  characters: 100
+  specificity: 86
+  burstiness: 85
+  structure: 100

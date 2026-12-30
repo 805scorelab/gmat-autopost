@@ -1,0 +1,5 @@
+# sl-band-v1 (Reel, studio film: Can This Ant Reach the End?, studio-band-v1)
+- Concept, script, animation and cover: original, made by Claude for 805 Score Lab on 30 Dec 2026 UTC (build/studio/band_v1.py, build/studio/ant_model.py, build/studio/band_cover.py). All art procedural (cork board, brass posts, latex band, gold trail, ant and walnut card drawn in code; no stock, no AI images, no third-party pattern).
+- Mathematics: the ant on a rubber rope (public domain puzzle) and Oresme's proof that the harmonic series diverges (public domain mathematics), verified in docs/studio/verification/studio-band-v1.md; sources Wikipedia "Ant on a rubber rope", MathWorld "Harmonic Series" and "Harmonic Number", checked 30 Dec 2026 UTC.
+- Narration: synthetic voice Kokoro v1.0 af_heart (Apache 2.0). Music class ORIGINAL_GENERATED; sound effects synthesized in code.
+- Gate: docs/studio/approvals/sl-band-v1.json (independent review 81/100 of the final master, cycle 0; cycles 81 / 80; no hard failure).

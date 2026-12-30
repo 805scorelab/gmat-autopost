@@ -1,0 +1,52 @@
+{
+  "production": "studio-band-v1",
+  "reviewer_session": "independent-reviewer-agent 2026-12-30T07:50:30Z",
+  "producer_session": "session_01GGU1R1ntxFGyJCe2C54g5o",
+  "scores": {
+    "hook": 8,
+    "originality_value": 8,
+    "math_integrity": 14,
+    "artwork": 9,
+    "animation_signature": 11,
+    "narrative_clarity": 7,
+    "typography_readability": 5,
+    "efficiency_retention": 6,
+    "payoff": 6,
+    "share_replay": 4,
+    "technical_audio": 3
+  },
+  "total": 81,
+  "hard_failures": {
+    "math_error": false,
+    "wrong_conclusion": false,
+    "misleading_graphic": false,
+    "unsupported_claim": false,
+    "unreadable_essential": false,
+    "unlicensed_asset": false,
+    "corrupted_animation": false,
+    "placeholder": false,
+    "inferior_artwork": false,
+    "slideshow_aesthetic": false,
+    "defective_transformation": false,
+    "cropped_content": false,
+    "missing_payoff": false,
+    "regression_vs_v103": true,
+    "platform_violation": false,
+    "wrong_account_config": false
+  },
+  "benchmark_comparison": "The film borrows the V10.3 grammar faithfully: one question said and shown on frame 0, a model-driven HUD (second, band length, ant's percentage, all matching H_n/3 to one decimal, truncated), a threshold headline that fires on the arrival frame ('THE ANT MAKES IT', flash at 10.0 s), a second representation of the same quantity (trail pieces lifted out of the band into Oresme rows, then a stack of sixths crossing a '1 band' line at about 15.9 s and '2 bands' later) and a CTA that pays back the wrong guess ('Send this to someone who said never'). Mathematics, sources and loudness are at benchmark level. It falls short of V10.3's 90 on craft and story. V10.3 escalates one continuous object inside a rich engraved security-paper field with textured coins; here the first act is a small red band and a cartoon ant on a generic mottled parchment, with the lower third empty, and the second act becomes a flat scrolling bar chart of gold rectangles. V10.3 ends on a silent hold with a clean result; here blocks are still landing at 18.98 s, 0.2 s before the cut, under the CTA, so there is no resolved final frame. The logic bridge is also thinner: after the ant arrives in second 11, the film never says why the grouping is needed (it proves arrival for any start length and stretch, which is stated only in the verification, not on screen). Transitional collisions (band labels under the caption box at 11.5-12.4 s, a ghost label cropped at the left edge at 18.0 s) are below V10.3's finish. A pass, but a regression versus the benchmark.",
+  "frames_inspected": [0.0, 0.5, 1.0, 1.6, 2.2, 2.8, 3.4, 4.0, 4.6, 5.2, 5.8, 6.4, 7.0, 7.6, 8.2, 8.8, 9.4, 9.8, 9.95, 10.0, 10.05, 10.2, 10.4, 10.8, 11.2, 11.5, 11.8, 12.0, 12.2, 12.4, 12.7, 13.0, 13.6, 14.2, 14.5, 14.8, 15.4, 16.0, 16.3, 16.6, 16.8, 16.9, 17.4, 18.0, 18.6, 19.1],
+  "weakest_points": [
+    "No logical bridge and no resolved ending (11.0-19.2 s): after 'Second 11: it reaches the end' the film jumps to 'Group them 1, 1, 2 and 4 at a time' without saying why (would it ALWAYS arrive, however long or fast the band?), and it never states the conclusion the grouping proves (any band, any stretch: the ant always arrives). The stack is still adding blocks until 18.98 s, 0.2 s before the cut, under the CTA, so there is no clean final frame or silent hold. Fix: add a half-line before the grouping ('Luck? Make the band a kilometre...') or a final HUD line 'any band, any stretch: it always arrives', stop the stack by about 17.5 s and hold a clean composition (stack past 2 bands plus the result line) for 1.5 s under the CTA.",
+    "Transition and layout collisions: at 11.5-12.4 s the band drops to y about 1330 so its labels '1/3 1/6 1/9 33 cm' are cut by the caption box and the pins run behind it, and the labels stay under empty band once the pieces have lifted; at 16.3 s the flying sixth covers the '1 band' label ('1 ban'); at 18.0 s a flying piece covers 'steps 65-128' and a faded entering label 'steps 1025-2048' is cropped at the left frame edge (x < 65), and rows scroll up under the HUD box (steps 5-8 at 17.4-18.0 s); at 0-1.6 s the setup label 'band: +3 cm a second' reaches x 967, past the 960 safe line. Fix: fade the band labels before the band moves and keep the band above y 1250, offset the stack labels to the left of the column, clip or fade ghost rows inside x 65-960 and below the HUD, and pull the setup label in by 20 px.",
+    "Thin artwork and static opening: frames 0-1.8 s are nearly still (only the pluck decays; the ant first moves at about 1.9 s) on a small band occupying a third of the width, with the bottom third of the frame (y about 1270-1430) empty throughout act 1; the background is a generic mottled parchment and act 2 (12.4-19.2 s) is a flat chart of gold rectangles with dashed ghost bars, far from V10.3's engraved field and textured coins. Fix: start the ant walking (or the band stretching) on frame 0, frame the band wider from the start, give the trail pieces a material (painted stripe or rubber texture) that persists when they lift into rows, and add an engraved or ruled field texture that the rows and stack sit on."
+  ],
+  "strengths": [
+    "Every number on screen checks: both verification methods pass (exact fractions and an independent centimetre simulation); HUD percentages 33.3, 50.0, 61.1, 76.1, 86.4, 97.6 and band lengths 3k cm match the model; arrival in second 11 on a 33 cm band; group sums 1/3, 1/6, 7/36, ... are drawn against a dashed 1/6 line and the stack scale is consistent (1 band at 6 blocks, 2 bands at 12, 15 blocks for 15 sixths through steps 4097-8192)",
+    "The key insight is shown, not told: trail pieces labelled 1/3, 1/6, 1/9 stretch with the rubber and keep their share while the ant crawls on, which makes the counterintuitive result feel inevitable",
+    "Threshold event fires on the model: 98.2 -> 99.1 -> 99.7 -> 99.9% then 'THE ANT MAKES IT / 100% of the way' with a flash at 10.0 s; a second crossing ('past a whole band') fires when the sixth block passes the 1 band line",
+    "Pieces lift out of the band and fly into Oresme rows (11.2-12.7 s), a genuine transformation that keeps the same objects across representations; Oresme credited with date on screen",
+    "Hook question said and shown on frame 0 with the full setup in the HUD; CTA 'Send this to someone who said never' pays back the intuitive wrong answer",
+    "Handle @805scorelab on every frame; captions karaoke-synced, transcript WER 0 on all 7 lines; -14.1 LUFS integrated, -2.0 dBTP, LRA 2.0 LU; 1080x1920, 30 fps, 19.2 s; sound events within about 0.05 s of the visuals"
+  ]
+}

@@ -1113,6 +1113,25 @@
    "lessons": "Reviewers wanted more than one repeated 2-D drop: three drops plus two rewinds under a locked camera read as repetition even with a new overlay each time; a rewind needs an on-screen cue; comparison bars that cover landing points cost points; a 3-D payoff with 49 beads, wires, ring and latitude lines reads busy, draw the target surface before the landing; fading a gold overlay by scaling its colour turns it black on a dark background (mix layers instead); a credit line under a generalisation (sphere) implies the source stated it.",
    "approval": "docs/studio/approvals/sl-chords-v1.json",
    "scheduled_utc": "2026-12-30T23:00:00Z"
+  },
+  {
+   "production": "studio-band-v1",
+   "post_id": "sl-band-v1",
+   "concept": "The ant on the stretching rubber band (discrete form): a 3 cm band, each second the ant walks 1 cm and then the band stretches 3 cm evenly; the trail keeps its shares 1/3, 1/6, 1/9 ..., so the ant covers H_n / 3 and reaches the end in second 11 on a 33 cm band; Oresme's grouping (1, 1, 2, 4, 8 ... steps, each group at least 1/6) shows the shares have no limit",
+   "pillar": "F infinity and scale (divergent harmonic series, the ant on a rubber rope)",
+   "hook": "Can this ant ever reach the end? (the obvious answer, never, is wrong: second 11)",
+   "mechanism": "the ant paints a gold trail on a coral latex band between two brass posts; every stretch carries the trail with the rubber, so each second's piece keeps its share (labels 1/3, 1/6, 1/9 stay put while the ticks crowd); the arrival fires on the model frame; the trail pieces lift into Oresme's rows on a walnut card, a 1/6 gauge sweeps down, each group sends a sixth into a tower, further groups (9-16 ... 4097-8192) keep coming and the tower passes one and two whole bands",
+   "environment": "entomologist's cork pinboard at night under a warm lamp: two brass posts with domed heads, a coral latex band with printed centimetre ticks, gold paint trail, a glossy black ant drawn large; act 2 on a dark walnut specimen card",
+   "palette": "cork brown/brass/coral latex/gold leaf/ivory/walnut",
+   "cta": "Send this to someone who said never.",
+   "status": "scheduled",
+   "verification": "docs/studio/verification/studio-band-v1.md",
+   "performance": {},
+   "duration_s": 19.2,
+   "review": "docs/studio/reviews/studio-band-v1.json (final master = cycle 0, 81); cycle 1 scored 80 (studio-band-v1.cycle1.json: bridge line, final line, walnut card, rows clipped; its MP4 not kept, build/studio/band_v1.py is at the cycle-0 state)",
+   "distinct_because": "first film on a stretching medium and on Oresme's divergence proof; studio-overhang-v1 used harmonic offsets of blocks (31 blocks for overhang 2), here the parameters (3 cm, +3 cm, 11 s) and the mechanism (trail carried by the rubber, groups into a tower of sixths) differ",
+   "lessons": "Reviewers want the signature (the trail stretching with the band) readable all through act 1, not only in the slow first three seconds: seconds 4-10 at a fixed screen width read as tick density only, keep a fixed cm scale and pull the camera back; open with the subject moving on frame 0; end on the richest image (the ant on a huge band) instead of an abstract chart; a bridging 'Why?' line and a final claim line cost 1.3 s and did not raise the score; a counter that counts a 1/3 bar as two sixths must show the split; Kokoro drops 'four' at line end, 'gets there' and 'makes it' (say 'reaches the end').",
+   "scheduled_utc": "2026-12-31T02:00:00Z"
   }
  ]
 }
