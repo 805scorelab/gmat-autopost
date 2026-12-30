@@ -1,0 +1,13 @@
+2^x + 2^x + 2^x + 2^x = 2^20: a GMAT exponent question where adding copies is not raising powers.
+
+This is an original GMAT Quant problem solving question from 805 Score Lab on exponent rules and sums of equal powers. Pick your letter on slide 2 before you swipe.
+
+Choice C: x = 18. Four equal terms are 4 times 2^x. Write 4 as 2^2, so the sum is 2^(x + 2). Same base, so x + 2 = 20. Check: 4 x 2^18 = 1,048,576 = 2^20.
+
+The trap answer is A, 5: treating the sum as 2 to the power 4 times x.
+
+Two copies add 1 to the exponent, four copies add 2, eight copies add 3. Save this for your next exponent question.
+
+Original question by 805 Score Lab. Independent. Not affiliated with GMAC.
+
+#GMATquant #exponentrules #GMATfocus #GMATprep #GMAT

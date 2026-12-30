@@ -1065,13 +1065,15 @@
    "environment": "retro diner at night: glossy teal subway tiles, pink neon coffee-cup sign and cyan star, warm pendant lamp, chrome counter edge over a cherry-red ribbed front, smoked-glass coin cases in chrome frames, cream enamel state tiles",
    "palette": "teal tile/cherry red/chrome/silver coins/gold and teal enamel chips/coral chute/ivory",
    "cta": "Send this to someone who thinks they're equal.",
-   "status": "scheduled",
+   "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-wait-v1.md",
    "performance": {},
    "duration_s": 19.57,
    "review": "docs/studio/reviews/studio-wait-v1.json (final master = cycle 1, 81); cycle0 78 (studio-wait-v1.cycle0.json), cycle2 79 (studio-wait-v1.cycle2.json; its MP4 not kept, build/studio/wait_v1.py is at the cycle-1 state)",
    "lessons": "Reviewers fault an act that explains after the biggest reveal: the state board (one hopping token per lane) read as a quieter second act; keep the counted objects on screen and explain through them, or end on the leveled result. One colour must mean one thing (chips gold H / teal T; lane tints on blocks and tokens confused it). Kokoro hears 'tie' as 'Thai', 'takes' as 'take', 'one in four' as 'one and four'. Sub-pixel columns read as barcode noise: cap the column count or group games. Narrow hold windows appear between scripted events: add a continuous idle motion (slow coin turn, token hover).",
-   "scheduled_utc": "2026-12-30T02:00:00Z"
+   "scheduled_utc": "2026-12-30T02:00:00Z",
+   "published_id": "18142383853658678",
+   "published_at_utc": "2026-12-30T02:01:10+00:00"
   },
   {
    "production": "studio-chess-v1",

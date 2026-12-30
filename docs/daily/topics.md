@@ -178,3 +178,5 @@
 | 2026-12-29 | 2026-12-29-c1 | Verbal | CR inference carousel | Calder Woodworks: course -> pass, fail -> not promoted, Mara promoted, so she passed; trap A she took the course (rule run backwards) | B |
 | 2026-12-30 | 2026-12-30-s1 | Quant | story | positive x, y with xy = 24 and x - y = 5: factor pairs of 24, only 8 and 3 differ by 5, x + y = 11 (check (x + y)^2 = 25 + 96 = 121); trap 10 | C |
 | 2026-12-30 | 2026-12-30-c1 | DI | DS carousel | is positive n divisible by 6? (1) divisible by 3: 3 or 6; (2) n^2 divisible by 4 means n even: 2 or 6; together 2 x 3; trap E never combining | C |
+| 2026-12-31 | 2026-12-31-s1 | Quant | story | positive divisors of 72: 72 = 2^3 x 3^2, (3 + 1)(2 + 1) = 12 (six factor pairs); trap 6 multiplying the exponents | D |
+| 2026-12-31 | 2026-12-31-c1 | Quant | PS carousel | 2^x + 2^x + 2^x + 2^x = 2^20: 4 x 2^x = 2^(x + 2), x = 18; trap 5 reading the sum as 2^(4x) | C |

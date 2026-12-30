@@ -1,0 +1,7 @@
+PASS overall 99
+line 1 (125): '2^x + 2^x + 2^x + 2^x = 2^20: a GMAT exponent question where adding copies is not raising powers.'
+  slop: 100
+  characters: 100
+  specificity: 100
+  burstiness: 94
+  structure: 100
