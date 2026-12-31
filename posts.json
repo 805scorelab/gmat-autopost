@@ -3992,10 +3992,40 @@
       "ground": null,
       "grid_position": null,
       "ai_generated": true,
-      "published_id": null,
+      "published_id": "18660696964047018",
       "attempts": 0,
       "last_error": null,
-      "video_clean": "sl-band-v1-clean.mp4"
+      "video_clean": "sl-band-v1-clean.mp4",
+      "music": {
+        "audio_id": "1391398235461004",
+        "audio_type": "music",
+        "title": "Good To Be Alone (Instrumental)",
+        "artist": "Julia Gartha",
+        "duration_ms": 122556,
+        "ads_eligible": null,
+        "tier": 2,
+        "score": 0.6308,
+        "parts": {
+          "trend": 0.983,
+          "relevance": 0.0,
+          "emotion": 0.868,
+          "performance": null,
+          "variety": 1.0
+        },
+        "trend_rank": 2,
+        "trend_list": 60,
+        "topic": "infinity",
+        "category": "mathematics",
+        "kind": "voiceover",
+        "opening_lufs": -13.2,
+        "pace": 3.07,
+        "brightness": 670,
+        "audio_volume": 46,
+        "video_volume": 100,
+        "chosen_utc": "2026-12-31T02:00:06+00:00",
+        "attached": true
+      },
+      "published_at_utc": "2026-12-31T02:02:21+00:00"
     },
     {
       "id": "2026-12-31-s1",
