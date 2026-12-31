@@ -666,6 +666,18 @@
      "likes": 2,
      "comments": 0,
      "follows": "not reported for Reels"
+    },
+    "72h": {
+     "source": "docs/daily/performance.json updated 2026-12-30T17:46Z",
+     "hours_live": 96.2,
+     "reach": 1136,
+     "views": 1545,
+     "avg_watch_ms": 11790,
+     "shares": 0,
+     "saves": 0,
+     "likes": 2,
+     "comments": 0,
+     "follows": "not reported for Reels"
     }
    },
    "lessons": "Independent reviews 81 / 83 / 85, each cycle gained by fixing the named points: answer the hook explicitly ('31 SLABS: IMPOSSIBLE' with a slam), counters tied to visible events, HUD lines that change only when the picture does, a fainter environment overlay, a held payoff before the CTA. Remaining gaps: second cut under the CTA too fast, frame 0 of a famous puzzle needs an early twist, removed corners drawn as pink markers rather than ghost blue tiles. Lesson: an explicit answer line for the hook question and per-event counters are cheap points.",
@@ -715,6 +727,18 @@
      "likes": 89,
      "comments": 2,
      "follows": "not reported for Reels"
+    },
+    "72h": {
+     "source": "docs/daily/performance.json updated 2026-12-30T17:46Z",
+     "hours_live": 90.8,
+     "reach": 39144,
+     "views": 58516,
+     "avg_watch_ms": 16175,
+     "shares": 0,
+     "saves": 10,
+     "likes": 91,
+     "comments": 2,
+     "follows": "not reported for Reels"
     }
    }
   },
@@ -750,6 +774,18 @@
      "reach": 1234,
      "views": 1719,
      "avg_watch_ms": 10567,
+     "shares": 0,
+     "saves": 1,
+     "likes": 13,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    },
+    "72h": {
+     "source": "docs/daily/performance.json updated 2026-12-30T17:46Z",
+     "hours_live": 87.8,
+     "reach": 1238,
+     "views": 1721,
+     "avg_watch_ms": 10553,
      "shares": 0,
      "saves": 1,
      "likes": 13,
@@ -797,6 +833,18 @@
      "reach": 1171,
      "views": 1516,
      "avg_watch_ms": 10482,
+     "shares": 0,
+     "saves": 0,
+     "likes": 8,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    },
+    "72h": {
+     "source": "docs/daily/performance.json updated 2026-12-30T17:46Z",
+     "hours_live": 72.3,
+     "reach": 1173,
+     "views": 1517,
+     "avg_watch_ms": 10473,
      "shares": 0,
      "saves": 0,
      "likes": 8,
@@ -933,6 +981,18 @@
      "likes": 4,
      "comments": 0,
      "follows": "not reported for Reels"
+    },
+    "24h": {
+     "source": "docs/daily/performance.json updated 2026-12-30T17:46Z",
+     "hours_live": 48.3,
+     "reach": 1112,
+     "views": 1487,
+     "avg_watch_ms": 12036,
+     "shares": 0,
+     "saves": 0,
+     "likes": 4,
+     "comments": 0,
+     "follows": "not reported for Reels"
     }
    },
    "duration_s": 19.17,
@@ -963,6 +1023,18 @@
      "reach": 1318,
      "views": 1769,
      "avg_watch_ms": 12183,
+     "shares": 0,
+     "saves": 0,
+     "likes": 1,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    },
+    "24h": {
+     "source": "docs/daily/performance.json updated 2026-12-30T17:46Z",
+     "hours_live": 42.8,
+     "reach": 1325,
+     "views": 1780,
+     "avg_watch_ms": 12168,
      "shares": 0,
      "saves": 0,
      "likes": 1,
@@ -1003,6 +1075,18 @@
      "likes": 13,
      "comments": 0,
      "follows": "not reported for Reels"
+    },
+    "24h": {
+     "source": "docs/daily/performance.json updated 2026-12-30T17:46Z",
+     "hours_live": 39.7,
+     "reach": 1648,
+     "views": 2243,
+     "avg_watch_ms": 13362,
+     "shares": 0,
+     "saves": 0,
+     "likes": 13,
+     "comments": 0,
+     "follows": "not reported for Reels"
     }
    },
    "duration_s": 19.41,
@@ -1026,7 +1110,20 @@
    "cta": "Send this to someone who says half.",
    "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-lockers-v1.md",
-   "performance": {},
+   "performance": {
+    "early": {
+     "source": "docs/daily/performance.json updated 2026-12-30T17:46Z",
+     "hours_live": 23.3,
+     "reach": 1038,
+     "views": 1492,
+     "avg_watch_ms": 14327,
+     "shares": 0,
+     "saves": 0,
+     "likes": 4,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    }
+   },
    "duration_s": 19.39,
    "review": "docs/studio/reviews/studio-lockers-v1.json (final master = cycle 2, 86); cycle0 82 (studio-lockers-v1.cycle0.json), cycle1 82 (studio-lockers-v1.cycle1.json)",
    "lessons": "Kokoro drops 'students', 'opens' and \"square's\" in every take: say 'kids', 'flips', 'a square has'. A threshold needs slow final events (the last four kids at 0.26-0.45 s each, count 11, 10, 9, 10) and the headline on the final door's event; per-object flash outlines during a fast-forward turn the grid into a blur, keep states crisp; lift-out transitions should not leave holes, and the receiving panels should fill as they land (tiles burst on landing). Cycle 2 gained 4 by fixing exactly the named transition and readability points; the leaving card must be clipped below the header band.",
@@ -1046,7 +1143,20 @@
    "cta": "Send this to someone who thinks only circles roll.",
    "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-drill-v1.md",
-   "performance": {},
+   "performance": {
+    "early": {
+     "source": "docs/daily/performance.json updated 2026-12-30T17:46Z",
+     "hours_live": 18.7,
+     "reach": 1124,
+     "views": 1493,
+     "avg_watch_ms": 10486,
+     "shares": 0,
+     "saves": 0,
+     "likes": 4,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    }
+   },
    "duration_s": 19.39,
    "approval": "docs/studio/approvals/sl-drill-v1.json",
    "review": "docs/studio/reviews/studio-drill-v1.json (final master = cycle 1, 84); cycle0 80 (studio-drill-v1.cycle0.json), cycle2 83 (studio-drill-v1.cycle2.json; its MP4 not kept, build/studio/drill_v1.py is at the cycle-2 state)",
@@ -1067,7 +1177,20 @@
    "cta": "Send this to someone who thinks they're equal.",
    "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-wait-v1.md",
-   "performance": {},
+   "performance": {
+    "early": {
+     "source": "docs/daily/performance.json updated 2026-12-30T17:46Z",
+     "hours_live": 15.8,
+     "reach": 1292,
+     "views": 1863,
+     "avg_watch_ms": 13624,
+     "shares": 0,
+     "saves": 0,
+     "likes": 4,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    }
+   },
    "duration_s": 19.57,
    "review": "docs/studio/reviews/studio-wait-v1.json (final master = cycle 1, 81); cycle0 78 (studio-wait-v1.cycle0.json), cycle2 79 (studio-wait-v1.cycle2.json; its MP4 not kept, build/studio/wait_v1.py is at the cycle-1 state)",
    "lessons": "Reviewers fault an act that explains after the biggest reveal: the state board (one hopping token per lane) read as a quieter second act; keep the counted objects on screen and explain through them, or end on the leveled result. One colour must mean one thing (chips gold H / teal T; lane tints on blocks and tokens confused it). Kokoro hears 'tie' as 'Thai', 'takes' as 'take', 'one in four' as 'one and four'. Sub-pixel columns read as barcode noise: cap the column count or group games. Narrow hold windows appear between scripted events: add a continuous idle motion (slow coin turn, token hover).",
@@ -1085,14 +1208,16 @@
    "environment": "stone chess table in a city park at night: inlaid cream and forest-green marble, brass-lined walnut border, speckled wet granite with lamp sheen, warm and cool lamp bokeh behind dark foliage",
    "palette": "green and cream marble/walnut/brass/granite/copper-red to pale-gold level colours/ivory",
    "cta": "Send this to someone who said 64.",
-   "status": "scheduled",
+   "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-chess-v1.md",
    "performance": {},
    "duration_s": 19.99,
    "review": "docs/studio/reviews/studio-chess-v1.json (final master = cycle 2, 85); cycle0 84 (studio-chess-v1.cycle0.json), cycle1 85 (studio-chess-v1.cycle1.json)",
    "distinct_because": "sum of squares counted on a board and stacked into a pyramid; studio-cubes-v1 is the sum of cubes split into layers",
    "lessons": "A slight oblique view made the cells read as rectangles in a film about squares: keep a true top view when shape is the claim. word_t prefix '4' matches '49' first (use nth). Kokoro drops the word after 'square' ('Give every square a block', 'Each square gets'); the recogniser glued 'sixteen, nine' into 169 and collapsed the word times (put a word between them). A running-sum ribbon under the board gave the fast sizes (4 x 4 to 8 x 8) a readable home, but reviewers still found stacked tokens of different sizes noisy by 3 x 3 and wanted the lattice idea shown with one solid frame; the pyramid growth should be one smooth motion with a sound per level.",
-   "scheduled_utc": "2026-12-30T17:30:00Z"
+   "scheduled_utc": "2026-12-30T17:30:00Z",
+   "published_id": "18166917553512754",
+   "published_at_utc": "2026-12-30T17:31:28+00:00"
   },
   {
    "production": "studio-chords-v1",
@@ -1104,7 +1229,7 @@
    "environment": "natural philosopher's instrument workshop at night: dark walnut panelling with a dado rail, warm lamp glow behind the apparatus, brass ring on a turned stand, steel piano-wire spokes, aqua glass beads, warm bokeh",
    "palette": "walnut brown/brass/steel/aqua glass/gold/ivory",
    "cta": "Send this to someone who picked the steep one.",
-   "status": "scheduled",
+   "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-chords-v1.md",
    "performance": {},
    "duration_s": 17.47,
@@ -1112,7 +1237,9 @@
    "distinct_because": "first film on inclined planes and Galileo's chords; studio-arch-v1 was cycloid arc length, studio-jets-v1 projectile range",
    "lessons": "Reviewers wanted more than one repeated 2-D drop: three drops plus two rewinds under a locked camera read as repetition even with a new overlay each time; a rewind needs an on-screen cue; comparison bars that cover landing points cost points; a 3-D payoff with 49 beads, wires, ring and latitude lines reads busy, draw the target surface before the landing; fading a gold overlay by scaling its colour turns it black on a dark background (mix layers instead); a credit line under a generalisation (sphere) implies the source stated it.",
    "approval": "docs/studio/approvals/sl-chords-v1.json",
-   "scheduled_utc": "2026-12-30T23:00:00Z"
+   "scheduled_utc": "2026-12-30T23:00:00Z",
+   "published_id": "18192945076421453",
+   "published_at_utc": "2026-12-30T23:01:38+00:00"
   },
   {
    "production": "studio-band-v1",
@@ -1132,6 +1259,26 @@
    "distinct_because": "first film on a stretching medium and on Oresme's divergence proof; studio-overhang-v1 used harmonic offsets of blocks (31 blocks for overhang 2), here the parameters (3 cm, +3 cm, 11 s) and the mechanism (trail carried by the rubber, groups into a tower of sixths) differ",
    "lessons": "Reviewers want the signature (the trail stretching with the band) readable all through act 1, not only in the slow first three seconds: seconds 4-10 at a fixed screen width read as tick density only, keep a fixed cm scale and pull the camera back; open with the subject moving on frame 0; end on the richest image (the ant on a huge band) instead of an abstract chart; a bridging 'Why?' line and a final claim line cost 1.3 s and did not raise the score; a counter that counts a 1/3 bar as two sixths must show the split; Kokoro drops 'four' at line end, 'gets there' and 'makes it' (say 'reaches the end').",
    "scheduled_utc": "2026-12-31T02:00:00Z"
+  },
+  {
+   "production": "studio-benford-v1",
+   "post_id": "sl-benford-v1",
+   "concept": "Benford's law for doubling: of 2^0 to 2^999 exactly 301 start with a 1 (30.1%), not 1 in 9; on a slide-rule dial (x at log10 x of a turn) doubling turns the pointer the same step log10 2 = 0.301 and the pocket it lands in is the leading digit, so pocket 1 (1 to 2) is 30.1% of the dial; tripling gives 300 of 1000",
+   "pillar": "A counterintuitive mathematics (Benford's law, leading digits, equidistribution of n log10 2)",
+   "hook": "Keep doubling a number. How often does it start with a 1? (the obvious answer, 1 in 9, is wrong: 301 in 1000)",
+   "mechanism": "a doubling ticker drops a bead from its leading digit into the glass tube of that digit (gold for 1): slow for 1..512 with big beads in short tubes, then the tubes grow and a fountain of 990 beads fills them while a dashed 1-in-9 line rises with n; tube 1 lands on 301; the beads pour out into the pockets of a slide-rule dial (frets at log10 d), numerals sweep round, a brass pointer hops the same 0.301-turn step per doubling with a gold step arc and lands in the pocket of each number's leading digit; pocket 1 glows as 30.1%; tripling hops 0.477 and its flurry lands 300 of 1000 in pocket 1",
+   "environment": "Art Deco games room at night: oxblood damask wall, walnut wainscot and shelf with a brass rail, apothecary glass tubes with brass caps, pearl and gold beads; a walnut and ebony wall dial with brass frets, green velvet pockets, ivory slide-rule ticks and a counter window",
+   "palette": "oxblood/walnut/brass/pearl/gold/velvet green/ivory",
+   "cta": "Send this to someone who guessed 1 in 9.",
+   "status": "scheduled",
+   "verification": "docs/studio/verification/studio-benford-v1.md",
+   "performance": {},
+   "distinct_because": "first film on leading digits and Benford's law; studio-shuffle-v1 used modular arithmetic on cards and studio-v104-penny exponential growth of a balance, here the subject is the leading digit of powers and the dial is a logarithmic scale",
+   "duration_s": 19.9,
+   "review": "docs/studio/reviews/studio-benford-v1.json (final master = cycle 0, 84); cycle 1 scored 83 (studio-benford-v1.cycle1.json: ordered bead streams, landing trails, never-lines-up line), cycle 2 scored 83 (cycle2.json: fresh x3 beads, push-in); build/studio/benford_v1.py is at the cycle-0 state",
+   "approval": "docs/studio/approvals/sl-benford-v1.json",
+   "lessons": "Three reviewers in a row (84, 83, 83) named the back half: once the beads sit in the dial, 14 s of a small needle hopping on a full, still dial reads as low motion and tells the 'why' instead of showing it; the dial should start empty and each hop should drop its bead where it lands so pocket 1 fills to 30% in front of the viewer. Fixing named points while adding lines (never lines up, a 2-beat tripling) kept the length at 20 s but did not raise the score. Labels must change on the landing frame, never at hop start. A small needle is not a subject: make the moving object large. Kokoro: 'digits' and 'gets' dropped; '1,000' on screen counts as two words against 'thousand'.",
+   "scheduled_utc": "2026-12-31T17:30:00Z"
   }
  ]
 }

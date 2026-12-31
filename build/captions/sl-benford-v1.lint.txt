@@ -1,0 +1,7 @@
+PASS overall 100
+line 1 (125): "Keep doubling a number: how often does it start with a 1? Not 1 in 9. Benford's law says about 30%."
+  slop: 100
+  characters: 100
+  specificity: 100
+  burstiness: 100
+  structure: 100

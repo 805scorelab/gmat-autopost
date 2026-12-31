@@ -1,0 +1,73 @@
+{
+  "production": "studio-benford-v1",
+  "reviewer_session": "independent-reviewer-agent 2026-12-31T01:03:05Z",
+  "producer_session": "session_01GGU1R3stQWkZexNYhqZvPr",
+  "scores": {
+    "hook": 8,
+    "originality_value": 8,
+    "math_integrity": 14,
+    "artwork": 10,
+    "animation_signature": 12,
+    "narrative_clarity": 8,
+    "typography_readability": 5,
+    "efficiency_retention": 5,
+    "payoff": 6,
+    "share_replay": 4,
+    "technical_audio": 3
+  },
+  "total": 83,
+  "hard_failures": {
+    "math_error": false,
+    "wrong_conclusion": false,
+    "misleading_graphic": false,
+    "unsupported_claim": false,
+    "unreadable_essential": false,
+    "unlicensed_asset": false,
+    "corrupted_animation": false,
+    "placeholder": false,
+    "inferior_artwork": false,
+    "slideshow_aesthetic": false,
+    "defective_transformation": false,
+    "cropped_content": false,
+    "missing_payoff": false,
+    "regression_vs_v103": false,
+    "platform_violation": false,
+    "wrong_account_config": false
+  },
+  "benchmark_comparison": "The film follows the V10.3 grammar faithfully: one question said and shown at 0 s, one model-driven quantity (beads landing in nine digit tubes, HUD 'STARTS WITH 1: 3 OF 10', '186 OF 618', all checked exact), a threshold headline that slams when the thousandth bead lands (3.75 s, '301 OF 1,000 START WITH 1') against a persistent reference (the dashed '1 in 9' line), then a second representation of the same 1000 beads (they pour out of the tubes into a log-scale dial) and a share CTA that pays back the wrong guess. Where V10.3 wins: its reveal is a visceral crossing of a stake everyone feels (a million dollars) while here the stake is abstract; V10.3's camera and disc/stack/planet escalation keep growing to the end, whereas this film's second half stays on one static wheel where only a pointer hops, the tripling act re-lights the doubling run's beads instead of building its own 1000, and the last 3.5 s are a near-still image. The explanatory value (why pocket 1 is 30.1% of a slide-rule dial) is genuinely higher than V10.3's, but the 6-9 s explanation is dense. Net: a clean, correct 83, below the 90 benchmark.",
+  "frames_inspected": [
+    "0.0 s: first frame: HUD 'HOW OFTEN DOES IT START WITH 1? / keep doubling: 1, 2, 4, 8, 16 ...' still half faded in, a '1' tile, nine empty glass tubes labelled 1-9 on a wooden shelf, red bokeh; caption 'Keep doubling.', handle @805scorelab at y about 1577",
+    "1.6 s: tile '64' glowing; tubes 1:2, 2:1, 3:1, 4:1, 8:1 (64's bead in flight), matches leading digits of 1..32",
+    "2.4 s: tile '512', tubes 1:3, 2:2, 3:1, 4:1, 6:1, 8:1, the 512 bead flying to tube 5; correct",
+    "2.7 s: fast phase starts: HUD 'STARTS WITH 1: 3 OF 10 / guess: 1 in 9 = 11%', ticker '2964277 ... (80 digits)' (= 2^264, verified); HUD counts landed beads, so it lags the ticker by the beads in flight",
+    "3.2 s: 'STARTS WITH 1: 186 OF 618'; tube labels 186, 109, 77, 60, 49, 43, 34, 33, 27 = exact counts for 2^0..2^617; '1 in 9' dashed fair line rising; ticker '6006013 ... (257 digits)' = 2^853",
+    "3.75 s: threshold: '301 OF 1,000 START WITH 1 / 30.1%, not 1 in 9 (11%)', 301 badge flares on tube 1; tubes 301, 176, 125, 97, 79, 69, 56, 52, 45 (verified); ticker '5357543 ... (301 digits)' = 2^999",
+    "3.9-4.6 s: hold on the finished bar chart; motion difference below 0.3 for about 0.7 s, only the badge glow; caption '301 of the first thousand.'",
+    "4.9 s: green-and-gold dial rises in front of the tubes, gold beads already filling pocket 1",
+    "5.5 s: transformation midpoint: white beads stream from tubes 2-9 into their pockets in arcs; empty black centre box; busy but legible, counts preserved",
+    "6.2-8.0 s: 'SPACE 1 TO 10 AROUND A WHEEL': HUD '1 TO 10 = ONE TURN / number x sits log x of the way round', centre '1 to 10 = one turn', frets and labels 1-6 swept in (7, 8, 9 still being drawn at 8.0 s); bead density equal in every pocket so pocket size = count",
+    "8.8-9.0 s: pointer appears at 1, centre 'start at 1 / 1 / 2^0, starts with 1'; about 0.3 s nearly still",
+    "9.5-11.5 s: 'x2 = THE SAME STEP / 0.301 of a turn every time (log 2)'; pointer hops 0.2 s per step: 4 (pocket 4), 32 (pocket 3), 256 (pocket 2); hops stepped with short holds",
+    "12.6 s: 'POCKET 1 = 30.1% OF THE WHEEL / the step never repeats: it covers the wheel evenly', 2048 = 2^11 with pointer just past fret 2 (log 2.048 = 0.311, correct), x2 arc trail",
+    "13.6 s: 16384 = 2^14 in pocket 1, '30.1%' tag on the pocket 1 arc",
+    "14.0-14.45 s: 32768 = 2^15 pocket 3, near-static 0.45 s before the tripling act; caption 'Triple instead?'",
+    "14.8 s: '×3: 1 OF 1 START WITH 1 / tripling turns it log 3 = 0.477 of a turn', centre '3^0, starts with 1', pointer reset",
+    "15.9 s: '×3: 54 OF 182', 3^181 = 2285320..., 87 digits, pointer at 129 degrees (verified); inner dotted ring fills; the beads lit are the doubling run's beads",
+    "16.2 s: '×3: 277 OF 919', 3^918 = 9938293..., 438 digits, pointer at the top just before fret 1 (verified)",
+    "16.4-17.4 s: '×3: 300 OF 1,000 START WITH 1 / ×2: 301 of 1,000. Same 30%.', '300 here' tag on pocket 1, 3^999 = 4406902..., 477 digits, pointer in pocket 4 (231.9 degrees, verified); about 1.0 s with almost no motion; caption '30% again.'",
+    "17.6-20.0 s: CTA 'Send this to someone / who guessed 1 in 9.' (gold second line); same wheel, only a faint pulse (frame difference 0.25-0.5); handle present; all text inside x 65-960, y 250-1580 (caption box edge at x 60/965 but its text inside; handle baseline about y 1590 by the house layout)"
+  ],
+  "weakest_points": [
+    "The back half loses momentum: after the tube-to-wheel pour (5.9 s) the frame is one static wheel for 14 s where only a pointer hops, with near-still stretches at 3.9-4.6 s (0.7 s), 14.0-14.45 s, 16.4-17.4 s (1.0 s) and a 2.5 s CTA in which only a faint pulse moves. Fix: give the camera a slow push-in on the pointer during the hops, let each landing drop a visible tick into its pocket with a glint, and during the CTA run a slow continuous x2 orbit (or slow wheel rotation) so the final image breathes; trim the 4.0-4.6 hold to 0.3 s.",
+    "The tripling act does not build its own evidence: '300 here' is written on the doubling run's 301 beads and the x3 run only leaves a thin dotted inner ring, so the viewer is told rather than shown that 3's powers fill the same pockets. Fix: drain the wheel (or dim the x2 beads to ghosts) and pour 1000 fresh, differently coloured beads for 3^0..3^999 into the pockets, so pocket 1 visibly fills to the same 30% line; add a 30.1% ring/marker that both runs meet.",
+    "The explanation beat (6.2-9.0 s) is dense and partly abstract for a general audience: 'number x sits log x of the way round' and 'It never lines up' arrive in under 3 s while frets are still being drawn (7, 8, 9 appear late), and the key insight (pocket 1 is the widest because 1 to 2 is a doubling, 30.1% of the dial) is stated in the HUD only after the hops. Fix: while the frets sweep, highlight pocket 1 spanning 1 to 2 and label it 'x2 = 0.301 of a turn' before the pointer starts, then let the first three hops be slower (0.4 s) so the 'same step' is seen; also make the hook frame stronger with a guess prompt at 0 s (the 'guess: 1 in 9' line only appears at 2.7 s) and HUD fully opaque on frame one."
+  ],
+  "strengths": [
+    "Every number on screen checks: per-tube counts 301/176/125/97/79/69/56/52/45, partial counts (3 of 10, 186 of 618, 54 of 182, 277 of 919, 146 of 489), ticker prefixes and digit lengths (2^264, 2^853, 2^999 with 301 digits, 3^999 with 477), pointer angles; the verification block re-ran clean ('benford checks OK')",
+    "Threshold headline fires exactly when the thousandth bead lands, against a persistent '1 in 9' fair line; the guess is stated and refuted on screen",
+    "A genuine transformation: the same 1000 beads pour from the tubes into a slide-rule dial whose pocket widths equal the counts, a visual proof of why 30.1%, not just the fact",
+    "Clear secondary reveal (tripling gives 300 of 1000, 'Same 30%') that generalises the idea and sets up a CTA that pays back the wrong guess",
+    "Polished art direction: glass tubes with gold rims on a wooden shelf, casino-style green and gold dial, warm bokeh; text large and in the safe area, no em dashes, handle on every frame",
+    "Narration sync within 115 ms (mean 33 ms), all takes WER 0; -14.2 LUFS integrated, -2.1 dBTP true peak"
+  ]
+}
