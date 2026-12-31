@@ -1,0 +1,65 @@
+{
+  "_": "The owner's products, as sold on the website. Prices and facts must match the site: python3 build/products.py check",
+  "site": "805scorelab.github.io/shop",
+  "source_config": "https://raw.githubusercontent.com/805scorelab/805scorelab.github.io/main/site.config.json",
+  "source_shop": "https://raw.githubusercontent.com/805scorelab/805scorelab.github.io/main/shop/index.html",
+  "products": {
+    "whole-test": {
+      "name": "The Whole Test", "kind": "PDF book", "price_key": "guide", "price": 39,
+      "pitch": "The whole GMAT exam in one book.",
+      "facts": [["906", "pages, 22 chapters"], ["876", "questions, each with a solution"], ["10", "full mock tests"]],
+      "on_site": ["906 pages, 22 chapters", "876 questions", "10 full mock tests"],
+      "cover": ["wt-cover"], "inside": ["wt-lesson", "wt-chart"],
+      "inside_title": "A lesson, then practice.",
+      "free": "Free sample: two chapters"
+    },
+    "short-way": {
+      "name": "The Short Way", "kind": "PDF book", "price_key": "tricks", "price": 19,
+      "pitch": "101 GMAT tricks that save time.",
+      "facts": [["101", "tricks, and where each one breaks"], ["224", "questions, each with a solution"], ["272", "pages"]],
+      "on_site": ["101 tricks in 272 pages", "224 original questions", "where it breaks"],
+      "cover": ["sw-cover"], "inside": ["sw-trick", "sw-turn"],
+      "inside_title": "The long way, then the short way.",
+      "free": "Five tricks free on the site"
+    },
+    "guess-first": {
+      "name": "Guess First", "kind": "PDF book", "price_key": "puzzles", "price": 9,
+      "pitch": "150 puzzles your friends will get wrong.",
+      "facts": [["150", "puzzles, each with a picture"], ["150", "GMAT questions on the same ideas"], ["510", "pages, sized for a phone"]],
+      "on_site": ["150 puzzles, 510 pages", "A GMAT question with a solution for every puzzle", "read on a phone"],
+      "cover": ["gf-cover"], "inside": ["gf-puzzle", "gf-use"],
+      "inside_title": "Guess. Turn over. See why.",
+      "free": "Free sample: 5 puzzles"
+    },
+    "online-tests": {
+      "name": "Online mock tests", "kind": "Online tests", "price_key": "mocksAll", "price": 69,
+      "pitch": "Take a full GMAT mock test, free.",
+      "facts": [["20", "full tests: 64 questions each"], ["18", "tests of a single section"], ["1", "report after each test, with a study plan"]],
+      "on_site": ["20 full mock tests, and 18 tests of a single section", "64 questions", "likely reason for each lost point", "A two-week study plan"],
+      "cover": ["om-report"], "inside": ["om-question", "om-causes"],
+      "inside_title": "Take it. See where points went.",
+      "what_title": "38 timed tests, on your phone or computer.",
+      "free": "First full test free, no sign-up",
+      "price_label": "for all 38 tests"
+    },
+    "three-books": {
+      "name": "All three books", "kind": "PDF books", "price_key": "all", "price": 54,
+      "pitch": "The Whole Test, The Short Way and Guess First.",
+      "facts": [["906", "pages for the whole exam"], ["101", "tricks that save time"], ["150", "puzzles, just for fun"]],
+      "on_site": ["All three books for $54", "906 pages", "101 tricks", "150 puzzles"],
+      "cover": ["sw-cover", "wt-cover", "gf-cover"], "inside": ["wt-lesson", "sw-trick"],
+      "inside_title": "Learn it. Then do it faster.",
+      "free": "Free samples of all three"
+    }
+  },
+  "week": {
+    "Mon": ["product", "whole-test"],
+    "Tue": ["university", "whole-test"],
+    "Wed": ["product", "short-way"],
+    "Thu": ["university", "online-tests"],
+    "Fri": ["product", "online-tests"],
+    "Sat": ["university", "three-books"],
+    "Sun": ["product", "guess-first"]
+  },
+  "from": "2027-01-01"
+}

@@ -3,6 +3,7 @@
 Checks: at most 2 carousels, 2 reels, 1 story and 5 posts per Eastern day; every media file exists (reels: on their
 branch, checked by git ls-remote); every caption is lint PASS; every voiced reel has ai_generated true; no {{ }}
 placeholder or em dash in any queued caption; no two unpublished posts share a caption opening (duplicate guard);
+carousels follow the weekly product and university plan (build/products.py, owner, 31 Dec 2026);
 grid positions of feed posts follow the forest, paper, mint cycle in publish order.
 """
 import json
@@ -12,6 +13,8 @@ import sys
 from collections import Counter
 from datetime import datetime
 from zoneinfo import ZoneInfo
+
+import products
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 EASTERN = ZoneInfo("America/New_York")
@@ -51,6 +54,9 @@ def main():
                 problems.append(f"{p['id']}: caption lint not PASS")
             if "{{" in cap or "—" in cap or "–" in cap:
                 problems.append(f"{p['id']}: placeholder or dash in caption")
+            if p["type"] == "carousel":
+                kind, _, product = p.get("promo", ":").partition(":")
+                problems += [f"{p['id']}: {x}" for x in products.problems_with(day, kind, product, cap)]
             head = cap.strip()[:90]
             if head in heads:
                 problems.append(f"{p['id']}: same caption opening as {heads[head]} (duplicate)")

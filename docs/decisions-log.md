@@ -1,5 +1,14 @@
 # Decisions log (newest first; a newer explicit decision outranks every skill and doc)
 
+## 31 Dec 2026 (owner): products and universities in the carousels
+- Owner: "sponsorize products in carousels posted 4 time weekly", "carousels about universities posted 3 times weekly with
+  product sponsorized at the end", "when i say product i mean products from our website".
+- From 1 Jan 2027 the daily 08:00 carousel is a product carousel on Mon, Wed, Fri and Sun and a university carousel on
+  Tue, Thu and Sat. Rules: docs/daily/daily-run.md section 0.4. Products, prices and week: build/products.json. Slides and
+  checks: build/products.py. schedule.py and check_manifest.py enforce the plan.
+- Read as 4 + 3 = the 7 existing slots, not extra posts. Meme carousels and pure GMAT carousels end; every product
+  carousel still teaches one question first.
+
 ## 30 Dec 2026 (owner): Instagram library music on Reels
 - **Every Reel gets a track from Instagram's own library**, chosen and attached automatically (Meta Audio API), at no cost.
   Replaces our own score on the published Reel; our score stays as the fallback. How it works, limits, off switch:

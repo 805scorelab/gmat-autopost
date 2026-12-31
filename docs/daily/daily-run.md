@@ -12,6 +12,42 @@ Read `docs/decisions-log.md` first: anything newer there outranks this file.
    `api_block`, `duplicate_published_ids`, posts with `attempts >= 1`, and anything overdue. If `api_block` is set,
    queue nothing new and tell the owner plainly: only he can clear Meta's checkpoint.
 
+## 0.4 The 08:00 carousel: products and universities (owner, 31 Dec 2026; from Fri 1 Jan 2027)
+Owner: "sponsorize products in carousels posted 4 time weekly" and "carousels about universities posted 3 times weekly
+with product sponsorized at the end"; products are the ones on our website. This replaces the carousel column in
+section 0.5 and the carousel rows in section 1. Still one carousel a day. No meme carousels.
+| Day | Carousel | Product | Content before the product |
+|---|---|---|---|
+| Mon | product | The Whole Test | a Quant or Data Insights question |
+| Tue | **university** | The Whole Test | one school or program |
+| Wed | product | The Short Way | a question with a long way and a short way |
+| Thu | **university** | Online mock tests | one school or program |
+| Fri | product | Online mock tests | a Verbal question |
+| Sat | **university** | All three books | one school, or a comparison of a few |
+| Sun | product | Guess First | a surprising puzzle, answer verified in code |
+1. `python3 build/products.py plan <date>` prints the day's kind and product. `python3 build/products.py check` compares
+   every price, fact and buy link with the files the website is published from. If it fails, correct
+   build/products.json from the website first (and any queued, unpublished carousel that shows the old value).
+2. **Product carousel, 8 to 10 slides:** cover, question, trap, one or two visual steps, answer, recap, then
+   `products.inside(id)`, `products.what(id)`, `products.offer(id)`. The question must be worth saving without the
+   product. No `cta_v2`: the offer is the last slide. Reference: build/posts/2027-01-01-c1.py.
+3. **University carousel, 7 to 9 slides:** cover, guess-first question, answer, three or four slides of sourced facts,
+   recap, then `products.offer(id, "<headline that links the school to the product>")`. The grad school rules in 0.5
+   hold: facts read the same day on the school's own page, source on the slides and in the caption, no logo, no school
+   photo, no ranking without its name and year. Do not repeat a school with the same fact within 90 days. Vary: test
+   policy, scores, tuition, deadlines, length, class; MBA and master's; Europe, UK, US, Asia. The website's list
+   (`src/schools.mjs` in 805scorelab/805scorelab.github.io) gives ideas and links; read each number again on the
+   school's page. Never suggest that a school approves us or the product. Reference: build/posts/2027-01-02-c1.py.
+4. **Selling honestly:** only prices and facts in build/products.json. No score promise, admission promise, fake
+   discount, countdown, invented review or "bestseller". Show only the product pages in build/products/ (already public
+   on the website). Never post a paid question, trick or puzzle that the website does not give away, and never say that
+   a question we wrote for the post comes from a book.
+5. **Caption:** as in section 3, plus one or two sentences with the product's name, the words "our own" (so that it is
+   clear we are selling our own product) and the plain address 805scorelab.github.io/shop. A price is followed by
+   "plus tax where due". No "link in bio".
+6. Queue with `--promo product:<id>` or `--promo university:<id>`. schedule.py and check_manifest.py refuse a carousel
+   that does not follow the plan. Write "product" or "university" and the product in its row in docs/daily/topics.md.
+
 ## 0.5 Weekly content plan (from Mon 7 Dec 2026; owner, 4 Dec: 3 Reels + 1 carousel a day)
 Insights 23 Nov to 3 Dec: Reels median reach 194, carousels 4; average watch about 11 s; best Reel a math trick with
 a curiosity hook. So the day is now: 07:30 Story, **08:00 carousel c1**, **12:30 Reel r1**, **18:00 TRIAL Reel r3**,
@@ -169,7 +205,8 @@ publish order 08:00 carousel, 12:30 reel, 18:00 carousel, 21:00 reel. Update the
 - Rights note `docs/rights/posts/<id>.md` (who made each element; music class ORIGINAL_GENERATED).
 
 ## 4. Queue and verify
-1. `cd build && python3 schedule.py <id> <type> "YYYY-MM-DD HH:MM" --series ... --ground ... --pos N` for each post
+1. `cd build && python3 schedule.py <id> <type> "YYYY-MM-DD HH:MM" --series ... --ground ... --pos N` for each post,
+   carousels also with `--promo` (section 0.4)
    (stories: `--answer <letter>`). Reels go to their `media/<id>` branch automatically.
 2. `python3 build/check_manifest.py` must print `manifest OK`. `IG_ACCESS_TOKEN=x python3 -I publish.py` must print
    `Nothing due.` (or only posts that are genuinely due).

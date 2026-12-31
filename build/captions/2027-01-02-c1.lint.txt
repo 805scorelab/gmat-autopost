@@ -1,0 +1,7 @@
+PASS overall 94
+line 1 (125): "What GMAT score did Harvard's MBA class have? Guess the median before you swipe."
+  slop: 100
+  characters: 100
+  specificity: 80
+  burstiness: 92
+  structure: 100

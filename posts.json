@@ -4125,6 +4125,7 @@
       "type": "carousel",
       "series": "Critical Reasoning Breakdown",
       "scheduled_utc": "2027-01-01T13:00:00Z",
+      "promo": "product:online-tests",
       "media": [
         "2027-01-01-c1/2027-01-01-c1-01.jpg",
         "2027-01-01-c1/2027-01-01-c1-02.jpg",
@@ -4134,11 +4135,37 @@
         "2027-01-01-c1/2027-01-01-c1-06.jpg",
         "2027-01-01-c1/2027-01-01-c1-07.jpg",
         "2027-01-01-c1/2027-01-01-c1-08.jpg",
-        "2027-01-01-c1/2027-01-01-c1-09.jpg"
+        "2027-01-01-c1/2027-01-01-c1-09.jpg",
+        "2027-01-01-c1/2027-01-01-c1-10.jpg"
       ],
       "caption_file": "build/captions/2027-01-01-c1.clean.txt",
       "ground": "paper",
       "grid_position": 119,
+      "ai_generated": false,
+      "published_id": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
+      "id": "2027-01-02-c1",
+      "type": "carousel",
+      "series": "Grad School",
+      "scheduled_utc": "2027-01-02T13:00:00Z",
+      "promo": "university:three-books",
+      "media": [
+        "2027-01-02-c1/2027-01-02-c1-01.jpg",
+        "2027-01-02-c1/2027-01-02-c1-02.jpg",
+        "2027-01-02-c1/2027-01-02-c1-03.jpg",
+        "2027-01-02-c1/2027-01-02-c1-04.jpg",
+        "2027-01-02-c1/2027-01-02-c1-05.jpg",
+        "2027-01-02-c1/2027-01-02-c1-06.jpg",
+        "2027-01-02-c1/2027-01-02-c1-07.jpg",
+        "2027-01-02-c1/2027-01-02-c1-08.jpg",
+        "2027-01-02-c1/2027-01-02-c1-09.jpg"
+      ],
+      "caption_file": "build/captions/2027-01-02-c1.clean.txt",
+      "ground": "mint",
+      "grid_position": 120,
       "ai_generated": false,
       "published_id": null,
       "attempts": 0,

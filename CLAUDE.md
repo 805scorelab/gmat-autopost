@@ -10,6 +10,8 @@ with GMAC. Ported from the sister page pietrocappellaro31-art/ib-autopost; nothi
   (independent review >= 80/100, aim 90+; facts recomputed, encoded file measured) and are queued only by build/studio/reserve.py.
   Owner, 23 Dec: floor 80, always aim for 90 or more; below 80 an empty slot stays empty.
 - Email pietrocappellaro31@gmail.com ONLY in an emergency (docs/studio/constitution.md, "Emergencies"); no reports.
+- The 08:00 carousel sells our own products (owner, 31 Dec 2026): 4 product and 3 university carousels a week. `python3 build/products.py plan
+  <date>` says which; `schedule.py` refuses anything else. Rules: docs/daily/daily-run.md, section 0.4.
 - `publish.py` runs on GitHub Actions; `posts.json` is the manifest. A post with a `published_id` is never touched again.
 - The publisher holds any Reel without a passed approval in docs/studio/approvals/. The v3 quiz Reel engine
   (build/reel3.py) is retired for publication; queued v3 Reels are marked `held` and never posted.

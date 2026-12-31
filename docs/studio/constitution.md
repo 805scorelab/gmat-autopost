@@ -14,7 +14,8 @@ where they conflict.
 - Priority: 1 factual integrity, 2 quality (floor 80, aim 90+), 3 three a day, 4 speed. An empty slot stays empty.
 - Reserve target: 6 to 9 approved, unpublished films.
 - Every day also: 1 premium static Story (07:30 ET, build/studio/story_studio.py) and 1 carousel (08:00 ET), on
-  GMAT Focus and master's applications (docs/daily/daily-run.md).
+  GMAT Focus and master's applications (docs/daily/daily-run.md). Since 1 Jan 2027 the carousel follows the product and
+  university week (daily-run.md section 0.4; owner, 31 Dec 2026).
 - No new costs, no paid services, no ads, no engagement manipulation. The token never enters a conversation.
 
 ## Where each part lives

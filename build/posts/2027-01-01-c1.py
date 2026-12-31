@@ -15,12 +15,14 @@ the screens are the likely cause. Either answer moves the argument, so A evaluat
 (D) how many stops have benches: no link to the screens' effect.
 (E) whether fares rise next year: a future event, no bearing on what caused this drop.
 Harbor City and its agency are fictional. Difficulty: our estimate, medium. Built by the Studio task 31 Dec.
+Product carousel (owner, 31 Dec: 4 a week): ends with the online mock tests; the "Clear the rest" slide made room.
 """
 import sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
 from brand import Deck, check, check_html
 import parts
 import graphics as g
+import products
 
 ID = "2027-01-01-c1"
 # the variance test: an answer choice evaluates the argument only if its two possible answers push it opposite ways
@@ -57,15 +59,12 @@ d.add(parts.visual_step("Test A both ways (complaints, % of before)",
                                                    "40 stops<br>with screens", "80 stops<br>if flat"],
                                colours=["var(--c1)", "var(--c2)", "var(--c1)", "var(--acc)"], height=330),
                         "Halved everywhere: something else did it. Flat without screens: the screens did."))
-d.add(parts.visual_step("Clear the rest.",
-                        g.table(["", "Why it fails"], [["B", "Cost, not effect"],
-                                                       ["C", "Looks, not waiting"],
-                                                       ["D", "Benches, not screens"],
-                                                       ["E", "Next year, not this drop"]], font=40)))
 d.add(parts.answer_v2("A", "Check the 80", "The stops without screens are the comparison. Either answer moves the argument."))
 d.add(parts.recap_v2("Evaluate", "Pick the question whose two answers push the argument opposite ways.",
                      "Yes weakens, no strengthens: <span class=acc>that is the one</span>", "target"))
-d.add(parts.cta_v2("Save it.", "Try it on your next evaluate question. New question every day."))
+d.add(products.inside("online-tests"))
+d.add(products.what("online-tests"))
+d.add(products.offer("online-tests"))
 
 if __name__ == "__main__":
     for i in range(len(d.slides)):

@@ -2,6 +2,7 @@
 
     cd build
     python3 schedule.py 2026-11-23-c1 carousel "2026-11-23 08:00" --series "Problem of the Day" --ground mint --pos 6
+        since 1 Jan 2027 a carousel also needs --promo <kind>:<product>, as `products.py plan <date>` prints it
     python3 schedule.py 2026-11-23-r1 reel "2026-11-23 12:30" --series Shortcut --ground forest --pos 7
     python3 schedule.py 2026-11-23-s1 story "2026-11-23 07:30" --answer D
 
@@ -18,6 +19,8 @@ import subprocess
 import sys
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
+
+import products
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 BUILD = ROOT / "build"
@@ -54,6 +57,7 @@ def main():
     ap.add_argument("--experiment", action="store_true", help="the day's experiment Reel (18:00, r3): no grid position; see docs/daily/experiments.md")
     ap.add_argument("--trial", action="store_true", help="trial Reel (non-followers first, auto-graduates on performance); takes no grid position")
     ap.add_argument("--silent", action="store_true", help="reel without narration (retired 21 Nov; voiced is standard)")
+    ap.add_argument("--promo", default=None, help="carousels: product:<id> or university:<id> (build/products.py plan <date>)")
     ap.add_argument("--studio", default=None, help="studio production id: a Reel that passed build/studio/gate.py "
                     "(constitution 22 Dec 2026: the only kind of video that may be queued)")
     a = ap.parse_args()
@@ -67,6 +71,14 @@ def main():
     if a.type == "carousel":
         files = sorted(out.glob(f"{a.id}-*.jpg"))
         assert files, f"no slides in {out}"
+        assert len(files) <= 10, f"{len(files)} slides (Instagram's API takes 10)"
+        kind, _, product = (a.promo or ":").partition(":")
+        bad = products.problems_with(local.date(), kind, product, (BUILD / "captions" / f"{a.id}.clean.txt").read_text())
+        if products.plan(local.date()):
+            bad += products.check()                  # prices and facts against the website, every time
+        assert not bad, "; ".join(bad)
+        if a.promo:
+            entry["promo"] = a.promo
         dest = ROOT / "media" / a.id
         dest.mkdir(parents=True, exist_ok=True)
         for f in files:
