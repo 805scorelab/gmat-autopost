@@ -15,8 +15,8 @@ with GMAC. Ported from the sister page pietrocappellaro31-art/ib-autopost; nothi
 - `publish.py` runs on GitHub Actions; `posts.json` is the manifest. A post with a `published_id` is never touched again.
 - The publisher holds any Reel without a passed approval in docs/studio/approvals/. The v3 quiz Reel engine
   (build/reel3.py) is retired for publication; queued v3 Reels are marked `held` and never posted.
-- Covers (owner, 31 Dec 2026: "better, cleaner covers"): films only through `build/studio/film_cover.py`, carousels only
-  through `parts.cover_v3`. One short title, one picture, nothing else.
+- Covers (owner, 31 Dec 2026): films only through `build/studio/film_cover.py` (one short title, one picture, nothing
+  else); carousels keep their earlier cover, `parts.cover_v2`.
 - Reels carry a track from Instagram's library (trending_audio.py, docs/music.md); a music problem never stops a Reel.
 - The token never enters a conversation, a file or a log. Never queue anything while `posts.json` records `api_block`.
 - Never commit MP4s or WAVs to main: a queued Reel's video lives on a temporary `media/<id>` branch, deleted once posted.

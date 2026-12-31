@@ -31,8 +31,7 @@ Filled (accent colour) on the answer slide, which makes the payoff instantly rea
 - Footer at 60 px from the bottom: `@805scorelab` left, `Swipe` right (`Save` on the last slide).
 - Header and footer are `position:absolute`. Body text lives in `.body` (170 px from top and bottom); the renderer
   fails the deck if anything overflows it.
-- Carousel covers (31 Dec 2026) drop the rule, page count and second "Swipe": series name, hook, one big picture,
-  handle, one arrow (`parts.cover_v3`).
+- Carousel covers keep this frame and `parts.cover_v2` (owner, 31 Dec 2026: "for the carousels keep the old covers").
 - Covers keep text inside the central 3:4 area the profile grid shows: hook of 6 words or fewer, 112 px Montserrat.
 
 ## Grid rotation

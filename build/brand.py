@@ -43,10 +43,6 @@ GROUNDS = {
 }
 GRID_CYCLE = ("forest", "paper", "mint")   # feed covers rotate by publish position, never by day
 
-CLEAN_COVER = "<!--clean-cover-->"         # parts.cover_v3 starts with it
-ARROW = ('<svg width="110" height="48" viewBox="0 0 90 40"><path d="M4 20h74M62 6l16 14-16 14" fill="none" '
-         'stroke="var(--ink)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>')
-
 W, H, RENDER_H = 1080, 1350, 1500          # render tall, then crop
 MAX_BYTES = 8 * 1024 * 1024                # Instagram's image size limit
 
@@ -115,11 +111,6 @@ class Deck:
     def html(self, i):
         body, ground, right = self.slides[i]
         n = len(self.slides)
-        if CLEAN_COVER in body:            # clean cover (owner, 31 Dec 2026): no rule, no page count, no second "Swipe"
-            return (f"<style>{base_css(ground)}</style><div class=frame>"
-                    f'<div style="position:absolute;top:72px;left:88px;font:700 32px Inter">{self.series}</div>'
-                    f'<div class=body style="top:158px;bottom:160px">{body}</div>'
-                    f'<div class=ft style="align-items:center"><span>{HANDLE}</span>{ARROW}</div></div>')
         right = right or ("Save" if i == n - 1 else self.cta)
         return (f"<style>{base_css(ground)}</style><div class=frame>"
                 f"<div class=hd><span>{self.series}</span><span>{i + 1:02d} / {n:02d}</span></div>"

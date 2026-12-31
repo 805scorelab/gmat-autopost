@@ -57,23 +57,12 @@ def cta(headline, body):
 import graphics as g
 
 
-def cover_v3(hook, visual):
-    """The carousel cover standard (owner, 31 Dec 2026: "better, cleaner covers"). One hook (2 to 6 words, <br> for a
-    line break, class acc for one accented word) and ONE big picture that fills the space under it: a graphic from
-    graphics.py or a plain drawn shape, at most 3 short words of text in it. The frame adds the series name, the handle
-    and one arrow. No chip, no difficulty, no sticker, no sentence under the picture: those go on later slides."""
-    import re
-    from brand import CLEAN_COVER
-    n = len(re.sub(r"<[^>]+>", " ", re.sub(r"</?(sup|sub|b|span)[^>]*>", "", hook)).split())
-    assert 2 <= n <= 6, f"cover hook has {n} words; 2 to 6 allowed"
-    assert visual and "rotate(" not in visual, "one big picture, no sticker"
-    return (f'{CLEAN_COVER}<h1 style="font-size:112px;text-wrap:balance">{hook}</h1>'
-            f'<div style="flex:1;min-height:0;display:flex;align-items:center;justify-content:center;'
-            f'padding-top:44px"><div style="width:100%">{visual}</div></div>')
-
-
-def cover_v2(*_, **__):
-    raise RuntimeError("cover_v2 was retired on 31 Dec 2026 (owner: cleaner covers): use parts.cover_v3(hook, visual)")
+def cover_v2(hook, chip, visual=""):
+    """Cover: chip, hook (6 words or fewer, centred in the grid's 3:4 crop), a graphic teaser, a swipe hint."""
+    return (f'<div style="margin-top:70px"><span class=chip>{chip}</span>'
+            f'<h1 style="margin-top:34px;font-size:118px">{hook}</h1>'
+            f'<div style="margin-top:46px">{visual}</div>'
+            f'<div style="position:absolute;bottom:0;right:0">{g.swipe_hint()}</div></div>')
 
 
 def question_v2(stem_html, choices, visual="", ask="Comment your letter"):

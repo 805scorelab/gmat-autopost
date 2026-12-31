@@ -40,10 +40,10 @@ STIM = ('<span style="font-weight:500;font-size:36px">In March, Harbor City\'s t
         'fell by half. The agency concludes that screens at the other 80 stops will cut complaints there by half '
         'as well.</span>')
 d = Deck("Critical Reasoning Breakdown", ground="paper")
-# cover picture: the complaints before and after, the second bar exactly half the first (as in the stimulus)
-BARS = ('<svg viewBox="0 0 904 560" width="100%"><rect x="0" y="0" width="430" height="560" rx="28" fill="var(--soft)"/>'
-        '<rect x="474" y="280" width="430" height="280" rx="28" fill="var(--acc)"/></svg>')
-d.add(parts.cover_v3("Complaints halved.<br><span class=acc>Why?</span>", BARS))
+d.add(parts.cover_v2("Complaints halved.<br>Thanks to screens?", "Verbal · our estimate: medium",
+                     '<div style="display:flex;align-items:center;gap:90px">'
+                     + "<div>" + g.sticker("Evaluate", "var(--acc)", "var(--acc-ink)", -4) + "</div>"
+                     + "<div>" + g.big_number("40 → 80", "stops", "var(--acc)", 150) + "</div></div>"))
 d.add(parts.visual_step("The argument", g.steps(["Screens at 40 stops", "Waiting complaints there: down by half",
                                                  "So: screens at 80 more stops halve theirs"]), STIM))
 q = parts.question_v2("<b>Which of the following would be most useful to know in evaluating the agency's conclusion?</b>",

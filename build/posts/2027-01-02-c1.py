@@ -23,13 +23,9 @@ assert 48 + 39 + 19 == 106            # over 100 because some students sent more
 SRC = '<div style="font:600 30px Inter;opacity:.75;margin-top:30px">Source: Harvard Business School, MBA Class of 2028 profile</div>'
 
 d = Deck("Grad School", ground="mint")
-# cover picture: the GMAT scale from 205 to 805 as a dial, with the answer left open
-DIAL = ('<svg viewBox="0 0 904 560" width="100%"><path d="M62 470 A390 390 0 0 1 842 470" fill="none" '
-        'stroke="var(--line)" stroke-width="100"/><path d="M62 470 A390 390 0 0 1 452 80" fill="none" '
-        'stroke="var(--acc)" stroke-width="100"/><text x="452" y="470" text-anchor="middle" fill="var(--ink)" '
-        'style="font:800 330px Montserrat">?</text><g fill="var(--ink)" style="font:800 46px Montserrat" '
-        'text-anchor="middle"><text x="62" y="545">205</text><text x="842" y="545">805</text></g></svg>')
-d.add(parts.cover_v3("What GMAT got into <span class=acc>Harvard?</span>", DIAL))
+d.add(parts.cover_v2("What GMAT got into Harvard?", "Grad school · Harvard MBA, Class of 2028",
+                     '<div style="display:flex;align-items:center;gap:40px">' + g.icon("cap", 200, "var(--acc)")
+                     + g.big_number("?", "", "var(--ink)", 200) + "</div>"))
 d.add('<div style="margin:auto 0">' + parts.question_v2(
     "Harvard Business School, MBA <b>Class of 2028</b>.<br><b>What was the median GMAT score?</b>",
     CHOICES, g.number_line(155, 855, marks=[(205, "205"), (505, "505"), (805, "805")], ticks=50),

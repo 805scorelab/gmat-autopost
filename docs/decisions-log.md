@@ -504,3 +504,10 @@
 - Applied to the unpublished queue: sl-benford-v1, sl-ladder-v1, 2027-01-01-c1. Published posts are not touched.
 - Bug fixed in build/brand.py: fonts are now embedded in the page. Chrome does not load file:// fonts there, so on a
   machine without Montserrat installed the headlines were silently drawn in a serif; rendering now stops instead.
+
+## 31 Dec 2026: carousels keep the old covers (owner, 08:32 ET)
+- Owner: "I love the new covers - for the carosuels keep the old covers tough". Films keep the clean cover standard
+  (film_cover.py). Every carousel, including university and product ones, uses the earlier cover, parts.cover_v2 (chip,
+  hook, graphic teaser, swipe hint, header rule and page count). This replaces the "Carousels" line of the clean covers
+  entry above; cover_v3 is removed.
+- Applied to the queue: 2027-01-01-c1 and 2027-01-02-c1. Embedded fonts stay.
