@@ -1,0 +1,84 @@
+{
+  "production": "studio-ladder-v1",
+  "reviewer_session": "independent-reviewer-agent 2026-12-31T07:42:42Z",
+  "producer_session": "session_01GGU1R54FGro4jshYw17DrY",
+  "scores": {
+    "hook": 7,
+    "originality_value": 8,
+    "math_integrity": 14,
+    "artwork": 10,
+    "animation_signature": 13,
+    "narrative_clarity": 7,
+    "typography_readability": 5,
+    "efficiency_retention": 6,
+    "payoff": 6,
+    "share_replay": 4,
+    "technical_audio": 3
+  },
+  "total": 83,
+  "hard_failures": {
+    "math_error": false,
+    "wrong_conclusion": false,
+    "misleading_graphic": false,
+    "unsupported_claim": false,
+    "unreadable_essential": false,
+    "unlicensed_asset": false,
+    "corrupted_animation": false,
+    "placeholder": false,
+    "inferior_artwork": false,
+    "slideshow_aesthetic": false,
+    "defective_transformation": false,
+    "cropped_content": false,
+    "missing_payoff": false,
+    "regression_vs_v103": false,
+    "platform_violation": false,
+    "wrong_account_config": false
+  },
+  "benchmark_comparison": "V10.3 earns its 90 because one object (the doubling penny stack) carries the whole film and every second escalates it. Ladder v1 has a stronger mathematical twist (sliding ladder to Tusi couple, circles drawing straight lines), and the final 8-lantern wheel tracing 8 diameters is a real spectacle that matches V10.3's best moment. It loses ground elsewhere: the opening is a small ladder in the left third of a busy bookcase, so the first second is weaker than V10.3's hook; the mirror-ladder proof is faint and low in frame; the library-to-board change at 9.3-10.2 s is a panel wipe plus an oversized ring assembling off-frame and over the caption, which reads busier than V10.3's continuous camera; and three-line header cards plus captions put more text on screen than V10.3 does. Solid, accurate, above the channel floor, but not at benchmark craft.",
+  "frames_inspected": [
+    "0.0 s: hook frame. Ladder already sliding against the bookcase wall, glowing middle, header 'WHAT PATH DOES THE MIDDLE DRAW?', 'top 3.85 m, foot 1.09 m' (3.85^2+1.09^2 = 16.01, ok). Subject spans about y 540-1320, but sits in the left third.",
+    "1.0 s: gold trail starts behind the middle light. Caption 'A ladder slips down a wall.' fully highlighted, synced.",
+    "2.0 s: 'top 3.42 m, foot 2.07 m'. Trail curving. Caption 'What path does its middle draw?' with 'middle' in gold.",
+    "3.5 s: 'top 2.98 m, foot 2.67 m' (16.01). Caption 'Not a sag.' Trail visibly bowed outward.",
+    "4.5 s: caption 'An exact quarter circle.' arrives. Trail still drawing.",
+    "5.0 s: threshold reveal 1. Header changes to 'AN EXACT QUARTER CIRCLE / middle to corner: always 2.00 m'. Dashed quarter-circle guide centred on the corner appears; trail sits on it (measured radius about 480 px at both wall and floor ends).",
+    "5.5 s: caption 'Why?'. Ladder now shallow, 'top 2.37 m, foot 3.22 m'.",
+    "6.0 s: dashed rectangle drawn from the ladder's ends; mirror ladder begins to rise from the corner.",
+    "7.0 s: header 'A MIRROR LADDER, SAME MIDDLE / both 4 m long, so middle to corner = 2 m'. Mirror ladder is the other diagonal and crosses at the glowing middle; it is semi-transparent and low contrast.",
+    "8.5 s: bright '2 m' segment drawn from corner to middle. Caption 'corner shares the same middle.' in sync.",
+    "9.0 s (full res): measured: rectangle top y 990, right x 1008, corner (108,1330); 1.42 m and 3.74 m at 240 px/m fit. Ladder rails extend slightly past the wall and past the foot. Subject confined to y 980-1340; top half is decorative bookcase.",
+    "9.2-9.4 s: a ladder swings toward vertical and briefly extends below the floor line toward the caption zone during the hand-off.",
+    "9.5 s: act change. Green baize board slides up over the library as a panel (a wipe, not a dissolve); ladder and gold arc carry over. Caption 'Keep sliding,'.",
+    "10.05 s (full res): board zooms out; outer ring assembles as broken brass arcs that run off the left edge, off the bottom and through the caption box. Ladder spans vertical rail to horizontal rail.",
+    "10.5-11.0 s: ring settled (about y 470-1340, fills band). Ladder slides along the crossed rails; pale hub trail follows a circle of half the ring radius. Caption 'and the ladder turns into the wheel inside this brass ring.'",
+    "11.5 s: header 'A WHEEL INSIDE A RING / wheel 4 m across, ring 8 m across'. Wheel circle appears with the ladder as its diameter, tangent to the ring. Ladder length equals ring radius, consistent.",
+    "13.0 s: more ladders appear as spokes; header subline switches to 'gold: the path of each lantern on the rim'. Caption 'Every point on that wheel'.",
+    "13.5-14.0 s: 8 lanterns on the rim; gold lines grow behind them along faint guide diameters. Signature motion.",
+    "14.5 s: caption 'moves in a straight line.' synced with lines completing.",
+    "15.0 s: threshold reveal 2. Header 'EVERY RIM POINT: A STRAIGHT LINE / 8 lanterns, 8 straight lines'. 16 spokes = 8 diameters at 22.5 degrees.",
+    "16.0 s: CTA caption 'Send this to someone who says circles can't make lines.' Wheel keeps rolling (no hold).",
+    "19.0 s (checked): lanterns at about 0, 22, 46 degrees from ring centre all lie on drawn lines; wheel still moving; handle @805scorelab present in caption box on every frame."
+  ],
+  "weakest_points": [
+    {
+      "issue": "Act change at 9.3-10.2 s is busy: a board panel wipes up, then the ring assembles oversized as broken arcs that leave the frame and cross the caption box while the ladder rescales. The viewer loses the ladder for a moment and does not see why the wall and floor became crossed rails.",
+      "fix": "Keep the camera on the ladder and pull back in one continuous move: wall and floor extend through the corner into the full crossed rails, then the ring draws itself around them at final scale inside y 450-1350. Nothing should go off-frame or under the caption."
+    },
+    {
+      "issue": "The 'Why?' proof (5.5-9.0 s) is faint and sits low. The mirror ladder is semi-transparent, the rectangle is a thin dashed line, and from 7 to 9 s the subject sits in y 980-1340 while the top half of the frame is bookcase wallpaper. A three-line header carries most of the argument as text.",
+      "fix": "Frame tighter on the corner so the rectangle fills y 500-1350. Draw the mirror ladder as a solid second ladder, flash both diagonals' halves as equal 2 m segments, and cut the header to one line."
+    },
+    {
+      "issue": "Weak first second and heavy text. The opening is a small ladder at the left edge of a busy, high-contrast bookcase, already mid-slide, with a three-line header card. Every act has a three-line header on top of a two-line caption, and the grey third line is small.",
+      "fix": "Open on a tight, centred ladder with the middle light already trailing gold, and dim or blur the bookcase. Cut headers to a title plus at most one data line, and drop the grey legend lines ('hub light...', 'gold: the path...') because the motion already shows them."
+    }
+  ],
+  "strengths": [
+    "All mathematics checks out and matches the drawing: top/foot labels satisfy t^2+f^2 = 16, the trail lies on a radius-2 quarter circle, ladder = ring radius, and the lanterns sit on 8 diameters 22.5 degrees apart.",
+    "The second reveal really is a new representation (Tusi couple) that is bigger than the first and is shown as motion: lanterns trace the straight lines as the wheel rolls.",
+    "Rich original art in two settings (library bookcase, brass and baize instrument board) with good glow work.",
+    "Continuous motion throughout with no holds; the wheel keeps rolling under the CTA, which helps replay.",
+    "Captions are word-highlighted in sync with the narration; audio -14.2 LUFS integrated, true peak -2.1 dBFS, no dropouts.",
+    "Strong share line tied directly to the payoff."
+  ]
+}

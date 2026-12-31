@@ -1,0 +1,17 @@
+Ladder sliding down a wall: what path does its middle draw? Not a sag. An exact quarter circle.
+
+A 4 m ladder slips with its top on the wall and its foot on the floor. The top drops and the foot slides out, but the middle always stays exactly 2 m from the corner, so it draws a quarter circle of radius 2 m.
+
+Why: draw the mirror ladder from the corner to the opposite corner of the rectangle. The two diagonals of a rectangle are equal (4 m) and cross at their middles, so the ladder's middle is half of 4 m from the corner.
+
+Let the ends keep sliding on two crossed rails through the corner and the ladder becomes the diameter of a wheel 4 m across rolling inside a ring 8 m across (the Tusi couple, 13th century). Every point on the wheel's rim moves in a straight line through the centre: 8 lanterns, 8 straight lines, 22.5 degrees apart.
+
+Assumptions: a rigid ladder whose ends stay on the wall and the floor; the wheel rolls without slipping.
+
+Send this to someone who says circles can't make lines.
+
+#tusicouple #geometry #mathpuzzle #mathvideo #ladderproblem
+
+Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.

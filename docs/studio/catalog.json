@@ -1281,6 +1281,26 @@
    "approval": "docs/studio/approvals/sl-benford-v1.json",
    "lessons": "Three reviewers in a row (84, 83, 83) named the back half: once the beads sit in the dial, 14 s of a small needle hopping on a full, still dial reads as low motion and tells the 'why' instead of showing it; the dial should start empty and each hop should drop its bead where it lands so pocket 1 fills to 30% in front of the viewer. Fixing named points while adding lines (never lines up, a 2-beat tripling) kept the length at 20 s but did not raise the score. Labels must change on the landing frame, never at hop start. A small needle is not a subject: make the moving object large. Kokoro: 'digits' and 'gets' dropped; '1,000' on screen counts as two words against 'thousand'.",
    "scheduled_utc": "2026-12-31T17:30:00Z"
+  },
+  {
+   "production": "studio-ladder-v1",
+   "post_id": "sl-ladder-v1",
+   "concept": "the sliding ladder: a 4 m ladder slipping down a wall keeps its middle exactly 2 m from the corner (a quarter circle, not a sag), because its mirror ladder from the corner is the other diagonal of the rectangle; letting the ends ride crossed rails through the corner, the ladder is the diameter of a wheel 4 m across rolling inside a ring 8 m across (Tusi couple), and every rim point moves in a straight line: 8 lanterns, 8 lines 22.5 degrees apart",
+   "pillar": "B geometry in motion (midpoint of the hypotenuse, trammel of Archimedes, Tusi couple, hypocycloid)",
+   "hook": "A ladder slips down a wall. What path does its middle draw? (the guess, a sag, is wrong: an exact quarter circle)",
+   "mechanism": "an oak library ladder slides on brass rails from frame 0, a lantern on its middle rung draws a gold trail beside a dashed 'a sag?' guess; a compass arc swings out from the corner onto the trail; a copy of the ladder pivots about the lantern into the corner (mirror ladder, dashed rectangle) and its lower half glows gold as the 2 m radius; the wall and floor slide away, a green leather book cover slides in, the camera pulls back as the rails grow through the corner, a brass ring 8 m across draws, the ladder becomes the diameter of a rolling wheel, three more ladders fan out of it and eight rim lanterns each draw a dead-straight gold line through the centre",
+   "environment": "private library at night: walnut shelves of cloth-bound books under a warm lamp, oak ladder with brass shoes on brass rails, parquet floor; act 2 on a tooled green leather book cover with gilt rules and a brass instrument ring with engraved degree ticks",
+   "palette": "walnut/oak/brass/cloth jewel tones/lantern gold/leather green/ivory",
+   "cta": "Send this to someone who says circles can't make lines.",
+   "status": "scheduled",
+   "verification": "docs/studio/verification/studio-ladder-v1.md",
+   "performance": {},
+   "distinct_because": "first film on the sliding ladder and the Tusi couple; studio-gears-v1 (coin rotation), studio-wheels-v1 (square wheel on catenaries), studio-arch-v1 (cycloid) and studio-drill-v1 (Reuleaux) roll other shapes on lines or in squares; here a straight rod becomes a wheel inside a ring and rim points move in straight lines",
+   "duration_s": 19.63,
+   "review": "docs/studio/reviews/studio-ladder-v1.json (final master = cycle 2, 87); cycle 0 scored 83 (studio-ladder-v1.cycle0.json), cycle 1 scored 86 (studio-ladder-v1.cycle1.json); build/studio/ladder_v1.py is at the cycle-2 state",
+   "lessons": "Three fresh reviewers rose 83, 86, 87 as their named points were fixed: draw the ring only after the camera settles (no oversized arcs crossing the caption), grow the rails through the corner with the pull-back, darken and blur a busy backdrop, pre-roll the trail so the light is drawing on frame 0, cut legend lines, put the wrong guess on screen ('a sag?') so the reveal has something to beat, and say 'rim' when only rim points move. Remaining gaps: act 1 is long and thin on the blurred shelves, the mirror-ladder proof passes quickly, the act-2 grooves are faintly visible before the lanterns trace them, and the ladder rails overshoot the wall and floor by their width. Kokoro drops a sentence-initial 'A' after 'Why?' and 'becomes a' (say 'turns into the').",
+   "approval": "docs/studio/approvals/sl-ladder-v1.json",
+   "scheduled_utc": "2026-12-31T23:00:00Z"
   }
  ]
 }

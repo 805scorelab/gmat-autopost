@@ -1,0 +1,7 @@
+PASS overall 91
+line 1 (125): 'Ladder sliding down a wall: what path does its middle draw? Not a sag. An exact quarter circle.'
+  slop: 100
+  characters: 100
+  specificity: 56
+  burstiness: 100
+  structure: 100
