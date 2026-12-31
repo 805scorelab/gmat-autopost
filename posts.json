@@ -4107,9 +4107,39 @@
       "ground": "forest",
       "grid_position": null,
       "ai_generated": true,
-      "published_id": null,
+      "published_id": "18143195152643362",
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "music": {
+        "audio_id": "494229613382119",
+        "audio_type": "music",
+        "title": "Afrika (Instrumental)",
+        "artist": "Tony Dark Eyes",
+        "duration_ms": 227260,
+        "ads_eligible": null,
+        "tier": 2,
+        "score": 0.4528,
+        "parts": {
+          "trend": 0.85,
+          "relevance": 0.0,
+          "emotion": 0.3,
+          "performance": null,
+          "variety": 1.0
+        },
+        "trend_rank": 10,
+        "trend_list": 60,
+        "topic": "geometry",
+        "category": "mathematics",
+        "kind": "voiceover",
+        "opening_lufs": -20.2,
+        "pace": 4.89,
+        "brightness": 1171,
+        "audio_volume": 85,
+        "video_volume": 100,
+        "chosen_utc": "2026-12-31T23:00:06+00:00",
+        "attached": true
+      },
+      "published_at_utc": "2026-12-31T23:02:11+00:00"
     },
     {
       "id": "sl-cloak-v1",
