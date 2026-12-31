@@ -180,3 +180,5 @@
 | 2026-12-30 | 2026-12-30-c1 | DI | DS carousel | is positive n divisible by 6? (1) divisible by 3: 3 or 6; (2) n^2 divisible by 4 means n even: 2 or 6; together 2 x 3; trap E never combining | C |
 | 2026-12-31 | 2026-12-31-s1 | Quant | story | positive divisors of 72: 72 = 2^3 x 3^2, (3 + 1)(2 + 1) = 12 (six factor pairs); trap 6 multiplying the exponents | D |
 | 2026-12-31 | 2026-12-31-c1 | Quant | PS carousel | 2^x + 2^x + 2^x + 2^x = 2^20: 4 x 2^x = 2^(x + 2), x = 18; trap 5 reading the sum as 2^(4x) | C |
+| 2027-01-01 | 2027-01-01-s1 | Quant | story | positive integers with 3x + 2y = 17: x odd and 3x < 17, so (1, 7), (3, 4), (5, 1): 3 pairs; trap 4 also counting x = 7, y = -2 | B |
+| 2027-01-01 | 2027-01-01-c1 | Verbal | CR evaluate carousel | Harbor City: arrival screens at 40 of 120 bus stops, waiting complaints halved, so screens will halve them at the other 80; A did complaints at the unscreened stops also change (comparison group, either answer moves it); trap C riders like the look | A |

@@ -1,0 +1,7 @@
+PASS overall 88
+line 1 (125): 'Complaints halved after new screens: did the screens do it? A GMAT Critical Reasoning evaluate question.'
+  slop: 100
+  characters: 100
+  specificity: 61
+  burstiness: 80
+  structure: 100

@@ -1251,14 +1251,16 @@
    "environment": "entomologist's cork pinboard at night under a warm lamp: two brass posts with domed heads, a coral latex band with printed centimetre ticks, gold paint trail, a glossy black ant drawn large; act 2 on a dark walnut specimen card",
    "palette": "cork brown/brass/coral latex/gold leaf/ivory/walnut",
    "cta": "Send this to someone who said never.",
-   "status": "scheduled",
+   "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-band-v1.md",
    "performance": {},
    "duration_s": 19.2,
    "review": "docs/studio/reviews/studio-band-v1.json (final master = cycle 0, 81); cycle 1 scored 80 (studio-band-v1.cycle1.json: bridge line, final line, walnut card, rows clipped; its MP4 not kept, build/studio/band_v1.py is at the cycle-0 state)",
    "distinct_because": "first film on a stretching medium and on Oresme's divergence proof; studio-overhang-v1 used harmonic offsets of blocks (31 blocks for overhang 2), here the parameters (3 cm, +3 cm, 11 s) and the mechanism (trail carried by the rubber, groups into a tower of sixths) differ",
    "lessons": "Reviewers want the signature (the trail stretching with the band) readable all through act 1, not only in the slow first three seconds: seconds 4-10 at a fixed screen width read as tick density only, keep a fixed cm scale and pull the camera back; open with the subject moving on frame 0; end on the richest image (the ant on a huge band) instead of an abstract chart; a bridging 'Why?' line and a final claim line cost 1.3 s and did not raise the score; a counter that counts a 1/3 bar as two sixths must show the split; Kokoro drops 'four' at line end, 'gets there' and 'makes it' (say 'reaches the end').",
-   "scheduled_utc": "2026-12-31T02:00:00Z"
+   "scheduled_utc": "2026-12-31T02:00:00Z",
+   "published_id": "18660696964047018",
+   "published_at_utc": "2026-12-31T02:02:21+00:00"
   },
   {
    "production": "studio-benford-v1",
