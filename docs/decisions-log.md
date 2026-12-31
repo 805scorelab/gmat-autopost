@@ -480,3 +480,18 @@
   gate.py and publish.py now pass a film at 80+; "regression_vs_v103" is informational. Productions still aim at 90+.
 - Publisher: a scheduled run that fires stays up to 4 h, so GitHub's dropped cron runs no longer delay posts by hours
   (23 Dec Story and carousel went out 5 h late).
+
+## 31 Dec 2026: clean covers for films and carousels (owner)
+- Owner: "better, cleaner covers". The old film covers put up to six lines of text on two dark plates over a busy film
+  frame; the old carousel covers had a chip, a sticker, a sentence, a page count and "Swipe" twice.
+- **Films:** build/studio/film_cover.py make(): one title (2 to 6 words, Montserrat 800, 100 px or more, at most 3 lines),
+  one object (cut out of the finished film without any film text, or drawn), a flat forest, navy or black ground that
+  differs from the previous film's, and the handle. No plates, subtitles, HUD numbers or film background. schedule.py
+  refuses a film whose cover was not made there. This replaces every older cover instruction, including "see
+  penny_cover.py" in the scheduled task's prompt.
+- **Carousels:** parts.cover_v3(hook, visual): a hook of 2 to 6 words and one big picture; the frame adds the series
+  name, handle and one arrow. cover_v2 is retired and raises an error. Applies to every carousel, including university
+  and product ones. Inner slides are unchanged.
+- Applied to the unpublished queue: sl-benford-v1, sl-ladder-v1, 2027-01-01-c1. Published posts are not touched.
+- Bug fixed in build/brand.py: fonts are now embedded in the page. Chrome does not load file:// fonts there, so on a
+  machine without Montserrat installed the headlines were silently drawn in a serif; rendering now stops instead.

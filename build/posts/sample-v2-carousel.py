@@ -9,9 +9,9 @@ import graphics as g
 ID = "sample-v2-carousel"
 CH = {"A": 74, "B": 75, "C": 76, "D": 77, "E": 78}
 d = Deck("Problem of the Day", ground="paper")
-d.add(parts.cover_v2("20 at 70.<br>30 at 80.<br>Average?", "Quant · our estimate: medium",
-                     '<div style="display:flex;gap:40px;align-items:flex-end">'
-                     + g.people(20, "var(--c1)", cols=10, size=34, gap=6) + g.people(30, "var(--c2)", cols=10, size=34, gap=6)
+d.add(parts.cover_v3("Two classes.<br>One <span class=acc>average?</span>",
+                     '<div style="display:flex;gap:56px;align-items:flex-end;justify-content:center">'
+                     + g.people(20, "var(--c1)", cols=5, size=66, gap=12) + g.people(30, "var(--c2)", cols=5, size=66, gap=12)
                      + "</div>"), ground="forest")
 d.add(parts.question_v2("Class A: <b style='color:var(--c1)'>20 students</b>, average <b>70</b>.<br>"
                         "Class B: <b style='color:var(--c2)'>30 students</b>, average <b>80</b>.<br>"

@@ -15,6 +15,7 @@ import json
 import pathlib
 import shutil
 import subprocess
+import sys
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
@@ -85,6 +86,11 @@ def main():
         rep = json.loads(appr.read_text())
         assert rep["gate"] == "pass" and rep["production"] == a.studio and rep["video"] == f"{a.id}.mp4", f"{a.id}: approval mismatch"
         assert (out / f"{a.id}.mp4").exists() and (out / f"{a.id}-cover.jpg").exists(), f"{a.id}: gate output missing"
+        sys.path.insert(0, str(BUILD / "studio"))
+        from film_cover import is_standard
+        assert is_standard(out / f"{a.id}-cover.jpg"), (f"{a.id}: the cover was not made by build/studio/film_cover.py "
+                                                        "(clean cover standard, owner 31 Dec 2026)")
+        a.ground = a.ground or json.loads((out / f"{a.id}-cover.jpg.json").read_text())["ground"]
         entry.update(studio=a.studio, approval=f"docs/studio/approvals/{a.id}.json")
         push_reel_branch(a.id)
         entry.update(media_branch=f"media/{a.id}", video=f"{a.id}.mp4", cover=f"{a.id}-cover.jpg",

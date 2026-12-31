@@ -1,4 +1,5 @@
-"""Cover for The Penny That Doubles (owner, 22 Dec 2026: "extremely nice and high quality cover"; it is the first
+"""RETIRED as a model on 31 Dec 2026: new covers are made with film_cover.py (clean cover standard).
+Cover for The Penny That Doubles (owner, 22 Dec 2026: "extremely nice and high quality cover"; it is the first
 impression on the profile grid). 1080x1920 JPEG; everything essential sits inside the 3:4 grid crop (y 240-1680) and
 the 4:5 feed crop (y 285-1635), x 80-1000. The art is the film's own day-30 frame (the copper spiral storming around
 the small $1,000,000 disc, drawn from the model), re-staged without HUD under a headline stack."""

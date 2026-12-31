@@ -31,16 +31,19 @@ Filled (accent colour) on the answer slide, which makes the payoff instantly rea
 - Footer at 60 px from the bottom: `@805scorelab` left, `Swipe` right (`Save` on the last slide).
 - Header and footer are `position:absolute`. Body text lives in `.body` (170 px from top and bottom); the renderer
   fails the deck if anything overflows it.
+- Carousel covers (31 Dec 2026) drop the rule, page count and second "Swipe": series name, hook, one big picture,
+  handle, one arrow (`parts.cover_v3`).
 - Covers keep text inside the central 3:4 area the profile grid shows: hook of 6 words or fewer, 112 px Montserrat.
 
 ## Grid rotation
-Feed covers (carousel slide 1 and the Reel cover) cycle **forest, paper, mint** by publish position, across days and
+Carousel covers cycle **forest, paper, mint** by publish position, across days and
 months. The next position lives in the month's plan file (`docs/plans/<yyyy-mm>.md`). Inner slides of a deck use paper.
 
 ## Video (Reels) and Stories
 - Black ground, white text, mint accent for highlights, the filled bubble, timers and diagrams. Emerald is not used
   on black (too dark).
-- Reel covers are separate 1080 x 1920 JPEGs on the deck's grid-rotation ground, so the grid stays controlled.
+- Film covers are separate 1080 x 1920 JPEGs made with `build/studio/film_cover.py`: title, one object, flat forest,
+  navy or black ground (not the previous film's ground), handle.
 - Safe areas: Reels keep text out of the bottom ~20% and the right ~12%; Stories keep everything in the central
   1080 x 1420 (top and bottom 250 px are covered by the interface).
 

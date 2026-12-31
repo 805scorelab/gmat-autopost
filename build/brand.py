@@ -15,6 +15,8 @@ On a cover the bubbles are all empty (the question is the hook); the filled bubb
 """
 
 import asyncio
+import base64
+import functools
 import os
 import pathlib
 
@@ -41,16 +43,23 @@ GROUNDS = {
 }
 GRID_CYCLE = ("forest", "paper", "mint")   # feed covers rotate by publish position, never by day
 
+CLEAN_COVER = "<!--clean-cover-->"         # parts.cover_v3 starts with it
+ARROW = ('<svg width="110" height="48" viewBox="0 0 90 40"><path d="M4 20h74M62 6l16 14-16 14" fill="none" '
+         'stroke="var(--ink)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+
 W, H, RENDER_H = 1080, 1350, 1500          # render tall, then crop
 MAX_BYTES = 8 * 1024 * 1024                # Instagram's image size limit
 
 
+@functools.lru_cache(maxsize=1)
 def font_css():
-    f = FONTS.as_uri()
+    """The bundled fonts, embedded in the page: Chrome does not load file:// fonts into a page set from a string, and
+    then silently draws a serif when Montserrat is not installed on the machine (found 31 Dec 2026)."""
     faces = [("Montserrat", "Montserrat[wght].ttf", "100 900")] + [
         ("Inter", f"Inter-{name}.otf", weight)
         for name, weight in (("Regular", "400"), ("Medium", "500"), ("SemiBold", "600"), ("Bold", "700"))]
-    return "".join(f"@font-face{{font-family:'{fam}';src:url('{f}/{file}');font-weight:{wt}}}"
+    return "".join(f"@font-face{{font-family:'{fam}';src:url('data:font/{file[-3:]};base64,"
+                   f"{base64.b64encode((FONTS / file).read_bytes()).decode()}');font-weight:{wt}}}"
                    for fam, file, wt in faces)
 
 
@@ -106,6 +115,11 @@ class Deck:
     def html(self, i):
         body, ground, right = self.slides[i]
         n = len(self.slides)
+        if CLEAN_COVER in body:            # clean cover (owner, 31 Dec 2026): no rule, no page count, no second "Swipe"
+            return (f"<style>{base_css(ground)}</style><div class=frame>"
+                    f'<div style="position:absolute;top:72px;left:88px;font:700 32px Inter">{self.series}</div>'
+                    f'<div class=body style="top:158px;bottom:160px">{body}</div>'
+                    f'<div class=ft style="align-items:center"><span>{HANDLE}</span>{ARROW}</div></div>')
         right = right or ("Save" if i == n - 1 else self.cta)
         return (f"<style>{base_css(ground)}</style><div class=frame>"
                 f"<div class=hd><span>{self.series}</span><span>{i + 1:02d} / {n:02d}</span></div>"
@@ -124,6 +138,9 @@ class Deck:
         return [str(p) for p in paths]
 
 
+FONTS_OK = "[...document.fonts].every(f => f.status !== 'error') && [...document.fonts].some(f => f.status === 'loaded')"
+
+
 async def render_pages(pages, paths, width, height):
     """Render each HTML page at width x (height+150), crop to width x height, save JPEG. Returns overflow notes."""
     from playwright.async_api import async_playwright
@@ -136,6 +153,7 @@ async def render_pages(pages, paths, width, height):
             await page.set_content(html)
             await page.evaluate("document.fonts.ready")
             await page.wait_for_timeout(150)
+            assert await page.evaluate(FONTS_OK), "a brand font did not load"
             bad = await page.evaluate("""() => {
                 const out = [];
                 document.querySelectorAll('.body, .zone').forEach(b => {
