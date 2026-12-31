@@ -898,6 +898,18 @@
      "likes": 7,
      "comments": 0,
      "follows": "not reported for Reels"
+    },
+    "72h": {
+     "source": "docs/daily/performance.json updated 2026-12-31T17:31Z",
+     "hours_live": 90.5,
+     "reach": 1207,
+     "views": 1633,
+     "avg_watch_ms": 11683,
+     "shares": 0,
+     "saves": 0,
+     "likes": 7,
+     "comments": 0,
+     "follows": "not reported for Reels"
     }
    },
    "distinct_because": null,
@@ -946,6 +958,18 @@
      "likes": 12,
      "comments": 0,
      "follows": "not reported for Reels"
+    },
+    "72h": {
+     "source": "docs/daily/performance.json updated 2026-12-31T17:31Z",
+     "hours_live": 87.5,
+     "reach": 1531,
+     "views": 2041,
+     "avg_watch_ms": 13080,
+     "shares": 0,
+     "saves": 2,
+     "likes": 12,
+     "comments": 0,
+     "follows": "not reported for Reels"
     }
    },
    "duration_s": 19.93,
@@ -988,6 +1012,18 @@
      "reach": 1112,
      "views": 1487,
      "avg_watch_ms": 12036,
+     "shares": 0,
+     "saves": 0,
+     "likes": 4,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    },
+    "72h": {
+     "source": "docs/daily/performance.json updated 2026-12-31T17:31Z",
+     "hours_live": 72.0,
+     "reach": 1114,
+     "views": 1488,
+     "avg_watch_ms": 12026,
      "shares": 0,
      "saves": 0,
      "likes": 4,
@@ -1122,6 +1158,18 @@
      "likes": 4,
      "comments": 0,
      "follows": "not reported for Reels"
+    },
+    "24h": {
+     "source": "docs/daily/performance.json updated 2026-12-31T17:31Z",
+     "hours_live": 47.1,
+     "reach": 1039,
+     "views": 1497,
+     "avg_watch_ms": 14320,
+     "shares": 0,
+     "saves": 0,
+     "likes": 4,
+     "comments": 0,
+     "follows": "not reported for Reels"
     }
    },
    "duration_s": 19.39,
@@ -1150,6 +1198,18 @@
      "reach": 1124,
      "views": 1493,
      "avg_watch_ms": 10486,
+     "shares": 0,
+     "saves": 0,
+     "likes": 4,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    },
+    "24h": {
+     "source": "docs/daily/performance.json updated 2026-12-31T17:31Z",
+     "hours_live": 42.5,
+     "reach": 1126,
+     "views": 1496,
+     "avg_watch_ms": 10467,
      "shares": 0,
      "saves": 0,
      "likes": 4,
@@ -1189,6 +1249,18 @@
      "likes": 4,
      "comments": 0,
      "follows": "not reported for Reels"
+    },
+    "24h": {
+     "source": "docs/daily/performance.json updated 2026-12-31T17:31Z",
+     "hours_live": 39.5,
+     "reach": 1301,
+     "views": 1874,
+     "avg_watch_ms": 13595,
+     "shares": 0,
+     "saves": 0,
+     "likes": 4,
+     "comments": 0,
+     "follows": "not reported for Reels"
     }
    },
    "duration_s": 19.57,
@@ -1210,7 +1282,20 @@
    "cta": "Send this to someone who said 64.",
    "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-chess-v1.md",
-   "performance": {},
+   "performance": {
+    "24h": {
+     "source": "docs/daily/performance.json updated 2026-12-31T17:31Z",
+     "hours_live": 24.0,
+     "reach": 759,
+     "views": 1111,
+     "avg_watch_ms": 12875,
+     "shares": 0,
+     "saves": 0,
+     "likes": 7,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    }
+   },
    "duration_s": 19.99,
    "review": "docs/studio/reviews/studio-chess-v1.json (final master = cycle 2, 85); cycle0 84 (studio-chess-v1.cycle0.json), cycle1 85 (studio-chess-v1.cycle1.json)",
    "distinct_because": "sum of squares counted on a board and stacked into a pyramid; studio-cubes-v1 is the sum of cubes split into layers",
@@ -1231,7 +1316,20 @@
    "cta": "Send this to someone who picked the steep one.",
    "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-chords-v1.md",
-   "performance": {},
+   "performance": {
+    "early": {
+     "source": "docs/daily/performance.json updated 2026-12-31T17:31Z",
+     "hours_live": 18.5,
+     "reach": 1119,
+     "views": 1415,
+     "avg_watch_ms": 10873,
+     "shares": 0,
+     "saves": 1,
+     "likes": 4,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    }
+   },
    "duration_s": 17.47,
    "review": "docs/studio/reviews/studio-chords-v1.json (final master = cycle 1, 86); cycle0 83 (studio-chords-v1.cycle0.json), cycle2 84 (studio-chords-v1.cycle2.json)",
    "distinct_because": "first film on inclined planes and Galileo's chords; studio-arch-v1 was cycloid arc length, studio-jets-v1 projectile range",
@@ -1253,7 +1351,20 @@
    "cta": "Send this to someone who said never.",
    "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-band-v1.md",
-   "performance": {},
+   "performance": {
+    "early": {
+     "source": "docs/daily/performance.json updated 2026-12-31T17:31Z",
+     "hours_live": 15.5,
+     "reach": 124,
+     "views": 157,
+     "avg_watch_ms": 9646,
+     "shares": 0,
+     "saves": 0,
+     "likes": 0,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    }
+   },
    "duration_s": 19.2,
    "review": "docs/studio/reviews/studio-band-v1.json (final master = cycle 0, 81); cycle 1 scored 80 (studio-band-v1.cycle1.json: bridge line, final line, walnut card, rows clipped; its MP4 not kept, build/studio/band_v1.py is at the cycle-0 state)",
    "distinct_because": "first film on a stretching medium and on Oresme's divergence proof; studio-overhang-v1 used harmonic offsets of blocks (31 blocks for overhang 2), here the parameters (3 cm, +3 cm, 11 s) and the mechanism (trail carried by the rubber, groups into a tower of sixths) differ",
@@ -1272,7 +1383,7 @@
    "environment": "Art Deco games room at night: oxblood damask wall, walnut wainscot and shelf with a brass rail, apothecary glass tubes with brass caps, pearl and gold beads; a walnut and ebony wall dial with brass frets, green velvet pockets, ivory slide-rule ticks and a counter window",
    "palette": "oxblood/walnut/brass/pearl/gold/velvet green/ivory",
    "cta": "Send this to someone who guessed 1 in 9.",
-   "status": "scheduled",
+   "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-benford-v1.md",
    "performance": {},
    "distinct_because": "first film on leading digits and Benford's law; studio-shuffle-v1 used modular arithmetic on cards and studio-v104-penny exponential growth of a balance, here the subject is the leading digit of powers and the dial is a logarithmic scale",
@@ -1280,7 +1391,9 @@
    "review": "docs/studio/reviews/studio-benford-v1.json (final master = cycle 0, 84); cycle 1 scored 83 (studio-benford-v1.cycle1.json: ordered bead streams, landing trails, never-lines-up line), cycle 2 scored 83 (cycle2.json: fresh x3 beads, push-in); build/studio/benford_v1.py is at the cycle-0 state",
    "approval": "docs/studio/approvals/sl-benford-v1.json",
    "lessons": "Three reviewers in a row (84, 83, 83) named the back half: once the beads sit in the dial, 14 s of a small needle hopping on a full, still dial reads as low motion and tells the 'why' instead of showing it; the dial should start empty and each hop should drop its bead where it lands so pocket 1 fills to 30% in front of the viewer. Fixing named points while adding lines (never lines up, a 2-beat tripling) kept the length at 20 s but did not raise the score. Labels must change on the landing frame, never at hop start. A small needle is not a subject: make the moving object large. Kokoro: 'digits' and 'gets' dropped; '1,000' on screen counts as two words against 'thousand'.",
-   "scheduled_utc": "2026-12-31T17:30:00Z"
+   "scheduled_utc": "2026-12-31T17:30:00Z",
+   "published_id": "18138839941824444",
+   "published_at_utc": "2026-12-31T17:31:40+00:00"
   },
   {
    "production": "studio-ladder-v1",
@@ -1301,6 +1414,26 @@
    "lessons": "Three fresh reviewers rose 83, 86, 87 as their named points were fixed: draw the ring only after the camera settles (no oversized arcs crossing the caption), grow the rails through the corner with the pull-back, darken and blur a busy backdrop, pre-roll the trail so the light is drawing on frame 0, cut legend lines, put the wrong guess on screen ('a sag?') so the reveal has something to beat, and say 'rim' when only rim points move. Remaining gaps: act 1 is long and thin on the blurred shelves, the mirror-ladder proof passes quickly, the act-2 grooves are faintly visible before the lanterns trace them, and the ladder rails overshoot the wall and floor by their width. Kokoro drops a sentence-initial 'A' after 'Why?' and 'becomes a' (say 'turns into the').",
    "approval": "docs/studio/approvals/sl-ladder-v1.json",
    "scheduled_utc": "2026-12-31T23:00:00Z"
+  },
+  {
+   "production": "studio-cloak-v1",
+   "post_id": "sl-cloak-v1",
+   "concept": "derangements (Montmort's problem of rencontres): ten coats handed back at random, the chance that no coat goes home is D(10)/10! = 36.79%; 1,000 seeded shuffles give 368; with 100, 10,000 or 1,000,000 guests the chance is still 36.79%, which is 1/e",
+   "pillar": "C probability and chance (derangements, fixed points of random permutations, 1/e)",
+   "hook": "Ten coats are handed back at random. Odds that no coat finds its owner? (the guess, almost never, is wrong: about 37 percent)",
+   "mechanism": "ten numbered coats fly to random numbered hooks from frame 0 and a coat on its own hook lights gold; each shuffle drops a token into a glass column for the number of coats home (none, 1, 2, 3, 4+); 3 slow shuffles then a flood of 1,000; column none lands on 368; the 1,000 tokens regroup into a 50 x 20 board with 368 gold; the board becomes one cloakroom of 100 (9 panels dock), then 99 copies dock twice (10,000, 1,000,000); the room moves up and a bar chart of D(n)/n! for 1 to 10 guests and a million settles on the dashed 1/e line",
+   "environment": "theatre cloakroom at night: midnight-blue velvet curtain, mahogany board with brass rails, numbered brass plates and hooks, wool coats in ten colours with paper tickets, a walnut counter with glass token columns, gold and pewter tokens",
+   "palette": "midnight blue/mahogany/brass/gold/pewter/wool colours/ivory",
+   "cta": "Send this to someone who guessed almost never.",
+   "duration_s": 19.7,
+   "status": "scheduled",
+   "verification": "docs/studio/verification/studio-cloak-v1.md",
+   "review": "docs/studio/reviews/studio-cloak-v1.json (final master = cycle 2, 84); cycle 0 scored 73 (studio-cloak-v1.cycle0.json: per-panel 1-10 numbers and gold home tags in the big rooms misrepresented one shuffle of n coats; flat ending), cycle 1 scored 80 (cycle1.json: plain rooms, convergence chart)",
+   "approval": "docs/studio/approvals/sl-cloak-v1.json",
+   "performance": {},
+   "distinct_because": "first film on derangements and 1/e; earlier probability films covered Buffon's needle, the Galton board, the broken stick and pattern waiting times; the coats, tokens and room assembly are new objects and the chart of D(n)/n! is a new representation",
+   "lessons": "A picture built by tiling must not imply independent sub-experiments: tiles of separate 1-10 cloakrooms with their own home tags read as many small shuffles (reviewer: chance would be 0.368^(n/10)) and scored 73 with a misleading-graphic failure; plain, unnumbered rooms plus a D(n)/n! convergence chart fixed it (80, then 84). Reviewers still want the second act to show the claim, not only size (shuffle inside each room or grow its bar as it appears), and a far-zoomed room of a million objects reads as a flat slab. Kokoro drops 'gets' (again), numbers must be spelled out in the narration, and 'A million' loses its 'A' (say 'One million').",
+   "scheduled_utc": "2027-01-01T02:00:00Z"
   }
  ]
 }
