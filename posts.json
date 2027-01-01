@@ -4201,9 +4201,10 @@
         "2027-01-01-s1/2027-01-01-s1.jpg"
       ],
       "ai_generated": false,
-      "published_id": null,
+      "published_id": "18197765533418100",
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "published_at_utc": "2027-01-01T12:30:13+00:00"
     },
     {
       "id": "2027-01-01-c1",
