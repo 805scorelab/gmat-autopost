@@ -1,0 +1,7 @@
+PASS overall 100
+line 1 (125): 'Sum of odd numbers: add the first 10 odd numbers, 1 + 3 + 5 + ... + 19. The answer is exactly 100, and it is no accident.'
+  slop: 100
+  characters: 100
+  specificity: 100
+  burstiness: 100
+  structure: 100

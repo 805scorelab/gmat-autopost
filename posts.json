@@ -4202,6 +4202,26 @@
       "last_error": null
     },
     {
+      "id": "sl-odds-v1",
+      "type": "reel",
+      "series": "805 Score Lab",
+      "scheduled_utc": "2027-01-01T17:30:00Z",
+      "studio": "studio-odds-v1",
+      "approval": "docs/studio/approvals/sl-odds-v1.json",
+      "media_branch": "media/sl-odds-v1",
+      "video": "sl-odds-v1.mp4",
+      "cover": "sl-odds-v1-cover.jpg",
+      "audio": "voiced",
+      "video_clean": "sl-odds-v1-clean.mp4",
+      "caption_file": "build/captions/sl-odds-v1.clean.txt",
+      "ground": "navy",
+      "grid_position": null,
+      "ai_generated": true,
+      "published_id": null,
+      "attempts": 0,
+      "last_error": null
+    },
+    {
       "id": "2027-01-02-c1",
       "type": "carousel",
       "series": "Grad School",
