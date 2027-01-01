@@ -1,0 +1,7 @@
+PASS overall 96
+line 1 (125): 'Staircase paradox: a taxi crossing a 1 km square district on the streets drives 2 km, and smaller blocks never shorten it.'
+  slop: 100
+  characters: 100
+  specificity: 91
+  burstiness: 89
+  structure: 100

@@ -1,0 +1,73 @@
+{
+  "production": "studio-stairs-v1",
+  "reviewer_session": "independent-reviewer-agent 2027-01-01T19:10:21Z cycle2",
+  "producer_session": "session_01GGU1R1iuMWTyttuGZTib7w",
+  "scores": {
+    "hook": 8,
+    "originality_value": 7,
+    "math_integrity": 13,
+    "artwork": 9,
+    "animation_signature": 11,
+    "narrative_clarity": 8,
+    "typography_readability": 5,
+    "efficiency_retention": 6,
+    "payoff": 6,
+    "share_replay": 4,
+    "technical_audio": 3
+  },
+  "total": 80,
+  "hard_failures": {
+    "math_error": false,
+    "wrong_conclusion": false,
+    "misleading_graphic": false,
+    "unsupported_claim": false,
+    "unreadable_essential": false,
+    "unlicensed_asset": false,
+    "corrupted_animation": false,
+    "placeholder": false,
+    "inferior_artwork": false,
+    "slideshow_aesthetic": false,
+    "defective_transformation": false,
+    "cropped_content": false,
+    "missing_payoff": false,
+    "regression_vs_v103": false,
+    "platform_violation": false,
+    "wrong_account_config": false
+  },
+  "benchmark_comparison": "Stairs follows the V10.3 structure: a question said and shown at 0 s ('STREETS ONLY: HOW FAR?' with a taxi driving while its odometer counts up to 2.00 km), one quantity refined on screen (1, 2, 4, 16, 128, 256 steps, with the farthest distance to the diagonal falling 707, 354, 177, 44, 5.5, 2.8 m), an event that fires when the model crosses a threshold ('UNDER 3 M AWAY. STILL 2 KM.' at 7.15 s with a thud and a x30 loupe), a second reveal in a new form (every horizontal piece drops to the bottom edge and every vertical piece slides to the right edge, with a live 'across + up' counter), and a final picture (2 km bar against 1.41 km bar, 586 m gap) with one CTA. Every number is correct. It still falls short of V10.3's 90. The premise is the famous staircase paradox (the 'pi = 4' / 'sqrt2 = 2' meme), so it offers less surprise than the penny's Earth-scale escalation. The quantity that matters, the route length, never changes, so the 'crossing' is a HUD flip at an arbitrary 3 m line rather than a dramatic overtaking. The material (procedural city blocks, neon lines, a small taxi sprite) is tidy but thinner than V10.3's engraved field and coin sprites. The transformations are weaker than V10.3's rigid docking: the step-doubling morphs pass through corner-cutting diagonal shapes, the drop act reads as sparkle dust rather than pieces, and the unfold into bars is busy. Competent and honest work, about ten points below the benchmark.",
+  "frames_inspected": [
+    "0.0 s: hook. Header 'STREETS ONLY: HOW FAR?', gold 'taxi odometer: 0.14 km', '1 km x 1 km district, right or up only'; 1 km square of procedural city blocks, dashed A-B diagonal, taxi with headlight cone leaving A; caption karaoke 'A taxi crosses this square on the streets:'; handle at y~1574.",
+    "1.0 s: taxi turned up the right edge, odometer 1.19 km; the lit route trails behind it. Smooth.",
+    "2.0-2.4 s: odometer 1.92 then 2.00 km as the taxi reaches B; caption switches to '2 kilometers.' (narration 'arrive' 2.43 s, ding in sync).",
+    "2.65 s: header turns gold 'STREETS ONLY: 2 KM'. Clean first landing.",
+    "2.75-3.05 s: 'SMALLER BLOCKS / 1 step: route 2 km / farthest from the diagonal: 707 m'. The L route morphs to 2 steps through non-rectilinear shapes: at 2.85 the bottom leg tilts, and at 2.95 a curved diagonal segment cuts the corner (a route that is neither right nor up, shorter than 2 km) while the HUD says 'route 2 km'.",
+    "3.05-3.25 s: the 2-step staircase is drawn but the HUD still reads '1 step ... 707 m' (about 0.3 s lag); at 3.4 s it reads '2 steps / 354 m'. Correct: 500/sqrt2 = 354.",
+    "3.65 / 3.9 s: 2 to 4 step morph again shows slanted and bowed segments mid-transition; caption 'Make the blocks smaller and smaller.'; block subdivision lines appear in the texture.",
+    "4.5 s: '4 steps ... 177 m' (250/sqrt2 = 176.8, correct) while one corner is still being rounded by the morph.",
+    "5.5 s: header 'DOES IT BECOME 1.41 KM?', '16 steps ... 44 m' (62.5/sqrt2 = 44.2); labels 'diagonal: 1.41 km' and pink 'your guess: 1.41 km?' appear; the dashed diagonal is hidden under the staircase.",
+    "6.5-6.95 s: 128 steps (5.5 m, correct) then 256 steps (2.8 m, correct); the route is now visually a solid yellow straight line and the white dashed diagonal is gone, so the label 'diagonal: 1.41 km' sits next to a line that is actually the 2 km route.",
+    "7.1-7.35 s: threshold: header flips to gold 'UNDER 3 M AWAY. STILL 2 KM.', a x30 loupe springs out of a point on the line showing the real steps against the dashed diagonal; at 7.35 the loupe overlaps the square's bottom edge and its 'x30' tag sits just above the caption. Scale checks: step 3.9 m is about 2.8 px, x30 gives about 85 px per step, which matches the loupe.",
+    "8.5-9.5 s: loupe glides up the line; at 9.5 the pink guess is struck through and 'no: still 2 km' appears. The loupe's right edge reaches x~1054 and its 'x30' tag x~1000-1040 (outside the 960 safe line, not essential, not cropped).",
+    "9.75-10.25 s: act change: header 'DROP EVERY PIECE / across 0.00 km + up 0.00 km'; strike-through fades; the loupe closes.",
+    "10.5-11.0 s: horizontal pieces peel off as a band of sparkles and fall to the bottom edge; the counter climbs 0.42, 0.80 km and the bottom bar grows to match (measured, consistent). The pieces read as glitter, not segments.",
+    "11.25-12.75 s: 'across 1.00 km + up 0.05 / 0.26 / 0.40 / 0.59 / 0.75 / 0.94 km'; vertical pieces slide right and stack down from B. At 11.75 the drawn right bar is about 92 of 357 px = 0.26, matching the counter; the dashed diagonal returns; '1 km' label under the bottom edge.",
+    "13.0 s: second reveal: gold '1 KM + 1 KM = 2 KM / the same pieces, only moved'; both edges labelled 1 km (narration 'up' 12.92 s, chime in sync).",
+    "13.6-14.35 s: unfold: the diagonal turns blue and the L turns yellow, then both straighten while the square shrinks and moves up; at 13.9 the yellow bar swings toward the right edge; at 14.2 the blue bar crosses the yellow bar; busy, with three movements at once.",
+    "14.5 s: 'ANY BLOCK SIZE: 2 KM / the diagonal: 1.41 km'; top: mini-square with a 16-step staircase, labels '1.41 km' (blue, but no blue line visible in the square) and '2 km'; bars 'zigzag, any block size: 2 km' (yellow, about 420 px at half scale) and 'diagonal: 1.41 km' (blue, about 297 px): ratio 0.707, correct.",
+    "15.5-16.5 s: header 'THE GAP NEVER CLOSES / 586 m shorter, at every block size'; dashed drop line and '586 m' marking the difference (2 - 1.414 = 0.586, correct).",
+    "17.5 s: CTA 'Send this to whoever / says close enough.' replaces the caption (outro swell 17.26 s).",
+    "19.7 s (last frame): identical to 17.5 s; everything inside x 100-950, y 290-1580; handle present. About 3.5 s of near-static end hold from 16.2 s."
+  ],
+  "weakest_points": [
+    "Step-doubling morphs (2.75-3.05 s, 3.65-3.9 s, 4.3-4.5 s) pass through corner-cutting slanted and curved paths: routes that break 'right or up only' and are shorter than 2 km, while the HUD says 'route 2 km'. In a film whose whole point is that the staircase never cuts corners, this undercuts the thesis. The HUD also lags the drawing (at 3.05-3.25 s a 2-step route is shown under '1 step / 707 m').",
+    "From 6.5 to 11.5 s the 256-step route is drawn as a solid yellow straight line with the dashed diagonal removed, and labelled 'diagonal: 1.41 km'. A viewer sees one line carrying both the 1.41 km label and the '2 km' claim; only the brief loupe tells them apart. In the drop act the pieces then dissolve into glittery dust instead of visible segments, so the key 'same pieces, only moved' argument reads less rigidly than V10.3's docking.",
+    "Familiar premise with a flat second half: the staircase paradox is a well-known meme; the route length never changes, so the 3 m 'threshold' is an arbitrary HUD flip rather than a true crossing; the unfold at 13.6-14.35 s is cluttered (the square shrinks while the bars swing and cross), the mini-square's '1.41 km' label points at no visible line, and the ending is about 3.5 s of nearly static bars (16.2-19.8 s)."
+  ],
+  "strengths": [
+    "Math is exact and every on-screen number is model-consistent: 2 km at every step count; farthest distance (1000/n)/sqrt2 gives 707, 354, 177, 44, 5.5, 2.8 m; sqrt2 = 1.414 gives 1.41 km; 2 - 1.414 = 0.586 gives 586 m; the live across/up counters match the measured bar lengths; the final bars are in a 0.707 ratio; the x30 loupe scale matches the 3.9 m block.",
+    "Strong hook: a taxi physically driving the route while its odometer counts makes the metric tangible from frame 0, and 'STREETS ONLY: HOW FAR?' is said and shown.",
+    "The drop-every-piece act really explains why the length is 2 km (projection onto the two edges), with a live 'across + up' sum, and the final two-bar picture with the 586 m gap summarises the idea in one image.",
+    "Clean typography and safe area: headers at y~300, captions at ~1500, handle on every frame, no text collisions; the karaoke captions match the narration (ASR WER 0 on all six lines).",
+    "Audio: -14.1 LUFS integrated, -2.1 dBTP, LRA 0.9 LU, no silences over 0.4 s; SFX sync within about 0.1 s of the visual events (qc.json sync)."
+  ]
+}

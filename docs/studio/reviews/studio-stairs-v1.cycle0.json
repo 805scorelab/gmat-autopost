@@ -1,0 +1,72 @@
+{
+  "production": "studio-stairs-v1",
+  "reviewer_session": "independent-reviewer-agent 2027-01-01T18:53:11Z",
+  "producer_session": "session_01GGU1R1iuMWTyttuGZTib7w",
+  "scores": {
+    "hook": 8,
+    "originality_value": 7,
+    "math_integrity": 14,
+    "artwork": 9,
+    "animation_signature": 12,
+    "narrative_clarity": 8,
+    "typography_readability": 5,
+    "efficiency_retention": 6,
+    "payoff": 6,
+    "share_replay": 4,
+    "technical_audio": 3
+  },
+  "total": 82,
+  "hard_failures": {
+    "math_error": false,
+    "wrong_conclusion": false,
+    "misleading_graphic": false,
+    "unsupported_claim": false,
+    "unreadable_essential": false,
+    "unlicensed_asset": false,
+    "corrupted_animation": false,
+    "placeholder": false,
+    "inferior_artwork": false,
+    "slideshow_aesthetic": false,
+    "defective_transformation": false,
+    "cropped_content": false,
+    "missing_payoff": false,
+    "regression_vs_v103": false,
+    "platform_violation": false,
+    "wrong_account_config": false
+  },
+  "benchmark_comparison": "Studio Stairs follows the V10.3 structure closely. It asks one question at 0 s ('STREETS ONLY: HOW FAR?') while a taxi drives with a live odometer. The headline switches to '2 KM' exactly when the taxi arrives (2.19 s). A quantity then shrinks on screen: 'farthest from the diagonal' falls 707, 354, 177, 88, 22, 11, 5.5, 2.8 m against a steady '2 km' and a pink 'your guess: 1.41 km?' reference that gets struck out. A x30 lens proves that the 256-step route is still a staircase. The second act uses a new representation: every horizontal piece drops to the base, then every vertical piece to the side, with counters running, and the route and the diagonal straighten into two bars with a 586 m gap. Every number I recomputed is right. It falls short of V10.3's 90 on four counts. The premise is the well-known staircase paradox, a cousin of the 'pi = 4' meme, with nothing like V10.3's Earth-scale escalation. The artwork is a procedural rectangle city texture and a crude taxi rectangle, not V10.3's engraved, textured materials. The block-halving transformation swings rigid rods outside the district with visibly broken routes mid-move, and the drop act turns segments into scattered glitter, not rigid pieces. The final frame is sparse and its thumbnail diagonal is gold, not the cyan of the diagonal bar. This is clean, correct, professional work, about 8 points below the benchmark.",
+  "frames_inspected": [
+    "0.0 s: hook. Header 'STREETS ONLY: HOW FAR?', gold 'taxi odometer: 0.16 km', grey '1 km x 1 km district, right or up only'. Night-city square A to B with a dashed diagonal labelled 'diagonal: 1.41 km'. Small yellow taxi with headlight cone at A, caption karaoke, handle at y 1575. Four text elements at once is dense; the diagonal length is given away before the question lands.",
+    "0.5-2.0 s: taxi drives right, then up. Odometer 0.72, 1.32, 1.76, 1.98 km, in step with the drawn route. Smooth.",
+    "2.2 s: arrival at B. Headline becomes 'STREETS ONLY: 2 KM', odometer 2.00 km, caption '2 kilometers.' The event fires on arrival, not on a timer.",
+    "2.5 s: header 'SMALLER BLOCKS / 1 step: route 2 km / farthest from the diagonal: 707 m' (1/sqrt2 km, correct).",
+    "2.6-2.95 s (dense): 1-step to 2-step transformation. The corner segments swing as rigid rods. At 2.7 s one rod sticks out past the district's right edge (about x 980), and the route is visibly broken into floating pieces for about 0.3 s before it settles into a 2-step stair at 3.0 s. Rigid but messy.",
+    "3.25-4.0 s: 2 steps then 4, with '354 m' then '177 m'. The same rod-swing pattern repeats smaller, and the building grid subdivides in step with it.",
+    "4.5-5.0 s: 8 steps, 88 m. Fine stair along the diagonal.",
+    "5.5 s: header becomes 'DOES IT BECOME 1.41 KM?', 32 steps, 22 m, pink 'your guess: 1.41 km?' reference appears. Caption 'Does it become the diagonal?'",
+    "6.0-6.5 s: 64 then 128 steps, 11 m then 5.5 m. The route now reads as a solid line at phone size.",
+    "6.9-7.3 s: threshold. Headline 'UNDER 3 M AWAY. STILL 2 KM.' turns gold, 256 steps, 2.8 m. A x30 lens opens at a point on the diagonal and shows a clear two-step stair against the dashed diagonal. I measured about 85 px per step in the lens against 2.8 px in the main view, so the x30 claim checks.",
+    "8.0-9.5 s: lens glides up the diagonal. 'your guess: 1.41 km?' is struck through and 'no: still 2 km' appears. Good persistent-reference payoff.",
+    "9.6-9.95 s: lens retracts (a ghost circle for a few frames), the pink strike line lingers, header 'DROP EVERY PIECE / across 0.00 km + up 0.00 km'.",
+    "10.25-11.0 s: horizontal pieces fall as gold particles and collect on the base. The counter climbs 0.31, 0.91, 1.00 km and a '1 km' label lands. The particles scatter over the whole lower triangle and read as glitter, not as falling street segments.",
+    "11.25-12.25 s: vertical pieces slide to the right edge, up 0.01, 0.14, 0.39, 0.62, 0.84, 0.96 km. The yellow diagonal-looking line fades as its pieces leave and the dashed diagonal returns.",
+    "12.5-13.0 s: '1 KM + 1 KM = 2 KM / the same pieces, only moved', with an L route and '1 km' labels on both legs.",
+    "13.25-13.9 s (dense): 'ANY BLOCK SIZE: 2 KM / straighten both out'. The square shrinks to a thumbnail, the diagonal turns cyan and rotates down, and the yellow L unfolds at its hinge into a straight bar. The transformation is continuous and readable.",
+    "14.0-15.0 s: two bars, 'zigzag, any block size: 2 km' (yellow, about 870 px) and 'diagonal: 1.41 km' (cyan, about 608 px). The ratio 0.70 matches 1.414/2. Caption 'The diagonal is 1.41.'",
+    "15.5-16.5 s: second reveal. Headline 'THE GAP NEVER CLOSES / 586 m shorter, at every block size', a dashed tick, and a gold '586 m' box in the gap.",
+    "17.0-19.5 s: CTA 'Send this to whoever / says close enough.' in the caption band, held about 2.6 s. The final frame is static and sparse, its thumbnail square shows only a faint gold diagonal, and the yellow bar's right end sits at about x 965. No text leaves the safe area.",
+    "Audio (ebur128): integrated -14.1 LUFS, true peak -2.0 dBFS, LRA 0.9 LU. qc.json reports zero text collisions, zero numeric mismatches and sync offsets within about 95 ms."
+  ],
+  "weakest_points": [
+    "The block-halving transformation (2.5-6 s) looks chaotic. Corner segments swing as long rods, at 2.7 s one pokes out past the district edge, and the route shows broken floating pieces mid-move. Fix: fold each corner as a local square flip about its own diagonal, so each L corner pivots in place into a two-step stair inside its cell, with the path connected on every frame.",
+    "The art falls short of the benchmark. The background is a procedural grid of rectangles with dots, the taxi is a flat yellow rectangle, and the drop act turns street pieces into random glitter. Fix: give the taxi a proper top-down sprite, give the district real street and roof material with a key light, and in the drop act make the pieces fall as short rigid rods in straight columns and rows, each clicking onto the base or side.",
+    "The hook gives its answer away, and the ending is visually thin. 'diagonal: 1.41 km' and three header lines are on screen at 0 s, and the final 2.6 s hold is a mostly empty frame whose thumbnail no longer shows the zigzag (its gold diagonal also clashes with the cyan diagonal bar). Fix: open on the question and the taxi only, reveal 1.41 km later, and end on a synthesis frame with the 256-step zigzag and the cyan diagonal both drawn in the thumbnail, colour-matched to the bars, with the 586 m gap emphasised."
+  ],
+  "strengths": [
+    "Every number recomputes: 2 km route at every block size, farthest offset step/sqrt2 (707, 354, 177, 88, 22, 11, 5.5, 2.8 m), x30 lens magnification, diagonal 1.414 km, gap 586 m, and bar lengths to scale.",
+    "Event-driven headlines: '2 KM' fires on the taxi's arrival, and 'UNDER 3 M AWAY. STILL 2 KM.' fires at the 256-step threshold.",
+    "A persistent wrong reference ('your guess: 1.41 km?') that is struck out, and a second reveal in a new representation (pieces dropped onto the axes, then both paths straightened into bars).",
+    "The x30 lens is a strong, honest device: it shows that the apparently straight line is still a staircase.",
+    "Clean audio (-14.1 LUFS, -2.0 dBTP), tight narration sync, readable type inside the safe area, and a fitting share CTA."
+  ]
+}

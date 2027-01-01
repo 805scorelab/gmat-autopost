@@ -1,0 +1,73 @@
+{
+  "production": "studio-stairs-v1",
+  "reviewer_session": "independent-reviewer-agent 2027-01-01T19:01:12Z cycle1",
+  "producer_session": "session_01GGU1R1iuMWTyttuGZTib7w",
+  "scores": {
+    "hook": 8,
+    "originality_value": 7,
+    "math_integrity": 13,
+    "artwork": 9,
+    "animation_signature": 12,
+    "narrative_clarity": 8,
+    "typography_readability": 5,
+    "efficiency_retention": 6,
+    "payoff": 6,
+    "share_replay": 4,
+    "technical_audio": 3
+  },
+  "total": 81,
+  "hard_failures": {
+    "math_error": false,
+    "wrong_conclusion": false,
+    "misleading_graphic": false,
+    "unsupported_claim": false,
+    "unreadable_essential": false,
+    "unlicensed_asset": false,
+    "corrupted_animation": false,
+    "placeholder": false,
+    "inferior_artwork": false,
+    "slideshow_aesthetic": false,
+    "defective_transformation": false,
+    "cropped_content": false,
+    "missing_payoff": false,
+    "regression_vs_v103": false,
+    "platform_violation": false,
+    "wrong_account_config": false
+  },
+  "benchmark_comparison": "The film borrows V10.3's structure well: a question said and shown at 0 s (a taxi at A, 'STREETS ONLY: HOW FAR?' and a live odometer), a persistent reference (the dashed diagonal and a 'your guess: 1.41 km?' line), a model-driven escalation (the staircase folds 1, 2, 4 ... 256 steps while the HUD reports exact distances 707, 354, 177, 44, 5.5 and 2.8 m), a crossing moment ('UNDER 3 M AWAY. STILL 2 KM.' with a x30 loupe proving the steps still exist), a second representation (every horizontal piece drops onto the bottom edge, every vertical piece slides to the right edge, counters 'across 1.00 km + up 0.83 km'), then a bar comparison with a 586 m gap and one CTA. The maths is as exact as V10.3. It falls short of 90 for four reasons. The staircase paradox is a widely known puzzle, with nothing like V10.3's escalation from pennies to a stack to a planet; the 'wow' peaks at 7 s and the second half only explains it. The artwork (a dark procedural city-block texture and neon gold lines) is tidy but far less rich than V10.3's engraved field, coin sprites and globe. The 'drop every piece' move reads as a spray of sparkles, not rigid segments docking one by one like V10.3's coin rolls. And the HUD lags the drawing by one fold level on each step, which V10.3's shared state function ruled out. The final synthesis frame is also weaker than V10.3's: the inset shows one gold line labelled both 1.41 km and 2 km.",
+  "frames_inspected": [
+    "0.0 s: hook. Header 'STREETS ONLY: HOW FAR?', 'taxi odometer: 0.15 km', '1 km x 1 km district, right or up only'; city-block square with a dashed A-B diagonal; yellow taxi with headlight at A; caption 'A taxi crosses this square on the streets:'; handle at y~1574 (inside the safe area, just barely).",
+    "1.5 s: taxi driving up the right edge, gold trail, odometer 1.68 km (it counts smoothly).",
+    "2.4 s: header turns gold 'STREETS ONLY: 2 KM', odometer 2.00 km, taxi at B, caption '2 kilometers.'. A clean crossing event, in sync with the 2.35 s ding.",
+    "2.65-2.9 s: header changes to 'SMALLER BLOCKS / 1 step: route 2 km / farthest from the diagonal: 707 m'; the taxi fades and the outer corner starts to fold inward (slanted intermediate segments, readable as a hinge fold).",
+    "3.0-3.4 s: 2-step staircase complete by about 3.0 s while the HUD still reads '1 step ... 707 m'; it updates to '2 steps ... 354 m' only at about 3.45 s (about 0.4 s lag).",
+    "3.5-3.9 s: next fold starts from the lower-left, then 4 steps form; HUD '2 steps / 354 m'.",
+    "4.3-4.62 s: 8-step staircase fully drawn at 4.62 s while the HUD reads '4 steps ... 177 m': the HUD is one level behind the drawing in each fold cycle. The grid subdivides with each fold (nice).",
+    "5.5 s: header 'DOES IT BECOME 1.41 KM?', '16 steps: route 2 km', '44 m'; a fine sawtooth with glow; labels 'diagonal: 1.41 km' and pink 'your guess: 1.41 km?' inside the square.",
+    "6.5 s: '128 steps ... 5.5 m'; the staircase is visually indistinguishable from the diagonal; caption 'Does it become the diagonal?'.",
+    "7.5 s: header gold 'UNDER 3 M AWAY. STILL 2 KM.', '256 steps ... 2.8 m'; a x30 magnifier loupe near the bottom-left shows the steps still there; caption 'Under 3 meters away,'. The strongest moment.",
+    "8.5-9.5 s: the loupe slides up the diagonal; 'your guess: 1.41 km?' struck through, 'no: still 2 km' appears; the loupe's right edge reaches x~1060 (decorative, not essential text).",
+    "9.75 s: the loupe collapses, leaving a thin leader line and a small hollow circle dangling outside the square for a few frames (transition leftover).",
+    "10.0-10.25 s: header 'DROP EVERY PIECE / across 0.00 km + up 0.00 km'; the horizontal pieces begin to peel off the line as small glowing particles.",
+    "10.5-11.0 s: pieces fall straight down and pile into a solid bottom edge; the counter climbs 0.14, 0.59, 0.98, 1.00 km and a '1 km' label appears. The mechanism is right (vertical projection keeps horizontal length), but the pieces read as a sparkle cloud, not rigid segments.",
+    "11.25-13.0 s: vertical pieces slide right onto the right edge; 'up 0.13, 0.32, 0.49, 0.83 km'; the dashed diagonal comes back into view as the pieces leave.",
+    "13.5 s: header '1 KM + 1 KM = 2 KM / the same pieces, only moved'; a glowing L with '1 km' on both legs; caption '1 kilometer across, 1 up.'.",
+    "13.8-14.2 s: transition. The gold L unbends into a straight bar and the blue diagonal rotates down to horizontal, while a small inset square appears above: a good rigid unfold.",
+    "14.5-15.5 s: header 'ANY BLOCK SIZE: 2 KM / the diagonal: 1.41 km'; gold bar 'zigzag, any block size: 2 km' above a shorter blue bar 'diagonal: 1.41 km' (measured length ratio 0.705, correct).",
+    "16.5 s: header 'THE GAP NEVER CLOSES / 586 m shorter, at every block size'; a dashed tick and a gold '586 m' chip (measured gap 257 px of 870 px, about 591 m, consistent).",
+    "17.5 s: CTA 'Send this to whoever / says close enough.' at y~1450-1510.",
+    "19.6 s (last frame, full res): the inset has one thin gold line on the diagonal labelled both '1.41 km' (blue) and '2 km' (gold); no separate blue diagonal or L is visible. The '586 m' chip sits on a translucent gold block with a gold bar stub running behind the chip out to x~967: reads like a layering glitch. Big empty band y 1270-1420. All essential text sits inside x 100-910 and y 280-1590."
+  ],
+  "weakest_points": [
+    "The HUD lags the drawing by one fold level (2.65-6.5 s): e.g. at 3.0-3.4 s a 2-step staircase is drawn under '1 step / 707 m', and at 4.62 s an 8-step staircase is drawn under '4 steps / 177 m'. Drive the step count and 'farthest' label from the same state that draws the staircase, and switch them at the moment each fold completes (or when it begins, labelled as the target).",
+    "The final synthesis frame (16.5-19.7 s) is muddled: the inset shows one gold line labelled both '1.41 km' and '2 km', with no visible distinction, and the '586 m' chip has a stray gold bar stub and translucent block behind it reaching x~967. Draw the inset as a blue diagonal plus a gold fine staircase (or a loupe crop), remove the stub, and fill the empty band at y 1270-1420 or move the bars down.",
+    "The second act looks less premium than the first: the 'drop every piece' pieces (10.0-13.0 s) read as a sparkle or particle spray, not rigid segments docking one by one; a leftover loupe leader line and circle dangle at 9.75 s; and the flat neon-on-dark-texture artwork has no signature material comparable to V10.3. Render the pieces as visible short gold dashes that land and click into the edge, clean up the loupe exit, and add one tactile element (taxi, street lamps, road markings) to the finale."
+  ],
+  "strengths": [
+    "Maths is exact and stated with its assumptions on screen from frame 0 (1 km x 1 km, right or up only). I recomputed every number: step/sqrt2 = 707, 354, 177, 44.2, 5.52, 2.76 m for 1, 2, 4, 16, 128, 256 steps; sqrt2 = 1.414 km; gap 0.586 km; the bar lengths on screen measure in the correct 0.705 ratio.",
+    "A real proof, not an assertion: dropping every horizontal piece onto the bottom edge and every vertical piece onto the right edge, with live counters reaching 1.00 + 1.00 km, shows why the length never changes.",
+    "The x30 loupe at 7-9.5 s answers the viewer's obvious objection ('it looks like the diagonal') exactly when it arises, paired with 'UNDER 3 M AWAY. STILL 2 KM.'.",
+    "Clear persistent reference and guess line ('your guess: 1.41 km?', later struck through with 'no: still 2 km'), and a CTA that ties to the idea ('whoever says close enough').",
+    "Clean audio: integrated -14.1 LUFS, true peak -2.1 dBTP, LRA 1.0 LU, no silence gaps; narration WER 0 on all six lines; fold and place SFX sync mostly within 65 ms."
+  ]
+}

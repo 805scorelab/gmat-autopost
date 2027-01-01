@@ -1,0 +1,17 @@
+Staircase paradox: a taxi crossing a 1 km square district on the streets drives 2 km, and smaller blocks never shorten it.
+
+Right or up only, from one corner to the opposite one. With 1, 2, 4, up to 256 steps the zigzag hugs the diagonal closer and closer: its farthest point is 707 m away, then 354, 177 ... and finally under 3 m. Yet the route is still exactly 2 km.
+
+Why: drop every horizontal piece straight down and together they cover the bottom edge exactly once, 1 km. Slide every vertical piece to the right and they cover the right edge, 1 km. 1 + 1 = 2 km at every block size.
+
+The diagonal is the square root of 2, about 1.41 km. The gap, about 586 m, never closes: looking like a straight line is not the same as having its length.
+
+Assumptions: a perfect square grid of streets, and the taxi only drives right or up.
+
+If the district were 3 km by 4 km, how long is the taxi route, and how long is the straight line? Answer in the comments, then send this to whoever says close enough.
+
+#staircaseparadox #geometry #infinity #mathvideo #mathpuzzle
+
+Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.

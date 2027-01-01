@@ -1076,6 +1076,18 @@
      "likes": 1,
      "comments": 0,
      "follows": "not reported for Reels"
+    },
+    "72h": {
+     "source": "docs/daily/performance.json updated 2027-01-01T17:32Z",
+     "hours_live": 90.5,
+     "reach": 1325,
+     "views": 1780,
+     "avg_watch_ms": 12168,
+     "shares": 0,
+     "saves": 0,
+     "likes": 1,
+     "comments": 0,
+     "follows": "not reported for Reels"
     }
    },
    "duration_s": 18.64,
@@ -1118,6 +1130,18 @@
      "reach": 1648,
      "views": 2243,
      "avg_watch_ms": 13362,
+     "shares": 0,
+     "saves": 0,
+     "likes": 13,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    },
+    "72h": {
+     "source": "docs/daily/performance.json updated 2027-01-01T17:32Z",
+     "hours_live": 87.5,
+     "reach": 1650,
+     "views": 2244,
+     "avg_watch_ms": 13355,
      "shares": 0,
      "saves": 0,
      "likes": 13,
@@ -1328,6 +1352,18 @@
      "likes": 4,
      "comments": 0,
      "follows": "not reported for Reels"
+    },
+    "24h": {
+     "source": "docs/daily/performance.json updated 2027-01-01T17:32Z",
+     "hours_live": 42.5,
+     "reach": 1120,
+     "views": 1416,
+     "avg_watch_ms": 10870,
+     "shares": 0,
+     "saves": 1,
+     "likes": 4,
+     "comments": 0,
+     "follows": "not reported for Reels"
     }
    },
    "duration_s": 17.47,
@@ -1363,6 +1399,18 @@
      "likes": 0,
      "comments": 0,
      "follows": "not reported for Reels"
+    },
+    "24h": {
+     "source": "docs/daily/performance.json updated 2027-01-01T17:32Z",
+     "hours_live": 39.5,
+     "reach": 126,
+     "views": 160,
+     "avg_watch_ms": 9769,
+     "shares": 0,
+     "saves": 0,
+     "likes": 0,
+     "comments": 0,
+     "follows": "not reported for Reels"
     }
    },
    "duration_s": 19.2,
@@ -1385,7 +1433,20 @@
    "cta": "Send this to someone who guessed 1 in 9.",
    "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-benford-v1.md",
-   "performance": {},
+   "performance": {
+    "24h": {
+     "source": "docs/daily/performance.json updated 2027-01-01T17:32Z",
+     "hours_live": 24.0,
+     "reach": 1068,
+     "views": 1414,
+     "avg_watch_ms": 12315,
+     "shares": 13,
+     "saves": 0,
+     "likes": 1,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    }
+   },
    "distinct_because": "first film on leading digits and Benford's law; studio-shuffle-v1 used modular arithmetic on cards and studio-v104-penny exponential growth of a balance, here the subject is the leading digit of powers and the dial is a logarithmic scale",
    "duration_s": 19.9,
    "review": "docs/studio/reviews/studio-benford-v1.json (final master = cycle 0, 84); cycle 1 scored 83 (studio-benford-v1.cycle1.json: ordered bead streams, landing trails, never-lines-up line), cycle 2 scored 83 (cycle2.json: fresh x3 beads, push-in); build/studio/benford_v1.py is at the cycle-0 state",
@@ -1407,7 +1468,20 @@
    "cta": "Send this to someone who says circles can't make lines.",
    "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-ladder-v1.md",
-   "performance": {},
+   "performance": {
+    "early": {
+     "source": "docs/daily/performance.json updated 2027-01-01T17:32Z",
+     "hours_live": 18.5,
+     "reach": 1194,
+     "views": 1498,
+     "avg_watch_ms": 10283,
+     "shares": 0,
+     "saves": 0,
+     "likes": 3,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    }
+   },
    "distinct_because": "first film on the sliding ladder and the Tusi couple; studio-gears-v1 (coin rotation), studio-wheels-v1 (square wheel on catenaries), studio-arch-v1 (cycloid) and studio-drill-v1 (Reuleaux) roll other shapes on lines or in squares; here a straight rod becomes a wheel inside a ring and rim points move in straight lines",
    "duration_s": 19.63,
    "review": "docs/studio/reviews/studio-ladder-v1.json (final master = cycle 2, 87); cycle 0 scored 83 (studio-ladder-v1.cycle0.json), cycle 1 scored 86 (studio-ladder-v1.cycle1.json); build/studio/ladder_v1.py is at the cycle-2 state",
@@ -1432,7 +1506,20 @@
    "verification": "docs/studio/verification/studio-cloak-v1.md",
    "review": "docs/studio/reviews/studio-cloak-v1.json (final master = cycle 2, 84); cycle 0 scored 73 (studio-cloak-v1.cycle0.json: per-panel 1-10 numbers and gold home tags in the big rooms misrepresented one shuffle of n coats; flat ending), cycle 1 scored 80 (cycle1.json: plain rooms, convergence chart)",
    "approval": "docs/studio/approvals/sl-cloak-v1.json",
-   "performance": {},
+   "performance": {
+    "early": {
+     "source": "docs/daily/performance.json updated 2027-01-01T17:32Z",
+     "hours_live": 15.5,
+     "reach": 1009,
+     "views": 1203,
+     "avg_watch_ms": 8929,
+     "shares": 0,
+     "saves": 1,
+     "likes": 2,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    }
+   },
    "distinct_because": "first film on derangements and 1/e; earlier probability films covered Buffon's needle, the Galton board, the broken stick and pattern waiting times; the coats, tokens and room assembly are new objects and the chart of D(n)/n! is a new representation",
    "lessons": "A picture built by tiling must not imply independent sub-experiments: tiles of separate 1-10 cloakrooms with their own home tags read as many small shuffles (reviewer: chance would be 0.368^(n/10)) and scored 73 with a misleading-graphic failure; plain, unnumbered rooms plus a D(n)/n! convergence chart fixed it (80, then 84). Reviewers still want the second act to show the claim, not only size (shuffle inside each room or grow its bar as it appears), and a far-zoomed room of a million objects reads as a flat slab. Kokoro drops 'gets' (again), numbers must be spelled out in the narration, and 'A million' loses its 'A' (say 'One million').",
    "scheduled_utc": "2027-01-01T02:00:00Z",
@@ -1450,14 +1537,29 @@
    "palette": "black marble/walnut/dark and milk chocolate/gold/ivory",
    "cta": "Send this to someone who adds them one by one.",
    "duration_s": 20.1,
-   "status": "scheduled",
+   "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-odds-v1.md",
    "review": "docs/studio/reviews/studio-odds-v1.json (final master = cycle 2, 82); cycle 0 scored 81 (slow opening, rushed middle, messy fold-back), cycle 1 scored 80 (descending row counter printed '1 + 2 + ... + 9 = 64', 55 stated not shown, flat finale)",
    "approval": "docs/studio/approvals/sl-odds-v1.json",
-   "performance": {},
+   "performance": {
+    "early": {
+     "source": "docs/daily/performance.json updated 2027-01-01T17:32Z",
+     "hours_live": 0.0,
+     "reach": 0,
+     "views": 0,
+     "avg_watch_ms": 0,
+     "shares": 0,
+     "saves": 0,
+     "likes": 0,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    }
+   },
    "distinct_because": "first film on odd numbers and squares; cubes-v1 summed cubes, chess-v1 counted squares by size (pyramidal numbers), cake-v1 a breaking pattern, tiles-v1 domino colouring; the pralines, L docking and the 45-degree row recount are new objects and representations",
    "lessons": "An abbreviated running equation must stay true on every paused frame: '1 + 2 + ... + 9 = 64' on the way down hid the 10 and read as false arithmetic (write '55 + 9 = 64'); say the counts as the objects land and put them early (the opening with one piece for 3.5 s cost points); fine 100 x 100 grids read as texture unless the bands have strong contrast and no gap lines at small cell sizes; textbook proofs cap originality near 6/10 even when clean: the next D film needs a question the viewer can get wrong.",
-   "scheduled_utc": "2027-01-01T17:30:00Z"
+   "scheduled_utc": "2027-01-01T17:30:00Z",
+   "published_id": "18039310241910147",
+   "published_at_utc": "2027-01-01T17:32:05+00:00"
   },
   {
    "production": "studio-cone-v1",
@@ -1478,6 +1580,25 @@
    "lessons": "Three fresh reviewers gave 84, 84, 82: fixing the named points (continuous tilt, facet spin, a half-full pulse, synced counts) did not move the total, because the ceiling was the familiar premise (originality 7-8) and flat vector artwork (9-10 of 12); next E film needs a less known result and material rendering (glass refraction, liquid caustics). A percentage that measures height must say 'of the height' on every label, or it reads as the misconception the film fights; do not draw the answer line before the liquid gets there; a depth stretch shown with a vertical arrow reads as height (use a three-quarter view or a top inset); objects in flight must pass behind the glass, not over the liquid.",
    "approval": "docs/studio/approvals/sl-cone-v1.json",
    "scheduled_utc": "2027-01-01T23:00:00Z"
+  },
+  {
+   "production": "studio-stairs-v1",
+   "post_id": "sl-stairs-v1",
+   "concept": "the staircase paradox: a taxi crossing a 1 km x 1 km district on the streets (right or up only) drives 2 km at every block size; halving the blocks 8 times brings the zigzag within 2.8 m of the diagonal, yet it is still 2 km, while the diagonal is sqrt 2 = 1.41 km; the 586 m gap never closes",
+   "pillar": "F infinity and scale (limits, arc length is not continuous under uniform convergence, staircase paradox)",
+   "hook": "A taxi crosses this square on the streets: 2 km. Make the blocks smaller and smaller: does the zigzag become the 1.41 km diagonal? (the guess, yes, is struck out: still 2 km)",
+   "mechanism": "a taxi with a gold light trail drives the L route from frame 0 while the odometer counts to 2.00 km; every corner of the trail turns over onto the inside in a wave from A to B as new streets cut the blocks (1 to 256 steps) while the HUD holds route 2 km and the farthest distance from the diagonal falls 707 m to 2.8 m; an x30 lens glides along the straight-looking trail and shows streets and steps; every horizontal piece drops onto the bottom edge and every vertical piece slides onto the right edge (live counters to 1 km + 1 km); the L unfolds into a 2 km rod beside the diagonal swung down as a 1.41 km rod, the 586 m gap marked",
+   "environment": "a night city seen from a drone: dark rooftops with lit windows and roof units, asphalt streets, warm sodium lights at the crossings, depth-of-field falloff outside the district",
+   "palette": "asphalt charcoal/slate rooftops/sodium amber/gold trail/cyan diagonal/ivory",
+   "cta": "Send this to whoever says close enough.",
+   "duration_s": 19.6,
+   "status": "scheduled",
+   "verification": "docs/studio/verification/studio-stairs-v1.md",
+   "review": "docs/studio/reviews/studio-stairs-v1.json (final master = cycle 0, 82); cycle 1 scored 81 (hinge flips, ordered drop, later diagonal label; counter lagging the folds, muddled final square), cycle 2 scored 80 (morph paths read as off-street and shorter than 2 km, route and diagonal drawn as one line)",
+   "performance": {},
+   "distinct_because": "first film on limits of length (a curve sequence converging without its length converging); hotel, frost, bounce and band (the other F films) were cardinality, the Koch perimeter, a convergent geometric series and the divergent harmonic series; new environment (drone view of a night city) and the drop/unfold proof",
+   "lessons": "Three fresh reviewers gave 82, 81, 80: the fixes to named points (connected hinge flips, later diagonal label, a distinct final square) did not raise the total; the ceiling was the familiar premise (originality 7) and flat neon-on-texture art (9/12). Any intermediate frame of a morph must still obey the film's rule (only right/up street paths of length 2); a 2.8 px staircase drawn as a solid line reads as the diagonal itself, so keep the two visually distinct at all times; 256 tiny pieces falling read as glitter, not segments: do the drop at a level where pieces are visible (8 to 16 steps) or add motion streaks; HUD counts must change with the picture's majority state. Kokoro drops 'gets' again.",
+   "scheduled_utc": "2027-01-02T02:00:00Z"
   }
  ]
 }
