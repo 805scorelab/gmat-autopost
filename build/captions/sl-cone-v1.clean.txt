@@ -1,0 +1,17 @@
+Cone glass half full: fill a cone-shaped glass to half its height and it holds only one eighth of what it holds full.
+
+Eight equal shots fill this glass. Pour in one and the level stops exactly halfway up. The other seven shots are needed for the top half.
+
+Level after each shot, as a share of the height: 50%, 63%, 72%, 79%, 85%, 91%, 96%, 100%. So half full sits at 79% of the height (the cube root of 1/2 is about 0.794).
+
+Why: the liquid at half height is the whole glass shrunk by half in width, depth and height. Twice as wide holds 2 shots, twice as deep 4, twice as tall 8. 1/2 x 1/2 x 1/2 = 1/8.
+
+Assumptions: an ideal cone (straight sides, point at the bottom) and a solid stem.
+
+A cone glass holds 64 shots. How high do 27 shots reach? Answer in the comments, then send this to whoever pours you half a glass.
+
+#volume #conevolume #geometry #mathvideo #mathpuzzle
+
+Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.

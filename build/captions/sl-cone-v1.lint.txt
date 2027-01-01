@@ -1,0 +1,7 @@
+PASS overall 89
+line 1 (125): 'Cone glass half full: fill a cone-shaped glass to half its height and it holds only one eighth of what it holds full.'
+  slop: 100
+  characters: 100
+  specificity: 58
+  burstiness: 87
+  structure: 100

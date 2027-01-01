@@ -1428,14 +1428,16 @@
    "palette": "midnight blue/mahogany/brass/gold/pewter/wool colours/ivory",
    "cta": "Send this to someone who guessed almost never.",
    "duration_s": 19.7,
-   "status": "scheduled",
+   "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-cloak-v1.md",
    "review": "docs/studio/reviews/studio-cloak-v1.json (final master = cycle 2, 84); cycle 0 scored 73 (studio-cloak-v1.cycle0.json: per-panel 1-10 numbers and gold home tags in the big rooms misrepresented one shuffle of n coats; flat ending), cycle 1 scored 80 (cycle1.json: plain rooms, convergence chart)",
    "approval": "docs/studio/approvals/sl-cloak-v1.json",
    "performance": {},
    "distinct_because": "first film on derangements and 1/e; earlier probability films covered Buffon's needle, the Galton board, the broken stick and pattern waiting times; the coats, tokens and room assembly are new objects and the chart of D(n)/n! is a new representation",
    "lessons": "A picture built by tiling must not imply independent sub-experiments: tiles of separate 1-10 cloakrooms with their own home tags read as many small shuffles (reviewer: chance would be 0.368^(n/10)) and scored 73 with a misleading-graphic failure; plain, unnumbered rooms plus a D(n)/n! convergence chart fixed it (80, then 84). Reviewers still want the second act to show the claim, not only size (shuffle inside each room or grow its bar as it appears), and a far-zoomed room of a million objects reads as a flat slab. Kokoro drops 'gets' (again), numbers must be spelled out in the narration, and 'A million' loses its 'A' (say 'One million').",
-   "scheduled_utc": "2027-01-01T02:00:00Z"
+   "scheduled_utc": "2027-01-01T02:00:00Z",
+   "published_id": "18495729853118561",
+   "published_at_utc": "2027-01-01T02:02:11+00:00"
   },
   {
    "production": "studio-odds-v1",
@@ -1456,6 +1458,26 @@
    "distinct_because": "first film on odd numbers and squares; cubes-v1 summed cubes, chess-v1 counted squares by size (pyramidal numbers), cake-v1 a breaking pattern, tiles-v1 domino colouring; the pralines, L docking and the 45-degree row recount are new objects and representations",
    "lessons": "An abbreviated running equation must stay true on every paused frame: '1 + 2 + ... + 9 = 64' on the way down hid the 10 and read as false arithmetic (write '55 + 9 = 64'); say the counts as the objects land and put them early (the opening with one piece for 3.5 s cost points); fine 100 x 100 grids read as texture unless the bands have strong contrast and no gap lines at small cell sizes; textbook proofs cap originality near 6/10 even when clean: the next D film needs a question the viewer can get wrong.",
    "scheduled_utc": "2027-01-01T17:30:00Z"
+  },
+  {
+   "production": "studio-cone-v1",
+   "post_id": "sl-cone-v1",
+   "concept": "a cone glass filled to half its height holds one eighth of its volume: eight equal shots fill the glass, the first shot alone reaches the half-height line, the level after n shots is (n/8)^(1/3) of the height, half full sits at 79% of the height; why: twice as wide, deep and tall is 2 x 2 x 2 = 8 times the volume",
+   "pillar": "E mathematics of the physical world (volume of a cone, similar solids, cube scaling of volume)",
+   "hook": "Eight equal shots fill this cone glass. One shot: how high does it reach? (the guess, one eighth of the way up, is wrong: exactly halfway)",
+   "mechanism": "shot glasses lift off a zinc bar, tip and pour one at a time; the ruby level races past the dashed 1/8 guess line and stops on the half-height line, then seven more pours each raise it less (live % of height from the model) and a gold half-full line lands at 79%; the camera tilts, the glass slides aside and a ruby crystal copy of the half-height liquid stretches width x2, depth x2, height x2 (1, 2, 4, 8 shots) as the shot glasses light in step, then docks onto the full glass; final picture: the bottom 1/8 cone outlined in gold under the half-full line",
+   "environment": "a zinc bar at night: teal subway-tiled back wall with warm out-of-focus bottle lights on two shelves, a pewter bar top, a cut-glass cone glass with a ruby drink and eight heavy shot glasses",
+   "palette": "teal tile/pewter/ruby/gold/ivory",
+   "cta": "Send this to whoever pours you half a glass.",
+   "duration_s": 17.6,
+   "status": "scheduled",
+   "verification": "docs/studio/verification/studio-cone-v1.md",
+   "review": "docs/studio/reviews/studio-cone-v1.json (final master = cycle 1, 84); cycle 0 scored 84 (holds in the stretch act, depth stretch barely visible, rushed pours and dense header), cycle 2 scored 82 (flat vector art, % labels without 'of height', depth arrow reads as height)",
+   "performance": {},
+   "distinct_because": "first film on volume scaling and cones; overhang, mirror, jets and chords (the other E films) were statics, optics, fluid jets and kinematics; new objects (shot glasses, cone glass) and the stretch-by-axis representation",
+   "lessons": "Three fresh reviewers gave 84, 84, 82: fixing the named points (continuous tilt, facet spin, a half-full pulse, synced counts) did not move the total, because the ceiling was the familiar premise (originality 7-8) and flat vector artwork (9-10 of 12); next E film needs a less known result and material rendering (glass refraction, liquid caustics). A percentage that measures height must say 'of the height' on every label, or it reads as the misconception the film fights; do not draw the answer line before the liquid gets there; a depth stretch shown with a vertical arrow reads as height (use a three-quarter view or a top inset); objects in flight must pass behind the glass, not over the liquid.",
+   "approval": "docs/studio/approvals/sl-cone-v1.json",
+   "scheduled_utc": "2027-01-01T23:00:00Z"
   }
  ]
 }

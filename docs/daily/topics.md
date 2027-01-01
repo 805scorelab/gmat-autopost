@@ -183,3 +183,4 @@
 | 2027-01-01 | 2027-01-01-s1 | Quant | story | positive integers with 3x + 2y = 17: x odd and 3x < 17, so (1, 7), (3, 4), (5, 1): 3 pairs; trap 4 also counting x = 7, y = -2 | B |
 | 2027-01-01 | 2027-01-01-c1 | Verbal | CR evaluate carousel | Harbor City: arrival screens at 40 of 120 bus stops, waiting complaints halved, so screens will halve them at the other 80; A did complaints at the unscreened stops also change (comparison group, either answer moves it); trap C riders like the look; PRODUCT online-tests | A |
 | 2027-01-02 | 2027-01-02-c1 | University | guess-first carousel | HBS MBA Class of 2028 GMAT median 685, middle 80% 645 to 735, 10th Edition median 730; sent GRE 48%, GMAT 39%, 10th Edition 19%; 906 students, 7,682 applications (source HBS class profile, checked 31 Dec); PRODUCT three-books | B |
+| 2027-01-02 | 2027-01-02-s1 | Quant | story | integer x with abs(x - 4) < 3: 1 < x < 7 strict, x = 2 to 6, 5 values; trap 7 counting the ends 1 and 7 | C |
