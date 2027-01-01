@@ -4298,9 +4298,14 @@
       "ground": "black",
       "grid_position": null,
       "ai_generated": true,
-      "published_id": null,
+      "published_id": "18041419157912171",
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "music": {
+        "attached": false,
+        "reason": "the film carries our own score and has no version without it"
+      },
+      "published_at_utc": "2027-01-01T23:01:52+00:00"
     },
     {
       "id": "sl-stairs-v1",
