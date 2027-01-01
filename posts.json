@@ -4249,9 +4249,39 @@
       "ground": "navy",
       "grid_position": null,
       "ai_generated": true,
-      "published_id": null,
+      "published_id": "18039310241910147",
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "music": {
+        "audio_id": "1392354809166117",
+        "audio_type": "music",
+        "title": "Used To Be Us (feat. Luke Lasso) (Instrumental)",
+        "artist": "Bryan Todd",
+        "duration_ms": 194820,
+        "ads_eligible": null,
+        "tier": 2,
+        "score": 0.6256,
+        "parts": {
+          "trend": 0.983,
+          "relevance": 0.0,
+          "emotion": 0.844,
+          "performance": null,
+          "variety": 1.0
+        },
+        "trend_rank": 2,
+        "trend_list": 60,
+        "topic": "geometry",
+        "category": "mathematics",
+        "kind": "voiceover",
+        "opening_lufs": -20.9,
+        "pace": 2.69,
+        "brightness": 728,
+        "audio_volume": 85,
+        "video_volume": 100,
+        "chosen_utc": "2027-01-01T17:30:06+00:00",
+        "attached": true
+      },
+      "published_at_utc": "2027-01-01T17:32:05+00:00"
     },
     {
       "id": "sl-cone-v1",
