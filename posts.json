@@ -4323,9 +4323,39 @@
       "ground": "navy",
       "grid_position": null,
       "ai_generated": true,
-      "published_id": null,
+      "published_id": "17976026264961059",
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "music": {
+        "audio_id": "2401481156854186",
+        "audio_type": "music",
+        "title": "Sun Seeker (Instrumental)",
+        "artist": "The K Club",
+        "duration_ms": 157159,
+        "ads_eligible": null,
+        "tier": 2,
+        "score": 0.5315,
+        "parts": {
+          "trend": 0.767,
+          "relevance": 0.0,
+          "emotion": 0.8,
+          "performance": null,
+          "variety": 1.0
+        },
+        "trend_rank": 15,
+        "trend_list": 60,
+        "topic": "geometry",
+        "category": "mathematics",
+        "kind": "voiceover",
+        "opening_lufs": -19.6,
+        "pace": 3.93,
+        "brightness": 1273,
+        "audio_volume": 85,
+        "video_volume": 100,
+        "chosen_utc": "2027-01-02T02:00:06+00:00",
+        "attached": true
+      },
+      "published_at_utc": "2027-01-02T02:01:53+00:00"
     },
     {
       "id": "2027-01-02-s1",
