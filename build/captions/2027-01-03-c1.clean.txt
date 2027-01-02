@@ -1,0 +1,15 @@
+The water percent puzzle: a 60 kg crate of cucumbers drops from 98% water to 96% water. What does it weigh now?
+
+An original percent puzzle from 805 Score Lab. Guess your letter on slide 2 before you swipe.
+
+The answer is D, 30 kg. The dry part never changes: 2% of 60 kg is 1.2 kg. After the sun, that same 1.2 kg is 4% of the crate, and 1.2 divided by 0.04 is 30. Half the weight is gone, yet the water share fell only 2 points.
+
+The trap answer is B, 58.8 kg: taking 2% off the weight. The 2 points are a share of a whole that is shrinking.
+
+On GMAT percent questions, when the whole changes, anchor on the part that stays fixed. Send this to the friend who guessed 58.8.
+
+Like guessing first? Guess First is our own puzzle book: 150 puzzles, each with a picture, and a GMAT question on the same idea for every one, 510 pages sized for a phone. $9 plus tax where due, with a free sample of 5 puzzles, at 805scorelab.github.io/shop
+
+Original puzzle by 805 Score Lab, written for this post. Assumes only water is lost. Independent. Not affiliated with GMAC.
+
+#percentpuzzle #GMATquant #mathpuzzle #GMATprep #GMAT

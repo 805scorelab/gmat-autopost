@@ -1594,13 +1594,15 @@
    "palette": "asphalt charcoal/slate rooftops/sodium amber/gold trail/cyan diagonal/ivory",
    "cta": "Send this to whoever says close enough.",
    "duration_s": 19.6,
-   "status": "scheduled",
+   "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-stairs-v1.md",
    "review": "docs/studio/reviews/studio-stairs-v1.json (final master = cycle 0, 82); cycle 1 scored 81 (hinge flips, ordered drop, later diagonal label; counter lagging the folds, muddled final square), cycle 2 scored 80 (morph paths read as off-street and shorter than 2 km, route and diagonal drawn as one line)",
    "performance": {},
    "distinct_because": "first film on limits of length (a curve sequence converging without its length converging); hotel, frost, bounce and band (the other F films) were cardinality, the Koch perimeter, a convergent geometric series and the divergent harmonic series; new environment (drone view of a night city) and the drop/unfold proof",
    "lessons": "Three fresh reviewers gave 82, 81, 80: the fixes to named points (connected hinge flips, later diagonal label, a distinct final square) did not raise the total; the ceiling was the familiar premise (originality 7) and flat neon-on-texture art (9/12). Any intermediate frame of a morph must still obey the film's rule (only right/up street paths of length 2); a 2.8 px staircase drawn as a solid line reads as the diagonal itself, so keep the two visually distinct at all times; 256 tiny pieces falling read as glitter, not segments: do the drop at a level where pieces are visible (8 to 16 steps) or add motion streaks; HUD counts must change with the picture's majority state. Kokoro drops 'gets' again.",
-   "scheduled_utc": "2027-01-02T02:00:00Z"
+   "scheduled_utc": "2027-01-02T02:00:00Z",
+   "published_id": "17976026264961059",
+   "published_at_utc": "2027-01-02T02:01:53+00:00"
   },
   {
    "production": "studio-candles-v1",

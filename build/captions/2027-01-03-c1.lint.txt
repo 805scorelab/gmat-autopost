@@ -1,0 +1,7 @@
+PASS overall 99
+line 1 (125): 'The water percent puzzle: a 60 kg crate of cucumbers drops from 98% water to 96% water. What does it weigh now?'
+  slop: 100
+  characters: 100
+  specificity: 96
+  burstiness: 99
+  structure: 100
