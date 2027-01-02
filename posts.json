@@ -4393,9 +4393,10 @@
       "ground": "mint",
       "grid_position": 120,
       "ai_generated": false,
-      "published_id": null,
+      "published_id": "18114195094946782",
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "published_at_utc": "2027-01-02T13:02:20+00:00"
     },
     {
       "id": "sl-candles-v1",
