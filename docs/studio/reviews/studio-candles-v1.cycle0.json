@@ -1,0 +1,70 @@
+{
+ "production": "studio-candles-v1",
+ "reviewer_session": "independent-reviewer-agent 2027-01-02T01:03:12Z",
+ "producer_session": "session_01GGU1R1EDgskqEYfrpAc8Pm",
+ "scores": {
+  "hook": 9,
+  "originality_value": 7,
+  "math_integrity": 14,
+  "artwork": 9,
+  "animation_signature": 12,
+  "narrative_clarity": 8,
+  "typography_readability": 5,
+  "efficiency_retention": 6,
+  "payoff": 6,
+  "share_replay": 4,
+  "technical_audio": 3
+ },
+ "total": 83,
+ "hard_failures": {
+  "math_error": false,
+  "wrong_conclusion": false,
+  "misleading_graphic": false,
+  "unsupported_claim": false,
+  "unreadable_essential": false,
+  "unlicensed_asset": false,
+  "corrupted_animation": false,
+  "placeholder": false,
+  "inferior_artwork": false,
+  "slideshow_aesthetic": false,
+  "defective_transformation": false,
+  "cropped_content": false,
+  "missing_payoff": false,
+  "regression_vs_v103": true,
+  "platform_violation": false,
+  "wrong_account_config": false
+ },
+ "benchmark_comparison": "V10.3 builds one authoritative model into a rich, textured world (engraved zoom field, patinated coin sprites, rigid patch transformations) and lands a threshold-crossing headline followed by a second reveal in a new representation. Candles copies the structure well: a question in frame 0, one quantity (LIT count) driven by a correct simulation, a crossing moment at 32 left, a headline when the last candle remains, then a second representation (the 64-taper sawtooth) in which the hero candle flies into column 41 and the 32-to-41 climb gives the formula. Every number I checked is correct. Where it falls short of V10.3 is material and spectacle: the candles are flat vector sprites with flat disc halos on a speckled dark table, the 41-ring labels collide with candle bodies, the halving laps fly past at about 0.7 s each, and the single-candle payoff leaves the lower half of the frame empty. The chart finale is clean and legible but reads as a glowing bar chart rather than a crafted object, and the gold climb shows only two hops. Net: a clear, correct, well-timed film at roughly 83, below the benchmark's 90 on artwork, animation signature and payoff.",
+ "frames_inspected": [
+  "0.00-0.15: hook; gold 'WHICH ONE BURNS LAST?', 'your guess: 1? 21? 41?', rule line, full 41-candle ring on a round table, snuffer entering at candle 1/2, handle @805scorelab at y~1575. Ring labels 17-27 partly hidden behind candle bodies.",
+  "0.50-2.00: 40/39/38 LIT, snuffer goes round putting out 2, 4, 6; smoke wisps; header count tracks the simulation (checked: 9 removals reach 32).",
+  "3.00-4.00: 35/34 LIT; counts match simulation; karaoke caption 'Which burns last?'.",
+  "4.40: 32 LIT, '19 is next in line'; unlit 2..18 still stand beside the lit ones; snuffer at 19. Lit set matches simulation (1,3,...,17,19..41).",
+  "5.40: ring closes up to 32 evenly spaced candles and rotates so 19 sits at the bottom, gold; the gold '19' label is drawn over the cream candle body and is muddy.",
+  "6.60: 16 LIT after lap one; labels 3,7,11,15,19,21,...,41 match the simulated survivors; some dead candles overlap neighbours at left and right during re-layout.",
+  "7.40: 8 LIT (3,11,19,23,27,31,35,39 per simulation); 'each lap puts out every 2nd: 19 is skipped'.",
+  "8.10: 4 LIT (3,19,27,35), correct.",
+  "8.70: 2 LIT, 19 and 35 only, snuffer heading to 35; correct.",
+  "9.10-9.50: 1 LIT, then 'CANDLE 19 BURNS LAST / not 1, not 21, not 41'; lone candle small at y 1160-1300, rest of frame nearly empty.",
+  "10.00: hero candle rises to centre with large gold '19'; frame lower half empty (y 1000-1400).",
+  "10.40-11.00: no cut; axis line draws in, 'EVERY RING SIZE', 'ring of 5: candle 3 lasts' (correct), 'Try every ring size:'.",
+  "12.00-12.50: tapers grow left to right, sawtooth visible at 16 and 32; header 'ring of 27: candle 23', 'ring of 38: candle 13' (both correct); hero candle shrinks and flies to column 41.",
+  "13.00-13.80: 'ring of 44: candle 25', 'ring of 49: candle 35', 'ring of 53: 43', 'ring of 60: 57', 'ring of 64: candle 1' (all correct); column 41 tagged 19 with height ratio ~19/63 measured.",
+  "14.90: '41 = 32 + 9', 'ring of 32: candle 1 lasts', axis 1/16/32/41/64, 'ring size' axis title touches the caption panel top.",
+  "16.30: climb from 32: '+2' marker, header '1 + 2 x 1 = 3' (ring 33 -> 3, correct).",
+  "17.10: header '2 x 9 + 1 = 19', gold line reaches column 41 (only two intermediate dots shown).",
+  "18.20-20.30: CTA 'Send this to someone who guessed 41.' in caption area, chart held with flicker; no freeze over 0.5 s detected; handle visible throughout."
+ ],
+ "weakest_points": [
+  "Artwork is flat next to V10.3: vector candles with flat disc halos, a barely visible brick wall, and chart tapers that read as a glowing bar chart. Add wax texture, drips and melt, a soft radial falloff instead of flat disc halos, contact shadows on the table, and real taper bodies with wicks in the chart, so it is a candle chart and not bars with dots.",
+  "Legibility and layout in the ring: the 41 number labels collide with candle bodies (17-27 hidden at 0.15 s), and the key gold '19' is drawn over its own cream candle at 5.4-8.7 s. During re-layout (6.6 s) dead candles overlap live ones. Put the labels on an inner ring that never touches a candle, give 19 a dark-backed badge, and move dead candles off the ring or shrink them before it re-spaces.",
+  "The core insight passes too fast and is only implied: each halving lap lasts about 0.7 s, 'why 32 left matters' (a power-of-two ring is won by whoever starts it) is never said or shown, the single-candle payoff (9.1-10.4 s) leaves y 1000-1400 empty, and the 32-to-41 climb shows only two hops. Hold the 32-left beat about 0.5 s longer with a one-line reason ('ring of 32: the starter always wins'), frame the lone candle large at the payoff, and show all nine +2 steps ticking 3, 5, ..., 19 in sync with the sound."
+ ],
+ "strengths": [
+  "Mathematics fully correct: simulation confirms 19, every LIT count, the survivor sets at 16/8/4/2/1, every 'ring of n: candle J lasts' label shown, chart heights, and 2 x 9 + 1 = 19.",
+  "Strong frame-0 hook with a spoken and written question plus three tempting wrong guesses; the CTA 'someone who guessed 41' ties back to it.",
+  "No cross-dissolves: the ring closes up, the hero candle rises and flies into column 41 of the chart; one continuous world.",
+  "Second representation (sawtooth resetting at powers of two) generalises the answer and gives the formula, a real value add.",
+  "Technical: 1080x1920 H.264 30 fps bt709, AAC 48 kHz stereo, -14.2 LUFS, -2.1 dBTP, no silences or freezes, SFX within about 100 ms of events, text within safe bounds, handle on every frame."
+ ]
+}

@@ -1572,14 +1572,16 @@
    "palette": "teal tile/pewter/ruby/gold/ivory",
    "cta": "Send this to whoever pours you half a glass.",
    "duration_s": 17.6,
-   "status": "scheduled",
+   "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-cone-v1.md",
    "review": "docs/studio/reviews/studio-cone-v1.json (final master = cycle 1, 84); cycle 0 scored 84 (holds in the stretch act, depth stretch barely visible, rushed pours and dense header), cycle 2 scored 82 (flat vector art, % labels without 'of height', depth arrow reads as height)",
    "performance": {},
    "distinct_because": "first film on volume scaling and cones; overhang, mirror, jets and chords (the other E films) were statics, optics, fluid jets and kinematics; new objects (shot glasses, cone glass) and the stretch-by-axis representation",
    "lessons": "Three fresh reviewers gave 84, 84, 82: fixing the named points (continuous tilt, facet spin, a half-full pulse, synced counts) did not move the total, because the ceiling was the familiar premise (originality 7-8) and flat vector artwork (9-10 of 12); next E film needs a less known result and material rendering (glass refraction, liquid caustics). A percentage that measures height must say 'of the height' on every label, or it reads as the misconception the film fights; do not draw the answer line before the liquid gets there; a depth stretch shown with a vertical arrow reads as height (use a three-quarter view or a top inset); objects in flight must pass behind the glass, not over the liquid.",
    "approval": "docs/studio/approvals/sl-cone-v1.json",
-   "scheduled_utc": "2027-01-01T23:00:00Z"
+   "scheduled_utc": "2027-01-01T23:00:00Z",
+   "published_id": "18041419157912171",
+   "published_at_utc": "2027-01-01T23:01:52+00:00"
   },
   {
    "production": "studio-stairs-v1",
@@ -1599,6 +1601,25 @@
    "distinct_because": "first film on limits of length (a curve sequence converging without its length converging); hotel, frost, bounce and band (the other F films) were cardinality, the Koch perimeter, a convergent geometric series and the divergent harmonic series; new environment (drone view of a night city) and the drop/unfold proof",
    "lessons": "Three fresh reviewers gave 82, 81, 80: the fixes to named points (connected hinge flips, later diagonal label, a distinct final square) did not raise the total; the ceiling was the familiar premise (originality 7) and flat neon-on-texture art (9/12). Any intermediate frame of a morph must still obey the film's rule (only right/up street paths of length 2); a 2.8 px staircase drawn as a solid line reads as the diagonal itself, so keep the two visually distinct at all times; 256 tiny pieces falling read as glitter, not segments: do the drop at a level where pieces are visible (8 to 16 steps) or add motion streaks; HUD counts must change with the picture's majority state. Kokoro drops 'gets' again.",
    "scheduled_utc": "2027-01-02T02:00:00Z"
+  },
+  {
+   "production": "studio-candles-v1",
+   "post_id": "sl-candles-v1",
+   "concept": "the Josephus problem with step 2 as candles: 41 candles in a ring, going round, skip one lit candle and put out the next; candle 19 burns last because after 9 go out 32 = 2^5 are left with 19 first in line, and every lap of a power-of-two ring halves it and comes back to its starter; J(2^m + r) = 2r + 1, 41 = 32 + 9, 2 x 9 + 1 = 19",
+   "pillar": "A counterintuitive mathematics (Josephus problem, powers of two, recurrences)",
+   "hook": "41 candles. Every second one goes out. Which burns last? (your guess: 1? 21? 41?)",
+   "mechanism": "a brass snuffer walks the ring from frame 0 (1 stays, 2 out, 3 stays ...) with smoke and a room that darkens as flames die; at 32 lit the ring glides into an even ring of 32 with a gold-badged 19 at the front; laps put out every second candle and the survivors glide into rings of 16, 8, 4, 2; candle 19 moves to the centre and grows; then 64 tapers rise in a sweep, each as tall as that ring size's last candle (sawtooth resetting to 1 at powers of two), candle 19 flies onto column 41, and a gold light climbs from column 32 (height 1) nine steps of 2 to 19 with the running value",
+   "environment": "a round black-granite table in a dark stone room at night, ivory wax pillar candles with drips, a brass snuffer, smoke wisps, warm flame light that falls as candles go out",
+   "palette": "granite black/stone umber/ivory wax/flame amber/gold",
+   "cta": "Send this to someone who guessed 41.",
+   "duration_s": 20.3,
+   "status": "scheduled",
+   "verification": "docs/studio/verification/studio-candles-v1.md",
+   "review": "docs/studio/reviews/studio-candles-v1.json (final master = cycle 1, 84); cycle 0 scored 83 (studio-candles-v1.cycle0.json: flat art, labels colliding with candles, the key idea too fast), cycle 2 scored 79 (studio-candles-v1.cycle2.json: labels under the candles, delayed LIT counter, longer equation hold; the why still unsaid and the reveal soft); build/studio/candles_v1.py is at the cycle-1 state",
+   "performance": {},
+   "distinct_because": "first Josephus / elimination-ring film; the earlier A films were exponential growth (penny), perfect shuffles (a permutation's order), the 64 = 65 dissection, divisor parity (lockers) and Benford's law; new environment (candlelit granite table) and a new second representation (a sawtooth of tapers, one per ring size)",
+   "lessons": "Three fresh reviewers gave 83, 84, 79. What lifted cycle 1: a dark-backed gold badge for the key candle, a brief hold with a one-line reason at the power-of-two moment ('a power of 2, and 19 starts the lap'), a larger survivor, and the climbing light carrying its running value. Cycle 2 (labels under each candle, counter delayed to the flame's death, a longer equation hold, a shorter script) scored lower: the reviewer wanted the 'why' said aloud (nine candles out before 32 remain, so 19 = 2 x 9 + 1 starts the lap) and each late lap to last at least 0.8 s with a hit when the last rival goes out; trimming narration to stay under 20 s cost the explanation. Kokoro drops 'resets'; ASR hears 'halves' as 'has' on some takes.",
+   "scheduled_utc": "2027-01-02T17:30:00Z"
   }
  ]
 }

@@ -1,0 +1,7 @@
+PASS overall 100
+line 1 (125): 'Josephus problem with candles: 41 candles in a ring, every second one goes out, and candle 19 is the last one burning.'
+  slop: 100
+  characters: 100
+  specificity: 100
+  burstiness: 98
+  structure: 100

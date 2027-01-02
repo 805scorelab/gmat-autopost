@@ -1,0 +1,17 @@
+Josephus problem with candles: 41 candles in a ring, every second one goes out, and candle 19 is the last one burning.
+
+Start at candle 1: it stays, 2 goes out, 3 stays, 4 goes out, and so on round and round, always skipping one lit candle and putting out the next.
+
+Why 19: after 9 candles are out (2, 4, up to 18), 32 are left and candle 19 is first in line. 32 is a power of 2, so every lap now puts out exactly half and comes back to 19: 32, 16, 8, 4, 2, 1. Candle 19 is never put out.
+
+For any ring: write the size as a power of 2 plus a remainder. The last candle is 2 times the remainder, plus 1. 41 = 32 + 9, so 2 x 9 + 1 = 19. A ring of exactly 32 or 64 is won by candle 1.
+
+Assumptions: candles numbered 1 to 41 clockwise, start at candle 1, skip one, put out the next, only lit candles count.
+
+With 100 candles, which one burns last? Answer in the comments, then send this to someone who guessed 41.
+
+#josephusproblem #mathpuzzle #powersoftwo #mathvideo #numbertheory
+
+Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.

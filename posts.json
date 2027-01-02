@@ -4365,6 +4365,26 @@
       "published_id": null,
       "attempts": 0,
       "last_error": null
+    },
+    {
+      "id": "sl-candles-v1",
+      "type": "reel",
+      "series": "805 Score Lab",
+      "scheduled_utc": "2027-01-02T17:30:00Z",
+      "studio": "studio-candles-v1",
+      "approval": "docs/studio/approvals/sl-candles-v1.json",
+      "media_branch": "media/sl-candles-v1",
+      "video": "sl-candles-v1.mp4",
+      "cover": "sl-candles-v1-cover.jpg",
+      "audio": "voiced",
+      "video_clean": "sl-candles-v1-clean.mp4",
+      "caption_file": "build/captions/sl-candles-v1.clean.txt",
+      "ground": "black",
+      "grid_position": null,
+      "ai_generated": true,
+      "published_id": null,
+      "attempts": 0,
+      "last_error": null
     }
   ]
 }

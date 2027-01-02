@@ -1,0 +1,73 @@
+{
+  "production": "studio-candles-v1",
+  "reviewer_session": "independent-reviewer-agent 2027-01-02T01:16:07Z",
+  "producer_session": "session_01GGU1R1EDgskqEYfrpAc8Pm",
+  "scores": {
+    "hook": 9,
+    "originality_value": 7,
+    "math_integrity": 14,
+    "artwork": 9,
+    "animation_signature": 12,
+    "narrative_clarity": 9,
+    "typography_readability": 5,
+    "efficiency_retention": 6,
+    "payoff": 6,
+    "share_replay": 4,
+    "technical_audio": 3
+  },
+  "total": 84,
+  "hard_failures": {
+    "math_error": false,
+    "wrong_conclusion": false,
+    "misleading_graphic": false,
+    "unsupported_claim": false,
+    "unreadable_essential": false,
+    "unlicensed_asset": false,
+    "corrupted_animation": false,
+    "placeholder": false,
+    "inferior_artwork": false,
+    "slideshow_aesthetic": false,
+    "defective_transformation": false,
+    "cropped_content": false,
+    "missing_payoff": false,
+    "regression_vs_v103": false,
+    "platform_violation": false,
+    "wrong_account_config": false
+  },
+  "benchmark_comparison": "Candles matches V10.3 on the things that carry a film: a question said and shown in the first frame, one authoritative model (every LIT count, the 32-left moment with 19 next, the halving laps and all 64 taper heights agree with my own simulation), a real transformation (the last candle shrinks and flies into column 41 of the chart), and a second representation of the same quantity (the sawtooth) that explains the answer. It falls short of V10.3 in material and finish. The candles are clean but simple sprites on a dark, mostly empty table, not the engraved, lit, textured world of the penny film. The inner number ring is tiny and sits apart from the candles. The HUD sometimes runs a beat ahead of the picture. The final formula gets only about 1 s before the CTA replaces the caption. The topic is also the well-known Josephus problem, so it is less surprising than the penny's crossing event. Solid and correct, but a notch below the benchmark: mid 80s against 90.",
+  "frames_inspected": [
+    "0.00: hook frame. Full ring of 41 numbered lit candles, snuffer at the top, 'WHICH ONE BURNS LAST?' plus 'your guess: 1? 21? 41?' and the rule line, caption '41 candles.', handle visible",
+    "0.80: candle 2 snuffed with a smoke wisp, HUD '40 LIT', 'skip one, put out the next'; its label dims",
+    "2.50: '37 LIT', candles 2/4/6/8 dark, snuffer at candle 9/10; caption 'Every second one goes out.' with 'second' in gold",
+    "4.35: '32 LIT' in gold, 'a power of 2, and 19 starts the lap'; evens up to 18 removed, snuffer parked at 19. Matches simulation (32 left: 1,3,...,19,20,...,41, next actor 19)",
+    "5.30: ring re-spaced and rotated so 19 sits at the bottom with a gold badge; labels 20..41,1..17 placed correctly",
+    "6.90: '16 LIT', 'each lap halves the ring and ends back at 19'; survivors 3,7,11,...,41 and 19, which is correct; candle 17 just snuffed",
+    "8.40: '4 LIT', but candle 11 still shows a small flame as the snuffer lands: the HUD runs about 0.1 s ahead of the picture. Survivors 3,19,27,35 are correct",
+    "9.45: '1 LIT, only 19 is left', yet candle 35 at the top still has a faint flame and its label until about 9.6 s: another lead of the HUD",
+    "9.80: 'CANDLE 19 BURNS LAST / not 1, not 21, not 41'; a single candle, the reveal hold",
+    "10.20: the surviving candle grows to hero size with a large '19' below it; the chart baseline appears and the third line changes to 'each taper is as tall as the last candle's number'",
+    "11.20: chart building from ring size 1, HUD 'ring of 16: candle 1 lasts' (J(16)=1, correct), 'height = last candle' legend, hero candle still above",
+    "12.00: the hero candle shrinks and flies down toward column 41 (a rigid transformation, no dissolve); HUD 'ring of 33: candle 3 lasts' (correct)",
+    "12.50: 'ring of 44: candle 25 lasts' (correct); column 41 gold with a '19' label; axis labels 1/16/32/41",
+    "13.40: all 64 tapers, 'ring of 64: candle 1 lasts'; the sawtooth is clear; measured column heights are about 11 px per unit (col 63 to ~660 px, col 41 to ~1130 px = 19)",
+    "14.00: HUD '+2 each time, back to 1 at 2, 4, 8, 16, 32, 64'; caption '41 is 32 plus 9.'",
+    "15.70: '41 = 32 + 9' headline, '1 + 2 x 0 = 1', bracket under 32..41, a glow at column 32 starts the climb",
+    "16.30: climbing dot at column 37 with '11', '1 + 2 x 5 = 11' (correct: J(37)=11)",
+    "16.90: dot reaches column 41, '2 x 9 + 1 = 19', caption '2 nines plus 1: 19.'",
+    "18.00: CTA 'Send this to someone who guessed 41.' replaces the caption; chart and formula kept",
+    "20.20: end frame, same composition with a pulse replaying on the climb; the handle is still visible, and the '64' axis label reaches about x 965"
+  ],
+  "weakest_points": [
+    "The candle number ring is tiny (about 20 px glyphs, under 34 px) and sits well inside the candles, so on a phone you cannot tell which number belongs to which candle in the first 4 s. Set each number at about 34 px directly under or on its candle base, or label only the gold 19 and the candle being snuffed.",
+    "The HUD counts run ahead of the picture: '4 LIT' while candle 11 still burns (8.4 s), and '1 LIT, only 19 is left' while candle 35 still shows a flame and its label (9.45 to 9.6 s). Tie the LIT count to the frame on which the flame is fully out, and clear the labels of snuffed candles at the same moment.",
+    "The payoff is rushed and the art is thin. The 32 to 41 climb and '2 x 9 + 1 = 19' get about 1.0 s before the CTA replaces the caption (eq 16.84, cta 17.83), with no silent hold. The table stays a flat dark ellipse with sprite candles, much plainer than V10.3's material. Hold the finished equation for 1.0 to 1.5 s before the CTA, and give the table and wax real texture and lighting (wax drips, warm light on the surface)."
+  ],
+  "strengths": [
+    "All mathematics verified by simulation: J(41)=19; at 32 left the next actor is 19; the laps give 16/8/4/2/1 with 19 always starting; every 'ring of n: candle J lasts' sampled (16, 29, 33, 37, 40, 44, 64) is correct; the taper heights are proportional; 41=32+9 and 2x9+1=19",
+    "Strong first-frame hook: 41 lit candles plus a clear question with guesses 1? 21? 41?, tied to the CTA 'who guessed 41'",
+    "The rotation that puts 19 at the bottom at the 32-left moment makes the halving-lap argument visible",
+    "A real rigid transformation from the last candle into column 41 of the taper chart; no cross-dissolves at act changes",
+    "The sawtooth chart explains why the answer is 19, with the climb +2 per column from the reset at 32",
+    "Clean audio: -14.2 LUFS, -2.0 dBTP, narration word-checked, snuffer and lap sounds within about 60 ms of the picture; no static intervals or text collisions"
+  ]
+}
