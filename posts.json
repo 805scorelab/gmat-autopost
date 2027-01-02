@@ -4414,9 +4414,39 @@
       "ground": "black",
       "grid_position": null,
       "ai_generated": true,
-      "published_id": null,
+      "published_id": "18106421777432598",
       "attempts": 0,
-      "last_error": null
+      "last_error": null,
+      "music": {
+        "audio_id": "326419273084628",
+        "audio_type": "music",
+        "title": "Revival",
+        "artist": "Austin Cannon",
+        "duration_ms": 223383,
+        "ads_eligible": null,
+        "tier": 1,
+        "score": 0.3894,
+        "parts": {
+          "trend": 0.45,
+          "relevance": 0.0,
+          "emotion": 0.715,
+          "performance": null,
+          "variety": 1.0
+        },
+        "trend_rank": 34,
+        "trend_list": 60,
+        "topic": "puzzle",
+        "category": "mathematics",
+        "kind": "voiceover",
+        "opening_lufs": -18.0,
+        "pace": 3.45,
+        "brightness": 1565,
+        "audio_volume": 79,
+        "video_volume": 100,
+        "chosen_utc": "2027-01-02T17:30:07+00:00",
+        "attached": true
+      },
+      "published_at_utc": "2027-01-02T17:31:54+00:00"
     },
     {
       "id": "sl-chase-v1",
