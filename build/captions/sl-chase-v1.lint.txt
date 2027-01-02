@@ -1,0 +1,7 @@
+PASS overall 97
+line 1 (125): 'Pursuit curve puzzle: 4 skaters at the corners of a 10 m square each chase the next one. Each skates exactly 10 m.'
+  slop: 100
+  characters: 100
+  specificity: 86
+  burstiness: 100
+  structure: 100

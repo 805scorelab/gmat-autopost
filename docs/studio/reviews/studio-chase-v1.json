@@ -1,0 +1,69 @@
+{
+  "production": "studio-chase-v1",
+  "reviewer_session": "independent-reviewer-agent 2027-01-02T07:41:46Z",
+  "producer_session": "session_01GGU1R32rP6pydLKdjDzbit",
+  "scores": {
+    "hook": 8,
+    "originality_value": 7,
+    "math_integrity": 14,
+    "artwork": 9,
+    "animation_signature": 13,
+    "narrative_clarity": 9,
+    "typography_readability": 5,
+    "efficiency_retention": 6,
+    "payoff": 6,
+    "share_replay": 4,
+    "technical_audio": 3
+  },
+  "total": 84,
+  "hard_failures": {
+    "math_error": false,
+    "wrong_conclusion": false,
+    "misleading_graphic": false,
+    "unsupported_claim": false,
+    "unreadable_essential": false,
+    "unlicensed_asset": false,
+    "corrupted_animation": false,
+    "placeholder": false,
+    "inferior_artwork": false,
+    "slideshow_aesthetic": false,
+    "defective_transformation": false,
+    "cropped_content": false,
+    "missing_payoff": false,
+    "regression_vs_v103": false,
+    "platform_violation": false,
+    "wrong_account_config": false
+  },
+  "benchmark_comparison": "Chase follows the V10.3 recipe closely: a question said and shown on frame 0 with a provocative guess ('forever?'), one authoritative model driving every position and the HUD (skated + gap = 10.00 m on every frame I read, confirmed by my own pursuit integration), and a second reveal in a new representation, where the spiral trails lift off as gold ribbons and straighten into the four 10 m sides. That unrolling is a real, length-preserving transformation and the best moment of the film, comparable in spirit to the penny's disc-to-stack-to-planet reveal. It falls short of V10.3 in three ways. The material world is thinner: a flat ice rink with a bulb frame and abstract ring-and-arms skater glyphs that read as bugs or targets, against the penny's engraved, lit, textured coins and banknotes. The first 4 s show almost nothing changing (the square barely rotates), where the penny grows from the first beat. And the ending is a replay under the CTA with overlaps (skaters over the '10 m' labels, CTA box touching the rink border) rather than a composed final frame. The mice problem is also a well-known classic, so the surprise lands less hard than the penny's crossing event. Correct and well built, a notch below the benchmark: mid 80s against 90.",
+  "frames_inspected": [
+    "0.00: hook frame. 'HOW FAR DOES EACH SKATE?' + gold 'your guess: forever?' + HUD 'skated 0.38 m + gap 9.62 m = 10.00 m' with bar; four coloured skaters at the corners of the rink, dashed gap lines; caption 'Four skaters each chase the next one.'; handle at y 1576. Motion already under way on frame 0",
+    "1.00-3.75 (fps=4 pass): square of gap lines shrinks and turns slowly; grooves appear behind each skater; HUD 1.10+8.90, 2.35+7.65, 3.38+6.62, all sum to 10.00. Very little visible change for the first ~3 s",
+    "4.45 vs 4.60: HUD title swaps to 'RIGHT ANGLES AT EVERY SKATER / so each gap closes at full skating speed' as a text change; right-angle marks appear at each skater. No cross-dissolve",
+    "5.46-7.00: HUD 5.46+4.54, 6.10+3.90, 6.94+3.06; gold gap label on the red-cyan gap (e.g. 'gap 4.12 m') tracks the HUD gap; caption 'so every gap closes at full speed.'",
+    "9.60 (full res): HUD 8.38+1.62 = 10.00; velocity arrows and right-angle squares at each skater; label 'gap 1.62 m' overlaps the cyan skater sprite; caption 'They circle the center forever,'",
+    "10.75-11.25: gap 0.56, 0.37, 0.14 m; skaters shrink into a cluster at the centre while the four spiral grooves form a pinwheel",
+    "11.54 (meet): skaters gone, glowing point at centre, HUD 'EACH SKATED EXACTLY 10 m / infinitely many turns, finite length / skated 10.00 m + gap 0.00 m = 10.00 m' fading in; four clean log-spiral grooves from the corners",
+    "12.00 (full res): x100 loupe top right with leader line to the centre, four coloured spirals still winding inside; label 'x100: still turning'. I confirmed the loupe is drawn at 100x the rink scale (74 px/m x 100) and shows gaps under ~3 cm; the loupe content is a still image, not an animated zoom",
+    "12.55: loupe fading out (overlay fade, not an act cross-dissolve)",
+    "12.75: HUD 'UNROLL THE TRAILS / each one keeps its length as it straightens'; grooves begin to lift",
+    "13.20 (full res): three trails glowing gold and partly straightened, each still anchored at its own corner; one trail still grey (staggered); ghost of the spiral remains",
+    "13.50-14.25: ribbons straighten onto the sides; travelling light points along each side",
+    "14.60 (full res): '4 TRAILS = THE 4 SIDES / each trail is exactly one side: 10 m', gold square with four '10 m' labels, caption 'and they rebuild the square.'",
+    "14.90: skaters reappear at the corners for the 1.6x replay; no hold",
+    "15.60-15.75: CTA block 'Send this to someone / who guessed forever.' fades in; rink begins a slow push-in",
+    "16.60 (full res): replay under CTA, skaters tracing new grooves inside the gold square; rink frame now x 75-1005, its bottom bulbs touch the CTA box top at y ~1440",
+    "18.20 (last frame, full res): skaters mid-replay sitting on top of three of the four '10 m' labels; CTA text directly under the rink border; ends mid-motion, no composed end card",
+    "Layout check: rink subject y ~510-1410 (about 10 px over 1400), HUD text y 270-470 and x 100-930, captions/handle within y 1460-1580; x65-960 respected by text. Audio: ebur128 -14.2 LUFS integrated, -2.1 dBTP true peak, LRA 1.4 LU; narration 5 lines, WER 0; SFX sync offsets all under 0.09 s"
+  ],
+  "weakest_points": [
+    "Slow, low-change opening: from 0 to ~3.5 s the square only creeps (0.38 to 3 m skated) and the skaters are abstract glyphs, so the visual hook relies on the text. Fix: start the chase faster (ease-in from 1.5x then settle) or open at ~2 m skated with the grooves already curling, and give the skaters a readable silhouette (body, arms, blades) so the first frame reads as 'skaters' instantly.",
+    "The 'infinitely many turns' payoff is asserted by a static loupe: on screen the skaters visibly make well under one turn (my integration: 0.68 turns by the 0.14 m gap), and the x100 disc is a still picture labelled 'still turning'. Fix: make the loupe a continuous log-zoom into the centre (self-similar spiral rotating as it zooms, with a 'x10, x100, x1000' counter), which both proves the infinite winding and adds a replayable moment; also change the narration to 'They circle the center infinitely many times' since 'forever' can be heard as a time claim when they actually meet in finite time.",
+    "Unfinished final composition: during the CTA the rink pushes in so its bottom border touches the CTA box, the replay skaters sit on top of the '10 m' labels, gap labels earlier overlap a skater, and the film ends mid-replay. Fix: keep the rink at its original scale during the finale, move the '10 m' labels outside the gold square (or fade them under the replay paths), keep a collision check between labels and skater sprites, and end on a clean frame (skaters meeting at the centre of the gold square with '10 m each' as the last beat) that loops back into frame 0."
+  ],
+  "strengths": [
+    "Mathematics is exact and clearly motivated: skated + gap = 10.00 m on every HUD frame checked, gap labels match the model, and the key insight (each moves at right angles to her chaser, so each gap closes at full speed) is both said and drawn with right-angle marks and velocity arrows. Independently verified: pursuit length 10.0000 m, max |skated+gap-10| 5e-5, velocity exactly perpendicular to the chaser's line, winding = ln(10/gap) radians (unbounded), unrolled trails keep length 10 and end exactly on the next corner for every unroll fraction.",
+    "The unrolling reveal is a genuine, length-preserving transformation in a new representation (spiral to straight side) that turns an abstract result into a picture anyone can check: four trails rebuild the square.",
+    "Clean act structure with no cross-dissolves at act changes, no static holds (qc static_intervals empty), 18.2 s duration, all text within safe zones and legible, handle on every frame.",
+    "Technical delivery is solid: -14.2 LUFS, -2.1 dBTP, narration word-checked with WER 0, SFX synced within 0.09 s; the CTA ('Send this to someone who guessed forever') ties back to the hook guess."
+  ]
+}

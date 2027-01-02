@@ -1,0 +1,17 @@
+Pursuit curve puzzle: 4 skaters at the corners of a 10 m square each chase the next one. Each skates exactly 10 m.
+
+All 4 head straight at the skater ahead, at 1 shared speed. They stay in a square that shrinks and turns. Their 4 trails are logarithmic spirals with infinitely many turns round the centre, yet each is exactly 10 m long: 1 side of the square.
+
+Why? At every instant each skater moves at 90 degrees to the line her chaser runs along, so she never pulls away and every gap closes at full speed. Skated plus gap is 10 m on every frame.
+
+Unroll 1 trail without stretching it and it lies along 1 side, corner to corner.
+
+Assumptions: 4 ideal skaters as points, equal speeds, each heading straight at the next.
+
+On a triangle, 3 skaters skate 2/3 of a side. On a hexagon, 6 skaters skate 2 sides. Why? Answer in the comments, then send this to someone who guessed forever.
+
+#pursuitcurve #logarithmicspiral #geometry #mathvideo #mathpuzzle
+
+Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.

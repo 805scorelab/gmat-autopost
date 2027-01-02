@@ -1622,6 +1622,26 @@
    "distinct_because": "first Josephus / elimination-ring film; the earlier A films were exponential growth (penny), perfect shuffles (a permutation's order), the 64 = 65 dissection, divisor parity (lockers) and Benford's law; new environment (candlelit granite table) and a new second representation (a sawtooth of tapers, one per ring size)",
    "lessons": "Three fresh reviewers gave 83, 84, 79. What lifted cycle 1: a dark-backed gold badge for the key candle, a brief hold with a one-line reason at the power-of-two moment ('a power of 2, and 19 starts the lap'), a larger survivor, and the climbing light carrying its running value. Cycle 2 (labels under each candle, counter delayed to the flame's death, a longer equation hold, a shorter script) scored lower: the reviewer wanted the 'why' said aloud (nine candles out before 32 remain, so 19 = 2 x 9 + 1 starts the lap) and each late lap to last at least 0.8 s with a hit when the last rival goes out; trimming narration to stay under 20 s cost the explanation. Kokoro drops 'resets'; ASR hears 'halves' as 'has' on some takes.",
    "scheduled_utc": "2027-01-02T17:30:00Z"
+  },
+  {
+   "production": "studio-chase-v1",
+   "post_id": "sl-chase-v1",
+   "concept": "the mice (pursuit) problem as four skaters: from the corners of a 10 m square each skates straight at the next; they spiral into the centre with infinitely many turns yet each skates exactly 10 m, because each moves at right angles to her chaser's line so every gap closes at full speed; unrolling the four trails (length kept) rebuilds the square",
+   "pillar": "B geometry in motion (pursuit curves, logarithmic spiral)",
+   "hook": "Four skaters each chase the next one. How far does each one skate? (your guess: forever?)",
+   "mechanism": "four carved log-spiral grooves with the taut shrinking, turning square of gaps and right-angle marks; HUD skated + gap = 10.00 m with a split bar; x100 loupe at the meet; each groove lifts as a gold ribbon and uncurls at constant arc length onto its side, the four trails rebuilding the square",
+   "environment": "an outdoor ice rink at night seen from a drone: scratched blue-white ice, timber boards, warm string lights, snow banks",
+   "palette": "ice blue/timber brown/warm bulbs/ivory grooves/coral, teal, violet, green skaters/gold ribbons",
+   "cta": "Send this to someone who guessed forever.",
+   "duration_s": 18.2,
+   "status": "scheduled",
+   "verification": "docs/studio/verification/studio-chase-v1.md",
+   "review": "docs/studio/reviews/studio-chase-v1.json (final master = cycle 0, 84); cycle 1 scored 81 (eased opening speed, continuous x10-x1,000 loupe, 'infinitely many times' narration, no push-in, labels moved; the climax still read as a near-hold with the skaters shrunk to a glow, flat icon skaters, finale replay with no held result)",
+   "performance": {},
+   "distinct_because": "first pursuit-curve film; gears, wheels, arch, drill and ladder (the other B films) were rolling and sliding mechanisms; new environment (drone view of a night ice rink) and a new transformation (uncurling a spiral at constant arc length onto a side)",
+   "lessons": "Two fresh reviewers gave 84 then 81. The cycle-1 fixes to named points did not lift the total: the ceiling was the climax, where the subject shrinks to a glow exactly when the claim ('infinitely many turns') is made, and top-down icon skaters (artwork 9/12). Next time keep the counted objects large at the threshold (follow them with a continuous zoom from a gap of about 0.5 m), hold one large result line over the final composition for about 1 s before the CTA, and draw figures with a real silhouette. Narration: say 'infinitely many times', not 'forever', for a process that ends in finite time.",
+   "approval": "docs/studio/approvals/sl-chase-v1.json",
+   "scheduled_utc": "2027-01-02T23:00:00Z"
   }
  ]
 }
