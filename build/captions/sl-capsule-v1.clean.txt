@@ -1,0 +1,17 @@
+Coupon collector problem: each capsule hides 1 of 6 charms at random. All 6 take 14.7 capsules on average, not 6.
+
+Why? With k charms still missing, only k capsules in 6 bring a new one, so the wait for the next new charm averages 6/k capsules: 6/6, 6/5, 6/4, 6/3, 6/2, 6/1 = 1, 1.2, 1.5, 2, 3, 6. Add them up: 6 x (1 + 1/2 + 1/3 + 1/4 + 1/5 + 1/6) = 14.7.
+
+The last charm alone takes 6 capsules on average, your whole guess. The first 4 together take only 5.7.
+
+The film plays 1 sample run: 15 capsules, with waits 1, 1, 2, 2, 3, 6. Runs vary; the chance of all 6 in just 6 capsules is 6!/6^6, about 1.5%.
+
+Assumptions: 6 charms, each equally likely, every capsule independent.
+
+With 10 charms the average is 29.3 capsules. How many would 100 stickers take? Answer in the comments, then send this to someone who guessed six.
+
+#couponcollector #probability #mathvideo #mathpuzzle #expectedvalue
+
+Independent. Not affiliated with GMAC.
+Original audio by 805 Score Lab.
+Narration: AI-generated voice; script is our original work.

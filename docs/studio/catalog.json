@@ -1194,6 +1194,18 @@
      "likes": 4,
      "comments": 0,
      "follows": "not reported for Reels"
+    },
+    "72h": {
+     "source": "docs/daily/performance.json updated 2027-01-02T17:32Z",
+     "hours_live": 95.1,
+     "reach": 1039,
+     "views": 1497,
+     "avg_watch_ms": 14320,
+     "shares": 0,
+     "saves": 0,
+     "likes": 4,
+     "comments": 0,
+     "follows": "not reported for Reels"
     }
    },
    "duration_s": 19.39,
@@ -1234,6 +1246,18 @@
      "reach": 1126,
      "views": 1496,
      "avg_watch_ms": 10467,
+     "shares": 0,
+     "saves": 0,
+     "likes": 4,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    },
+    "72h": {
+     "source": "docs/daily/performance.json updated 2027-01-02T17:32Z",
+     "hours_live": 90.5,
+     "reach": 1127,
+     "views": 1498,
+     "avg_watch_ms": 10452,
      "shares": 0,
      "saves": 0,
      "likes": 4,
@@ -1285,6 +1309,18 @@
      "likes": 4,
      "comments": 0,
      "follows": "not reported for Reels"
+    },
+    "72h": {
+     "source": "docs/daily/performance.json updated 2027-01-02T17:32Z",
+     "hours_live": 87.5,
+     "reach": 1305,
+     "views": 1879,
+     "avg_watch_ms": 13581,
+     "shares": 0,
+     "saves": 0,
+     "likes": 4,
+     "comments": 0,
+     "follows": "not reported for Reels"
     }
    },
    "duration_s": 19.57,
@@ -1313,6 +1349,18 @@
      "reach": 759,
      "views": 1111,
      "avg_watch_ms": 12875,
+     "shares": 0,
+     "saves": 0,
+     "likes": 7,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    },
+    "72h": {
+     "source": "docs/daily/performance.json updated 2027-01-02T17:32Z",
+     "hours_live": 72.0,
+     "reach": 762,
+     "views": 1118,
+     "avg_watch_ms": 12855,
      "shares": 0,
      "saves": 0,
      "likes": 7,
@@ -1480,6 +1528,18 @@
      "likes": 3,
      "comments": 0,
      "follows": "not reported for Reels"
+    },
+    "24h": {
+     "source": "docs/daily/performance.json updated 2027-01-02T17:32Z",
+     "hours_live": 42.5,
+     "reach": 1196,
+     "views": 1499,
+     "avg_watch_ms": 10279,
+     "shares": 0,
+     "saves": 0,
+     "likes": 3,
+     "comments": 0,
+     "follows": "not reported for Reels"
     }
    },
    "distinct_because": "first film on the sliding ladder and the Tusi couple; studio-gears-v1 (coin rotation), studio-wheels-v1 (square wheel on catenaries), studio-arch-v1 (cycloid) and studio-drill-v1 (Reuleaux) roll other shapes on lines or in squares; here a straight rod becomes a wheel inside a ring and rim points move in straight lines",
@@ -1513,6 +1573,18 @@
      "reach": 1009,
      "views": 1203,
      "avg_watch_ms": 8929,
+     "shares": 0,
+     "saves": 1,
+     "likes": 2,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    },
+    "24h": {
+     "source": "docs/daily/performance.json updated 2027-01-02T17:32Z",
+     "hours_live": 39.5,
+     "reach": 1013,
+     "views": 1207,
+     "avg_watch_ms": 8921,
      "shares": 0,
      "saves": 1,
      "likes": 2,
@@ -1553,6 +1625,18 @@
      "likes": 0,
      "comments": 0,
      "follows": "not reported for Reels"
+    },
+    "24h": {
+     "source": "docs/daily/performance.json updated 2027-01-02T17:32Z",
+     "hours_live": 24.0,
+     "reach": 242,
+     "views": 301,
+     "avg_watch_ms": 8808,
+     "shares": 0,
+     "saves": 0,
+     "likes": 0,
+     "comments": 0,
+     "follows": "not reported for Reels"
     }
    },
    "distinct_because": "first film on odd numbers and squares; cubes-v1 summed cubes, chess-v1 counted squares by size (pyramidal numbers), cake-v1 a breaking pattern, tiles-v1 domino colouring; the pralines, L docking and the 45-degree row recount are new objects and representations",
@@ -1575,7 +1659,20 @@
    "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-cone-v1.md",
    "review": "docs/studio/reviews/studio-cone-v1.json (final master = cycle 1, 84); cycle 0 scored 84 (holds in the stretch act, depth stretch barely visible, rushed pours and dense header), cycle 2 scored 82 (flat vector art, % labels without 'of height', depth arrow reads as height)",
-   "performance": {},
+   "performance": {
+    "early": {
+     "source": "docs/daily/performance.json updated 2027-01-02T17:32Z",
+     "hours_live": 18.5,
+     "reach": 1301,
+     "views": 1630,
+     "avg_watch_ms": 11117,
+     "shares": 0,
+     "saves": 0,
+     "likes": 2,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    }
+   },
    "distinct_because": "first film on volume scaling and cones; overhang, mirror, jets and chords (the other E films) were statics, optics, fluid jets and kinematics; new objects (shot glasses, cone glass) and the stretch-by-axis representation",
    "lessons": "Three fresh reviewers gave 84, 84, 82: fixing the named points (continuous tilt, facet spin, a half-full pulse, synced counts) did not move the total, because the ceiling was the familiar premise (originality 7-8) and flat vector artwork (9-10 of 12); next E film needs a less known result and material rendering (glass refraction, liquid caustics). A percentage that measures height must say 'of the height' on every label, or it reads as the misconception the film fights; do not draw the answer line before the liquid gets there; a depth stretch shown with a vertical arrow reads as height (use a three-quarter view or a top inset); objects in flight must pass behind the glass, not over the liquid.",
    "approval": "docs/studio/approvals/sl-cone-v1.json",
@@ -1597,7 +1694,20 @@
    "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-stairs-v1.md",
    "review": "docs/studio/reviews/studio-stairs-v1.json (final master = cycle 0, 82); cycle 1 scored 81 (hinge flips, ordered drop, later diagonal label; counter lagging the folds, muddled final square), cycle 2 scored 80 (morph paths read as off-street and shorter than 2 km, route and diagonal drawn as one line)",
-   "performance": {},
+   "performance": {
+    "early": {
+     "source": "docs/daily/performance.json updated 2027-01-02T17:32Z",
+     "hours_live": 15.5,
+     "reach": 1207,
+     "views": 1608,
+     "avg_watch_ms": 12702,
+     "shares": 0,
+     "saves": 0,
+     "likes": 2,
+     "comments": 0,
+     "follows": "not reported for Reels"
+    }
+   },
    "distinct_because": "first film on limits of length (a curve sequence converging without its length converging); hotel, frost, bounce and band (the other F films) were cardinality, the Koch perimeter, a convergent geometric series and the divergent harmonic series; new environment (drone view of a night city) and the drop/unfold proof",
    "lessons": "Three fresh reviewers gave 82, 81, 80: the fixes to named points (connected hinge flips, later diagonal label, a distinct final square) did not raise the total; the ceiling was the familiar premise (originality 7) and flat neon-on-texture art (9/12). Any intermediate frame of a morph must still obey the film's rule (only right/up street paths of length 2); a 2.8 px staircase drawn as a solid line reads as the diagonal itself, so keep the two visually distinct at all times; 256 tiny pieces falling read as glitter, not segments: do the drop at a level where pieces are visible (8 to 16 steps) or add motion streaks; HUD counts must change with the picture's majority state. Kokoro drops 'gets' again.",
    "scheduled_utc": "2027-01-02T02:00:00Z",
@@ -1615,13 +1725,15 @@
    "palette": "granite black/stone umber/ivory wax/flame amber/gold",
    "cta": "Send this to someone who guessed 41.",
    "duration_s": 20.3,
-   "status": "scheduled",
+   "status": "publication confirmed",
    "verification": "docs/studio/verification/studio-candles-v1.md",
    "review": "docs/studio/reviews/studio-candles-v1.json (final master = cycle 1, 84); cycle 0 scored 83 (studio-candles-v1.cycle0.json: flat art, labels colliding with candles, the key idea too fast), cycle 2 scored 79 (studio-candles-v1.cycle2.json: labels under the candles, delayed LIT counter, longer equation hold; the why still unsaid and the reveal soft); build/studio/candles_v1.py is at the cycle-1 state",
    "performance": {},
    "distinct_because": "first Josephus / elimination-ring film; the earlier A films were exponential growth (penny), perfect shuffles (a permutation's order), the 64 = 65 dissection, divisor parity (lockers) and Benford's law; new environment (candlelit granite table) and a new second representation (a sawtooth of tapers, one per ring size)",
    "lessons": "Three fresh reviewers gave 83, 84, 79. What lifted cycle 1: a dark-backed gold badge for the key candle, a brief hold with a one-line reason at the power-of-two moment ('a power of 2, and 19 starts the lap'), a larger survivor, and the climbing light carrying its running value. Cycle 2 (labels under each candle, counter delayed to the flame's death, a longer equation hold, a shorter script) scored lower: the reviewer wanted the 'why' said aloud (nine candles out before 32 remain, so 19 = 2 x 9 + 1 starts the lap) and each late lap to last at least 0.8 s with a hit when the last rival goes out; trimming narration to stay under 20 s cost the explanation. Kokoro drops 'resets'; ASR hears 'halves' as 'has' on some takes.",
-   "scheduled_utc": "2027-01-02T17:30:00Z"
+   "scheduled_utc": "2027-01-02T17:30:00Z",
+   "published_id": "18106421777432598",
+   "published_at_utc": "2027-01-02T17:31:54+00:00"
   },
   {
    "production": "studio-chase-v1",
@@ -1642,6 +1754,26 @@
    "lessons": "Two fresh reviewers gave 84 then 81. The cycle-1 fixes to named points did not lift the total: the ceiling was the climax, where the subject shrinks to a glow exactly when the claim ('infinitely many turns') is made, and top-down icon skaters (artwork 9/12). Next time keep the counted objects large at the threshold (follow them with a continuous zoom from a gap of about 0.5 m), hold one large result line over the final composition for about 1 s before the CTA, and draw figures with a real silhouette. Narration: say 'infinitely many times', not 'forever', for a process that ends in finite time.",
    "approval": "docs/studio/approvals/sl-chase-v1.json",
    "scheduled_utc": "2027-01-02T23:00:00Z"
+  },
+  {
+   "production": "studio-capsule-v1",
+   "post_id": "sl-capsule-v1",
+   "concept": "the coupon collector's problem as a capsule machine: six charms, one random charm per capsule; one seeded run takes 15 capsules with waits 1, 1, 2, 2, 3, 6; the average wait for each new charm is 6/k with k still missing, so all six take 6 x (1 + 1/2 + ... + 1/6) = 14.7 on average and the last charm alone takes 6, the whole naive guess",
+   "pillar": "C probability and chance (coupon collector, geometric waiting times, harmonic numbers)",
+   "hook": "Each capsule hides one of 6 charms at random. How many do you need for all 6? (your guess: 6?)",
+   "mechanism": "a capsule machine dispenses from frame 0; new charms fill their silhouettes on a wall shelf, doubles rain into a jar, spent shells line a brass rail gold-ringed when new; the 15 shells rise into six wait columns 1, 1, 2, 2, 3, 6 under their charms, gold average bars 6/6 ... 6/1 grow over them and absorb the shells, the bars fly into one 14.7 tower and a grey bar of the guess 6 slides up to match the top block exactly",
+   "environment": "a sweet shop counter at night: mint subway tiles, warm pendant lamp, walnut counter with a brass rail, red enamel capsule machine with a glass globe",
+   "palette": "mint tile/walnut/red enamel/smoky clear and ivory capsules/six enamel charm colours/gold last charm",
+   "cta": "Send this to someone who guessed six.",
+   "duration_s": 20.0,
+   "status": "scheduled",
+   "verification": "docs/studio/verification/studio-capsule-v1.md",
+   "performance": {},
+   "distinct_because": "first coupon-collector / waiting-for-a-full-set film; the earlier C films were Buffon's needle, the Galton board, the broken stick, coin-pattern waiting times (HH vs HT) and derangements; new environment (sweet shop capsule machine) and a new second representation (wait columns becoming average bars that stack into a tower matched against the guess)",
+   "review": "docs/studio/reviews/studio-capsule-v1.json (final master = cycle 2, 87); cycle 0 scored 84 (studio-capsule-v1.cycle0.json: final push-in drifted the tower into the CTA box, a static globe, average labels over the shells), cycle 1 scored 84 (studio-capsule-v1.cycle1.json: payoff told not shown, the guess jar floated up, uniform act 1)",
+   "approval": "docs/studio/approvals/sl-capsule-v1.json",
+   "lessons": "Three fresh reviewers gave 84, 84, 87. Cycle 1 fixed every named point (camera push about the tower base, a globe that stirs and drains with a gravity pile, label pills) and the total stayed flat; what lifted it to 87 (payoff 7/7) was showing the claim: the guess bar standing on the floor while the tower of average waits overtakes it, its rim lighting at the crossing, a live count riding the tower top up to 14.7, then the bar lifting to match the top block. Also 'one sample run' on screen and a faster rain of doubles. Remaining: flying bars leave their charms behind mid-flight, labels vanish at once, every dispensed capsule is the same silver sphere, the final picture holds ~4.5 s. G.camera(zoom, cx, cy) puts (cx, cy) at the frame centre: to zoom about a point that stays put use cy = y - (y - 960) / z. Kokoro drops 'capsules' after 'How many' and after a number ('fifteen capsules'): leave the noun to the HUD.",
+   "scheduled_utc": "2027-01-03T02:00:00Z"
   }
  ]
 }

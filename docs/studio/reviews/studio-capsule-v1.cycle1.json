@@ -1,0 +1,39 @@
+{
+ "production": "studio-capsule-v1",
+ "reviewer_session": "independent-reviewer-agent 2027-01-02T19:10:36Z",
+ "producer_session": "session_01GGU1R53xubS7znituF3FSp",
+ "scores": {"hook": 8, "originality_value": 7, "math_integrity": 14, "artwork": 10, "animation_signature": 12, "narrative_clarity": 9, "typography_readability": 5, "efficiency_retention": 6, "payoff": 6, "share_replay": 4, "technical_audio": 3},
+ "total": 84,
+ "hard_failures": {"math_error": false, "wrong_conclusion": false, "misleading_graphic": false, "unsupported_claim": false, "unreadable_essential": false, "unlicensed_asset": false, "corrupted_animation": false, "placeholder": false, "inferior_artwork": false, "slideshow_aesthetic": false, "defective_transformation": false, "cropped_content": false, "missing_payoff": false, "regression_vs_v103": false, "platform_violation": false, "wrong_account_config": false},
+ "benchmark_comparison": "Like The Penny That Doubles V10.3, this film poses one question in the first second, runs one authoritative model (the seeded run and the exact 6/k averages), fires its headline on the model event (ALL 6 AFTER 15 CAPSULES appears only as the sixth charm lands at 9.5 s) and then re-expresses the same quantity in a new form (run capsules, average bars, one stacked column against the guess jar). Its mathematics is equally clean and every bar and segment is drawn to one shared scale. It falls short of V10.3 on spectacle and payoff: the penny's crossing of the million and its planet-scale finale are visceral, while here the climax is a 14.7 label beside a stacked column and a guess jar that floats up to sit beside the last segment, so 14.7 versus 6 is never a dramatic height crossing. Act 1 repeats the same 0.64 s capsule cycle fifteen times, the melt into bars has a small fill pop, and the last three seconds are a near-static hold with triple-redundant text. Overall a solid, honest film a few points below the benchmark.",
+ "frames_inspected": [
+  "0.0 s: hook frame. Header 'HOW MANY CAPSULES FOR ALL 6?' plus gold 'your guess: 6?' and HUD 'capsules opened 0  charms 0/6'; red gumball machine, empty 6-slot charm board, empty jar, first capsule already on the counter. Handle visible at y 1575. All text inside the safe zone.",
+  "1.0 s: HUD 2 opened, 1/6; heart flying to the board while leaf is lit. Matches run 5,2 (leaf, heart). Caption karaoke 'Each capsule hides one of' in sync.",
+  "4.5 s: 7 opened, 4/6; jar holds exactly the 3 doubles so far (leaf, heart, moon) and 6 spent capsules on the rail with gold rims on new ones. Matches my recomputed sequence.",
+  "8.8 s: header switches to 'ONLY 1 CAPSULE IN 6 IS NEW / waiting for the last: 4 doubles in a row', 14 opened, 5/6, star slot pulsing. Jar shows 9 doubles while only 8 have been revealed by the sync table (about 0.1 s early); caption already says 'This run took 15.' before the 15th capsule opens.",
+  "9.5 s: threshold. Star lands, 'capsules opened 15  charms 5/6' then 6/6 at 9.6 s, headline 'ALL 6 AFTER 15 CAPSULES / the last charm alone took 6'. Counts correct.",
+  "9.8 s: pendant light flare sweeps the charm board as the set completes; good accent, no glitch.",
+  "10.2 to 10.6 s: act change. Board empties, machine and jar slide off left and right, rail capsules roll into six columns; motion metric peaks (YDIF about 7) but frames are coherent, no cross-dissolve of whole scenes.",
+  "11.0 s: run columns 1,1,2,2,3,6 capsules under leaf, heart, moon, bolt, drop, star with counts; header 'THIS RUN: WAIT FOR EACH NEW CHARM 1, 1, 2, 2, 3, 6 capsules'. Matches randrange sequence first-seen positions 1,2,4,6,9,15. Followed by a 0.37 s near-hold (11.10 to 11.47 s).",
+  "12.4 to 13.0 s: average boxes 1, 1.2, 1.5, 2, 3, 6 drawn over the run capsules with 6/6 ... 6/1 labels; at 12.97 s the fill jumps in one frame (YDIF spike about 10): a small pop in the melt.",
+  "13.4 s: solid average bars, heights measured 102,122,152,202,302,602 px: exactly proportional to 1,1.2,1.5,2,3,6. Header 'AVERAGE WAIT ... 6 divided by the charms still missing'.",
+  "14.0 to 14.6 s: bars fly one by one onto a single column (segment labels follow); the 1.5 label briefly ghosts beside its bar. Real transformation, not a cut.",
+  "15.0 s: stacked column 1+1.2+1.5+2+3+6 (segments measured 52,64,80,108,161,327 px, proportional) beside a grey 'your guess: 6' jar of 327 px on the same floor: honest same-scale comparison. Header 'ALL 6: 14.7 CAPSULES ON AVERAGE / the last one alone takes 6 on average'.",
+  "16.5 s: guess jar rises to align with the star segment, dashed guides, 'last charm alone = your whole guess' and a large 14.7 'capsules on average to collect all 6'. Stack labels at x about 80 to 145, inside the safe zone.",
+  "17.6 to 18.0 s: CTA caption switches from a one-line grey style to a two-line bold layout 'Send this to someone / who guessed six.' within 0.4 s: a visible style swap.",
+  "18.5 to 19.9 s: final composition essentially static apart from a slow push-in and shimmer; header, right-side label and caption say 14.7 and 6 three times. Handle present; nothing cropped; bottom 320 px empty wood (UI zone)."
+ ],
+ "weakest_points": [
+  "The payoff is told, not shown: the final image puts the guess jar next to the 6 segment and prints 14.7 as a label, so the viewer never sees 14.7 beat 6 as a height crossing. Fix: keep the guess jar on the floor beside the column (as at 15.0 s), let the column build upward past the jar's rim with a crossing flash at 6 and keep rising to 14.7 with a live counter, then lift the 6-tall jar onto the star segment as the second reveal; drop the duplicated right-side '14.7 capsules on average' block or the header so the last frame has one message.",
+  "Act 1 is long and uniform: fifteen identical 0.64 s pop-drop-reveal cycles fill 9.5 s (nearly half the film) and the caption announces 'This run took 15' before capsule 15 opens. Fix: accelerate the middle doubles (capsules 7 to 13 at about 0.35 s, with a speed-ramp), keep full tempo for the first two and the last wait, and time 'This run took fifteen' to the star landing; also reconcile the jar count so no double appears before its reveal.",
+  "Transition polish and end hold: the melt from run capsules to average bars pops in one frame at 12.97 s, there are near-holds at 11.10 to 11.47 s and 13.33 to 13.57 s, the CTA caption swaps style at 17.6 to 18.0 s, and the last 3 s are near-static. Also the seed was chosen from a scan to make the run mirror the averages; say so lightly on screen (for example 'one sample run') or pick a run by a neutral rule. Fix: ease the fill over 0.3 s, fill the holds with the column forming, keep one caption style, and end on a short loopable motion (a capsule dropping onto the column top)."
+ ],
+ "strengths": [
+  "Mathematics is exact and fully recomputed: seed 365 gives 15 capsules with waits 1,1,2,2,3,6; averages 6/k = 1,1.2,1.5,2,3,6; total 147/10 = 14.7; last charm 6. Every HUD count matches the run frame by frame.",
+  "Graphics are honest: average bars, stacked segments and the guess jar share one scale (measured to the pixel), and 'this run' versus 'on average' is always labelled.",
+  "A strong, shareable insight: the last charm alone takes as long on average as the naive guess for the whole set, with a CTA aimed at people who guessed six.",
+  "Charming, coherent procedural world (mint tiles, pendant lamp, red gumball machine, walnut counter) and a satisfying tactile capsule loop with synced sound events.",
+  "Genuine multi-stage transformation (run capsules into columns, into average bars, into one stacked column) rather than slide cuts; headline fired by the model event at the sixth charm.",
+  "Clean technical delivery: 1080x1920, 30 fps, 20.0 s, -14.1 LUFS, -2.1 dBTP, narration transcribed with WER 0, captions match the beats, handle on every frame, essential text inside the safe zone."
+ ]
+}

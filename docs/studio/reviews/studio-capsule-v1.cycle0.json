@@ -1,0 +1,67 @@
+{
+  "production": "studio-capsule-v1",
+  "reviewer_session": "independent-reviewer-agent 2027-01-02T18:54:35Z",
+  "producer_session": "session_01GGU1R53xubS7znituF3FSp",
+  "scores": {
+    "hook": 8,
+    "originality_value": 7,
+    "math_integrity": 14,
+    "artwork": 9,
+    "animation_signature": 13,
+    "narrative_clarity": 9,
+    "typography_readability": 5,
+    "efficiency_retention": 6,
+    "payoff": 6,
+    "share_replay": 4,
+    "technical_audio": 3
+  },
+  "total": 84,
+  "hard_failures": {
+    "math_error": false,
+    "wrong_conclusion": false,
+    "misleading_graphic": false,
+    "unsupported_claim": false,
+    "unreadable_essential": false,
+    "unlicensed_asset": false,
+    "corrupted_animation": false,
+    "placeholder": false,
+    "inferior_artwork": false,
+    "slideshow_aesthetic": false,
+    "defective_transformation": false,
+    "cropped_content": false,
+    "missing_payoff": false,
+    "regression_vs_v103": false,
+    "platform_violation": false,
+    "wrong_account_config": false
+  },
+  "benchmark_comparison": "Capsule follows the V10.3 structure faithfully. A question is said and shown on frame 0 with a provocative guess ('your guess: 6?'). One seeded model drives every capsule, charm slot, jar double, rail shell and HUD count; I checked them against my own run and they agree frame by frame. The headline 'ALL 6 AFTER 15 CAPSULES' fires on the frame the sixth charm lands. Then comes a second reveal in a new representation of the same quantity, like the penny's disc to stack: the 15 spent shells regroup into per-charm wait columns (1,1,2,2,3,6), translucent average bars (6/6..6/1) rise over them at the same capsule scale, and the bars fly rigidly into a 14.7 tower whose top block matches a 'your guess: 6' glass exactly. That rail-to-columns-to-tower chain is honest and the best moment in the film. It falls short of V10.3 in four ways. The material world is clean flat vector (gumball machine, subway tiles, walnut counter) with no engraved or textured depth like the penny's coins and security paper. The globe of capsules never moves or empties over 15 draws. Act 1 repeats the same pop-and-drop cycle for about 4 s of doubles. And the final composition has the tower base and its rail running under the CTA box. The coupon-collector problem is also a well-known classic, so the surprise (14.7 vs 6) lands less hard than the penny's crossing of a million. Correct, well built, mid 80s against 90.",
+  "frames_inspected": [
+    "0.00: hook frame. HUD 'HOW MANY CAPSULES FOR ALL 6?' + gold 'your guess: 6?' + 'capsules opened 0  charms 0/6'; red gumball machine with a glass globe of coloured capsules, a 6-slot charm board (star, moon, heart, drop, bolt, leaf outlines), an empty jar, and the first capsule already rolling on the counter; caption 'Each capsule hides one of'; handle @805scorelab at y ~1576. Motion under way on frame 0",
+    "3.00: 'capsules opened 5  charms 3/6'; moon, heart and leaf lit in slots; the jar holds 2 doubles (leaf, heart), which matches my run (capsules 3 and 5 are repeats of charms 5 and 2); 4 shells on the rail, with gold rings on the new-charm shells",
+    "7.50: HUD 'ONLY 1 CAPSULE IN 6 IS NEW / 5 of 6 found: waiting for the last', opened 12, 5/6, star slot pulsing gold; jar has 7 doubles (bolt x2, drop, leaf x2, heart, moon), exactly the repeats among capsules 1-12 of the seeded run",
+    "9.00 to 9.60: 'ALL 6 AFTER 15 CAPSULES / the last charm alone took 6', opened 15, 6/6, star lit; jar 9 doubles (bolt x3, moon x2, leaf x2, drop, heart), which matches 15 - 6 = 9; rail 14 shells + 1 on the counter, gold rings at positions 1,2,4,6,9 (+15) = new-charm capsules. Headline fires on the landing frame (qc done 9.534)",
+    "9.70-10.80 (10 fps strip): machine and board slide off left/up while rail shells hop into six columns over the charm icons; no cross-dissolve, continuous motion; at 10.4 the slot board passes behind the HUD panel",
+    "11.50 (full res): 'THIS RUN: WAIT FOR EACH NEW CHARM / 1, 1, 2, 2, 3, 6 capsules'; columns of 1,1,2,2,3,6 shells, gold-ringed top shell = the new charm, in the order leaf, heart, moon, bolt, drop, star (matches my mapping 5,2,1,4,3,0)",
+    "11.03-11.77: near-hold (mean frame diff < 0.15/255 for 22 frames); only the caption highlight and the '6' column settling change: a soft 0.7 s pause under 'The last charm alone took 6'",
+    "12.50 (full res, cropped): 'AVERAGE WAIT FOR EACH NEW CHARM / 6 divided by the charms still missing'; translucent bars rising over the columns with 6/6, 6/5, 6/4, 6/3, 6/2 under the icons; bar heights 100/120/~150 px per capsule of 100 px; the '1.5' and '2' labels sit on top of the gold-ringed capsules while growing and are hard to read",
+    "13.10 (full res): all six bars complete over the run columns: 1, 1.2, 1.5, 2, 3, 6 labels, 6/1 under the star; the 6 bar (643-1245 px) spans exactly the six capsules of the run column: same scale, honest",
+    "13.80 (full res): opaque coloured bars; measured heights 152/202/302/602 px for 1.5/2/3/6 (100 px per capsule), proportional; HUD swaps (short text fade) to 'ALL 6: 14.7 CAPSULES ON AVERAGE / the last one alone takes 6 on average'; the green 1-bar has started flying left",
+    "13.20-15.00 (6.7 fps strip): bars fly rigidly one by one onto a tower at the left, no deformation; the 'your guess: 6' glass rises beside it",
+    "14.90 (full res): tower blocks 52/63/80/104/158/322 px for 1/1.2/1.5/2/3/6 (about 53 px per capsule, within 2%), total 794 px = 14.8 units; the guess glass is 325 px = 6 units with 6 segments; caption 'The last one alone takes 6,'",
+    "16.50 (full res): slow camera push-in; dashed lines join the top of the 6-block to the guess glass; gold 'last charm alone = your whole guess'; big '14.7' (about 100 px) with 'capsules on average / to collect all 6' (36 px)",
+    "17.40-18.60 (5 fps strip): caption 'Send this to someone who guessed six.' hands over to the CTA block; a light sweep climbs the tower",
+    "18.60 / 19.98 (full res, cropped): final frame. The CTA 'Send this to someone / who guessed six.' box top (y ~1437) cuts across the tower's base rail; the green '1' block's bottom edge and rail run into the box, and the thin first CTA line sits right under the rail. Handle present, all text inside x 65-960 and y 250-1580. Ends on a held, composed frame with a slow push",
+    "Motion audit: whole-film frame differencing, no static interval beyond the 0.73 s soft hold at 11.0; biggest motion at 10.0 (act change) and 14.0 (tower build); no glitches, no popping objects seen in the strips. Audio per qc: -14.0 LUFS, -2.1 dBTP, 5 narration lines with WER 0, SFX sync offsets all within 0.115 s; captions match the beats in capsule_v1.py word for word (show text uses digits)"
+  ],
+  "weakest_points": [
+    "Final composition collision: during the 17.8-20.0 s CTA hold the camera push brings the tower base and its counter rail onto the top edge of the CTA box, so the green '1' block and rail run under the box and the small first line 'Send this to someone' sits right under them. Fix: stop the push earlier (or push toward a higher centre) so the tower base stays at least 40 px above y 1437, or lift the whole tower, guess glass and 14.7 block by about 60 px; add a clearance check between scene geometry and the CTA box.",
+    "The act-1 world is flat and partly inert: the globe of capsules never moves, rattles or empties over 15 draws, the machine is a flat red trapezoid, and from about 5.8 to 9.0 s five identical pop-and-drop double cycles play with nothing new but the jar filling. Fix: make the globe stir and lose a capsule on every crank, add material depth (glass refraction, enamel and chrome highlights, counter grain) to match the penny's engraved finish, and speed up the doubles run (for example 1.3x on capsules 10-14 with the '1 in 6' odds shown as a live meter) so the wait feels tense rather than repeated.",
+    "Readability of the average bars as they rise (12.2-13.1 s): the '1.5' and '2' value labels are drawn over the gold-ringed capsules and the bars are translucent over the shells, so the key 6/k values are hard to read for about a second; the 0.7 s soft hold at 11.0-11.8 also stalls just before them. Fix: put the value labels above the bar or capsule column, whichever is taller (or on a dark pill), start the bars during the hold instead of after it, and keep the 6/k fraction and its value together under each column."
+  ],
+  "strengths": [
+    "Mathematics exact and fully traceable: I recomputed the seeded run (Random(365): 5,2,5,1,2,4,1,4,3,4,3,5,4,1,0, 15 capsules, waits 1,1,2,2,3,6), the per-stage means 6/(6-k) = 1, 1.2, 1.5, 2, 3, 6, and E[T] = 147/10 = 14.7. Every HUD count, charm slot, jar double count (9), gold-ringed shell and column matches the model on the frames I checked. The '1 in 6 is new' claim appears only when 5 of 6 are found, which is correct.",
+    "Honest graphics: run columns, average bars and the final tower share one capsule unit (measured heights within 2%); the guess glass is exactly 6 units and matches the last block, so 'last charm alone = your whole guess' is visibly true.",
+    "A genuine multi-stage transformation of the same quantity: spent shells become wait columns, averages grow over them, then fly rigidly into a 14.7 tower, with no cross-dissolves and no defective middle frames.",
+    "Tight hook-to-CTA loop: 'your guess: 6?' on frame 0 is answered by the payoff and the CTA 'Send this to someone who guessed six'; clean safe-area layout, handle on every frame, -14 LUFS / -2.1 dBTP, narration WER 0."
+  ]
+}

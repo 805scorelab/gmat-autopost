@@ -1,0 +1,7 @@
+PASS overall 100
+line 1 (125): 'Coupon collector problem: each capsule hides 1 of 6 charms at random. All 6 take 14.7 capsules on average, not 6.'
+  slop: 100
+  characters: 100
+  specificity: 99
+  burstiness: 100
+  structure: 100

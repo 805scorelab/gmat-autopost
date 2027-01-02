@@ -1,0 +1,39 @@
+{
+ "production": "studio-capsule-v1",
+ "reviewer_session": "independent-reviewer-agent 2027-01-02T19:21:39Z",
+ "producer_session": "session_01GGU1R53xubS7znituF3FSp",
+ "scores": {"hook": 8, "originality_value": 8, "math_integrity": 14, "artwork": 10, "animation_signature": 13, "narrative_clarity": 9, "typography_readability": 5, "efficiency_retention": 6, "payoff": 7, "share_replay": 4, "technical_audio": 3},
+ "total": 87,
+ "hard_failures": {"math_error": false, "wrong_conclusion": false, "misleading_graphic": false, "unsupported_claim": false, "unreadable_essential": false, "unlicensed_asset": false, "corrupted_animation": false, "placeholder": false, "inferior_artwork": false, "slideshow_aesthetic": false, "defective_transformation": false, "cropped_content": false, "missing_payoff": false, "regression_vs_v103": false, "platform_violation": false, "wrong_account_config": false},
+ "benchmark_comparison": "Structurally this follows the V10.3 recipe closely: a question said and shown at frame 0, one quantity that grows from the first frame (capsules opened, charms found), a threshold event driven by the model (the sixth charm lands on the word fifteen, with thud, glass and glow), then a second reveal in a new representation (spent shells rise into wait columns, become exact average bars 6/6 to 6/1, melt and fly into one 14.7 tower) and a persistent reference (the grey guess bar of 6) that ends matched to the top block. The insight, that the last charm alone costs as much as the whole naive guess, is a fresher and more shareable takeaway than doubling pennies, so originality is a touch higher than the benchmark. It falls short of V10.3 on material and finish: the benchmark's engraved field, textured coins and globe feel richer than this flat red trapezoid machine and identical silver capsules, the mid-flight frames of the bar-to-tower move are messier (bars separate from their charms, fraction labels vanish abruptly, translucent bars cross labels), and the final 4.5 s hold changes little. Math integrity is equal to the benchmark except that the run is a hand-picked seed that mirrors the averages too perfectly. Overall a solid 87 against the benchmark's 90.",
+ "frames_inspected": [
+  "0.0: machine, globe of coloured capsules, shelf of six ghost charm slots, empty jar and rail; first capsule already out; HUD 'HOW MANY CAPSULES FOR ALL 6? your guess: 6?' and counter 0, 0/6; caption and @805scorelab present. Strong, readable first frame.",
+  "2.2: counter 3 opened, 2/6; heart and leaf filled; one leaf double already in the jar; two gold-ringed shells on the rail. Counts match the seeded draws 5,2,5.",
+  "6.5: 10 opened, 5/6; missing star slot ringed in gold and breathing; jar holds leaf, heart, moon, bolt doubles; a capsule opening with a bolt flying to the jar. HUD 'ONLY 1 CAPSULE IN 6 IS NEW / 5 of 6 found: waiting for the last'.",
+  "9.3: HUD 'waiting for the last: 5 doubles in a row', 15 opened, 5/6; matches draws 9 to 13 all repeats.",
+  "9.5-9.7 (threshold): star lands, all six slots lit, warm flash on the shelf; HUD switches to gold 'ALL 6 AFTER 15 CAPSULES / in this sample run; the last alone took 6'; caption 'This run took 15.' in sync. Jar holds exactly 9 doubles (3 bolts, 2 moons, 2 leaves, heart, drop), correct.",
+  "10.2: rail shows 15 shells, gold rings at positions 1,2,4,6,9,15, exactly the new-charm capsules; HUD 'ONE SAMPLE RUN, wait for each new charm: 1, 1, 2, 2, 3, 6'.",
+  "10.5: act change mid-move: machine slides left, jar right, shelf up; shells arc from the rail into columns while charms drop to the rail as column labels. Continuous motion, no dissolve.",
+  "11.6: six columns of shells 1,1,2,2,3,6 under leaf, heart, moon, bolt, drop, star; count labels above; the gold '6' label touches the top shell slightly.",
+  "12.2: translucent average bars grow over the columns (1, 1.2, 1.5 labelled) with fractions 6/6, 6/5, 6/4 underneath; HUD 'AVERAGE WAIT FOR EACH NEW CHARM / 6 divided by the charms still missing'.",
+  "12.7-13.1: near-static 0.4 s with the six solid bars 1, 1.2, 1.5, 2, 3, 6; heights measured proportional (100 px per capsule).",
+  "13.7: green bar lifts off towards the tower position, guess bar begins to appear; the green bar briefly overlaps the heart charm and the 6/6 label disappears at once; a stray small '1' label near the heart. Transitional but untidy.",
+  "14.2: tower at 4.2 (1 + 1.2 + 1.5, correct live count); orange bar in flight has separated from its bolt charm which floats below on its own; guess bar 'guess: 6' stands beside the tower.",
+  "14.9: tower reads 14.6 while the 6 block docks (continuous count, transitional); dashed line from the guess top to the tower shows the crossing.",
+  "15.6: final build: guess bar lifted to match the top gold 6 block with dashed brackets; '14.7 capsules on average' and 'last charm alone = your whole guess' on the right; block heights measured 54 px per capsule, the 6 block and the guess bar both 325 px. Honest.",
+  "18.0: CTA 'Send this to someone / who guessed six.' replaces the caption inside the box; slow push-in; handle visible.",
+  "19.95: last frame identical composition, glint sweep on the top block; everything within x 65-960, y 250-1580; lower 320 px is plain wood."
+ ],
+ "weakest_points": [
+  "Clean up the act-2 bar-to-tower flight (13.5-15.0 s): keep each charm locked to the centre of its own bar while it flies (at 14.2 the bolt floats far below the orange bar), fade the fraction and value labels out over 0.2 s instead of dropping them, and keep the flying translucent bars from crossing the remaining labels and charms; the end state is excellent but the middle looks loose.",
+  "Raise the material quality of act 1 to benchmark level: the machine body is a flat red trapezoid, and every dispensed capsule is the same silver sphere although the globe is full of coloured capsules; give dispensed capsules the colour they had in the globe, add texture or engraving to the body and counter, and a contact shadow or reflection on the glass, so the set reads as premium rather than clip art.",
+  "Tighten the ending and the honesty of the sample run: the final composition holds for about 4.5 s with only a glint and slow push-in (cut 1 to 1.5 s or add a replay beat such as the last six capsules re-dropping into the top block), and the seeded run was chosen from 20,000 seeds to mirror the averages exactly (15 capsules, waits 1,1,2,2,3,6); either show a plainly random run or add a small on-screen 'runs vary' note so the example does not read as typical."
+ ],
+ "strengths": [
+  "Mathematics exact and recomputed: 6/6 + 6/5 + 6/4 + 6/3 + 6/2 + 6/1 = 147/10 = 14.7; random.Random(365) gives 5,2,5,1,2,4,1,4,3,4,3,5,4,1,0 (15 capsules, waits 1,1,2,2,3,6, 9 doubles); every counter, jar content, gold ring and label agrees with it.",
+  "Graphics honest: column and bar heights strictly proportional (100 px and 54 px per capsule on their own scales), the guess bar drawn to the tower scale and matching the 6 block exactly, live tower count proportional to travel.",
+  "Strong signature mechanism: a working capsule machine from frame 0, charms sorting into a shelf or a doubles jar, spent shells becoming the data, and a model-driven threshold on the word fifteen.",
+  "Memorable, shareable insight (the last charm alone costs your whole guess) set up by the hook's guess of 6 and paid off visually with the guess bar lifting onto the top block.",
+  "Clean technical delivery: 1080x1920 30 fps, -14.1 LUFS, -2.1 dBTP, narration WER 0 on all five lines, captions match the beats, handle on every frame, zero text collisions and numeric mismatches in qc.json, all art procedural."
+ ]
+}
